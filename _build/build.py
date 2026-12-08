@@ -754,7 +754,7 @@ def home_page(lang):
     <p class="lead">{r.t(C.HOME['lead'])}</p>
     <p class="lead">{r.t(("Nous vérifions au moins une fois par semaine qu'aucune information ne soit dépassée. Pour savoir ce qui a changé, reportez-vous à la page des ", "We check at least once a week that no information is out of date. To see what has changed, look at the "))}<a href="{r.url('updates')}">{r.t(("dernières modifications", "latest changes"))}</a>{r.t((" ou au bandeau en haut de chaque fiche.", " page or the banner at the top of each profile."))}</p>
     <dl class="facts">{facts}</dl>
-    <div class="tools"><a class="btn" href="#pays">{r.t(('Choisir un pays', 'Choose a country'))}</a><a class="btn" href="{r.url('compare')}">{r.t(('Comparer les pays', 'Compare countries'))}</a><a class="btn" href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a class="btn" href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a class="btn" href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a></div>
+    <div class="tools"><a class="btn" href="#pays">{r.t(('Choisir un pays', 'Choose a country'))}</a><a class="btn" href="{r.url('compare')}">{r.t(('Comparer les pays', 'Compare countries'))}</a><a class="btn" href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a class="btn" href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a class="btn" href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a><a class="btn" href="{r.url('france')}#trouver">{r.t(('Trouver mes élus (France)', 'Find my representatives (France)'))}</a></div>
   </div>
 </div>
 
@@ -1323,9 +1323,9 @@ def maps_page(lang):
     r = R(lang)
     path = r.url("maps")
     alt = r.other("maps")
-    title = r.t(("Vu sur les cartes : régimes, orientations, tensions et alliances · Archè", "Seen on the map: systems, orientations, tensions and alliances · Archè"))
-    desc = r.t(("Cinq cartes du monde politique : comment le pouvoir est organisé, qui gouverne à gauche ou à droite, les pays en tension, les femmes au pouvoir et les grandes alliances.",
-                "Five maps of the political world: how power is organised, who governs on the left or right, countries under strain, women in power and the major alliances."))
+    title = r.t(("Vu sur les cartes : régimes, élections, démocratie, peine de mort, vote des femmes · Archè", "Seen on the map: systems, elections, democracy, death penalty, women's vote · Archè"))
+    desc = r.t(("Neuf cartes du monde politique : comment le pouvoir est organisé, les prochaines élections, qui gouverne à gauche ou à droite, les pays en tension, les femmes au pouvoir, les grandes alliances, l'indice de démocratie, la peine de mort et le droit de vote des femmes.",
+                "Nine maps of the political world: how power is organised, the next elections, who governs on the left or right, countries under strain, women in power, the major alliances, the Democracy Index, the death penalty and women's right to vote."))
     maps = maps_data(r)
     o = [head(r, title, desc, path, alt)]
     o.append(f'<p class="notice" role="note">{ui(r, "notice", d=r.t(K.DATE))}</p>\n\n')
