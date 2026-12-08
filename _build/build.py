@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "32"
+V = "33"
 
 
 def norm(t):
@@ -157,9 +157,26 @@ def header(r, crumbs_current, alt_path, here_label):
   <a class="hd-brand" href="{home}" aria-label="{r.t(('Archè, accueil', 'Archè, home'))}">{ARCHE_MARK}<span>Archè <i>/ Nova Civic</i></span></a>
   <nav class="hd-nav" aria-label="Archè">{cur}
     <a href="{alt_path}" class="lang" hreflang="{olang}" lang="{olang}" data-lang="{olang}">{other}</a>
+{menu_html(r)}
   </nav>
 </header>
 """
+
+
+MENU_JS = ("(function(){var m=document.querySelector('.hd-menu');if(!m)return;var p=location.pathname.replace(/index\\.html$/,'');"
+           "[].forEach.call(m.querySelectorAll('a'),function(a){if(a.getAttribute('href')===p)a.setAttribute('aria-current','page')});"
+           "document.addEventListener('click',function(e){if(m.open&&!m.contains(e.target))m.open=false});"
+           "document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}})})()")
+
+
+def menu_html(r):
+    home = "/fr/" if r.lang == "fr" else "/"
+    links = [(home, ("Accueil", "Home")), (r.url("compare"), ("Comparer les pays", "Compare countries")),
+             (r.url("calendar"), ("Calendrier des élections", "Election calendar")), (r.url("maps"), ("Vu sur les cartes", "Seen on the map")),
+             (r.url("updates"), ("Dernières modifications", "Latest changes"))]
+    li = "".join(f'<li><a href="{h}">{r.t(t)}</a></li>' for h, t in links)
+    return (f'    <details class="hd-menu"><summary aria-label="{r.t(("Ouvrir le menu", "Open the menu"))}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg><span>Menu</span></summary>'
+            f'<ul>{li}</ul></details><script>{MENU_JS}</script>')
 
 
 def footer(r, extra_links=""):
@@ -1225,6 +1242,73 @@ def maps_data(r):
                  K.ALLY_CATS, ald,
                  ("Sources : listes officielles des membres de l'OTAN (32), de l'UE (27) et des BRICS. L'Arabie saoudite, invitée aux BRICS en 2023, n'a pas confirmé son adhésion ; l'Éthiopie et les Émirats arabes unis, membres, n'ont pas encore de fiche.",
                   "Sources: official member lists of NATO (32), the EU (27) and BRICS. Saudi Arabia, invited to BRICS in 2023, has not confirmed its membership; Ethiopia and the United Arab Emirates, members, do not have a profile yet.")))
+    # 6. élections à venir
+    ed = {}
+    for k in keys:
+        v = K.ELEC.get(k)
+        if not v:
+            continue
+        if v[0] in ("unset", "none"):
+            ed[k] = (v[0], r.t(v[1:3]))
+        else:
+            ed[k] = (K.elec_cat(v[0]), r.t(v[2]), r.t(v[:2]))
+    maps.insert(1, ("elections", ("Les prochaines élections nationales", "The next national elections"),
+                 ("Quand chaque pays élit-il à nouveau son parlement ou son président ? On retient le prochain scrutin national au suffrage direct ; les élections locales et européennes, les référendums et les présidents élus par le parlement ne sont pas comptés.",
+                  "When does each country next elect its parliament or president? The map shows the next direct national vote; local and European elections, referendums and presidents chosen by parliament are not counted."),
+                 K.ELEC_CATS, ed,
+                 ("Source : les échéances indiquées dans chaque fiche Archè et le calendrier des élections. Une élection anticipée peut avancer ces dates.",
+                  "Source: the dates given in each Archè profile and the election calendar. A snap election can bring these dates forward.")))
+    # 7. indice de démocratie
+    dd = {}
+    for k in keys:
+        s = K.DEMO.get(k)
+        c = K.demo_cat(s)
+        dd[k] = (c, r.t(("Non classé par l'EIU", "Not ranked by the EIU")) if s is None else r.t(("Note : ", "Score: ")) + (f"{s:.2f}".replace(".", ",") if r.lang == "fr" else f"{s:.2f}") + " / 10")
+    maps.append(("democratie", ("L'indice de démocratie", "The Democracy Index"),
+                 ("L'indice publié chaque année par The Economist Intelligence Unit note 167 pays de 0 à 10 selon cinq critères : processus électoral et pluralisme, fonctionnement du gouvernement, participation politique, culture politique et libertés civiles. C'est un indice reconnu, mais il reste l'évaluation d'un organisme privé.",
+                  "The index published each year by the Economist Intelligence Unit scores 167 countries from 0 to 10 on five criteria: electoral process and pluralism, functioning of government, political participation, political culture and civil liberties. It is widely cited, but it remains the assessment of a private organisation."),
+                 K.DEMO_CATS, dd,
+                 ("Source : The Economist Intelligence Unit, Democracy Index 2025 (publié en 2026), tel que repris par Wikipédia. Les micro-États (Andorre, Liechtenstein, Monaco, Saint-Marin, Vatican), Brunei et le Kosovo ne sont pas classés.",
+                  "Source: The Economist Intelligence Unit, Democracy Index 2025 (published in 2026), as reported by Wikipedia. Microstates (Andorra, Liechtenstein, Monaco, San Marino, Vatican City), Brunei and Kosovo are not ranked.")))
+    # 8. peine de mort
+    pd_ = {}
+    for k in keys:
+        if k not in K.DEATH:
+            continue
+        c, ab, last = K.DEATH[k]
+        bits = []
+        if k in K.DEATH_NOTE:
+            bits.append(r.t(K.DEATH_NOTE[k]))
+        if ab and c == "A":
+            bits.append(r.t((f"Abolie en {ab}", f"Abolished in {ab}")))
+        elif ab:
+            bits.append(r.t((f"Abolie pour les crimes ordinaires en {ab}", f"Abolished for ordinary crimes in {ab}")))
+        if last and k != "russia":
+            bits.append(r.t((f"Dernière exécution : {last}", f"Last execution: {last}")))
+        elif not last:
+            bits.append(r.t(("Aucune exécution depuis l'indépendance", "No execution since independence")))
+        pd_[k] = (c, " · ".join(bits))
+    maps.append(("peine-de-mort", ("La peine de mort", "The death penalty"),
+                 ("Où la peine capitale est abolie, où elle reste inscrite dans la loi sans être appliquée, et où elle est encore prononcée et exécutée. Les « crimes exceptionnels » sont en général les crimes commis en temps de guerre.",
+                  "Where capital punishment is abolished, where it stays in law without being carried out, and where it is still handed down and carried out. “Exceptional crimes” are usually crimes committed in wartime."),
+                 K.DEATH_CATS, pd_,
+                 ("Source : classement d'Amnesty International, tel que repris par l'article de Wikipédia « Capital punishment by country ». Un pays est « abolitionniste en pratique » quand il n'a exécuté personne depuis au moins dix ans.",
+                  "Source: Amnesty International's classification, as reported by Wikipedia's “Capital punishment by country” article. A country is “abolitionist in practice” when it has carried out no execution for at least ten years.")))
+    # 9. vote des femmes
+    sd = {}
+    for k in keys:
+        v = K.SUFF.get(k)
+        if not v:
+            continue
+        y = v[0]
+        note = r.t(v[1:3]) if len(v) > 1 else ""
+        sd[k] = (K.suff_cat(y), note, str(y) if y else r.t(("Pas de vote", "No vote")))
+    maps.append(("vote-des-femmes", ("Le droit de vote des femmes", "Women's right to vote"),
+                 ("L'année où les femmes ont pu voter pour la première fois à une élection nationale, même sous conditions (âge, instruction, fortune). Quand l'égalité avec les hommes est venue plus tard, le survol l'indique. Pour les pays nés après 1945, c'est souvent l'année de l'indépendance ou celle de l'État dont ils faisaient partie.",
+                  "The year women could first vote in a national election, even with conditions (age, education, property). When equality with men came later, hovering shows it. For countries born after 1945, this is often the year of independence or that of the state they were part of."),
+                 K.SUFF_CATS, sd,
+                 ("Source : article de Wikipédia « Women's suffrage » (tableau par pays), complété par les articles nationaux.",
+                  "Source: Wikipedia's “Women's suffrage” article (table by country), supplemented by national articles.")))
     out = []
     for mid, title, intro, cats, data, srcs in maps:
         counts = {c: 0 for c, *_ in cats}

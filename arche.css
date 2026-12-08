@@ -510,3 +510,15 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .tm-lg b{color:var(--ink);font-weight:600}
 .tm .wmap-tip em{display:block;font-style:normal;font-size:12px;color:#b8c0cc;margin-top:2px;white-space:normal;max-width:260px}
 .wmap-more{margin:2px 0 10px;font-size:14.5px;font-weight:600}.wmap-more a{color:var(--gold)}
+/* Menu de l'en-tête */
+.hd-menu{position:relative;height:100%}
+.hd-menu summary{display:inline-flex;align-items:center;gap:8px;height:100%;padding:0 15px;border-radius:999px;font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:rgba(241,240,236,.72);cursor:pointer;list-style:none;user-select:none}
+.hd-menu summary::-webkit-details-marker{display:none}
+.hd-menu summary:hover,.hd-menu[open] summary{color:#fff;background:rgba(255,255,255,.09)}
+.hd-menu summary:focus-visible{outline:2px solid #c9a96e;outline-offset:2px}
+.hd-menu svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.hd-menu ul{position:absolute;right:-4px;top:calc(100% + 10px);min-width:250px;margin:0;padding:6px;list-style:none;background:#101e35;border:1px solid rgba(255,255,255,.12);border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.35);z-index:30}
+.hd-nav .hd-menu ul a{display:block;height:auto;padding:11px 14px;border-radius:10px;font-size:13px;letter-spacing:.02em;text-transform:none;color:rgba(241,240,236,.85)}
+.hd-nav .hd-menu ul a:hover,.hd-nav .hd-menu ul a:focus-visible{background:rgba(255,255,255,.09);color:#fff}
+.hd-nav .hd-menu ul a[aria-current=page]{color:#c9a96e;background:none}
+@media(max-width:640px){.hd-menu summary{padding:0 11px}.hd-menu summary span{display:none}}
