@@ -138,6 +138,8 @@ def head(r, title, desc, path, alt_path, og=None):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{SITE}/img/og/{og}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:url" content="{SITE}{path}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/arche.css?v={V}">
@@ -397,7 +399,8 @@ def country_page(slug, d, lang):
     name = r.t(d["name"])
     date = r.t(d.get("date", C.DATE))
     title = r.t(("{n} : la vie politique expliquée · Archè", "{n}: politics explained · Archè")).format(n=name)
-    o = [head(r, title, r.t(d["desc"]), path, alt)]
+    ogf = f'{lang}/{C.SLUGS[slug][0 if lang == "fr" else 1]}.jpg'
+    o = [head(r, title, r.t(d["desc"]), path, alt, og=ogf if (ROOT / "img" / "og" / ogf).exists() else None)]
     o.append(f'<p class="notice" role="note">{ui(r, "notice", d=date)}{upd_link(r, slug)}</p>\n\n')
     if slug in C.ALERTS:
         al = C.ALERTS[slug]
