@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "31"
+V = "32"
 
 
 def norm(t):
@@ -1137,6 +1137,26 @@ def _regime_label(r, k):
     return r.t(C.COUNTRIES[k]["facts"][0][1])
 
 
+_LEAD_RE = re.compile(r"^(Chefs? |Cheffe|Président|Présidente|Premier|Première|Roi|Reine|Empereur|Sultan|Guide|Chancelier|Taoiseach|Pape|Prince|Gouvernement|Présidence)")
+_LEAD_NO = re.compile(r"Chambre|Parlement|Assemblée|Vice|Sénat|Conseil des|2027|2026|Congrès")
+
+
+def _leaders(r, k):
+    if k == "france":
+        return r.t(("Président : Emmanuel Macron · Premier ministre : Sébastien Lecornu", "President: Emmanuel Macron · Prime Minister: Sébastien Lecornu"))
+    out = []
+    for a, b, *_ in C.COUNTRIES[k]["facts"][1:]:
+        fa = a[0] if isinstance(a, tuple) else a
+        if _LEAD_RE.search(fa) and not _LEAD_NO.search(fa):
+            v = r.t(b)
+            if v.startswith(("Le ", "La ", "The ")):
+                v = v[0].lower() + v[1:]
+            out.append(f"{r.t(a)}{' : ' if r.lang == 'fr' else ': '}{v}")
+        if len(out) == 2:
+            break
+    return " · ".join(out)
+
+
 def maps_data(r):
     keys = _map_keys()
     def nm(k):
@@ -1147,7 +1167,7 @@ def maps_data(r):
     maps.append(("regime", ("Comment le pouvoir est organisé", "How power is organised"),
                  ("La forme du régime telle que la décrit chaque fiche : qui détient le pouvoir exécutif, et devant qui il est responsable. Survolez un pays pour lire la description exacte.",
                   "The form of government as described in each profile: who holds executive power, and to whom it answers. Hover over a country to read the exact description."),
-                 K.REGIME_CATS, {k: (cat[k], _regime_label(r, k)) for k in keys if k in cat},
+                 K.REGIME_CATS, {k: (cat[k], _leaders(r, k), _regime_label(r, k)) for k in keys if k in cat},
                  ("Source : la section « Régime » de chaque fiche, elle-même sourcée (constitutions, sites officiels). Classement en sept familles par Archè.",
                   "Source: the “System” section of each profile, itself sourced (constitutions, official websites). Grouped into seven families by Archè.")))
     # 2. orientation
@@ -1208,9 +1228,9 @@ def maps_data(r):
     out = []
     for mid, title, intro, cats, data, srcs in maps:
         counts = {c: 0 for c, *_ in cats}
-        for c, _ in data.values():
-            counts[c] += 1
-        D = {k: [nm(k), r.url(k), c, r.t(next(lab for cc, lab, _ in cats if cc == c)), det] for k, (c, det) in data.items()}
+        for v in data.values():
+            counts[v[0]] += 1
+        D = {k: [nm(k), r.url(k), v[0], v[2] if len(v) > 2 else r.t(next(lab for cc, lab, _ in cats if cc == v[0])), v[1]] for k, v in data.items()}
         out.append((mid, title, intro, cats, counts, D, srcs))
     return out
 
