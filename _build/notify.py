@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Archè : notifications sur téléphone (appli ntfy), lancées par .github/workflows/arche-notify.yml.
 
-  python3 arche/_build/notify.py news      actualité politique mondiale (Wikipédia, « Current events »)
-  python3 arche/_build/notify.py agenda    rappels du calendrier : échéances d'aujourd'hui et de demain
-  python3 arche/_build/notify.py verify    le dimanche : fiches à revérifier (arche/verification.json)
+  python3 _build/notify.py news      actualité politique mondiale (Wikipédia, « Current events »)
+  python3 _build/notify.py agenda    rappels du calendrier : échéances d'aujourd'hui et de demain
+  python3 _build/notify.py verify    le dimanche : fiches à revérifier (verification.json)
   ajouter --dry pour tout afficher sans rien envoyer.
 
 Le sujet ntfy privé est lu dans la variable d'environnement NTFY_TOPIC (secret GitHub).
@@ -20,8 +20,9 @@ sys.path.insert(0, str(HERE))
 import build as B  # noqa: E402
 import countries as C  # noqa: E402
 
-UA = {"User-Agent": "arche-notify/1.0 (https://novacorporate.eu/arche/)"}
-SITE = "https://novacorporate.eu"
+UA = {"User-Agent": "arche-notify/1.0 (https://archepedia.eu/)"}
+SITE = "https://archepedia.eu"
+NOVA = "https://novacorporate.eu"
 STATE = Path(os.environ.get("NOTIFY_STATE", HERE / ".notify-state.json"))
 DRY = "--dry" in sys.argv
 # Rubriques de « Current events » qui relèvent de la vie politique
@@ -249,7 +250,7 @@ def verify():
         elif age >= 5:
             soon.append((age, name))
     late.sort(key=lambda x: (-x[0], B.norm(x[1]))); soon.sort(key=lambda x: (-x[0], B.norm(x[1])))
-    click = SITE + "/saas/arche/#recheck"
+    click = NOVA + "/saas/arche/#recheck"
     if not late and not soon:
         send("✅ Archè · tout est à jour", f"Les {len(pages)} fiches ont été vérifiées il y a moins de 5 jours.", click=click, tags=["white_check_mark"], priority=3)
         return

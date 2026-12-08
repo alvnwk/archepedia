@@ -2,14 +2,16 @@
 """Archè : génère les fiches pays (français et anglais), la page « Comparer » et les accueils.
 
 Le contenu est dans countries.py (un dictionnaire par pays, chaque texte en (français, anglais)).
-La fiche France en français est écrite à la main (arche/france/index.html) ; sa version anglaise
+La fiche France en français est écrite à la main (france/index.html) ; sa version anglaise
 est générée ici à partir de countries.FRANCE_EN.
-Usage : python3 arche/_build/build.py
+Usage : python3 _build/build.py
 """
 import html, json, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+SITE = "https://archepedia.eu"
+NOVA = "https://novacorporate.eu"
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
@@ -52,9 +54,9 @@ class R:
 
     def url(self, slug):
         if slug == "france":
-            return "/arche/fr/france/" if self.lang == "fr" else "/arche/france/"
+            return "/fr/france/" if self.lang == "fr" else "/france/"
         s = C.SLUGS[slug][self.i]
-        return f"/arche/fr/{s}/" if self.lang == "fr" else f"/arche/{s}/"
+        return f"/fr/{s}/" if self.lang == "fr" else f"/{s}/"
 
     def other(self, slug):
         r = R("en" if self.lang == "fr" else "fr")
@@ -65,7 +67,7 @@ UI = {
     "notice": ("<b>La vie politique change vite.</b> Informations vérifiées le {d} ; chaque bloc indique sa source. Un doute ? Vérifiez la source avant de vous y fier.",
                "<b>Politics moves fast.</b> Information checked on {d}; each section names its source. In doubt? Check the source before relying on it."),
     "back": ("Retour sur Nova", "Back to Nova"),
-    "nova": ("/fr/", "/"),
+    "nova": (NOVA + "/fr/", NOVA + "/"),
     "agenda": ("Prochaines dates et actualité", "Upcoming dates and news"),
     "agenda_i": ("Ce qui arrive, et ce qui s'est passé ces derniers mois.", "What is coming up, and what happened in recent months."),
     "next": ("À venir", "Coming up"), "next_h": ("Les prochaines échéances", "Key dates ahead"),
@@ -85,8 +87,8 @@ UI = {
     "photo": ("Photo", "Photo"),
     "print": ("Imprimer ou enregistrer en PDF", "Print or save as PDF"),
     "compare": ("Comparer avec d'autres pays", "Compare with other countries"),
-    "print_note": ("Version imprimée de novacorporate.eu{u}, vérifiée le {d}. La vie politique change vite : consultez la version en ligne pour les dernières informations.",
-                   "Printed from novacorporate.eu{u}, checked on {d}. Politics moves fast: see the online version for the latest information."),
+    "print_note": ("Version imprimée de archepedia.eu{u}, vérifiée le {d}. La vie politique change vite : consultez la version en ligne pour les dernières informations.",
+                   "Printed from archepedia.eu{u}, checked on {d}. Politics moves fast: see the online version for the latest information."),
     "all": ("Tous les pays", "All countries"),
     "ft": ("Archè, une création Nova Civic, le pôle droit et diplomatie de Nova Corporate.", "Archè, a Nova Civic creation, the law and diplomacy arm of Nova Corporate."),
     "projects": ("Projets", "Ventures"), "home": ("Accueil", "Home"), "top": ("Haut de page", "Back to top"),
@@ -128,52 +130,50 @@ def head(r, title, desc, path, alt_path, og=None):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
-<link rel="canonical" href="https://novacorporate.eu{path}">
-<link rel="alternate" hreflang="fr" href="https://novacorporate.eu{fr}">
-<link rel="alternate" hreflang="en" href="https://novacorporate.eu{en}">
-<link rel="alternate" hreflang="x-default" href="https://novacorporate.eu{en}">
+<link rel="canonical" href="{SITE}{path}">
+<link rel="alternate" hreflang="fr" href="{SITE}{fr}">
+<link rel="alternate" hreflang="en" href="{SITE}{en}">
+<link rel="alternate" hreflang="x-default" href="{SITE}{en}">
 <script src="/js/lang.js"></script>
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
-<meta property="og:image" content="https://novacorporate.eu/img/og/{og}">
-<meta property="og:url" content="https://novacorporate.eu{path}">
+<meta property="og:image" content="{SITE}/img/og/{og}">
+<meta property="og:url" content="{SITE}{path}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/arche/arche.css?v={V}">
+<link rel="stylesheet" href="/arche.css?v={V}">
 </head>
 <body>
 """
 
 
 def header(r, crumbs_current, alt_path, here_label):
-    home = "/arche/fr/home/" if r.lang == "fr" else "/arche/home/"
+    home = "/fr/" if r.lang == "fr" else "/"
     other = "EN" if r.lang == "fr" else "FR"
     olang = "en" if r.lang == "fr" else "fr"
     cur = f'\n    <a href="./" aria-current="page">{e(here_label)}</a>' if here_label else ""
     return f"""<header class="hd">
-  <a class="hd-brand" href="{ui(r, 'nova')}" aria-label="Nova Corporate">{LOGO}<span>Nova Corporate <i>/ Nova Civic</i></span></a>
-  <nav class="hd-nav" aria-label="Archè">
-    <a href="{home}" class="{'hide' if here_label else ''}"{'' if here_label else ' aria-current="page"'}>Archè</a>{cur}
+  <a class="hd-brand" href="{home}" aria-label="{r.t(('Archè, accueil', 'Archè, home'))}">{ARCHE_MARK}<span>Archè <i>/ Nova Civic</i></span></a>
+  <nav class="hd-nav" aria-label="Archè">{cur}
     <a href="{alt_path}" class="lang" hreflang="{olang}" lang="{olang}" data-lang="{olang}">{other}</a>
-    <a href="{ui(r, 'nova')}" class="back">{ui(r, 'back')}</a>
   </nav>
 </header>
 """
 
 
 def footer(r, extra_links=""):
-    home = "/arche/fr/home/" if r.lang == "fr" else "/arche/home/"
+    home = "/fr/" if r.lang == "fr" else "/"
     cmp = r.url("compare")
     nova = ui(r, "nova")
-    ventures = "/fr/ventures.html" if r.lang == "fr" else "/ventures.html"
-    arche_nova = "/fr/arche.html" if r.lang == "fr" else "/arche/"
+    ventures = NOVA + ("/fr/ventures.html" if r.lang == "fr" else "/ventures.html")
+    arche_nova = NOVA + ("/fr/arche.html" if r.lang == "fr" else "/arche/")
     return f"""<footer class="ft">
   <div class="ft-top">
-    <div class="ft-brand">{LOGO}<p>{ui(r, 'ft')}</p></div>
+    <div class="ft-brand">{ARCHE_MARK}<p>{ui(r, 'ft')}</p></div>
     <div class="ft-col"><p class="eyebrow">Archè</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a>{extra_links}<a href="{arche_nova}">{r.t(('Le projet', 'About the project'))}</a></div>
-    <div class="ft-col"><p class="eyebrow">Nova</p><a href="{nova}">{ui(r, 'home')}</a><a href="{ventures}">{ui(r, 'projects')}</a><a href="{'/fr/escld.html' if r.lang == 'fr' else '/escld.html'}">ESCLD</a></div>
+    <div class="ft-col"><p class="eyebrow">Nova</p><a href="{nova}">{ui(r, 'home')}</a><a href="{ventures}">{ui(r, 'projects')}</a><a href="{NOVA}{'/fr/escld.html' if r.lang == 'fr' else '/escld.html'}">ESCLD</a></div>
     <div class="ft-col"><p class="eyebrow">Contact</p><a href="mailto:contact@novacorporate.eu">contact@novacorporate.eu</a></div>
   </div>
-  <div class="ft-bottom"><span>© 2026 Nova Corporate</span><a href="{nova}">{ui(r, 'back')}</a><a href="#top">{ui(r, 'top')}</a></div>
+  <div class="ft-bottom"><span>© 2026 Nova Corporate</span><a href="{nova}">novacorporate.eu</a><a href="#top">{ui(r, 'top')}</a></div>
 </footer>
 """
 
@@ -327,7 +327,7 @@ def about_page(slug, lang):
     o = [head(r, title, desc, path, alt)]
     o.append(f'<p class="notice" role="note">{ui(r, "notice", d=date)}{upd_link(r, slug + "-about")}</p>\n\n')
     o.append(header(r, name, alt, r.t(("À propos", "About"))))
-    home = "/arche/fr/home/" if lang == "fr" else "/arche/home/"
+    home = "/fr/" if lang == "fr" else "/"
     flag = "".join(f'<span style="background:{c}"></span>' for c in d["flag"])
     facts = "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}<small>{e(r.t(s))}</small></dd></div>" for k, v, s in a["facts"])
     secs = [(s["id"], s["t"]) for s in a["sections"]] + [("idees-recues", ("Idées reçues", "Misconceptions")), ("sources", ("Sources", "Sources"))]
@@ -386,7 +386,7 @@ def about_page(slug, lang):
 
 """)
     o.append(footer(r, f'<a href="{r.url(slug)}">{e(name)}</a>'))
-    o.append(f'<script src="/arche/arche.js?v={V}"></script>\n</body>\n</html>\n')
+    o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
     return path, "".join(o)
 
 
@@ -405,7 +405,7 @@ def country_page(slug, d, lang):
     o.append(header(r, name, alt, name))
     flag = "".join(f'<span style="background:{c}"></span>' for c in d["flag"])
     facts = "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}<small>{e(r.t(s))}</small></dd></div>" for k, v, s in d["facts"])
-    home = "/arche/fr/home/" if lang == "fr" else "/arche/home/"
+    home = "/fr/" if lang == "fr" else "/"
     secs = d["sections"]
     SL = dict(secs)
     def L(key, uik):
@@ -560,9 +560,9 @@ def country_page(slug, d, lang):
 
 """)
     o.append(footer(r, f'<a href="./">{e(name)}</a>'))
-    o.append(f'<script src="/arche/arche.js?v={V}"></script>\n')
+    o.append(f'<script src="/arche.js?v={V}"></script>\n')
     if d.get("interactive"):
-        o.append('<script src="/arche/france/elus.js?v=3"></script>\n<script src="/arche/france/votes.js?v=2"></script>\n<script src="/arche/france/france.js?v=2"></script>\n')
+        o.append('<script src="/france/elus.js?v=3"></script>\n<script src="/france/votes.js?v=2"></script>\n<script src="/france/france.js?v=2"></script>\n')
     o.append("</body>\n</html>\n")
     return path, "".join(o)
 
@@ -618,7 +618,7 @@ def compare_page(lang):
     o.append(f'<p class="notice" role="note">{ui(r, "notice", d=r.t(C.DATE))}{upd_link(r, "compare")}</p>\n\n')
     o.append(header(r, "", alt, r.t(("Comparer", "Compare"))))
     keys = [k for k in C.ORDER if k in C.CMP]
-    home = "/arche/fr/home/" if lang == "fr" else "/arche/home/"
+    home = "/fr/" if lang == "fr" else "/"
     th = "".join(f'<th data-k="{k}"><a href="{r.url(k)}">{e(r.t(C.CMP[k]["name"]))}</a></th>' for k in keys)
     chips = "".join(f'<button type="button" class="chip" data-k="{k}" data-q="{e(norm(C.CMP[k]["name"][0] + " " + C.CMP[k]["name"][1]))}" aria-pressed="{"true" if k in C.CMP_DEFAULT else "false"}">{e(r.t(C.CMP[k]["name"]))}</button>' for k in sorted(keys, key=lambda k: r.t(C.CMP[k]["name"]).replace("É", "E")))
     rows = ""
@@ -662,7 +662,7 @@ def compare_page(lang):
 </main>
 """)
     o.append(footer(r))
-    o.append(f'<script src="/arche/arche.js?v={V}"></script>\n<script>(function(){{var b=[].slice.call(document.querySelectorAll(".chip"));function u(){{var on={{}};b.forEach(function(x){{on[x.dataset.k]=x.getAttribute("aria-pressed")==="true"}});[].forEach.call(document.querySelectorAll(".cmp [data-k]"),function(c){{c.hidden=!on[c.dataset.k]}})}}b.forEach(function(x){{x.addEventListener("click",function(){{x.setAttribute("aria-pressed",x.getAttribute("aria-pressed")==="true"?"false":"true");u()}})}});var cq=document.getElementById("cq");function f(){{var v=cq.value.trim().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase();b.forEach(function(x){{x.hidden=!!v&&x.dataset.q.indexOf(v)<0&&x.getAttribute("aria-pressed")!=="true"}})}}cq.addEventListener("input",f);u()}})()</script>\n</body>\n</html>\n')
+    o.append(f'<script src="/arche.js?v={V}"></script>\n<script>(function(){{var b=[].slice.call(document.querySelectorAll(".chip"));function u(){{var on={{}};b.forEach(function(x){{on[x.dataset.k]=x.getAttribute("aria-pressed")==="true"}});[].forEach.call(document.querySelectorAll(".cmp [data-k]"),function(c){{c.hidden=!on[c.dataset.k]}})}}b.forEach(function(x){{x.addEventListener("click",function(){{x.setAttribute("aria-pressed",x.getAttribute("aria-pressed")==="true"?"false":"true");u()}})}});var cq=document.getElementById("cq");function f(){{var v=cq.value.trim().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase();b.forEach(function(x){{x.hidden=!!v&&x.dataset.q.indexOf(v)<0&&x.getAttribute("aria-pressed")!=="true"}})}}cq.addEventListener("input",f);u()}})()</script>\n</body>\n</html>\n')
     return path, "".join(o)
 
 
@@ -700,8 +700,8 @@ def news_block(r):
 
 def home_page(lang):
     r = R(lang)
-    path = "/arche/fr/home/" if lang == "fr" else "/arche/home/"
-    alt = "/arche/home/" if lang == "fr" else "/arche/fr/home/"
+    path = "/fr/" if lang == "fr" else "/"
+    alt = "/" if lang == "fr" else "/fr/"
     title = r.t(("Archè : la vie politique de chaque pays, expliquée · Nova Civic", "Archè: every country's politics, explained · Nova Civic"))
     desc = r.t(("Archè explique la vie politique de chaque pays : régime, institutions, partis, élections et enjeux, avec des sources officielles. Une création Nova Civic.",
                 "Archè explains each country's politics: system, institutions, parties, elections and issues, with official sources. A Nova Civic creation."))
@@ -763,12 +763,12 @@ def home_page(lang):
 
 """)
     o.append(footer(r))
-    o.append(f'<script src="/arche/arche.js?v={V}"></script>\n<script>{HOME_JS}</script>\n<script>{MAP_JS}</script>\n</body>\n</html>\n')
+    o.append(f'<script src="/arche.js?v={V}"></script>\n<script>{HOME_JS}</script>\n<script>{MAP_JS}</script>\n</body>\n</html>\n')
     return path, "".join(o)
 
 
 # ---------------------------------------------------------------------------
-# Calendrier des élections et des grandes échéances (/arche/calendar/, /arche/fr/calendrier/)
+# Calendrier des élections et des grandes échéances (/calendar/, /fr/calendrier/)
 # Il reprend les « Prochaines échéances » de chaque fiche : rien n'est saisi deux fois.
 # ---------------------------------------------------------------------------
 import re as _re
@@ -872,7 +872,7 @@ def calendar_page(lang):
     o = [head(r, title, desc, path, alt)]
     o.append(f'<p class="notice" role="note">{ui(r, "notice", d=r.t(C.HOME_NEWS["updated"]))}{upd_link(r, "calendar")}</p>\n\n')
     o.append(header(r, "", alt, r.t(("Calendrier", "Calendar"))))
-    home = "/arche/fr/home/" if lang == "fr" else "/arche/home/"
+    home = "/fr/" if lang == "fr" else "/"
     years = {}
     for x in items:
         years.setdefault(x["key"][0], []).append(x)
@@ -917,13 +917,13 @@ def calendar_page(lang):
 </main>
 """)
     o.append(footer(r))
-    o.append(f'<script src="/arche/arche.js?v={V}"></script>\n<script>{CAL_JS}</script>\n</body>\n</html>\n')
+    o.append(f'<script src="/arche.js?v={V}"></script>\n<script>{CAL_JS}</script>\n</body>\n</html>\n')
     return path, "".join(o)
 
 
 # ---------------------------------------------------------------------------
-# Dernières modifications (/arche/updates/, /arche/fr/modifications/)
-# Les dates viennent de arche/updates.json (voir updates.py et le workflow arche-updates.yml).
+# Dernières modifications (/updates/, /fr/modifications/)
+# Les dates viennent de updates.json (voir updates.py et le workflow arche-updates.yml).
 # Mêmes groupes que l'accueil, chaque groupe par ordre alphabétique.
 # ---------------------------------------------------------------------------
 C.SLUGS.setdefault("updates", ("modifications", "updates"))
@@ -932,7 +932,7 @@ _MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "aoû
 _DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 _MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
-# Le script de la page est dans arche/updates.js (dates, menus déroulants et diffs).
+# Le script de la page est dans updates.js (dates, menus déroulants et diffs).
 
 
 def _upd_load():
@@ -959,7 +959,7 @@ def updates_page(lang):
     desc = r.t(("La date et l'heure de la dernière modification de chaque page d'Archè, classées comme sur l'accueil.",
                 "The date and time each Archè page was last changed, grouped as on the home page."))
     P = _upd_load()
-    home = "/arche/fr/home/" if lang == "fr" else "/arche/home/"
+    home = "/fr/" if lang == "fr" else "/"
 
     def stamp(paths):
         isos = [P[p] for p in paths if p in P]
@@ -990,7 +990,7 @@ def updates_page(lang):
         items.sort(key=lambda x: norm(x[0]))
         groups.append(f'<div class="grp"><h3 class="sub">{e(r.t(gname))} <span style="font-weight:400;color:var(--mute)">· {len(items)}</span></h3>'
                       f'<div class="updl">{"".join(t for _, t in items)}</div></div>')
-    gen = [(r.t(("Accueil", "Home")), home, ["/arche/fr/home/", "/arche/home/"], "", "home"),
+    gen = [(r.t(("Accueil", "Home")), home, ["/fr/", "/"], "", "home"),
            (r.t(("Calendrier des élections", "Election calendar")), r.url("calendar"), [fr.url("calendar"), en.url("calendar")], "", "calendar"),
            (r.t(("Comparer les pays", "Compare countries")), r.url("compare"), [fr.url("compare"), en.url("compare")], "", "compare")]
     gen.sort(key=lambda x: norm(x[0]))
@@ -1020,7 +1020,7 @@ def updates_page(lang):
 </main>
 """)
     o.append(footer(r))
-    o.append(f'<script src="/arche/arche.js?v={V}"></script>\n<script src="/arche/updates.js?v={V}"></script>\n</body>\n</html>\n')
+    o.append(f'<script src="/arche.js?v={V}"></script>\n<script src="/updates.js?v={V}"></script>\n</body>\n</html>\n')
     return path, "".join(o)
 
 
@@ -1061,7 +1061,7 @@ def map_svg():
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {M["w"]:.0f} {M["h"]}" data-world="0 0 {M["w"]:.0f} {M["h"]}" data-europe="{eu}">'
            f'<g class="land">{"".join(paths)}</g><g class="micro">{dots}</g></svg>')
     (ROOT / "map.svg").write_text(svg + "\n", encoding="utf-8")
-    print("écrit arche/map.svg", round(len(svg) / 1024), "Ko")
+    print("écrit map.svg", round(len(svg) / 1024), "Ko")
 
 
 MAP_JS = ("(function(){var b=document.querySelector('.wmap'),box=b.querySelector('.wmap-c'),tip=b.querySelector('.wmap-tip'),D=JSON.parse(document.getElementById('mapdata').textContent);"
@@ -1085,7 +1085,7 @@ def map_block(r):
     return f"""<div class="wmap" data-label="{e(r.t(('Carte du monde des pays couverts par Archè', 'World map of the countries covered by Archè')))}" data-read="{e(r.t(('Lire la fiche', 'Read the profile')))}">
     <div class="wmap-bar"><span class="wmap-lg"><i></i>{r.t(('Pays couverts : cliquez pour ouvrir la fiche', 'Countries covered: click to open the profile'))}</span>
       <span class="wmap-v"><button type="button" class="pill" data-view="world" aria-pressed="true">{r.t(('Monde', 'World'))}</button><button type="button" class="pill" data-view="europe" aria-pressed="false">Europe</button></span></div>
-    <div class="wmap-c" data-src="/arche/map.svg?v={V}"></div>
+    <div class="wmap-c" data-src="/map.svg?v={V}"></div>
     <div class="wmap-tip" hidden></div>
     <p class="src">{r.t(("Fond de carte : Natural Earth (domaine public), frontières internationalement reconnues par l'ONU. Le Sahara occidental, territoire au statut non réglé, est représenté à part. Les micro-États sont figurés par un point.", "Base map: Natural Earth (public domain), borders as recognised by the UN. Western Sahara, a territory whose status is unresolved, is shown separately. Microstates are shown as dots."))}</p>
     <script type="application/json" id="mapdata">{data}</script>
@@ -1093,7 +1093,7 @@ def map_block(r):
 
 
 # ---------------------------------------------------------------------------
-# Dates de vérification de chaque fiche (arche/verification.json), lues par l'espace Archè du SaaS
+# Dates de vérification de chaque fiche (verification.json), lues par l'espace Archè du SaaS
 # (/saas/arche/, onglet « To re-check ») : rien de nouveau n'y est publié, ce sont les dates des bandeaux.
 # ---------------------------------------------------------------------------
 def _vdate(label):
@@ -1124,14 +1124,14 @@ def verification_json():
     out.sort(key=lambda x: (x["date"], norm(x["name"][0])))
     f = ROOT / "verification.json"
     f.write_text(json.dumps({"pages": out}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    print("écrit", f.relative_to(ROOT.parent))
+    print("écrit", f.relative_to(ROOT))
 
 
 def write(path, text):
-    f = ROOT.parent / path.strip("/") / "index.html"
+    f = ROOT / path.strip("/") / "index.html"
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(text, encoding="utf-8")
-    print("écrit", f.relative_to(ROOT.parent))
+    print("écrit", f.relative_to(ROOT))
 
 
 def main():
@@ -1141,7 +1141,7 @@ def main():
     for slug in C.ABOUT:
         for lang in ("fr", "en"):
             write(*about_page(slug, lang))
-    # France (EN and FR) is hand-written: arche/france/index.html and arche/fr/france/index.html
+    # France (EN and FR) is hand-written: france/index.html and fr/france/index.html
     for lang in ("fr", "en"):
         write(*compare_page(lang))
         write(*home_page(lang))
@@ -1150,19 +1150,20 @@ def main():
     map_svg()
     verification_json()
     def stub(src, dst, lang="en"):
-        f = ROOT.parent / src.strip("/") / "index.html"
+        f = ROOT / src.strip("/") / "index.html"
         f.parent.mkdir(parents=True, exist_ok=True)
-        f.write_text(f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><title>Archè</title><meta name="robots" content="noindex"><link rel="canonical" href="https://novacorporate.eu{dst}"><script>location.replace("{dst}"+location.hash)</script><meta http-equiv="refresh" content="0; url={dst}"></head><body><a href="{dst}">Archè</a></body></html>\n', encoding="utf-8")
+        f.write_text(f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><title>Archè</title><meta name="robots" content="noindex"><link rel="canonical" href="{SITE}{dst}"><script>location.replace("{dst}"+location.hash)</script><meta http-equiv="refresh" content="0; url={dst}"></head><body><a href="{dst}">Archè</a></body></html>\n', encoding="utf-8")
     # old addresses (French at the root, English under /en/) now point to the new ones
-    stub("/arche/en/", "/arche/home/")
-    stub("/arche/fr/", "/arche/fr/home/", "fr")
-    stub("/arche/en/home/", "/arche/home/")
-    stub("/arche/en/france/", "/arche/france/")
+    stub("/home/", "/")
+    stub("/fr/home/", "/fr/", "fr")
+    stub("/en/", "/")
+    stub("/en/home/", "/")
+    stub("/en/france/", "/france/")
     for k in ("germany", "uk", "spain", "italy", "eu", "compare", "usa", "russia"):
         fr, en = C.SLUGS[k]
-        stub(f"/arche/en/{en}/", f"/arche/{en}/")
+        stub(f"/en/{en}/", f"/{en}/")
         if fr != en:
-            stub(f"/arche/{fr}/", f"/arche/fr/{fr}/", "fr")
+            stub(f"/{fr}/", f"/fr/{fr}/", "fr")
 
 if __name__ == "__main__":
     main()

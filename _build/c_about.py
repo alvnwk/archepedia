@@ -1,5 +1,5 @@
 """Archè · pages « about » : la naissance, le rôle réel et l'histoire d'une institution.
-Adresse : /arche/fr/<fiche>/about/ et /arche/<fiche>/about/. Vérifié le 6 décembre 2026.
+Adresse : /fr/<fiche>/about/ et /<fiche>/about/. Vérifié le 6 décembre 2026.
 
 Chaque page : lead, chiffres clés, puis des sections (texte suivi, frise, cartes, encadré),
 des idées reçues et les sources. Tous les textes sont en (français, anglais).

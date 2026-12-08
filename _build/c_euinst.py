@@ -114,7 +114,7 @@ EUCO = {
         "extra": [{"k": ("Secrétariat", "Secretariat"), "name": ("Thérèse Blanchet", "Thérèse Blanchet"), "p": ("Secrétaire générale du Conseil, au service du Conseil européen comme du Conseil de l'UE.", "Secretary-General of the Council, serving both the European Council and the Council of the EU.")}],
         "callout": ("Le président du Conseil européen n'est pas « le président de l'Europe » : il anime les sommets, mais les décisions appartiennent aux 27 dirigeants.", "The European Council President is not “President of Europe”: he runs the summits, but decisions belong to the 27 leaders."),
         "table": {"h": ("Les 27 dirigeants qui siègent", "The 27 leaders who sit"), "head": [("Pays", "Country"), ("Dirigeant", "Leader"), ("Fonction", "Office")], "rows": LEADERS},
-        "src": [("Fiches pays d'Archè (vérifiées les 5 et 6 décembre 2026)", "https://novacorporate.eu/arche/fr/home/"), ("Conseil européen, membres", "https://www.consilium.europa.eu/fr/european-council/members/")],
+        "src": [("Fiches pays d'Archè (vérifiées les 5 et 6 décembre 2026)", "https://archepedia.eu/fr/"), ("Conseil européen, membres", "https://www.consilium.europa.eu/fr/european-council/members/")],
     },
     "issues": {
         "intro": ("Les débats qui entourent le Conseil européen.", "The debates around the European Council."),

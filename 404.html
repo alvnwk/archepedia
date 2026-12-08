@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page introuvable · Archè</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/arche.css">
+<script>
+/* Anciennes adresses en /arche/… : on renvoie vers la même page à la racine. */
+if (location.pathname.indexOf("/arche/") === 0) location.replace(location.pathname.slice(6) + location.search + location.hash);
+</script>
+</head>
+<body>
+<main style="max-width:640px;margin:18vh auto;padding:0 24px;font-family:system-ui,sans-serif">
+<h1>Page introuvable</h1>
+<p>Cette page n'existe pas ou a changé d'adresse. <a href="/fr/">Revenir à l'accueil d'Archè</a>.</p>
+<p lang="en">Page not found. <a href="/">Back to the Archè home page</a>.</p>
+</main>
+</body>
+</html>

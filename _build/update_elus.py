@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Archè : régénère arche/france/elus.js à partir de l'open data officiel.
+"""Archè : régénère france/elus.js à partir de l'open data officiel.
 
 - Députés : data.assemblee-nationale.fr (liste des députés en exercice + acteurs/organes
   pour le parti de rattachement, le sexe et l'année de naissance).
@@ -7,14 +7,14 @@
   publiées par le Sénat, recopiées dans _build/senat_partis.json (à mettre à jour chaque année).
 
 Bibliothèque standard uniquement. Lancé chaque semaine par .github/workflows/arche-elus.yml.
-Usage : python3 arche/_build/update_elus.py
+Usage : python3 _build/update_elus.py
 """
 import csv, io, json, re, sys, unicodedata, urllib.request, zipfile, datetime, collections
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "france" / "elus.js"
-UA = {"User-Agent": "ArcheNovaCivic/1.0 (+https://novacorporate.eu/arche/)"}
+UA = {"User-Agent": "ArcheNovaCivic/1.0 (+https://archepedia.eu/)"}
 AN_CSV = "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_csv_opendata/liste_deputes_libre_office.csv"
 AN_AMO = "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_mandats_actifs_organes/AMO10_deputes_actifs_mandats_actifs_organes.json.zip"
 SE_CSV = "https://data.senat.fr/data/senateurs/ODSEN_GENERAL.csv"
@@ -85,7 +85,7 @@ def main():
     if nan < 500 or nse < 300:
         sys.exit(f"Données incomplètes ({nan} députés, {nse} sénateurs) : fichier non modifié.")
     today = datetime.date.today().isoformat()
-    js = ("/* Archè : élus en fonction. Généré par arche/_build/update_elus.py le " + today + ".\n"
+    js = ("/* Archè : élus en fonction. Généré par _build/update_elus.py le " + today + ".\n"
           "   Députés : data.assemblee-nationale.fr. Sénateurs : data.senat.fr ; partis : déclarations de rattachement (senat.fr).\n"
           "   Députés : [nom, département, circonscription, identifiant, parti, sexe, année de naissance, début du mandat].\n"
           "   Sénateurs : [nom, circonscription, fiche, parti, sexe, année de naissance]. */\n"

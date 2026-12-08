@@ -1,6 +1,6 @@
 /* Archè : page « Dernières modifications ».
-   - remplit la date et l'heure (heure de Paris) de chaque page depuis /arche/updates.json ;
-   - à l'ouverture d'un menu, affiche les dernières modifications de la page depuis /arche/updates-diff.json :
+   - remplit la date et l'heure (heure de Paris) de chaque page depuis /updates.json ;
+   - à l'ouverture d'un menu, affiche les dernières modifications de la page depuis /updates-diff.json :
      lignes retirées en rouge, ajoutées en vert, avec leurs numéros et le passage modifié surligné. */
 (function () {
   var FR = document.documentElement.lang === "fr", L = FR ? "fr-FR" : "en-GB";
@@ -17,7 +17,7 @@
   function el(tag, cls, txt) { var x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; }
 
   // 1. Dates
-  fetch("/arche/updates.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) {
+  fetch("/updates.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) {
     var P = j.pages || {}, top = 0;
     [].forEach.call(document.querySelectorAll("[data-p]"), function (x) {
       var m = 0;
@@ -36,7 +36,7 @@
   // 2. Diffs, chargés une seule fois, à la première ouverture d'un menu
   var diffs = null;
   function getDiffs() {
-    if (!diffs) diffs = fetch("/arche/updates-diff.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); });
+    if (!diffs) diffs = fetch("/updates-diff.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); });
     return diffs;
   }
 
@@ -78,7 +78,7 @@
       if (!x) return;
       var sec = el("section", "dv"), d = new Date(x.d);
       var hd = el("div", "dv-h");
-      hd.appendChild(el("b", null, paths.length > 1 ? (p.indexOf("/arche/fr/") === 0 ? T.fr : T.en) : ""));
+      hd.appendChild(el("b", null, paths.length > 1 ? (p.indexOf("/fr/") === 0 ? T.fr : T.en) : ""));
       hd.appendChild(el("span", "dv-t", cap(D.format(d)) + T.at + hh(d)));
       sec.appendChild(hd);
       // le message de la modification est écrit en français : il n'est affiché que sur la version française

@@ -1,0 +1,1 @@
+# Commits qui ne comptent pas comme des modifications de contenu (lus par _build/updates.py).

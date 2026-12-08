@@ -2,7 +2,7 @@
 """Archè : prépare le fond de carte du monde (worldmap.json) à partir de world-atlas.
 
 Source : world-atlas 2.0.2, countries-50m.json (Natural Earth, domaine public).
-Usage : python3 arche/_build/mapgen.py chemin/vers/countries-50m.json
+Usage : python3 _build/mapgen.py chemin/vers/countries-50m.json
 Le résultat (worldmap.json, à côté de ce script) est lu par build.py : projection Equal Earth,
 contours simplifiés, Antarctique retirée. À relancer seulement si l'on change de fond de carte.
 """
