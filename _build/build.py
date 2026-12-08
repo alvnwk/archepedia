@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "30"
+V = "31"
 
 
 def norm(t):
@@ -171,7 +171,7 @@ def footer(r, extra_links=""):
     return f"""<footer class="ft">
   <div class="ft-top">
     <div class="ft-brand">{ARCHE_MARK}<p>{ui(r, 'ft')}</p></div>
-    <div class="ft-col"><p class="eyebrow">Archè</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a>{extra_links}<a href="{arche_nova}">{r.t(('Le projet', 'About the project'))}</a></div>
+    <div class="ft-col"><p class="eyebrow">Archè</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a>{extra_links}<a href="{arche_nova}">{r.t(('Le projet', 'About the project'))}</a></div>
     <div class="ft-col"><p class="eyebrow">Nova</p><a href="{nova}">{ui(r, 'home')}</a><a href="{ventures}">{ui(r, 'projects')}</a><a href="{NOVA}{'/fr/escld.html' if r.lang == 'fr' else '/escld.html'}">ESCLD</a></div>
     <div class="ft-col"><p class="eyebrow">Contact</p><a href="mailto:contact@novacorporate.eu">contact@novacorporate.eu</a></div>
   </div>
@@ -1095,8 +1095,176 @@ def map_block(r):
     <div class="wmap-c" data-src="/map.svg?v={V}"></div>
     <div class="wmap-tip" hidden></div>
     <p class="src">{r.t(("Fond de carte : Natural Earth (domaine public), frontières internationalement reconnues par l'ONU. Le Sahara occidental, territoire au statut non réglé, est représenté à part. Les micro-États sont figurés par un point.", "Base map: Natural Earth (public domain), borders as recognised by the UN. Western Sahara, a territory whose status is unresolved, is shown separately. Microstates are shown as dots."))}</p>
+    <p class="wmap-more"><a href="{r.url('maps')}">{r.t(('Vu sur les cartes : régimes, gauche et droite, pays en tension, femmes au pouvoir, alliances', 'Seen on the map: systems, left and right, countries under strain, women in power, alliances'))} →</a></p>
     <script type="application/json" id="mapdata">{data}</script>
   </div>"""
+
+
+# ---------------------------------------------------------------------------
+# Vu sur les cartes (/fr/cartes/, /maps/) : plusieurs cartes thématiques, données dans c_cartes.py
+# ---------------------------------------------------------------------------
+import re  # noqa: E402
+import c_cartes as K  # noqa: E402
+C.SLUGS.setdefault("maps", ("cartes", "maps"))
+
+MAPS_JS = ("(function(){var bs=[].slice.call(document.querySelectorAll('.tm'));if(!bs.length)return;fetch(bs[0].dataset.src).then(function(r){return r.text()}).then(function(t){"
+           "bs.forEach(function(b){var box=b.querySelector('.wmap-c'),tip=b.querySelector('.wmap-tip'),D=JSON.parse(b.querySelector('script').textContent),col=JSON.parse(b.dataset.col);"
+           "box.innerHTML=t;var s=box.querySelector('svg');s.setAttribute('role','img');s.setAttribute('aria-label',b.dataset.label);"
+           "[].forEach.call(s.querySelectorAll('[data-k]'),function(p){var d=D[p.dataset.k];if(!d){p.removeAttribute('class');p.removeAttribute('data-k');return}p.style.setProperty('fill',col[d[2]],'important')});"
+           "function hide(){tip.hidden=true;[].forEach.call(s.querySelectorAll('.hv'),function(x){x.classList.remove('hv')})}"
+           "function show(ev,k){hide();var d=D[k];if(!d)return;[].forEach.call(s.querySelectorAll('[data-k=\"'+k+'\"]'),function(x){x.classList.add('hv')});"
+           "tip.innerHTML='<b></b><span></span><em></em>';tip.children[0].textContent=d[0];tip.children[1].textContent=d[3];tip.children[2].textContent=d[4]||'';tip.hidden=false;var R=b.getBoundingClientRect();"
+           "tip.style.left=Math.max(6,Math.min(ev.clientX-R.left+14,R.width-tip.offsetWidth-6))+'px';tip.style.top=(ev.clientY-R.top+14)+'px'}"
+           "s.addEventListener('mousemove',function(ev){var k=ev.target.dataset&&ev.target.dataset.k;if(k)show(ev,k);else hide()});s.addEventListener('mouseleave',hide);"
+           "s.addEventListener('click',function(ev){var k=ev.target.dataset&&ev.target.dataset.k;if(k&&D[k])location.href=D[k][1]});"
+           "[].forEach.call(b.querySelectorAll('[data-view]'),function(v){v.addEventListener('click',function(){s.setAttribute('viewBox',s.dataset[v.dataset.view]);"
+           "b.classList.toggle('eu',v.dataset.view==='europe');[].forEach.call(b.querySelectorAll('[data-view]'),function(o){o.setAttribute('aria-pressed',o===v?'true':'false')})})})})})})()")
+
+
+def _map_keys():
+    return sorted(set(MAP_NAMES.values()) | set(MAP_MICRO))
+
+
+def _orient_en(txt):
+    for a, b in sorted(K.ORIENT_EN.items(), key=lambda x: -len(x[0])):
+        txt = txt.replace(a, b)
+    return txt
+
+
+def _regime_label(r, k):
+    if k == "france":
+        return r.t(("République semi-présidentielle", "Semi-presidential republic"))
+    return r.t(C.COUNTRIES[k]["facts"][0][1])
+
+
+def maps_data(r):
+    keys = _map_keys()
+    def nm(k):
+        return r.t(C.COUNTRIES[k]["name"]) if k in C.COUNTRIES else "France"
+    maps = []
+    # 1. régime
+    cat = {k: c for c, ks in K.REGIME.items() for k in ks}
+    maps.append(("regime", ("Comment le pouvoir est organisé", "How power is organised"),
+                 ("La forme du régime telle que la décrit chaque fiche : qui détient le pouvoir exécutif, et devant qui il est responsable. Survolez un pays pour lire la description exacte.",
+                  "The form of government as described in each profile: who holds executive power, and to whom it answers. Hover over a country to read the exact description."),
+                 K.REGIME_CATS, {k: (cat[k], _regime_label(r, k)) for k in keys if k in cat},
+                 ("Source : la section « Régime » de chaque fiche, elle-même sourcée (constitutions, sites officiels). Classement en sept familles par Archè.",
+                  "Source: the “System” section of each profile, itself sourced (constitutions, official websites). Grouped into seven families by Archè.")))
+    # 2. orientation
+    od = {}
+    for k in keys:
+        if k in K.ORIENT:
+            c, txt = K.ORIENT[k]
+            od[k] = (c, txt if r.lang == "fr" else _orient_en(txt))
+    maps.append(("orientation", ("Qui gouverne : gauche, centre ou droite ?", "Who governs: left, centre or right?"),
+                 ("La famille politique du parti qui dirige l'exécutif : le gouvernement dans les régimes parlementaires, le président dans les régimes présidentiels. Les indépendants, les exécutifs collégiaux et les partis dominants sans position claire sont regroupés à part.",
+                  "The political family of the party that leads the executive: the government in parliamentary systems, the president in presidential ones. Independents, collegial executives and dominant parties without a clear position are grouped separately."),
+                 K.ORIENT_CATS, od,
+                 ("Classement indicatif : il reprend la position principale que l'encyclopédie Wikipédia attribue au parti du dirigeant, et ne juge pas sa politique. Couleurs selon l'usage européen (rouge à gauche, bleu à droite).",
+                  "Indicative grouping: it uses the main position that Wikipedia gives the leader's party, and does not judge its policies. Colours follow European usage (red on the left, blue on the right).")))
+    # 3. alertes
+    ad = {}
+    for k in keys:
+        al = C.ALERTS.get(k)
+        if al:
+            head_ = re.sub(r"<[^>]+>", "", r.t(al["t"])).split(".")[0]
+            c = "war" if re.search(r"guerre|en conflit|\bwar\b|in conflict", head_, re.I) else "crisis"
+            ad[k] = (c, head_)
+        else:
+            ad[k] = ("none", r.t(("Pas d'avertissement dans la fiche", "No warning in the profile")))
+    maps.append(("alertes", ("Pays en tension", "Countries under strain"),
+                 ("Les pays dont la fiche porte un avertissement : guerre, conflit armé, crise politique ou transition. Il ne s'agit pas d'un conseil aux voyageurs : pour voyager, consultez les conseils du ministère des Affaires étrangères.",
+                  "Countries whose profile carries a warning: war, armed conflict, political crisis or transition. This is not travel advice: before travelling, check your foreign ministry's advice."),
+                 K.ALERT_CATS, ad,
+                 ("Source : les avertissements affichés en tête des fiches Archè, vérifiés à la date indiquée sur chaque fiche.",
+                  "Source: the warnings shown at the top of Archè profiles, checked on the date given in each profile.")))
+    # 4. femmes
+    wd = {}
+    for k in keys:
+        for c, dct in K.WOMEN.items():
+            if k in dct:
+                wd[k] = (c, dct[k].replace("(intérim)", "(interim)") if r.lang == "en" else dct[k])
+        wd.setdefault(k, ("men", ""))
+    maps.append(("femmes", ("Les femmes au pouvoir", "Women in power"),
+                 ("Les pays où une femme est cheffe de l'État, dirige le gouvernement, ou les deux.",
+                  "Countries where a woman is head of state, leads the government, or both."),
+                 K.WOMEN_CATS, wd,
+                 ("Source : les dirigeants indiqués dans chaque fiche. Dans les régimes présidentiels, le président dirige à la fois l'État et le gouvernement.",
+                  "Source: the leaders listed in each profile. In presidential systems, the president leads both state and government.")))
+    # 5. alliances
+    ald = {}
+    for k in keys:
+        n, eu_, b = k in K.NATO32, k in K.EU27, k in K.BRICS
+        c = "natoeu" if n and eu_ else "nato" if n else "eu" if eu_ else "brics" if b else "other"
+        lab = {"natoeu": ("OTAN et UE", "NATO and EU"), "nato": ("OTAN", "NATO"), "eu": ("Union européenne", "European Union"),
+               "brics": ("BRICS", "BRICS"), "other": ("", "")}[c]
+        ald[k] = (c, r.t(lab))
+    maps.append(("alliances", ("Les grandes alliances", "The major alliances"),
+                 ("Qui appartient à l'OTAN, à l'Union européenne et aux BRICS. Aucun pays n'est à la fois membre de l'OTAN et des BRICS.",
+                  "Who belongs to NATO, the European Union and BRICS. No country is a member of both NATO and BRICS."),
+                 K.ALLY_CATS, ald,
+                 ("Sources : listes officielles des membres de l'OTAN (32), de l'UE (27) et des BRICS. L'Arabie saoudite, invitée aux BRICS en 2023, n'a pas confirmé son adhésion ; l'Éthiopie et les Émirats arabes unis, membres, n'ont pas encore de fiche.",
+                  "Sources: official member lists of NATO (32), the EU (27) and BRICS. Saudi Arabia, invited to BRICS in 2023, has not confirmed its membership; Ethiopia and the United Arab Emirates, members, do not have a profile yet.")))
+    out = []
+    for mid, title, intro, cats, data, srcs in maps:
+        counts = {c: 0 for c, *_ in cats}
+        for c, _ in data.values():
+            counts[c] += 1
+        D = {k: [nm(k), r.url(k), c, r.t(next(lab for cc, lab, _ in cats if cc == c)), det] for k, (c, det) in data.items()}
+        out.append((mid, title, intro, cats, counts, D, srcs))
+    return out
+
+
+def maps_page(lang):
+    r = R(lang)
+    path = r.url("maps")
+    alt = r.other("maps")
+    title = r.t(("Vu sur les cartes : régimes, orientations, tensions et alliances · Archè", "Seen on the map: systems, orientations, tensions and alliances · Archè"))
+    desc = r.t(("Cinq cartes du monde politique : comment le pouvoir est organisé, qui gouverne à gauche ou à droite, les pays en tension, les femmes au pouvoir et les grandes alliances.",
+                "Five maps of the political world: how power is organised, who governs on the left or right, countries under strain, women in power and the major alliances."))
+    maps = maps_data(r)
+    o = [head(r, title, desc, path, alt)]
+    o.append(f'<p class="notice" role="note">{ui(r, "notice", d=r.t(K.DATE))}</p>\n\n')
+    o.append(header(r, "", alt, r.t(("Cartes", "Maps"))))
+    home = "/fr/" if lang == "fr" else "/"
+    toc = "".join(f'<a href="#{mid}">{e(r.t(t_))}</a>' for mid, t_, *_ in maps)
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap">
+    <p class="crumb"><a href="{home}">Archè</a> / {r.t(('Cartes', 'Maps'))}</p>
+    <h1 class="t">{r.t(('Vu sur les cartes', 'Seen on the map'))}</h1>
+    <p class="lead">{r.t((f"{len(maps)} cartes pour voir le monde politique d'un coup d'œil, à partir des {len(_map_keys())} pays couverts par Archè. Survolez un pays pour le détail, cliquez pour ouvrir sa fiche.", f"{len(maps)} maps to see the political world at a glance, built from the {len(_map_keys())} countries covered by Archè. Hover over a country for details, click to open its profile."))}</p>
+  </div>
+</div>
+<nav class="secnav" aria-label="{r.t(('Cartes de la page', 'Maps on this page'))}"><div class="wrap">{toc}</div></nav>
+<main>
+""")
+    lab = r.t(("Carte", "Map"))
+    for i, (mid, title_, intro, cats, counts, D, srcs) in enumerate(maps):
+        col = {c: colr for c, _, colr in cats}
+        lg = "".join(f'<li><i style="background:{colr}"></i>{e(r.t(name))} <b>{counts[c]}</b></li>' for c, name, colr in cats)
+        data = json.dumps(D, ensure_ascii=False).replace("</", "<\\/")
+        o.append(f"""<section class="s{' alt' if i % 2 else ''}" id="{mid}"><div class="wrap">
+  <h2 class="t">{e(r.t(title_))}</h2>
+  <p class="intro">{e(r.t(intro))}</p>
+  <div class="wmap tm" data-src="/map.svg?v={V}" data-label="{e(lab + ' : ' + r.t(title_))}" data-col='{e(json.dumps(col))}'>
+    <div class="wmap-bar"><span class="wmap-lg">{r.t(('Gris clair : pays sans fiche', 'Light grey: no profile yet'))}</span>
+      <span class="wmap-v"><button type="button" class="pill" data-view="world" aria-pressed="true">{r.t(('Monde', 'World'))}</button><button type="button" class="pill" data-view="europe" aria-pressed="false">Europe</button></span></div>
+    <div class="wmap-c"></div>
+    <div class="wmap-tip" hidden></div>
+    <script type="application/json">{data}</script>
+  </div>
+  <ul class="clean tm-lg">{lg}</ul>
+  <p class="src">{e(r.t(srcs))}</p>
+</div></section>
+""")
+    o.append(f"""<section class="s"><div class="wrap">
+  <p class="src">{r.t(("Fond de carte : Natural Earth (domaine public), frontières internationalement reconnues par l'ONU. Les micro-États sont figurés par un point. Mis à jour le ", "Base map: Natural Earth (public domain), borders as recognised by the UN. Microstates are shown as dots. Updated on "))}{e(r.t(K.DATE))}.</p>
+</div></section>
+</main>
+""")
+    o.append(footer(r))
+    o.append(f'<script src="/arche.js?v={V}"></script>\n<script>{MAPS_JS}</script>\n</body>\n</html>\n')
+    return path, "".join(o)
 
 
 # ---------------------------------------------------------------------------
@@ -1154,6 +1322,7 @@ def main():
         write(*home_page(lang))
         write(*calendar_page(lang))
         write(*updates_page(lang))
+        write(*maps_page(lang))
     map_svg()
     verification_json()
     def stub(src, dst, lang="en"):

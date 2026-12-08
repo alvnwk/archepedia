@@ -502,3 +502,11 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .df tr.add mark{background:#8be0a0;color:inherit;border-radius:3px}
 .df tr.bin td.c{color:var(--mute);font-style:italic}
 @media(max-width:560px){.upd summary{flex-wrap:wrap}.upd time{flex-direction:column;gap:0;align-items:flex-end}}
+.tm .land path.on{cursor:pointer}
+.tm .hv{stroke:#101e35!important;stroke-width:1.1!important;filter:brightness(1.08)}
+.tm-lg{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 10px;font-size:14px;color:var(--soft)}
+.tm-lg li{display:inline-flex;align-items:center;gap:7px}
+.tm-lg i{width:13px;height:13px;border-radius:3px;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.tm-lg b{color:var(--ink);font-weight:600}
+.tm .wmap-tip em{display:block;font-style:normal;font-size:12px;opacity:.85;white-space:normal;max-width:260px}
+.wmap-more{margin:2px 0 10px;font-size:14.5px;font-weight:600}.wmap-more a{color:var(--gold)}

@@ -1776,4 +1776,20 @@
     <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://archepedia.eu/maps/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/maps/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cartes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/maps/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/cartes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/maps/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cartes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/maps/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>
