@@ -186,12 +186,13 @@ def footer(r, extra_links=""):
     ventures = NOVA + ("/fr/ventures.html" if r.lang == "fr" else "/ventures.html")
     arche_nova = NOVA + ("/fr/arche.html" if r.lang == "fr" else "/arche/")
     legal = r.url("legal")
+    nova_legal = NOVA + ("/fr/mentions-legales.html" if r.lang == "fr" else "/legal-notice.html")
     return f"""<footer class="ft">
   <div class="ft-top">
     <div class="ft-brand">{ARCHE_MARK}<p>{ui(r, 'ft')}</p></div>
-    <div class="ft-col"><p class="eyebrow">Archè</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a>{extra_links}</div>
-    <div class="ft-col"><p class="eyebrow">Nova</p><a href="{nova}">Nova Corporate</a><a href="{arche_nova}">{r.t(('Le projet Archè', 'About the project'))}</a><a href="{ventures}">{ui(r, 'projects')}</a><a href="{NOVA}{'/fr/escld.html' if r.lang == 'fr' else '/escld.html'}">ESCLD</a><a href="{legal}">{r.t(('Mentions légales', 'Legal notice'))}</a></div>
-    <div class="ft-col"><p class="eyebrow">Contact</p><a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a></div>
+    <div class="ft-col"><p class="eyebrow">Pages</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a>{extra_links}</div>
+    <div class="ft-col"><p class="eyebrow">Nova</p><a href="{nova}">Nova Corporate</a><a href="{arche_nova}">{r.t(('Le projet Archè', 'About the project'))}</a><a href="{ventures}">{ui(r, 'projects')}</a><a href="{NOVA}{'/fr/escld.html' if r.lang == 'fr' else '/escld.html'}">ESCLD</a><a href="{nova_legal}">{r.t(('Mentions légales de Nova', 'Nova legal notice'))}</a></div>
+    <div class="ft-col"><p class="eyebrow">Archè</p><a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a><a href="{legal}">{r.t(('Mentions légales', 'Legal notice'))}</a></div>
   </div>
   <div class="ft-bottom"><span>© 2026 Nova Corporate</span><a href="{nova}">novacorporate.eu</a><a href="#top">{ui(r, 'top')}</a></div>
 </footer>
