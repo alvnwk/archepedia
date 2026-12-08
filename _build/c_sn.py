@@ -60,13 +60,13 @@ SN = {
     "gov": {
         "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Bassirou Diomaye Faye",
+            {"role": ("Président de la République", "President"), "name": "Bassirou Diomaye Faye", "photo": "Bassirou Diomaye Faye",
              "text": ("Inspecteur des impôts, sorti de prison dix jours avant l'élection de 2024, il l'a emportée dès le premier tour. Exclu du Pastef, il s'appuie sur un nouveau mouvement, Kiiraay.", "A tax inspector released from prison ten days before the 2024 election, he won in the first round. Expelled from Pastef, he relies on a new movement, Kiiraay."),
              "facts": [(("En fonction depuis", "In office since"), ("2 avril 2024", "2 April 2024"))]},
-            {"role": ("Premier ministre", "Prime Minister"), "name": "Ahmadou Al Aminou Lô",
+            {"role": ("Premier ministre", "Prime Minister"), "name": "Ahmadou Al Aminou Lô", "photo": "Ahmadou Al Aminou Lô",
              "text": ("Technocrate, ancien de la Banque centrale des États de l'Afrique de l'Ouest, il était ministre chargé de l'agenda « Sénégal 2050 ».", "A technocrat and former official at the Central Bank of West African States, he was minister in charge of the \"Senegal 2050\" agenda."),
              "facts": [(("En fonction depuis", "In office since"), ("25 mai 2026", "25 May 2026"))]},
-            {"role": ("Président de l'Assemblée nationale", "Speaker of the National Assembly"), "name": "Ousmane Sonko",
+            {"role": ("Président de l'Assemblée nationale", "Speaker of the National Assembly"), "name": "Ousmane Sonko", "photo": "Ousmane Sonko",
              "text": ("Fondateur du Pastef, Premier ministre de 2024 à 2026. Empêché de se présenter en 2024, il vise la présidentielle de 2029.", "Founder of Pastef, Prime Minister from 2024 to 2026. Barred from running in 2024, he is aiming for the 2029 presidential election."),
              "facts": [(("En fonction depuis", "In office since"), ("26 mai 2026", "26 May 2026"))]},
         ],

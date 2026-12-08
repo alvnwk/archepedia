@@ -51,10 +51,10 @@ TN = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Kaïs Saïed",
+            {"role": ("Président de la République", "President"), "name": "Kaïs Saïed", "photo": "Kaïs Saïed",
              "text": ("Ancien professeur de droit constitutionnel, élu en 2019 sans parti.", "A former constitutional law professor, elected in 2019 without a party."),
              "facts": [(("En fonction depuis", "In office since"), ("23 octobre 2019", "23 October 2019"))]},
-            {"role": ("Cheffe du gouvernement", "Head of government"), "name": "Sarra Zaafrani Zenzri",
+            {"role": ("Cheffe du gouvernement", "Head of government"), "name": "Sarra Zaafrani Zenzri", "photo": "Sarra Zaafrani Zenzri",
              "text": ("Ingénieure, ancienne ministre de l'Équipement ; deuxième femme à ce poste.", "An engineer and former infrastructure minister; the second woman in the post."),
              "facts": [(("En fonction depuis", "In office since"), ("21 mars 2025", "21 March 2025"))]},
         ],

@@ -49,10 +49,10 @@ AR = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de la Nation", "President"), "name": "Javier Milei",
+            {"role": ("Président de la Nation", "President"), "name": "Javier Milei", "photo": "Javier Milei",
              "text": ("Économiste libertarien, ancien chroniqueur télévisé, député de 2021 à 2023.", "A libertarian economist and former TV pundit, deputy from 2021 to 2023."),
              "facts": [(("En fonction depuis", "In office since"), ("10 décembre 2023", "10 December 2023"))]},
-            {"role": ("Secrétaire générale de la présidence", "Secretary General of the Presidency"), "name": "Karina Milei",
+            {"role": ("Secrétaire générale de la présidence", "Secretary General of the Presidency"), "name": "Karina Milei", "photo": "Karina Milei",
              "text": ("Sœur du président, considérée comme sa principale conseillère.", "The president's sister, seen as his main adviser."),
              "facts": []},
         ],

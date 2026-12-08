@@ -51,13 +51,13 @@ BR = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Luiz Inácio Lula da Silva",
+            {"role": ("Président de la République", "President"), "name": "Luiz Inácio Lula da Silva", "photo": "Luiz Inácio Lula da Silva",
              "text": ("Ancien ouvrier métallurgiste et syndicaliste, fondateur du Parti des travailleurs ; président de 2003 à 2010, puis depuis 2023.", "A former metalworker and union leader, founder of the Workers' Party; president from 2003 to 2010, and again since 2023."),
              "facts": [(("En fonction depuis", "In office since"), ("1er janvier 2023", "1 January 2023"))]},
-            {"role": ("Vice-président", "Vice President"), "name": "Geraldo Alckmin",
+            {"role": ("Vice-président", "Vice President"), "name": "Geraldo Alckmin", "photo": "Geraldo Alckmin",
              "text": ("Ancien gouverneur de São Paulo, issu du centre droit.", "A former governor of São Paulo from the centre-right."),
              "facts": [(("En fonction depuis", "In office since"), ("1er janvier 2023", "1 January 2023"))]},
-            {"role": ("Principal adversaire", "Main opponent"), "name": "Flávio Bolsonaro",
+            {"role": ("Principal adversaire", "Main opponent"), "name": "Flávio Bolsonaro", "photo": "Flávio Bolsonaro",
              "text": ("Sénateur de Rio de Janeiro, candidat de la droite après l'inéligibilité et la condamnation de son père.", "Senator for Rio de Janeiro, the right's candidate after his father was barred and convicted."),
              "facts": []},
         ],

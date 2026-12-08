@@ -59,10 +59,10 @@ MG = {
     "gov": {
         "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
         "people": [
-            {"role": ("Président de la Refondation", "President of the Refoundation"), "name": ("Colonel Michaël Randrianirina", "Colonel Michael Randrianirina"),
+            {"role": ("Président de la Refondation", "President of the Refoundation"), "name": ("Colonel Michaël Randrianirina", "Colonel Michael Randrianirina"), "photo": "Colonel Michaël Randrianirina",
              "text": ("Officier, il commandait le CAPSAT, une unité d'élite de l'armée, quand celle-ci a rejoint les manifestants en octobre 2025. Il dit vouloir faire de la lutte contre la corruption la condition de la Refondation.", "An officer, he commanded CAPSAT, an elite army unit, when it joined the protesters in October 2025. He says he wants to make the fight against corruption the precondition of the Refoundation."),
              "facts": [(("En fonction depuis", "In office since"), ("17 octobre 2025", "17 October 2025"))]},
-            {"role": ("Premier ministre", "Prime Minister"), "name": "Mamitiana Rajaonarison",
+            {"role": ("Premier ministre", "Prime Minister"), "name": "Mamitiana Rajaonarison", "photo": "Mamitiana Rajaonarison",
              "text": ("Haut fonctionnaire et ancien officier de gendarmerie, il dirigeait le service de renseignement financier du pays avant sa nomination.", "A senior civil servant and former gendarmerie officer, he headed the country's financial intelligence unit before his appointment."),
              "facts": [(("En fonction depuis", "In office since"), ("15 mars 2026", "15 March 2026"))]},
             {"role": ("Président de l'Assemblée nationale", "Speaker of the National Assembly"), "name": "Marco Tsaradia",

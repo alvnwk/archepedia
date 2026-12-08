@@ -56,7 +56,7 @@ SI = {
             {"role": ("Premier ministre", "Prime Minister"), "name": "Janez Janša", "photo": "Janez Janša",
              "text": ("Ancien dissident et ministre de la Défense lors de l'indépendance, chef du SDS depuis 1993, Premier ministre pour la quatrième fois.", "Former dissident and defence minister at independence, SDS leader since 1993, prime minister for the fourth time."),
              "facts": [(("En fonction depuis", "In office since"), ("22 mai 2026", "22 May 2026")), (("Parti", "Party"), ("SDS", "SDS")), (("Né en", "Born"), ("1958, à Ljubljana", "1958, in Ljubljana"))]},
-            {"role": ("Président de l'Assemblée", "Speaker of the Assembly"), "name": "Zoran Stevanović",
+            {"role": ("Président de l'Assemblée", "Speaker of the Assembly"), "name": "Zoran Stevanović", "photo": "Zoran Stevanović",
              "text": ("Chef du parti Resni.ca, qui soutient le gouvernement sans y participer.", "Leader of the Resni.ca party, which supports the government without joining it.")},
         ],
         "list_h": ("Le gouvernement Janša IV", "The fourth Janša government"),

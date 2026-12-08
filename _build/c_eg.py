@@ -51,10 +51,10 @@ EG = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Abdel Fattah al-Sissi",
+            {"role": ("Président de la République", "President"), "name": "Abdel Fattah al-Sissi", "photo": "Abdel Fattah al-Sissi",
              "text": ("Maréchal, ancien ministre de la Défense ; élu en 2014, réélu en 2018 et en décembre 2023.", "A field marshal and former defence minister; elected in 2014, re-elected in 2018 and in December 2023."),
              "facts": [(("En fonction depuis", "In office since"), ("8 juin 2014", "8 June 2014"))]},
-            {"role": ("Premier ministre", "Prime minister"), "name": "Moustafa Madbouli",
+            {"role": ("Premier ministre", "Prime minister"), "name": "Moustafa Madbouli", "photo": "Moustafa Madbouli",
              "text": ("Ingénieur urbaniste, ancien ministre du Logement.", "An urban-planning engineer and former housing minister."),
              "facts": [(("En fonction depuis", "In office since"), ("Juin 2018", "June 2018"))]},
             {"role": ("Président de la Chambre des représentants", "Speaker of the House"), "name": "Hisham Badawi",

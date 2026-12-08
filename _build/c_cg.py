@@ -55,10 +55,10 @@ CG = {
     "gov": {
         "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Denis Sassou Nguesso",
+            {"role": ("Président de la République", "President"), "name": "Denis Sassou Nguesso", "photo": "Denis Sassou Nguesso",
              "text": ("Officier, ancien chef du parti unique PCT ; il a cumulé plus de quarante ans à la tête de l'État.", "An army officer and former leader of the single party PCT; he has spent more than forty years as head of state in total."),
              "facts": [(("En fonction depuis", "In office since"), ("1997 (et de 1979 à 1992)", "1997 (and from 1979 to 1992)"))]},
-            {"role": ("Premier ministre", "Prime Minister"), "name": "Anatole Collinet Makosso",
+            {"role": ("Premier ministre", "Prime Minister"), "name": "Anatole Collinet Makosso", "photo": "Anatole Collinet Makosso",
              "text": ("Ancien ministre de l'Enseignement, il dirige le gouvernement depuis 2021.", "A former education minister, he has led the government since 2021."),
              "facts": [(("En fonction depuis", "In office since"), ("Mai 2021", "May 2021"))]},
         ],

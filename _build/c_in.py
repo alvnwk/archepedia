@@ -52,13 +52,13 @@ IN = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Premier ministre", "Prime Minister"), "name": "Narendra Modi",
+            {"role": ("Premier ministre", "Prime Minister"), "name": "Narendra Modi", "photo": "Narendra Modi",
              "text": ("Ancien chef du gouvernement du Gujarat, figure du nationalisme hindou ; il égale le record de longévité de Nehru avec trois mandats consécutifs.", "Former chief minister of Gujarat and a figure of Hindu nationalism; he matched Nehru's record with three consecutive terms."),
              "facts": [(("En fonction depuis", "In office since"), ("26 mai 2014", "26 May 2014"))]},
-            {"role": ("Présidente de la République", "President"), "name": "Droupadi Murmu",
+            {"role": ("Présidente de la République", "President"), "name": "Droupadi Murmu", "photo": "Droupadi Murmu",
              "text": ("Première personne issue d'une communauté tribale à occuper la présidence.", "The first person from a tribal community to hold the presidency."),
              "facts": [(("En fonction depuis", "In office since"), ("25 juillet 2022", "25 July 2022"))]},
-            {"role": ("Chef de l'opposition à la Lok Sabha", "Leader of the Opposition, Lok Sabha"), "name": "Rahul Gandhi",
+            {"role": ("Chef de l'opposition à la Lok Sabha", "Leader of the Opposition, Lok Sabha"), "name": "Rahul Gandhi", "photo": "Rahul Gandhi",
              "text": ("Figure du Parti du Congrès, héritier de la famille Nehru-Gandhi.", "A leading figure of the Congress party, heir to the Nehru-Gandhi family."),
              "facts": [(("En fonction depuis", "In office since"), ("Juin 2024", "June 2024"))]},
         ],

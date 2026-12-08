@@ -50,10 +50,10 @@ KR = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Lee Jae-myung",
+            {"role": ("Président de la République", "President"), "name": "Lee Jae-myung", "photo": "Lee Jae-myung",
              "text": ("Avocat, ancien maire de Seongnam et gouverneur du Gyeonggi ; battu de peu en 2022, élu en 2025.", "A lawyer, former mayor of Seongnam and governor of Gyeonggi; narrowly defeated in 2022, elected in 2025."),
              "facts": [(("En fonction depuis", "In office since"), ("4 juin 2025", "4 June 2025"))]},
-            {"role": ("Premier ministre", "Prime Minister"), "name": "Kim Min-seok",
+            {"role": ("Premier ministre", "Prime Minister"), "name": "Kim Min-seok", "photo": "Kim Min-seok",
              "text": ("Député démocrate, proche du président.", "A Democratic MP close to the president."),
              "facts": [(("En fonction depuis", "In office since"), ("Juillet 2025", "July 2025"))]},
         ],

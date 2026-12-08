@@ -49,10 +49,10 @@ SY = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de transition", "Transitional President"), "name": "Ahmed al-Charaa",
+            {"role": ("Président de transition", "Transitional President"), "name": "Ahmed al-Charaa", "photo": "Ahmed al-Charaa",
              "text": ("Ancien chef jihadiste connu sous le nom d'Abou Mohammed al-Joulani, il a rompu avec al-Qaïda et dirigé HTC à Idlib. Il a été reçu à la Maison-Blanche et les sanctions américaines ont été largement levées.", "A former jihadist leader known as Abu Mohammed al-Jolani, he broke with al-Qaeda and ran HTS in Idlib. He has been received at the White House and US sanctions have largely been lifted."),
              "facts": [(("En fonction depuis", "In office since"), ("29 janvier 2025", "29 January 2025"))]},
-            {"role": ("Ministre des Affaires étrangères", "Foreign Minister"), "name": "Asaad al-Chaibani",
+            {"role": ("Ministre des Affaires étrangères", "Foreign Minister"), "name": "Asaad al-Chaibani", "photo": "Asaad al-Chaibani",
              "text": ("Proche du président, visage de la diplomatie syrienne.", "Close to the president, the face of Syrian diplomacy."),
              "facts": []},
         ],

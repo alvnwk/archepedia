@@ -50,10 +50,10 @@ ARAB = {
     "gov": {
         "intro": ("La direction de la Ligue au 8 décembre 2026.", "The League's leadership on 8 December 2026."),
         "people": [
-            {"role": ("Secrétaire général de la Ligue arabe", "Secretary-General of the Arab League"), "name": "Nabil Fahmy",
+            {"role": ("Secrétaire général de la Ligue arabe", "Secretary-General of the Arab League"), "name": "Nabil Fahmy", "photo": "Nabil Fahmy",
              "text": ("Ministre égyptien des Affaires étrangères de 2013 à 2014 et ancien ambassadeur aux États-Unis.", "Egypt's foreign minister from 2013 to 2014 and a former ambassador to the United States."),
              "facts": [(("En fonction depuis", "In office since"), ("1er juillet 2026", "1 July 2026"))]},
-            {"role": ("Ancien secrétaire général", "Former Secretary-General"), "name": "Ahmed Aboul Gheit",
+            {"role": ("Ancien secrétaire général", "Former Secretary-General"), "name": "Ahmed Aboul Gheit", "photo": "Ahmed Aboul Gheit",
              "text": ("Deux mandats, de 2016 à 2026.", "Two terms, from 2016 to 2026."),
              "facts": []},
         ],

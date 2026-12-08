@@ -51,10 +51,10 @@ PE = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Présidente de la République", "President"), "name": "Keiko Fujimori",
+            {"role": ("Présidente de la République", "President"), "name": "Keiko Fujimori", "photo": "Keiko Fujimori",
              "text": ("Cheffe de Fuerza Popular, candidate en 2011, 2016, 2021 et 2026 ; elle a été placée en détention provisoire entre 2018 et 2020 dans une enquête sur le financement de ses campagnes.", "Leader of Fuerza Popular, candidate in 2011, 2016, 2021 and 2026; she was held in pre-trial detention between 2018 and 2020 in an investigation into her campaign financing."),
              "facts": [(("En fonction depuis", "In office since"), ("28 juillet 2026", "28 July 2026"))]},
-            {"role": ("Président du Conseil des ministres", "President of the Council of Ministers"), "name": "Luis Galarreta",
+            {"role": ("Président du Conseil des ministres", "President of the Council of Ministers"), "name": "Luis Galarreta", "photo": "Luis Galarreta",
              "text": ("Cadre de Fuerza Popular, ancien président du Congrès.", "A Fuerza Popular figure and former president of Congress."),
              "facts": []},
             {"role": ("Président du Sénat", "President of the Senate"), "name": "Miguel Torres",

@@ -61,10 +61,10 @@ IQ = {
     "gov": {
         "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
         "people": [
-            {"role": ("Premier ministre", "Prime Minister"), "name": "Ali al-Zaidi",
+            {"role": ("Premier ministre", "Prime Minister"), "name": "Ali al-Zaidi", "photo": "Ali al-Zaidi",
              "text": ("Plus jeune Premier ministre de l'histoire du pays, il a émergé comme candidat de compromis du Cadre de coordination chiite. Il promet de lutter contre la corruption et de diversifier l'économie.", "The country's youngest prime minister, he emerged as the compromise candidate of the Shia Coordination Framework. He promises to fight corruption and diversify the economy."),
              "facts": [(("En fonction depuis", "In office since"), ("14 mai 2026", "14 May 2026"))]},
-            {"role": ("Président de la République", "President"), "name": "Nizar Amedi",
+            {"role": ("Président de la République", "President"), "name": "Nizar Amedi", "photo": "Nizar Amedi",
              "text": ("Homme politique kurde, élu par le Parlement selon la règle qui réserve la présidence à un Kurde.", "A Kurdish politician, elected by parliament under the rule that reserves the presidency for a Kurd."),
              "facts": [(("En fonction depuis", "In office since"), ("Avril 2026", "April 2026"))]},
             {"role": ("Président du Parlement", "Speaker of Parliament"), "name": "Haibat al-Halboussi",

@@ -50,10 +50,10 @@ ZA = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Cyril Ramaphosa",
+            {"role": ("Président de la République", "President"), "name": "Cyril Ramaphosa", "photo": "Cyril Ramaphosa",
              "text": ("Ancien syndicaliste et négociateur de la fin de l'apartheid, devenu homme d'affaires.", "A former union leader and negotiator at the end of apartheid, later a businessman."),
              "facts": [(("En fonction depuis", "In office since"), ("15 février 2018", "15 February 2018"))]},
-            {"role": ("Vice-président", "Deputy President"), "name": "Paul Mashatile",
+            {"role": ("Vice-président", "Deputy President"), "name": "Paul Mashatile", "photo": "Paul Mashatile",
              "text": ("Vice-président de l'ANC, candidat potentiel à la succession.", "ANC deputy president, a potential successor."),
              "facts": [(("En fonction depuis", "In office since"), ("Mars 2023", "March 2023"))]},
         ],

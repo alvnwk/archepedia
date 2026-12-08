@@ -49,7 +49,7 @@ ML = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de la transition et ministre de la Défense", "Transitional President and Defence Minister"), "name": "Assimi Goïta",
+            {"role": ("Président de la transition et ministre de la Défense", "Transitional President and Defence Minister"), "name": "Assimi Goïta", "photo": "Assimi Goïta",
              "text": ("Colonel des forces spéciales, auteur des coups d'État d'août 2020 et de mai 2021, élevé au grade de général d'armée.", "A special forces colonel who led the coups of August 2020 and May 2021, since promoted to army general."),
              "facts": [(("Au pouvoir depuis", "In power since"), ("Mai 2021", "May 2021"))]},
         ],

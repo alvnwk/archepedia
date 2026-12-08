@@ -50,10 +50,10 @@ VE = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Présidente par intérim", "Acting President"), "name": "Delcy Rodríguez",
+            {"role": ("Présidente par intérim", "Acting President"), "name": "Delcy Rodríguez", "photo": "Delcy Rodríguez",
              "text": ("Vice-présidente de Maduro depuis 2018 et figure du chavisme.", "Maduro's vice-president since 2018 and a chavismo figure."),
              "facts": [(("En fonction depuis", "In office since"), ("5 janvier 2026", "5 January 2026"))]},
-            {"role": ("Cheffe de l'opposition", "Opposition leader"), "name": "María Corina Machado",
+            {"role": ("Cheffe de l'opposition", "Opposition leader"), "name": "María Corina Machado", "photo": "María Corina Machado",
              "text": ("Ingénieure et ancienne députée, empêchée de se présenter en 2024 ; prix Nobel de la paix 2025.", "An engineer and former deputy, barred from running in 2024; 2025 Nobel Peace laureate."),
              "facts": []},
         ],

@@ -52,13 +52,13 @@ CU = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de la République et Premier secrétaire du Parti", "President and Party First Secretary"), "name": "Miguel Díaz-Canel",
+            {"role": ("Président de la République et Premier secrétaire du Parti", "President and Party First Secretary"), "name": "Miguel Díaz-Canel", "photo": "Miguel Díaz-Canel",
              "text": ("Ingénieur, ancien dirigeant du parti dans la province de Villa Clara ; successeur désigné de Raúl Castro.", "An engineer and former party chief in Villa Clara province; Raúl Castro's chosen successor."),
              "facts": [(("Président depuis", "President since"), ("19 avril 2018", "19 April 2018"))]},
-            {"role": ("Premier ministre", "Prime minister"), "name": "Manuel Marrero Cruz",
+            {"role": ("Premier ministre", "Prime minister"), "name": "Manuel Marrero Cruz", "photo": "Manuel Marrero Cruz",
              "text": ("Ancien ministre du Tourisme, premier à occuper le poste rétabli en 2019.", "A former tourism minister, the first to hold the post restored in 2019."),
              "facts": []},
-            {"role": ("Président de l'Assemblée nationale", "President of the National Assembly"), "name": "Esteban Lazo",
+            {"role": ("Président de l'Assemblée nationale", "President of the National Assembly"), "name": "Esteban Lazo", "photo": "Esteban Lazo",
              "text": ("Membre historique du Bureau politique.", "A long-standing Politburo member."),
              "facts": []},
         ],

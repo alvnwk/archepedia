@@ -50,10 +50,10 @@ ID = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Prabowo Subianto",
+            {"role": ("Président de la République", "President"), "name": "Prabowo Subianto", "photo": "Prabowo Subianto",
              "text": ("Ancien général des forces spéciales sous Suharto, battu en 2014 et 2019, puis ministre de la Défense de Joko Widodo.", "A former special forces general under Suharto, defeated in 2014 and 2019, then Joko Widodo's defence minister."),
              "facts": [(("En fonction depuis", "In office since"), ("20 octobre 2024", "20 October 2024"))]},
-            {"role": ("Ancien vice-président", "Former Vice-President"), "name": "Gibran Rakabuming Raka",
+            {"role": ("Ancien vice-président", "Former Vice-President"), "name": "Gibran Rakabuming Raka", "photo": "Gibran Rakabuming Raka",
              "text": ("Fils de Joko Widodo ; sa candidature en 2024 avait été rendue possible par une décision contestée de la Cour constitutionnelle.", "Son of Joko Widodo; his 2024 candidacy was made possible by a disputed Constitutional Court ruling."),
              "facts": [(("Démission", "Resigned"), ("12 novembre 2026", "12 November 2026"))]},
         ],

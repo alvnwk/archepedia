@@ -54,10 +54,10 @@ ECOWAS = {
     "gov": {
         "intro": ("La direction de la Communauté au 8 décembre 2026.", "The Community's leadership on 8 December 2026."),
         "people": [
-            {"role": ("Président en exercice de la Cédéao", "Chair of ECOWAS"), "name": "Bassirou Diomaye Faye",
+            {"role": ("Président en exercice de la Cédéao", "Chair of ECOWAS"), "name": "Bassirou Diomaye Faye", "photo": "Bassirou Diomaye Faye",
              "text": ("Président du Sénégal depuis avril 2024.", "President of Senegal since April 2024."),
              "facts": [(("Élu", "Elected"), ("19 juillet 2026", "19 July 2026"))]},
-            {"role": ("Président de la Commission de la Cédéao", "President of the ECOWAS Commission"), "name": "Birame Diop",
+            {"role": ("Président de la Commission de la Cédéao", "President of the ECOWAS Commission"), "name": "Birame Diop", "photo": "Birame Diop",
              "text": ("Général, ancien chef d'état-major de l'armée de l'air et ministre des Forces armées du Sénégal.", "General, former air force chief of staff and Senegal's armed forces minister."),
              "facts": [(("En fonction depuis", "In office since"), ("1er septembre 2026", "1 September 2026"))]},
         ],

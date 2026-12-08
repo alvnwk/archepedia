@@ -52,13 +52,13 @@ CO = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Abelardo de la Espriella",
+            {"role": ("Président de la République", "President"), "name": "Abelardo de la Espriella", "photo": "Abelardo de la Espriella",
              "text": ("Avocat médiatique sans mandat électif avant 2026, surnommé « le Tigre » ; il promet la « main de fer » contre les groupes armés.", "A high-profile lawyer with no elected office before 2026, nicknamed “the Tiger”; he promises an “iron fist” against armed groups."),
              "facts": [(("En fonction depuis", "In office since"), ("7 août 2026", "7 August 2026"))]},
-            {"role": ("Président du Sénat", "President of the Senate"), "name": "Honorio Henríquez",
+            {"role": ("Président du Sénat", "President of the Senate"), "name": "Honorio Henríquez", "photo": "Honorio Henríquez",
              "text": ("Sénateur du Centre démocratique, élu contre le candidat du gouvernement.", "A Democratic Centre senator, elected against the government's candidate."),
              "facts": []},
-            {"role": ("Chef de l'opposition", "Opposition leader"), "name": "Iván Cepeda",
+            {"role": ("Chef de l'opposition", "Opposition leader"), "name": "Iván Cepeda", "photo": "Iván Cepeda",
              "text": ("Sénateur du Pacte historique, battu au second tour.", "Historic Pact senator, defeated in the runoff."),
              "facts": []},
         ],

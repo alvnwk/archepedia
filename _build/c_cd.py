@@ -57,10 +57,10 @@ CD = {
     "gov": {
         "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Félix Tshisekedi",
+            {"role": ("Président de la République", "President"), "name": "Félix Tshisekedi", "photo": "Félix Tshisekedi",
              "text": ("Fils de l'opposant historique Étienne Tshisekedi, chef de l'UDPS. Il dit vouloir adapter la Constitution, ses opposants l'accusent de préparer un troisième mandat.", "Son of the long-time opposition leader Étienne Tshisekedi, he heads the UDPS. He says he wants to adapt the constitution; his opponents accuse him of preparing a third term."),
              "facts": [(("En fonction depuis", "In office since"), ("24 janvier 2019", "24 January 2019"))]},
-            {"role": ("Première ministre", "Prime Minister"), "name": "Judith Suminwa",
+            {"role": ("Première ministre", "Prime Minister"), "name": "Judith Suminwa", "photo": "Judith Suminwa",
              "text": ("Économiste, ancienne ministre du Plan, première femme cheffe du gouvernement congolais.", "An economist and former planning minister, the first woman to head the Congolese government."),
              "facts": [(("En fonction depuis", "In office since"), ("1er avril 2024", "1 April 2024"))]},
             {"role": ("Président de l'Assemblée nationale", "Speaker of the National Assembly"), "name": "Aimé Boji",

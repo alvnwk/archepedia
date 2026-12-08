@@ -53,7 +53,7 @@ BF = {
     "gov": {
         "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
         "people": [
-            {"role": ("Président du Faso", "President of Faso"), "name": ("Capitaine Ibrahim Traoré", "Captain Ibrahim Traoré"),
+            {"role": ("Président du Faso", "President of Faso"), "name": ("Capitaine Ibrahim Traoré", "Captain Ibrahim Traoré"), "photo": "Capitaine Ibrahim Traoré",
              "text": ("Officier d'artillerie né en 1988, il a pris le pouvoir à 34 ans. Il se réclame de Thomas Sankara et a rompu avec la France au profit de la Russie.", "An artillery officer born in 1988, he took power at 34. He claims the legacy of Thomas Sankara and has broken with France in favour of Russia."),
              "facts": [(("En fonction depuis", "In office since"), ("30 septembre 2022", "30 September 2022"))]},
             {"role": ("Premier ministre", "Prime Minister"), "name": "Rimtalba Jean Emmanuel Ouédraogo",

@@ -59,13 +59,13 @@ LB = {
     "gov": {
         "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Joseph Aoun",
+            {"role": ("Président de la République", "President"), "name": "Joseph Aoun", "photo": "Joseph Aoun",
              "text": ("Ancien commandant en chef de l'armée, élu après plus de deux ans de vacance. Il veut que l'État ait le monopole des armes.", "A former army commander, elected after more than two years of vacancy. He wants the state to hold a monopoly on weapons."),
              "facts": [(("En fonction depuis", "In office since"), ("9 janvier 2025", "9 January 2025"))]},
-            {"role": ("Président du Conseil des ministres", "Prime Minister"), "name": "Nawaf Salam",
+            {"role": ("Président du Conseil des ministres", "Prime Minister"), "name": "Nawaf Salam", "photo": "Nawaf Salam",
              "text": ("Juriste et diplomate, ancien président de la Cour internationale de justice. Ses priorités : le désarmement, le retrait israélien et la reconstruction.", "A lawyer and diplomat, former President of the International Court of Justice. His priorities: disarmament, Israeli withdrawal and reconstruction."),
              "facts": [(("En fonction depuis", "In office since"), ("8 février 2025", "8 February 2025"))]},
-            {"role": ("Président du Parlement", "Speaker of Parliament"), "name": "Nabih Berri",
+            {"role": ("Président du Parlement", "Speaker of Parliament"), "name": "Nabih Berri", "photo": "Nabih Berri",
              "text": ("Chef du mouvement chiite Amal, allié historique du Hezbollah, dont il s'est éloigné en décembre 2026.", "Leader of the Shia Amal movement, a long-standing ally of Hezbollah, from which he moved away in December 2026."),
              "facts": [(("En fonction depuis", "In office since"), ("1992", "1992"))]},
         ],

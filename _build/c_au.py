@@ -55,13 +55,13 @@ AU = {
     "gov": {
         "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
         "people": [
-            {"role": ("Premier ministre", "Prime Minister"), "name": "Anthony Albanese",
+            {"role": ("Premier ministre", "Prime Minister"), "name": "Anthony Albanese", "photo": "Anthony Albanese",
              "text": ("Député de Sydney depuis 1996, chef du Parti travailliste depuis 2019. Premier chef de gouvernement réélu pour un second mandat consécutif depuis 2004.", "MP for a Sydney seat since 1996, Labor leader since 2019. The first prime minister to win a second consecutive term since 2004."),
              "facts": [(("En fonction depuis", "In office since"), ("23 mai 2022", "23 May 2022"))]},
-            {"role": ("Chef de l'opposition", "Leader of the Opposition"), "name": "Angus Taylor",
+            {"role": ("Chef de l'opposition", "Leader of the Opposition"), "name": "Angus Taylor", "photo": "Angus Taylor",
              "text": ("Ancien ministre de l'Énergie, il dirige le Parti libéral, allié au Parti national dans la Coalition.", "A former energy minister, he leads the Liberal Party, allied with the Nationals in the Coalition."),
              "facts": [(("En fonction depuis", "In office since"), ("Février 2026", "February 2026"))]},
-            {"role": ("Gouverneure générale", "Governor-General"), "name": "Sam Mostyn",
+            {"role": ("Gouverneure générale", "Governor-General"), "name": "Sam Mostyn", "photo": "Sam Mostyn",
              "text": ("Femme d'affaires, elle représente le roi.", "A businesswoman, she represents the King."),
              "facts": [(("En fonction depuis", "In office since"), ("Juillet 2024", "July 2024"))]},
         ],

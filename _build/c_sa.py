@@ -50,10 +50,10 @@ SA = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Roi", "King"), "name": "Salmane ben Abdelaziz",
+            {"role": ("Roi", "King"), "name": "Salmane ben Abdelaziz", "photo": "Salmane ben Abdelaziz",
              "text": ("Fils du fondateur du royaume, ancien gouverneur de Riyad pendant près de cinquante ans.", "A son of the kingdom's founder, governor of Riyadh for almost fifty years."),
              "facts": [(("Sur le trône depuis", "On the throne since"), ("23 janvier 2015", "23 January 2015"))]},
-            {"role": ("Prince héritier et Premier ministre", "Crown Prince and Prime Minister"), "name": "Mohammed ben Salmane",
+            {"role": ("Prince héritier et Premier ministre", "Crown Prince and Prime Minister"), "name": "Mohammed ben Salmane", "photo": "Mohammed ben Salmane",
              "text": ("Né en 1985, il a ouvert le pays au divertissement et au tourisme, autorisé les femmes à conduire, et concentré le pouvoir. Les services américains l'ont jugé responsable de l'assassinat du journaliste Jamal Khashoggi en 2018, ce qu'il nie.", "Born in 1985, he opened the country to entertainment and tourism, allowed women to drive and concentrated power. US intelligence found him responsible for the 2018 murder of journalist Jamal Khashoggi, which he denies."),
              "facts": [(("Prince héritier depuis", "Crown prince since"), ("21 juin 2017", "21 June 2017"))]},
         ],

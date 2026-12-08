@@ -51,13 +51,13 @@ CL = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "José Antonio Kast",
+            {"role": ("Président de la République", "President"), "name": "José Antonio Kast", "photo": "José Antonio Kast",
              "text": ("Avocat, fondateur du Parti républicain en 2019, battu en 2021 par Gabriel Boric.", "A lawyer who founded the Republican Party in 2019, beaten by Gabriel Boric in 2021."),
              "facts": [(("En fonction depuis", "In office since"), ("11 mars 2026", "11 March 2026"))]},
-            {"role": ("Ministre de l'Intérieur et porte-parole", "Interior minister and spokesperson"), "name": "Claudio Alvarado",
+            {"role": ("Ministre de l'Intérieur et porte-parole", "Interior minister and spokesperson"), "name": "Claudio Alvarado", "photo": "Claudio Alvarado",
              "text": ("Ancien député de l'UDI, pivot politique du gouvernement.", "A former UDI deputy, the government's political linchpin."),
              "facts": []},
-            {"role": ("Ministre de la Sécurité", "Security minister"), "name": "Martín Arrau",
+            {"role": ("Ministre de la Sécurité", "Security minister"), "name": "Martín Arrau", "photo": "Martín Arrau",
              "text": ("Nommé lors du remaniement de mai 2026.", "Appointed in the May 2026 reshuffle."),
              "facts": []},
         ],

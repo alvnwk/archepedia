@@ -49,10 +49,10 @@ NE = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Abdourahamane Tiani",
+            {"role": ("Président de la République", "President"), "name": "Abdourahamane Tiani", "photo": "Abdourahamane Tiani",
              "text": ("Ancien chef de la garde présidentielle, il a renversé le président qu'il était chargé de protéger.", "Former head of the presidential guard, he overthrew the president he was meant to protect."),
              "facts": [(("Au pouvoir depuis", "In power since"), ("26 juillet 2023", "26 July 2023"))]},
-            {"role": ("Président renversé", "Ousted president"), "name": "Mohamed Bazoum",
+            {"role": ("Président renversé", "Ousted president"), "name": "Mohamed Bazoum", "photo": "Mohamed Bazoum",
              "text": ("Élu en 2021, il est détenu avec son épouse à Niamey et refuse de démissionner.", "Elected in 2021, he is held with his wife in Niamey and refuses to resign."),
              "facts": []},
         ],

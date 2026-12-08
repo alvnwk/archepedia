@@ -50,13 +50,13 @@ PS = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président de l'État de Palestine", "President of the State of Palestine"), "name": "Mahmoud Abbas",
+            {"role": ("Président de l'État de Palestine", "President of the State of Palestine"), "name": "Mahmoud Abbas", "photo": "Mahmoud Abbas",
              "text": ("Successeur de Yasser Arafat, président de l'OLP et du Fatah.", "Yasser Arafat's successor, chairman of the PLO and Fatah."),
              "facts": [(("En fonction depuis", "In office since"), ("Janvier 2005", "January 2005"))]},
-            {"role": ("Vice-président", "Vice President"), "name": "Hussein al-Cheikh",
+            {"role": ("Vice-président", "Vice President"), "name": "Hussein al-Cheikh", "photo": "Hussein al-Cheikh",
              "text": ("Successeur désigné en cas de vacance de la présidence.", "Designated successor if the presidency falls vacant."),
              "facts": [(("Nommé en", "Appointed"), ("Avril 2025", "April 2025"))]},
-            {"role": ("Premier ministre", "Prime Minister"), "name": "Mohammad Mustafa",
+            {"role": ("Premier ministre", "Prime Minister"), "name": "Mohammad Mustafa", "photo": "Mohammad Mustafa",
              "text": ("Économiste, ancien dirigeant du Fonds d'investissement palestinien.", "An economist, former head of the Palestine Investment Fund."),
              "facts": [(("En fonction depuis", "In office since"), ("Mars 2024", "March 2024"))]},
         ],

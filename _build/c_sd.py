@@ -49,13 +49,13 @@ SD = {
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
         "people": [
-            {"role": ("Président du Conseil de souveraineté, chef de l'armée", "Chair of the Sovereignty Council, army chief"), "name": "Abdel Fattah al-Burhan",
+            {"role": ("Président du Conseil de souveraineté, chef de l'armée", "Chair of the Sovereignty Council, army chief"), "name": "Abdel Fattah al-Burhan", "photo": "Abdel Fattah al-Burhan",
              "text": ("Il a renversé avec Hemetti le gouvernement civil en 2021, avant que les deux hommes ne s'affrontent en 2023.", "He and Hemedti overthrew the civilian government in 2021, before the two men turned on each other in 2023."),
              "facts": [(("Au pouvoir depuis", "In power since"), ("Avril 2019", "April 2019"))]},
-            {"role": ("Premier ministre", "Prime Minister"), "name": "Kamil Idris",
+            {"role": ("Premier ministre", "Prime Minister"), "name": "Kamil Idris", "photo": "Kamil Idris",
              "text": ("Ancien directeur général de l'Organisation mondiale de la propriété intellectuelle.", "Former director general of the World Intellectual Property Organization."),
              "facts": [(("En fonction depuis", "In office since"), ("Mai 2025", "May 2025"))]},
-            {"role": ("Chef des Forces de soutien rapide", "Rapid Support Forces leader"), "name": "Mohamed Hamdan Daglo (Hemetti)",
+            {"role": ("Chef des Forces de soutien rapide", "Rapid Support Forces leader"), "name": "Mohamed Hamdan Daglo (Hemetti)", "photo": "Mohamed Hamdan Daglo (Hemetti)",
              "text": ("Ancien chef de milice au Darfour. Les États-Unis ont qualifié de génocide les violences des FSR contre des communautés du Darfour.", "A former militia leader in Darfur. The United States has described RSF violence against Darfur communities as genocide."),
              "facts": []},
         ],

@@ -51,10 +51,10 @@ AUO = {
     "gov": {
         "intro": ("La direction de l'Union au 8 décembre 2026.", "The Union's leadership on 8 December 2026."),
         "people": [
-            {"role": ("Président en exercice de l'Union africaine", "Chairperson of the African Union"), "name": "Évariste Ndayishimiye",
+            {"role": ("Président en exercice de l'Union africaine", "Chairperson of the African Union"), "name": "Évariste Ndayishimiye", "photo": "Évariste Ndayishimiye",
              "text": ("Président du Burundi depuis 2020, ancien général. Il préside la Conférence des chefs d'État pour l'année 2026.", "President of Burundi since 2020 and a former general. He chairs the Assembly of heads of state for 2026."),
              "facts": [(("Mandat", "Term"), ("Février 2026 - février 2027", "February 2026 - February 2027"))]},
-            {"role": ("Président de la Commission de l'UA", "Chairperson of the AU Commission"), "name": "Mahmoud Ali Youssouf",
+            {"role": ("Président de la Commission de l'UA", "Chairperson of the AU Commission"), "name": "Mahmoud Ali Youssouf", "photo": "Mahmoud Ali Youssouf",
              "text": ("Ancien ministre des Affaires étrangères de Djibouti pendant près de vingt ans, élu face au Kényan Raila Odinga.", "Djibouti's foreign minister for almost twenty years, elected against Kenya's Raila Odinga."),
              "facts": [(("Élu", "Elected"), ("Février 2025", "February 2025")), (("Mandat", "Term"), ("Quatre ans", "Four years"))]},
         ],

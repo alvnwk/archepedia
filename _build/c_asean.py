@@ -52,10 +52,10 @@ ASEAN = {
     "gov": {
         "intro": ("La direction de l'ASEAN au 8 décembre 2026.", "ASEAN's leadership on 8 December 2026."),
         "people": [
-            {"role": ("Secrétaire général de l'ASEAN", "ASEAN Secretary-General"), "name": "Kao Kim Hourn",
+            {"role": ("Secrétaire général de l'ASEAN", "ASEAN Secretary-General"), "name": "Kao Kim Hourn", "photo": "Kao Kim Hourn",
              "text": ("Diplomate cambodgien. En novembre 2026, il juge les efforts sur la Birmanie en deçà des attentes et défend un « engagement calibré » avec la junte.", "Cambodian diplomat. In November 2026, he judged efforts on Myanmar to have fallen short and defended “calibrated engagement” with the junta."),
              "facts": [(("En fonction depuis", "In office since"), ("1er janvier 2023", "1 January 2023"))]},
-            {"role": ("Présidence 2026", "2026 chair"), "name": "Ferdinand Marcos Jr.",
+            {"role": ("Présidence 2026", "2026 chair"), "name": "Ferdinand Marcos Jr.", "photo": "Ferdinand Marcos Jr.",
              "text": ("Président des Philippines, il a accueilli le sommet de Manille avant de passer la main à Singapour.", "President of the Philippines, he hosted the Manila summit before handing over to Singapore."),
              "facts": []},
         ],

@@ -51,13 +51,13 @@ AES = {
     "gov": {
         "intro": ("Les trois dirigeants au 8 décembre 2026.", "The three leaders on 8 December 2026."),
         "people": [
-            {"role": ("Président de la Confédération AES", "President of the AES Confederation"), "name": "Ibrahim Traoré",
+            {"role": ("Président de la Confédération AES", "President of the AES Confederation"), "name": "Ibrahim Traoré", "photo": "Capitaine Ibrahim Traoré",
              "text": ("Capitaine, au pouvoir au Burkina Faso depuis le coup d'État de septembre 2022.", "A captain, in power in Burkina Faso since the September 2022 coup."),
              "facts": [(("Depuis", "Since"), ("23 décembre 2025", "23 December 2025"))]},
-            {"role": ("Président de la transition du Mali", "Transitional President of Mali"), "name": "Assimi Goïta",
+            {"role": ("Président de la transition du Mali", "Transitional President of Mali"), "name": "Assimi Goïta", "photo": "Assimi Goïta",
              "text": ("Premier président de l'AES, de 2024 à 2025.", "First AES president, from 2024 to 2025."),
              "facts": []},
-            {"role": ("Président du Niger", "President of Niger"), "name": "Abdourahamane Tiani",
+            {"role": ("Président du Niger", "President of Niger"), "name": "Abdourahamane Tiani", "photo": "Abdourahamane Tiani",
              "text": ("Au pouvoir depuis le coup d'État de juillet 2023.", "In power since the July 2023 coup."),
              "facts": []},
         ],

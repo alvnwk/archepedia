@@ -52,10 +52,10 @@ MERCOSUR = {
     "gov": {
         "intro": ("La direction du bloc au 8 décembre 2026.", "The bloc's leadership on 8 December 2026."),
         "people": [
-            {"role": ("Président pro tempore du Mercosur", "Pro tempore President of Mercosur"), "name": "Javier Milei",
+            {"role": ("Président pro tempore du Mercosur", "Pro tempore President of Mercosur"), "name": "Javier Milei", "photo": "Javier Milei",
              "text": ("Président de l'Argentine. À Montevideo, il a placé sa présidence sous le signe du libre-échange et de la revendication sur les Malouines.", "President of Argentina. In Montevideo, he set his presidency under the banner of free trade and the claim to the Falklands."),
              "facts": [(("Depuis", "Since"), ("4 décembre 2026", "4 December 2026"))]},
-            {"role": ("Président du Brésil", "President of Brazil"), "name": "Luiz Inácio Lula da Silva",
+            {"role": ("Président du Brésil", "President of Brazil"), "name": "Luiz Inácio Lula da Silva", "photo": "Luiz Inácio Lula da Silva",
              "text": ("Le poids lourd du bloc, réélu en octobre 2026 ; il a porté la conclusion de l'accord avec l'UE.", "The bloc's heavyweight, re-elected in October 2026; he championed concluding the EU deal."),
              "facts": []},
         ],
