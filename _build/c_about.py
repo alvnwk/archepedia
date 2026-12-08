@@ -504,3 +504,7 @@ for _k, _lst in FOUND.items():
     ABOUT[_k]["sections"].insert(1, {"id": "traites", "t": ("Les traités fondateurs", "The founding treaties"),
                                      "intro": FOUND_I.get(_k, ("Ce que chaque traité européen a changé pour cette institution, de 1951 à aujourd'hui.", "What each European treaty changed for this institution, from 1951 to today.")),
                                      "treaties": _lst, "src": _src})
+
+
+from c_about_reg import ABOUT_REG  # noqa: E402
+ABOUT.update(ABOUT_REG)

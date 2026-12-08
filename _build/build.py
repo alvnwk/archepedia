@@ -1043,7 +1043,7 @@ def map_svg():
     M = json.loads((HERE / "worldmap.json").read_text(encoding="utf-8"))
     keys = set(MAP_NAMES.values()) | set(MAP_MICRO)
     missing = [k for k in C.ORDER if k in C.COUNTRIES or k == "france"]
-    missing = [k for k in missing if not (C.COUNTRIES.get(k, {}).get("region") or ("", ""))[1].startswith(("International", "Institutions"))]
+    missing = [k for k in missing if not (C.COUNTRIES.get(k, {}).get("region") or ("", ""))[1].startswith(("International", "Institutions", "Regional"))]
     missing = [k for k in missing if k not in keys]
     if missing:
         raise SystemExit(f"Carte : pays sans forme : {missing}")

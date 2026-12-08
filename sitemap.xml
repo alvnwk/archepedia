@@ -1552,4 +1552,100 @@
     <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://archepedia.eu/african-union/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/african-union/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/union-africaine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/african-union/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/union-africaine/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/african-union/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/union-africaine/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/african-union/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/asean/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/asean/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/asean/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/asean/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/asean/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/asean/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/asean/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/asean/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/arab-league/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/arab-league/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/ligue-arabe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/arab-league/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/ligue-arabe/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/arab-league/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/ligue-arabe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/arab-league/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/mercosur/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/mercosur/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/mercosur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/mercosur/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/mercosur/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/mercosur/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/mercosur/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/mercosur/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/ecowas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/ecowas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cedeao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/ecowas/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/cedeao/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/ecowas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cedeao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/ecowas/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/alliance-of-sahel-states/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/alliance-of-sahel-states/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/alliance-des-etats-du-sahel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/alliance-of-sahel-states/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/alliance-des-etats-du-sahel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/alliance-of-sahel-states/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/alliance-des-etats-du-sahel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/alliance-of-sahel-states/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>
