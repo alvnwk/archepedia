@@ -185,7 +185,7 @@ def footer(r, extra_links=""):
     nova = ui(r, "nova")
     ventures = NOVA + ("/fr/ventures.html" if r.lang == "fr" else "/ventures.html")
     arche_nova = NOVA + ("/fr/arche.html" if r.lang == "fr" else "/arche/")
-    legal = NOVA + ("/fr/mentions-legales.html#arche" if r.lang == "fr" else "/legal-notice.html#arche")
+    legal = r.url("legal")
     return f"""<footer class="ft">
   <div class="ft-top">
     <div class="ft-brand">{ARCHE_MARK}<p>{ui(r, 'ft')}</p></div>
@@ -1372,6 +1372,112 @@ def maps_page(lang):
     return path, "".join(o)
 
 
+
+# ---------------------------------------------------------------------------
+# Mentions légales d'Archè (/fr/mentions-legales/, /legal-notice/)
+# ---------------------------------------------------------------------------
+C.SLUGS.setdefault("legal", ("mentions-legales", "legal-notice"))
+LEGAL_DATE = ("8 décembre 2026", "8 December 2026")
+MAIL_A = '<a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a>'
+
+
+def _ext(href, txt):
+    return f'<a href="{href}" target="_blank" rel="noopener">{txt}</a>'
+
+
+def legal_sections():
+    nova = _ext("https://novacorporate.eu", "novacorporate.eu")
+    return [
+        ("editeur", ("Éditeur", "Publisher"), [
+            (f"Archè, consultable à l'adresse archepedia.eu, est un site d'information sur la vie politique des pays et des grandes organisations internationales. Il est édité par <b>Nova Corporate</b>, au sein de son pôle Nova Civic ({nova}).",
+             f"Archè, available at archepedia.eu, is an information site about the political life of countries and major international organisations. It is published by <b>Nova Corporate</b>, through its Nova Civic division ({nova})."),
+            (f"Directeur de la publication : Alvin Nowakowski. Contact : {MAIL_A}.",
+             f"Publication director: Alvin Nowakowski. Contact: {MAIL_A}."),
+        ]),
+        ("hebergement", ("Hébergement", "Hosting"), [
+            (f"Le site est hébergé par GitHub, Inc., via le service GitHub Pages : 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis ({_ext('https://github.com', 'github.com')}).",
+             f"The site is hosted by GitHub, Inc., through GitHub Pages: 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States ({_ext('https://github.com', 'github.com')})."),
+        ]),
+        ("propriete", ("Propriété intellectuelle", "Intellectual property"), [
+            ("Le nom Archè, son logo, la structure et la présentation des fiches, les textes rédigés, les hémicycles, cartes, graphiques et comparateurs, ainsi que le code du site, sont la propriété de Nova Corporate. Ils sont protégés par le droit d'auteur et le droit des marques.",
+             "The Archè name, its logo, the structure and layout of the profiles, the written texts, the hemicycles, maps, charts and comparison tools, and the site's code are the property of Nova Corporate. They are protected by copyright and trademark law."),
+            ("Vous pouvez citer et partager librement un lien vers une page d'Archè. Toute reproduction ou réutilisation d'une partie importante du site demande l'accord écrit préalable de Nova Corporate.",
+             "You are free to quote Archè and share links to its pages. Reproducing or reusing a substantial part of the site requires Nova Corporate's prior written consent."),
+        ]),
+        ("faits", ("Faits, données et sources", "Facts, data and sources"), [
+            ("Nova Corporate ne revendique aucun droit sur les faits eux-mêmes ni sur les données publiques réutilisées : résultats électoraux officiels, données ouvertes de l'Assemblée nationale et du Sénat (Licence Ouverte d'Etalab), textes officiels et autres sources. Les sources sont citées en bas de chaque section.",
+             "Nova Corporate claims no rights over the facts themselves or the public data it reuses: official election results, open data from the French National Assembly and Senate (Etalab Open Licence), official texts and other sources. Sources are cited at the end of each section."),
+            ("Les portraits proviennent de Wikimedia Commons et sont utilisés selon leurs licences libres ; ils restent la propriété de leurs auteurs, crédités sous chaque photo. Le fond des cartes vient de Natural Earth (domaine public).",
+             "Portraits come from Wikimedia Commons and are used under their free licences; they remain the property of their authors, credited under each photo. The base maps come from Natural Earth (public domain)."),
+        ]),
+        ("neutralite", ("Neutralité et exactitude", "Neutrality and accuracy"), [
+            ("Archè a un but uniquement informatif. Il ne soutient aucun parti, aucun candidat ni aucune position, et ne publie pas de sondages. Les fiches sont datées et sourcées, mais la vie politique évolue vite : malgré le soin apporté, une information peut être incomplète ou dépassée. Elle ne remplace pas les sources officielles.",
+             "Archè is for information only. It supports no party, candidate or position, and does not publish opinion polls. Profiles are dated and sourced, but politics moves fast: despite our care, some information may be incomplete or out of date. It does not replace official sources."),
+            ("Les cartes et classements (familles de régimes, orientation politique, indices) sont indicatifs ; ceux qui viennent d'organismes extérieurs, comme l'indice de démocratie, restent l'évaluation de ces organismes.",
+             "Maps and groupings (families of government, political leaning, indices) are indicative; those taken from outside bodies, such as the Democracy Index, remain those bodies' assessments."),
+        ]),
+        ("propositions", ("Propositions de modification", "Suggested edits"), [
+            ("Chaque section des fiches comporte un bouton « Proposer une modification ». Les propositions sont relues par Nova Corporate, qui reste seule juge de leur publication ; rien n'est publié automatiquement. En envoyant une proposition, vous acceptez que Nova Corporate s'en inspire librement pour corriger ou compléter le site, sans contrepartie.",
+             "Each section of the profiles has a “Suggest an edit” button. Suggestions are reviewed by Nova Corporate, which alone decides whether to publish them; nothing is published automatically. By sending a suggestion, you agree that Nova Corporate may freely use it to correct or complete the site, without compensation."),
+        ]),
+        ("donnees", ("Données personnelles", "Personal data"), [
+            ("Archè n'utilise aucun outil publicitaire ni de mesure d'audience, et ne vous demande aucune donnée personnelle, à deux exceptions près, toutes deux facultatives :",
+             "Archè uses no advertising or audience-measurement tools and asks for no personal data, with two exceptions, both optional:"),
+            ("<b>Proposition de modification.</b> Si vous envoyez une proposition, nous enregistrons la page et la section concernées, votre texte, la source indiquée et, seulement si vous la donnez, votre adresse e-mail. Ces informations sont conservées chez Supabase et lues uniquement par les administrateurs de Nova Corporate, pour traiter votre proposition et, le cas échéant, vous répondre. Votre adresse n'est jamais publiée ni transmise. Les propositions sont conservées le temps de leur traitement, et au plus un an. Si l'envoi échoue, le formulaire vous propose votre propre messagerie : votre message est alors un e-mail ordinaire adressé à contact@archepedia.eu.",
+             "<b>Suggested edits.</b> If you send a suggestion, we record the page and section concerned, your text, the source you give and, only if you provide it, your email address. This information is stored with Supabase and read only by Nova Corporate's administrators, to handle your suggestion and, where needed, reply to you. Your address is never published or passed on. Suggestions are kept while they are handled, and for one year at most. If sending fails, the form offers your own email app: your message is then an ordinary email to contact@archepedia.eu."),
+            ("<b>Recherche de vos élus (France).</b> Le nom de commune ou le code postal que vous tapez est envoyé à l'API Découpage administratif de l'État (geo.api.gouv.fr), qui renvoie la commune correspondante. Rien n'est conservé par Nova Corporate.",
+             "<b>Finding your representatives (France).</b> The town name or postcode you type is sent to the French government's administrative boundaries API (geo.api.gouv.fr), which returns the matching town. Nothing is kept by Nova Corporate."),
+            ("Quand vous chargez une page, des données techniques comme votre adresse IP peuvent être traitées par l'hébergeur (GitHub) et par Wikimedia, qui fournit les photographies, afin de transmettre les fichiers à votre navigateur.",
+             "When you load a page, technical data such as your IP address may be processed by the host (GitHub) and by Wikimedia, which serves the photographs, in order to deliver the files to your browser."),
+            (f"Conformément au Règlement général sur la protection des données (UE) 2016/679 et à la loi Informatique et Libertés, vous disposez d'un droit d'accès, de rectification, d'effacement et de portabilité de vos données, ainsi que d'un droit d'opposition et de limitation du traitement. Écrivez à {MAIL_A}. Vous pouvez aussi saisir la CNIL ({_ext('https://www.cnil.fr', 'cnil.fr')}).",
+             f"Under the General Data Protection Regulation (EU) 2016/679 and the French Data Protection Act, you have the right to access, correct, erase and port your data, and to object to or restrict its processing. Write to {MAIL_A}. You can also complain to the CNIL, the French data protection authority ({_ext('https://www.cnil.fr', 'cnil.fr')})."),
+        ]),
+        ("cookies", ("Cookies et stockage local", "Cookies and local storage"), [
+            ("Archè ne dépose aucun cookie. Il enregistre seulement, dans le stockage local de votre navigateur, la langue que vous avez choisie (français ou anglais). Cette préférence ne quitte jamais votre appareil.",
+             "Archè sets no cookies. It only stores, in your browser's local storage, the language you chose (French or English). This preference never leaves your device."),
+        ]),
+        ("liens", ("Liens et responsabilité", "Links and liability"), [
+            ("Archè renvoie vers de nombreux sites extérieurs (sources officielles, presse, encyclopédies). Nova Corporate n'a aucun contrôle sur ces sites et n'est pas responsable de leur contenu.",
+             "Archè links to many outside sites (official sources, press, encyclopedias). Nova Corporate has no control over these sites and is not responsible for their content."),
+            ("Nova Corporate veille à fournir des informations exactes et à jour, mais ne peut garantir qu'elles soient complètes, exemptes d'erreurs ou disponibles en permanence, et ne saurait être tenue responsable des dommages résultant de l'utilisation du site.",
+             "Nova Corporate takes care to provide accurate and up-to-date information, but cannot guarantee that it is complete, error-free or always available, and cannot be held liable for damage resulting from the use of the site."),
+        ]),
+        ("droit", ("Droit applicable et contact", "Governing law and contact"), [
+            (f"Ces mentions légales sont régies par le droit français. En cas de litige, et à défaut de solution amiable, les tribunaux français sont seuls compétents. Pour toute question : {MAIL_A}.",
+             f"This legal notice is governed by French law. In the event of a dispute, and failing an amicable solution, the French courts have sole jurisdiction. For any question: {MAIL_A}."),
+        ]),
+    ]
+
+
+def legal_page(lang):
+    r = R(lang)
+    path = r.url("legal")
+    alt = r.other("legal")
+    title = r.t(("Mentions légales · Archè", "Legal notice · Archè"))
+    desc = r.t(("Qui publie et héberge Archè, à qui appartient quoi, et comment vos données sont traitées.",
+                "Who publishes and hosts Archè, who owns what, and how your data is handled."))
+    home = "/fr/" if lang == "fr" else "/"
+    secs = legal_sections()
+    o = [head(r, title, desc, path, alt), header(r, "", alt, r.t(("Mentions légales", "Legal notice")))]
+    toc = "".join(f'<a href="#{sid}">{i}. {e(r.t(t_))}</a>' for i, (sid, t_, _) in enumerate(secs, 1))
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap">
+    <p class="crumb"><a href="{home}">Archè</a> / {r.t(('Mentions légales', 'Legal notice'))}</p>
+    <h1 class="t">{r.t(('Mentions légales', 'Legal notice'))}</h1>
+    <p class="lead">{r.t(("Qui publie et héberge Archè, à qui appartient quoi, et comment vos données sont traitées. Dernière mise à jour le ", "Who publishes and hosts Archè, who owns what, and how your data is handled. Last updated on "))}{r.t(LEGAL_DATE)}.</p>
+  </div>
+</div>
+<nav class="secnav" aria-label="{r.t(('Sections de la page', 'Sections of this page'))}"><div class="wrap">{toc}</div></nav>
+<main>
+""")
+    for i, (sid, t_, paras) in enumerate(secs, 1):
+        body = "".join(f"<p>{r.t(p_)}</p>" for p_ in paras)
+        o.append(f'<section class="s{" alt" if i % 2 == 0 else ""}" id="{sid}"><div class="wrap">\n  <h2 class="t">{i}. {e(r.t(t_))}</h2>\n  <div class="prose">{body}</div>\n</div></section>\n')
+    o.append("</main>\n")
+    o.append(footer(r))
+    o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
+    return path, "".join(o)
+
 # ---------------------------------------------------------------------------
 # Dates de vérification de chaque fiche (verification.json), lues par l'espace Archè du SaaS
 # (/saas/arche/, onglet « To re-check ») : rien de nouveau n'y est publié, ce sont les dates des bandeaux.
@@ -1428,6 +1534,7 @@ def main():
         write(*calendar_page(lang))
         write(*updates_page(lang))
         write(*maps_page(lang))
+        write(*legal_page(lang))
     map_svg()
     verification_json()
     def stub(src, dst, lang="en"):
