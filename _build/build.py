@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "28"
+V = "29"
 
 
 def norm(t):
@@ -688,7 +688,7 @@ def news_block(r):
         return news_key(it["d"]) if it else (0, 0, 0)
     rec = "".join(item(k, t, "recent") for k, t in sorted(N["recent"], key=recent_key, reverse=True))
     nxt = "".join(item(k, t, "next") for k, t in N["next"])
-    return f"""<section class="s" id="actualites"><div class="wrap">
+    return f"""<section class="s home" id="actualites"><div class="wrap">
   <h2 class="t">{r.t(('Actualités récentes et à venir', 'Recent and upcoming news'))}</h2>
   <p class="intro">{r.t(('Une sélection tirée des fiches, où chaque fait est sourcé. Mise à jour le ', 'A selection from the profiles, where every fact is sourced. Updated on '))}{e(r.t(N['updated']))}.</p>
   <div class="news">
@@ -739,7 +739,7 @@ def home_page(lang):
 </div>
 
 <main>
-<section class="s" id="pays"><div class="wrap">
+<section class="s home" id="pays"><div class="wrap">
   <h2 class="t">{r.t(('Les pays', 'Countries'))}</h2>
   <p class="intro full">{r.t(C.HOME['countries_i'])}</p>
   {map_block(r)}
@@ -750,12 +750,12 @@ def home_page(lang):
 
 {news_block(r)}
 
-<section class="s"><div class="wrap">
+<section class="s home"><div class="wrap">
   <h2 class="t">{r.t(('Ce que contient chaque fiche', 'What each profile contains'))}</h2>
   {feats}
 </div></section>
 
-<section class="s"><div class="wrap">
+<section class="s home"><div class="wrap">
   <h2 class="t">{r.t(('Notre méthode', 'Our method'))}</h2>
   {cards(r, C.HOME['method'])}
 </div></section>
