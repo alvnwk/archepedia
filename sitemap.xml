@@ -1648,4 +1648,132 @@
     <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://archepedia.eu/afghanistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/afghanistan/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/afghanistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/afghanistan/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/afghanistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/afghanistan/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/afghanistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/afghanistan/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/pakistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/pakistan/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/pakistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/pakistan/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/pakistan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/pakistan/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/pakistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/pakistan/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/tunisia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/tunisia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/tunisie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/tunisia/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/tunisie/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/tunisia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/tunisie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/tunisia/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/egypt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/egypt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/egypte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/egypt/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/egypte/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/egypt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/egypte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/egypt/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/colombia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/colombia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/colombie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/colombia/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/colombie/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/colombia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/colombie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/colombia/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/chile/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/chile/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/chili/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/chile/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/chili/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/chile/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/chili/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/chile/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/peru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/peru/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/perou/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/peru/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/perou/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/peru/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/perou/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/peru/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/cuba/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/cuba/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cuba/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/cuba/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/cuba/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/cuba/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cuba/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/cuba/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>
