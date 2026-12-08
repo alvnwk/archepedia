@@ -1,3 +1,3 @@
 # Commits qui ne comptent pas comme des modifications de contenu (lus par _build/updates.py).
 2985cfce6202cabe14d7f66149628c940b439877 déménagement vers archepedia.eu (réécriture de toutes les adresses)
-f146a64bec68e646c5ba837a65b2f41d5b592ea0 accueil : espacement des titres (mise en forme seule)
+d270c7a615b0221400c1376d7be6274605454120 accueil : espacement des titres (mise en forme seule)
