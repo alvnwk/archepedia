@@ -185,6 +185,21 @@
   };
   const PEN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>';
 
+  const SHARE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>';
+  /* « Partager » : le lien mène directement à la section (fiche#section) */
+  document.addEventListener("click", async e => {
+    const b = e.target.closest("[data-share]"); if (!b) return;
+    e.preventDefault();
+    const sec = document.getElementById(b.dataset.share), h = sec && sec.querySelector("h2");
+    const url = location.origin + location.pathname + "#" + b.dataset.share;
+    const title = (document.querySelector("h1") || {}).textContent || document.title;
+    const text = h ? title.trim() + " : " + h.textContent.trim() : title;
+    if (navigator.share && matchMedia("(pointer: coarse)").matches) { try { await navigator.share({ title: text, url }); } catch (err) { } return; }
+    let ok = false;
+    try { await navigator.clipboard.writeText(url); ok = true; } catch (err) { prompt(EN ? "Copy this link:" : "Copiez ce lien :", url); }
+    if (ok) { const sp = b.querySelector("span"), was = sp.textContent; sp.textContent = EN ? "Link copied" : "Lien copié"; b.classList.add("done"); setTimeout(() => { sp.textContent = was; b.classList.remove("done"); }, 2000); }
+  });
+
   function suggestButtons() {
     if (!document.getElementById("sources")) return;            // fiches pays et organisations seulement
     document.querySelectorAll("section.s[id]").forEach(sec => {
@@ -192,7 +207,7 @@
       if (!w || !h) return;
       const row = document.createElement("div");
       row.className = "sugg-row";
-      row.innerHTML = `<button type="button" class="sugg-btn" data-sugg="${esc(sec.id)}">${PEN}${ST.btn}</button>`;
+      row.innerHTML = `<button type="button" class="sugg-btn share-btn" data-share="${esc(sec.id)}">${SHARE}<span>${EN ? "Share" : "Partager"}</span></button><button type="button" class="sugg-btn" data-sugg="${esc(sec.id)}">${PEN}${ST.btn}</button>`;
       const srcs = [...w.children].filter(x => x.matches(".src"));
       const last = srcs[srcs.length - 1];
       if (last) { last.after(row); row.prepend(last); }      // sources à gauche, bouton à droite

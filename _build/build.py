@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "33"
+V = "34"
 
 
 def norm(t):
@@ -171,7 +171,7 @@ MENU_JS = ("(function(){var m=document.querySelector('.hd-menu');if(!m)return;va
 
 def menu_html(r):
     home = "/fr/" if r.lang == "fr" else "/"
-    links = [(home, ("Accueil", "Home")), (r.url("compare"), ("Comparer les pays", "Compare countries")),
+    links = [(home, ("Accueil", "Home")), (home + "#pays", ("Choisir un pays", "Choose a country")), (r.url("compare"), ("Comparer les pays", "Compare countries")),
              (r.url("calendar"), ("Calendrier des élections", "Election calendar")), (r.url("maps"), ("Vu sur les cartes", "Seen on the map")),
              (r.url("updates"), ("Dernières modifications", "Latest changes"))]
     li = "".join(f'<li><a href="{h}">{r.t(t)}</a></li>' for h, t in links)
@@ -754,7 +754,7 @@ def home_page(lang):
     <p class="lead">{r.t(C.HOME['lead'])}</p>
     <p class="lead">{r.t(("Nous vérifions au moins une fois par semaine qu'aucune information ne soit dépassée. Pour savoir ce qui a changé, reportez-vous à la page des ", "We check at least once a week that no information is out of date. To see what has changed, look at the "))}<a href="{r.url('updates')}">{r.t(("dernières modifications", "latest changes"))}</a>{r.t((" ou au bandeau en haut de chaque fiche.", " page or the banner at the top of each profile."))}</p>
     <dl class="facts">{facts}</dl>
-    <div class="tools"><a class="btn" href="#pays">{r.t(('Choisir un pays', 'Choose a country'))}</a><a class="btn" href="{r.url('compare')}">{r.t(('Comparer les pays', 'Compare countries'))}</a><a class="btn" href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a class="btn" href="{r.url('france')}#trouver">{r.t(('Trouver mes élus (France)', 'Find my representatives (France)'))}</a><a class="btn" href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a></div>
+    <div class="tools"><a class="btn" href="#pays">{r.t(('Choisir un pays', 'Choose a country'))}</a><a class="btn" href="{r.url('compare')}">{r.t(('Comparer les pays', 'Compare countries'))}</a><a class="btn" href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a class="btn" href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a class="btn" href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a></div>
   </div>
 </div>
 

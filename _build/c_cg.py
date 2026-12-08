@@ -118,7 +118,7 @@ CG = {
         "src": [("Africa Center", "https://africacenter.org/fr/spotlight/fr-elections-2026/repcongo/"), ("Banque mondiale", "https://www.worldbank.org/en/country/congo/overview")],
     },
     "history": [
-        ("1880", ("Traité entre Pierre Savorgnan de Brazza et le roi Makoko.", "Treaty between Pierre Savorgnan de Brazza and King Makoko.")),
+        ("1880", ("Traité entre Pierre Savorgnan de Brazza et le roi Iloo Ier, Makoko de Mbé (souverain des Téké).", "Treaty between Pierre Savorgnan de Brazza and King Iloo I, the Makoko of Mbé (ruler of the Teke).")),
         ("1960", ("Indépendance, le 15 août.", "Independence, on 15 August.")),
         ("1969", ("République populaire, régime marxiste-léniniste du PCT.", "People's Republic, Marxist-Leninist rule by the PCT.")),
         ("1979", ("Denis Sassou Nguesso au pouvoir.", "Denis Sassou Nguesso takes power.")),

@@ -522,3 +522,5 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .hd-nav .hd-menu ul a:hover,.hd-nav .hd-menu ul a:focus-visible{background:rgba(255,255,255,.09);color:#fff}
 .hd-nav .hd-menu ul a[aria-current=page]{color:#c9a96e;background:none}
 @media(max-width:640px){.hd-menu summary{padding:0 11px}.hd-menu summary span{display:none}}
+.sugg-row .share-btn{margin-left:auto}.sugg-row .share-btn+.sugg-btn{margin-left:0}
+.share-btn.done{border-color:var(--goldf);color:var(--gold)}
