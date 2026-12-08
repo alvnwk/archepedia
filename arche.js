@@ -167,7 +167,7 @@
      Les propositions arrivent dans l'espace privé Nova (/saas/arche/) via la fonction
      arche_suggest de Supabase (saas-setup/arche.sql) ; rien n'est publié sans relecture.
      Si l'envoi échoue, le lecteur peut envoyer la même proposition par e-mail. */
-  const SB_URL = "https://xshaiasakylgyzqqhqmk.supabase.co", SB_KEY = "sb_publishable_OuxUyaXxQEuNl9UyX8o_iA_Dil0eEQe", MAIL = "contact@novacorporate.eu";
+  const SB_URL = "https://xshaiasakylgyzqqhqmk.supabase.co", SB_KEY = "sb_publishable_OuxUyaXxQEuNl9UyX8o_iA_Dil0eEQe", MAIL = "contact@archepedia.eu";
   const ST = EN ? {
     btn: "Suggest an edit", title: "Suggest an edit", sec: "Section", what: "What is wrong or missing, and what do you suggest?",
     whatPh: "E.g. The minister of finance changed on 12 November: it is now…", src: "Source", srcS: "(a link to an official site or an article, recommended)",

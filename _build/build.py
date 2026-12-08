@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "34"
+V = "35"
 
 
 def norm(t):
@@ -81,8 +81,8 @@ UI = {
     "issues": ("Les enjeux et tensions", "Issues and tensions"),
     "history": ("Repères historiques", "Historical landmarks"),
     "sources": ("Sources", "Sources"),
-    "sources_i": ("Toutes consultées le {d}. Une erreur ou un changement ? Utilisez le bouton « Proposer une modification » en bas de chaque section, ou écrivez à contact@novacorporate.eu.",
-                  "All checked on {d}. Spotted an error or a change? Use the “Suggest an edit” button at the end of each section, or write to contact@novacorporate.eu."),
+    "sources_i": ("Toutes consultées le {d}. Une erreur ou un changement ? Utilisez le bouton « Proposer une modification » en bas de chaque section, ou écrivez à contact@archepedia.eu.",
+                  "All checked on {d}. Spotted an error or a change? Use the “Suggest an edit” button at the end of each section, or write to contact@archepedia.eu."),
     "photos": ("Photos : Wikimedia Commons, sous licences libres (crédits sous chaque photo).", "Photos: Wikimedia Commons, under free licences (credits under each photo)."),
     "photo": ("Photo", "Photo"),
     "print": ("Imprimer ou enregistrer en PDF", "Print or save as PDF"),
@@ -185,12 +185,13 @@ def footer(r, extra_links=""):
     nova = ui(r, "nova")
     ventures = NOVA + ("/fr/ventures.html" if r.lang == "fr" else "/ventures.html")
     arche_nova = NOVA + ("/fr/arche.html" if r.lang == "fr" else "/arche/")
+    legal = NOVA + ("/fr/mentions-legales.html#arche" if r.lang == "fr" else "/legal-notice.html#arche")
     return f"""<footer class="ft">
   <div class="ft-top">
     <div class="ft-brand">{ARCHE_MARK}<p>{ui(r, 'ft')}</p></div>
-    <div class="ft-col"><p class="eyebrow">Archè</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a>{extra_links}<a href="{arche_nova}">{r.t(('Le projet', 'About the project'))}</a></div>
-    <div class="ft-col"><p class="eyebrow">Nova</p><a href="{nova}">{ui(r, 'home')}</a><a href="{ventures}">{ui(r, 'projects')}</a><a href="{NOVA}{'/fr/escld.html' if r.lang == 'fr' else '/escld.html'}">ESCLD</a></div>
-    <div class="ft-col"><p class="eyebrow">Contact</p><a href="mailto:contact@novacorporate.eu">contact@novacorporate.eu</a></div>
+    <div class="ft-col"><p class="eyebrow">Archè</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a>{extra_links}</div>
+    <div class="ft-col"><p class="eyebrow">Nova</p><a href="{nova}">Nova Corporate</a><a href="{arche_nova}">{r.t(('Le projet Archè', 'About the project'))}</a><a href="{ventures}">{ui(r, 'projects')}</a><a href="{NOVA}{'/fr/escld.html' if r.lang == 'fr' else '/escld.html'}">ESCLD</a><a href="{legal}">{r.t(('Mentions légales', 'Legal notice'))}</a></div>
+    <div class="ft-col"><p class="eyebrow">Contact</p><a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a></div>
   </div>
   <div class="ft-bottom"><span>© 2026 Nova Corporate</span><a href="{nova}">novacorporate.eu</a><a href="#top">{ui(r, 'top')}</a></div>
 </footer>
