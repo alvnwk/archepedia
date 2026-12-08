@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "29"
+V = "30"
 
 
 def norm(t):
@@ -880,7 +880,8 @@ def calendar_page(lang):
     for y, xs in years.items():
         lis = []
         for x in xs:
-            flag = "".join(f'<span style="background:{c}"></span>' for c in x["flag"][:3])
+            flag = (f'<img src="/img/flags/{FLAG_ISO[x["k"]]}.svg" alt="" width="18" height="13" loading="lazy">' if x["k"] in FLAG_ISO
+                    else "".join(f'<span style="background:{c}"></span>' for c in x["flag"][:3]))
             first = x["p"].split(". ")[0].rstrip(".") + "." if x["p"] else ""
             tag = f'<em class="tg">{r.t(("Élection", "Election"))}</em>' if x["el"] else ""
             lis.append(f'<li data-el="{1 if x["el"] else 0}" data-g="{e(x["g"][1])}"{" class=hot" if x["hot"] else ""}><a href="{r.url(x["k"])}#agenda">'
@@ -1035,6 +1036,9 @@ MAP_NAMES = {"France": "france", "Germany": "germany", "United Kingdom": "uk", "
              "Moldova": "moldova", "Belarus": "belarus", "Serbia": "serbia", "Bosnia and Herz.": "bosnia", "Montenegro": "montenegro", "Macedonia": "north-macedonia",
              "Albania": "albania", "Kosovo": "kosovo", "Turkey": "turkey", "Georgia": "georgia", "Armenia": "armenia", "Azerbaijan": "azerbaijan", "Canada": "canada",
              "Mexico": "mexico", "China": "china", "Japan": "japan", "Algeria": "algeria", "Morocco": "morocco", "Madagascar": "madagascar", "Iran": "iran", "Iraq": "iraq", "Lebanon": "lebanon", "Senegal": "senegal", "Congo": "congo", "Dem. Rep. Congo": "drc", "Burkina Faso": "burkina-faso", "Australia": "australia", "Brunei": "brunei", "India": "india", "Brazil": "brazil", "Saudi Arabia": "saudi-arabia", "South Africa": "south-africa", "South Korea": "south-korea", "Argentina": "argentina", "Indonesia": "indonesia", "Syria": "syria", "Palestine": "palestine", "Sudan": "sudan", "Venezuela": "venezuela", "Mali": "mali", "Niger": "niger", "Afghanistan": "afghanistan", "Pakistan": "pakistan", "Tunisia": "tunisia", "Egypt": "egypt", "Colombia": "colombia", "Chile": "chile", "Peru": "peru", "Cuba": "cuba"}
+# Drapeaux réels (flag-icons, licence MIT) : clé de fiche -> code du fichier img/flags/<code>.svg
+FLAG_ISO = {"france": "fr", "germany": "de", "uk": "gb", "spain": "es", "italy": "it", "usa": "us", "israel": "il", "russia": "ru", "netherlands": "nl", "belgium": "be", "poland": "pl", "portugal": "pt", "sweden": "se", "austria": "at", "greece": "gr", "denmark": "dk", "finland": "fi", "ireland": "ie", "czechia": "cz", "hungary": "hu", "romania": "ro", "switzerland": "ch", "norway": "no", "bulgaria": "bg", "croatia": "hr", "cyprus": "cy", "estonia": "ee", "latvia": "lv", "lithuania": "lt", "luxembourg": "lu", "malta": "mt", "slovakia": "sk", "slovenia": "si", "iceland": "is", "ukraine": "ua", "moldova": "md", "belarus": "by", "serbia": "rs", "bosnia": "ba", "montenegro": "me", "north-macedonia": "mk", "albania": "al", "kosovo": "xk", "andorra": "ad", "monaco": "mc", "san-marino": "sm", "liechtenstein": "li", "vatican": "va", "turkey": "tr", "georgia": "ge", "armenia": "am", "azerbaijan": "az", "canada": "ca", "mexico": "mx", "china": "cn", "japan": "jp", "algeria": "dz", "morocco": "ma", "madagascar": "mg", "burkina-faso": "bf", "congo": "cg", "senegal": "sn", "drc": "cd", "iran": "ir", "iraq": "iq", "lebanon": "lb", "australia": "au", "brunei": "bn", "india": "in", "brazil": "br", "saudi-arabia": "sa", "south-africa": "za", "south-korea": "kr", "argentina": "ar", "indonesia": "id", "syria": "sy", "palestine": "ps", "sudan": "sd", "venezuela": "ve", "mali": "ml", "niger": "ne", "afghanistan": "af", "pakistan": "pk", "tunisia": "tn", "egypt": "eg", "colombia": "co", "chile": "cl", "peru": "pe", "cuba": "cu", "eu": "eu", "un": "un", "euco": "eu", "council": "eu", "commission": "eu", "ep": "eu"}
+
 MAP_MICRO = {"andorra": (1.52, 42.51), "monaco": (7.42, 43.74), "san-marino": (12.46, 43.94), "liechtenstein": (9.55, 47.14), "vatican": (12.45, 41.90), "malta": (14.40, 35.92)}
 
 
