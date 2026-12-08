@@ -1,1 +1,2 @@
 # Commits qui ne comptent pas comme des modifications de contenu (lus par _build/updates.py).
+2985cfce6202cabe14d7f66149628c940b439877 déménagement vers archepedia.eu (réécriture de toutes les adresses)
