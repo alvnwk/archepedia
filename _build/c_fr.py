@@ -22,7 +22,8 @@ FRANCE_EN = {
                  ("partis", "Parties"), ("elections", "Elections"), ("enjeux", "Issues"), ("histoire", "History"), ("lexique", "Glossary"), ("sources", "Sources")],
     "agenda": {
         "next": [
-            {"d": "December 2026", "h": "Vote on the 2027 budget", "p": "The Prime Minister wants it adopted before Christmas and does not rule out Article 49.3, which would open the way to a censure motion.", "hot": True},
+            {"d": "Friday 11 December 2026", "h": "Vote on the censure motion", "p": "Tabled by the left after the 49.3 on social security. If it fails, the text is deemed adopted; if it wins 289 votes, the government falls.", "hot": True},
+            {"d": "By 19 December 2026", "h": "Target date for adopting the 2027 budgets", "p": "The government plans several more uses of 49.3 on the state and social security budgets, each of which can trigger a censure motion.", "hot": True},
             {"d": "Early 2027", "h": "Endorsements", "p": "Presidential candidates must gather 500 signatures from elected officials, published by the Constitutional Council."},
             {"d": "March 2027", "h": "Official list of candidates", "p": "Set by the Constitutional Council a few weeks before the first round."},
             {"d": "18 April 2027", "h": "Presidential election, first round", "p": "Emmanuel Macron cannot run again.", "hot": True},
@@ -33,6 +34,7 @@ FRANCE_EN = {
         ],
         "next_src": ["2027 dates: planned, to be confirmed by decree", ("franceinfo", "https://www.franceinfo.fr/")],
         "news": [
+            {"d": "8 December 2026", "h": "Sébastien Lecornu triggers Article 49.3", "p": "The Prime Minister stakes the government's survival on the first part of the social security budget. The left tables a censure motion; the RN suggests it will not back it."},
             {"d": "1 to 4 December 2026", "h": "2027 budget: heading for 49.3?", "p": "Sébastien Lecornu is seeking €54 billion in savings to bring the deficit to 5% of GDP. The Senate has adopted the revenue section; a “special law” is being prepared in case the budget is not adopted in time."},
             {"d": "4 December 2026", "h": "Presidential debate on artificial intelligence", "p": "BFMTV hosts the third televised debate of the campaign, after those of 27 August and 16 November."},
             {"d": "7 November 2026", "h": "Government adjustment", "p": "Arnaud Viala becomes minister for rural affairs; Mathieu Lefèvre is interim government spokesperson."},
