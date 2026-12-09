@@ -387,6 +387,8 @@ dialog.sugg::backdrop{background:rgba(16,30,53,.55)}
 .nl b{font-size:16px;line-height:1.35;letter-spacing:-.01em;transition:color .2s}
 .nl small{font-size:14px;color:var(--soft);line-height:1.45;margin-top:3px}
 @media(max-width:900px){.news{grid-template-columns:minmax(0,1fr)}}
+/* Fiches : mêmes espaces (16 px) entre le bloc « À venir » et les actualités, et entre les actualités */
+.now .news{gap:16px}
 @media(max-width:520px){.nl a{grid-template-columns:minmax(0,1fr)}.nl .nd{grid-row:auto}}
 
 /* filter pills (light background) */
