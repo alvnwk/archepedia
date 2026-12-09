@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "39"
+V = "40"
 
 
 def norm(t):
@@ -459,7 +459,7 @@ def country_page(slug, d, lang):
     ld = [{"@type": "WebPage", "@id": SITE + path, "url": SITE + path, "name": title, "description": r.t(d["desc"]), "inLanguage": lang,
            "dateModified": iso_of(date), "isPartOf": {"@type": "WebSite", "name": "Archè", "url": SITE + home_u}, "publisher": PUBLISHER,
            "about": {"@type": "Organization" if is_org else "Country", "name": name}},
-          crumbs_ld([("Archè", home_u), (name, path)])]
+          crumbs_ld([("Archè", home_u), (name, path)])] + election_events(r, slug, d, path)
     o = [head(r, title, r.t(d["desc"]), path, alt, og=ogf if (ROOT / "img" / "og" / ogf).exists() else None, ld=ld)]
     o.append(f'<p class="notice" role="note">{ui(r, "notice", d=date)}{upd_link(r, slug)}</p>\n\n')
     if slug in C.ALERTS:
@@ -499,7 +499,7 @@ def country_page(slug, d, lang):
 """)
     # Agenda
     a = d["agenda"]
-    nxt = "".join(f'<li{" class=\"hot\"" if x.get("hot") else ""}><b>{e(r.t(x["d"]))}</b><span><strong>{e(r.t(x["h"]))}</strong>{e(r.t(x["p"]))}</span></li>' for x in upcoming(a["next"])) or f'<li><span>{r.t(("Aucune échéance datée pour le moment.", "No dated event for now."))}</span></li>'
+    nxt = "".join(f'<li{" class=\"hot\"" if x.get("hot") else ""}><b>{e(r.t(x["d"]))}</b><span>{countdown(r, x)}<strong>{e(r.t(x["h"]))}</strong>{e(r.t(x["p"]))}</span></li>' for x in upcoming(a["next"])) or f'<li><span>{r.t(("Aucune échéance datée pour le moment.", "No dated event for now."))}</span></li>'
     news = "".join(f'<div class="card"><time>{e(r.t(x["d"]))}</time><h3>{e(r.t(x["h"]))}</h3><p>{e(r.t(x["p"]))}</p></div>' for x in by_recent(a["news"]))
     o.append(f"""<section class="s" id="agenda"><div class="wrap">
   <h2 class="t">{L('agenda', 'agenda')}</h2>
@@ -1013,7 +1013,7 @@ def calendar_page(lang):
                     else "".join(f'<span style="background:{c}"></span>' for c in x["flag"][:3]))
             first = x["p"].split(". ")[0].rstrip(".") + "." if x["p"] else ""
             tag = f'<em class="tg">{r.t(("Élection", "Election"))}</em>' if x["el"] else ""
-            href = ELEC_URL.get((x["k"], x["h"], r.lang)) or r.url(x["k"]) + "#agenda"
+            href = r.url(x["k"]) + "#agenda"
             lis.append(f'<li data-el="{1 if x["el"] else 0}" data-g="{e(x["g"][1])}"{" class=hot" if x["hot"] else ""}><a href="{href}">'
                        f'<span class="cd">{e(x["d"])}</span><span class="cc"><i class="fl" aria-hidden="true">{flag}</i>{e(x["name"])}</span>'
                        f'<span class="ch"><b>{e(x["h"])}</b>{tag}{f"<small>{e(first)}</small>" if first else ""}</span></a></li>')
@@ -1851,129 +1851,39 @@ def verification_json():
     print("écrit", f.relative_to(ROOT))
 
 
-# ---------------------------------------------------------------------------
-# Une page par élection (/elections/<slug>/, /fr/elections/<slug>/), pour Google et pour le partage :
-# reprise des « Prochaines échéances » des fiches (élections et référendums datés au moins au mois près).
-# Une élection passée garde sa page tant qu'elle figure dans la fiche, avec la mention « scrutin passé ».
-# ---------------------------------------------------------------------------
-ELEC_URL = {}
+def is_election(it):
+    return bool(_ELEC.search(it["h"][0] + " " + it["h"][1])) if isinstance(it["h"], tuple) else bool(_ELEC.search(it["h"]))
 
 
-def elec_list():
-    out, used = [], set()
-    src_ = [("france", C.FRANCE)] + [(k, d) for k, d in C.COUNTRIES.items() if not d.get("no_cal")]
-    for k, d in src_:
-        for it in (d.get("agenda") or {}).get("next", []):
-            key = date_key(it["d"][1]) or date_key(it["d"][0])
-            if not key or key[1] > 12 or not _ELEC.search(it["h"][0] + " " + it["h"][1]):
-                continue
-            sl = []
-            for i in (0, 1):
-                cs = "france" if k == "france" else C.SLUGS[k][i]
-                s = _re.sub(r"-+", "-", f"{cs}-{_slugify(it['h'][i])}-{key[0]}")
-                if (i, s) in used:
-                    s = f"{s}-{key[1]:02d}{key[2]:02d}"
-                used.add((i, s))
-                sl.append(s)
-            x = {"k": k, "d": d, "it": it, "key": key, "end": end_key(it["d"]) or key, "slug": tuple(sl)}
-            ELEC_URL[(k, it["h"][0], "fr")] = f"/fr/elections/{sl[0]}/"
-            ELEC_URL[(k, it["h"][1], "en")] = f"/elections/{sl[1]}/"
-            out.append(x)
-    return out
-
-
-def _days_label(r, key):
+def countdown(r, it):
+    """« Dans 18 jours » au-dessus d'une élection ou d'un référendum daté au jour près, à moins d'un an.
+    Le site est régénéré chaque nuit (arche-daily.yml) : le compte reste juste."""
     import datetime as _dt
-    if not key[2]:
-        return None
+    key = date_key(it["d"][1]) or date_key(it["d"][0])
+    if not key or not key[2] or key[1] > 12 or not is_election(it):
+        return ""
     n = (_dt.date(*key) - _dt.date(*TODAY)).days
-    if n == 0:
-        return r.t(("Aujourd'hui", "Today"))
-    if n == 1:
-        return r.t(("Demain", "Tomorrow"))
-    return r.t((f"Dans {n} jours", f"In {n} days"))
+    if n < 0 or n > 365:
+        return ""
+    lab = r.t(("Aujourd'hui", "Today")) if n == 0 else r.t(("Demain", "Tomorrow")) if n == 1 else r.t((f"Dans {n} jours", f"In {n} days"))
+    return f'<em class="cdn">{lab}</em>'
 
 
-def election_page(x, lang):
-    r = R(lang)
-    k, d, it = x["k"], x["d"], x["it"]
-    path = f"/fr/elections/{x['slug'][0]}/" if lang == "fr" else f"/elections/{x['slug'][1]}/"
-    alt = f"/elections/{x['slug'][1]}/" if lang == "fr" else f"/fr/elections/{x['slug'][0]}/"
-    name, h, when, p = r.t(d["name"]), r.t(it["h"]), r.t(it["d"]), r.t(it.get("p", ("", "")))
-    past = is_past(x["end"])
-    when_in = when[:1].lower() + when[1:] if lang == "fr" else when
-    title = r.t((f"{name} : {h}, {when_in} · Archè", f"{name}: {h}, {when} · Archè"))
-    desc = (p + " " if p else "") + r.t((f"Date, enjeux, mode de scrutin et dernière élection : {name} expliqué par Archè.",
-                                         f"Date, stakes, voting system and the last election: {name} explained by Archè."))
-    home = "/fr/" if lang == "fr" else "/"
-    fiche = r.url(k)
-    iso = f"{x['key'][0]:04d}-{x['key'][1]:02d}" + (f"-{x['key'][2]:02d}" if x["key"][2] else "")
-    status = (r.t(("Scrutin passé : les résultats seront ajoutés à la fiche après vérification.", "Vote held: the results will be added to the profile once checked."))
-              if past else (_days_label(r, x["key"]) or r.t(("À venir", "Coming up"))))
-    ev = {"@type": "Event", "name": r.t((f"{name} : {h}", f"{name}: {h}")), "startDate": iso, "description": p or desc,
-          "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-          "location": {"@type": "Place", "name": name, "address": {"@type": "PostalAddress", "addressCountry": FLAG_ISO.get(k, "").upper() or name}},
-          "organizer": {"@type": "Organization", "name": name, "url": SITE + fiche}, "url": SITE + path, "inLanguage": lang}
-    ld = [ev, crumbs_ld([("Archè", home), (r.t(("Calendrier des élections", "Election calendar")), r.url("calendar")), (f"{name} · {h}", path)])]
-    date = r.t(d.get("date", C.DATE))
-    o = [head(r, title, desc, path, alt, ld=ld)]
-    o.append(f'<p class="notice" role="note">{ui(r, "notice", d=date)}</p>\n\n')
-    o.append(header(r, name, alt, None))
-    flag = "".join(f'<span style="background:{c}"></span>' for c in d["flag"])
-    o.append(f"""<div class="band" id="top">
-  <div class="wrap">
-    <p class="crumb"><a href="{home}">Archè</a> / <a href="{r.url('calendar')}">{r.t(('Calendrier', 'Calendar'))}</a> / <a href="{fiche}">{e(name)}</a></p>
-    <div class="flag" aria-hidden="true">{flag}</div>
-    <h1 class="t">{e(name)} · {e(h)}</h1>
-    <p class="lead">{e(p)}</p>
-    <dl class="facts">
-      <div><dt>{r.t(('Date', 'Date'))}</dt><dd>{e(when)}<small>{e(status)}</small></dd></div>
-      <div><dt>{r.t(('Pays ou organisation', 'Country or organisation'))}</dt><dd><a href="{fiche}">{e(name)}</a><small>{e(r.t(d.get('region', UI['europe'])))}</small></dd></div>
-    </dl>
-    <div class="tools"><a class="btn w" href="{fiche}">{e(r.t((f'Lire la fiche {name}', f'Read the {name} profile')))}</a><a class="btn" href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a></div>
-  </div>
-</div>
-
-<main>
-""")
-    el = d.get("elections") or {}
-    if el.get("systems"):
-        o.append(f"""<section class="s"><div class="wrap">
-  <h2 class="t">{r.t(('Comment on vote', 'How the vote works'))}</h2>
-  {cards(r, el["systems"])}
-</div></section>
-""")
-    if el.get("list"):
-        intro = f'<p class="intro">{e(r.t(el["intro"]))}</p>' if el.get("intro") else ""
-        o.append(f"""<section class="s"><div class="wrap">
-  <h2 class="t">{r.t(('La dernière élection', 'The last election'))}</h2>
-  {intro}
-  {election(r, el["list"][0])}
-</div></section>
-""")
-    facts = "".join(f"<div><dt>{e(r.t(a))}</dt><dd>{e(r.t(b))}<small>{e(r.t(c))}</small></dd></div>" for a, b, c in d.get("facts", []))
-    if facts:
-        o.append(f"""<section class="s"><div class="wrap">
-  <h2 class="t">{e(r.t((f'{name} en bref', f'{name} at a glance')))}</h2>
-  <dl class="facts">{facts}</dl>
-</div></section>
-""")
-    a = d["agenda"]
-    others = [y for y in upcoming(a["next"]) if y is not it]
-    if others:
-        lis = "".join(f'<li{" class=hot" if y.get("hot") else ""}><b>{e(r.t(y["d"]))}</b><span><strong>{e(r.t(y["h"]))}</strong>{e(r.t(y.get("p", ("", ""))))}</span></li>' for y in others)
-        srcs = f'<p class="src">{r.t(a["next_src_html"])}</p>' if a.get("next_src_html") else src(r, a.get("next_src"))
-        o.append(f"""<section class="s"><div class="wrap">
-  <h2 class="t">{r.t(('Les autres échéances', 'Other key dates'))}</h2>
-  <div class="now"><div class="next"><ol>{lis}</ol></div></div>
-  {srcs}
-  <p><a href="{fiche}#agenda">{r.t(('Toute l’actualité dans la fiche', 'All the news in the profile'))}</a></p>
-</div></section>
-""")
-    o.append("</main>\n\n")
-    o.append(footer(r))
-    o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
-    return path, "".join(o)
+def election_events(r, slug, d, path):
+    """Données structurées Event (schema.org) pour les élections et référendums à venir d'une fiche."""
+    out = []
+    name = r.t(d["name"])
+    for it in upcoming((d.get("agenda") or {}).get("next", [])):
+        key = date_key(it["d"][1]) or date_key(it["d"][0])
+        if not key or key[1] > 12 or not is_election(it):
+            continue
+        iso = f"{key[0]:04d}-{key[1]:02d}" + (f"-{key[2]:02d}" if key[2] else "")
+        out.append({"@type": "Event", "name": r.t((f"{name} : {r.t(it['h'])}", f"{name}: {r.t(it['h'])}")), "startDate": iso,
+                    "description": r.t(it.get("p", ("", ""))) or r.t(it["h"]), "eventStatus": "https://schema.org/EventScheduled",
+                    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                    "location": {"@type": "Place", "name": name, "address": {"@type": "PostalAddress", "addressCountry": FLAG_ISO.get(slug, "").upper() or name}},
+                    "organizer": {"@type": "Organization", "name": name}, "url": SITE + path + "#agenda", "inLanguage": r.lang})
+    return out
 
 
 def sitemap():
@@ -2011,14 +1921,6 @@ def write(path, text):
 
 
 def main():
-    import shutil
-    elecs = elec_list()
-    for base in (ROOT / "elections", ROOT / "fr" / "elections"):
-        if base.exists():
-            shutil.rmtree(base)
-    for x in elecs:
-        for lang in ("fr", "en"):
-            write(*election_page(x, lang))
     for slug, d in C.COUNTRIES.items():
         for lang in ("fr", "en"):
             write(*country_page(slug, d, lang))
