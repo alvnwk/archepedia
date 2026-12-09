@@ -270,8 +270,7 @@ def complete_alert(today):
             first = x["p"].split(". ")[0].rstrip(".") + "." if x["p"] else ""
             send(f"📝 À compléter · {x['name']}",
                  f"Échéance passée : {x['h']} ({x['d']}). "
-                 + ("Ajoute le résultat et retire-la des « Prochaines échéances » : la fiche France est écrite à la main."
-                    if x["k"] == "france" else "Ajoute le résultat dans la fiche ; elle a déjà été retirée de « À venir ».")
+                 + "Ajoute le résultat dans la fiche ; elle a déjà été retirée de « À venir »."
                  + (f"\n{first}" if first else ""),
                  click=SITE + r.url(x["k"]) + "#agenda", tags=["memo"], priority=4 if (x["el"] or x["hot"]) else 3)
     print(f"{len(done)} échéance(s) à compléter.")
