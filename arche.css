@@ -544,8 +544,15 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .cx{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;scroll-margin-top:140px}
 .cx.hl{border-color:var(--goldf);box-shadow:0 0 0 3px rgba(201,169,110,.25)}
 .cx h3,.cx h4{margin:0 0 6px;font-size:18px;letter-spacing:-.01em}
-.cx-a{margin-left:8px;color:var(--mute);text-decoration:none;font-weight:400;opacity:0;transition:opacity .2s}
-.cx:hover .cx-a,.cx-a:focus{opacity:1}
+.cx{position:relative}.cx h3,.cx h4{padding-right:34px}
+.cx-sh{position:absolute;top:14px;right:14px;width:30px;height:30px;display:grid;place-items:center;padding:0;border:1px solid transparent;border-radius:999px;background:transparent;color:var(--mute);cursor:pointer;transition:color .2s,border-color .2s}
+.cx-sh svg{width:15px;height:15px}.cx-sh:hover,.cx-sh:focus-visible{color:var(--gold);border-color:var(--goldf)}
+.cx-sh.done{color:var(--gold);border-color:var(--goldf)}
+.cx-sh.done::after{content:attr(data-msg);position:absolute;right:0;top:calc(100% + 6px);white-space:nowrap;font-size:12px;background:#101e35;color:#fff;padding:4px 9px;border-radius:8px}
+.cx-from{margin:14px 0 0;padding:10px 14px;border-radius:12px;background:#f4ead8;font-size:14px;line-height:1.5}
+.cx-from a{color:inherit;font-weight:600}
+.cx-all{font:inherit;font-size:13px;margin-left:6px;padding:3px 11px;border-radius:999px;border:1px solid var(--goldf);background:var(--card);color:var(--ink);cursor:pointer}
+.cx-all:hover{color:var(--gold)}
 .cx p{margin:0;font-size:15px;line-height:1.55}
 .cx-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px!important;font-size:13px!important}
 .cx-tags span{color:var(--mute);margin-right:2px}

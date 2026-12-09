@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "37"
+V = "38"
 
 
 def norm(t):
@@ -1463,6 +1463,7 @@ def _is_org(k):
     return k != "france" and k not in set(_map_keys())
 
 
+CX_SHARE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>'
 UND_JS = ("(function(){var q=document.getElementById('cxq'),sel=document.getElementById('cxp'),th=[].slice.call(document.querySelectorAll('[data-th-btn]')),"
           "it=[].slice.call(document.querySelectorAll('.cx')),gs=[].slice.call(document.querySelectorAll('.cx-sec,.cx-grp')),n=document.getElementById('cx-n'),em=document.querySelector('.cx-empty'),cur='all';"
           "function nz(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase()}"
@@ -1471,8 +1472,15 @@ UND_JS = ("(function(){var q=document.getElementById('cxq'),sel=document.getElem
           "var u2=new URL(location.href);if(p==='all')u2.searchParams.delete('p');else u2.searchParams.set('p',p);history.replaceState(null,'',u2.pathname+u2.search+location.hash)}"
           "q.addEventListener('input',u);sel.addEventListener('change',u);th.forEach(function(b){b.addEventListener('click',function(){cur=b.dataset.thBtn;th.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false')});u()})});"
           "document.addEventListener('click',function(ev){var b=ev.target.closest('.cx-more');if(b){b.parentNode.classList.add('open');b.remove()}});"
-          "var p0=new URLSearchParams(location.search).get('p');if(p0&&sel.querySelector('option[value=\"'+p0+'\"]'))sel.value=p0;u();"
-          "if(location.hash){var t=document.getElementById(location.hash.slice(1));if(t){if(t.hidden){sel.value='all';q.value='';u()}t.classList.add('hl');setTimeout(function(){t.scrollIntoView({block:'center'})},50)}}})()")
+          "var fr=document.querySelector('.cx-from'),p0=new URLSearchParams(location.search).get('p'),o0=p0&&sel.querySelector('option[value=\"'+p0+'\"]');"
+          "function sf(){fr.hidden=!(o0&&sel.value===p0)}"
+          "if(o0){sel.value=p0;var a=document.createElement('a');a.href=o0.dataset.u;a.textContent=o0.textContent;var pt=fr.dataset.t.split('{f}');var sp=fr.querySelector('span');sp.append(pt[0],a,pt[1]||'')}"
+          "sel.addEventListener('change',sf);fr.querySelector('.cx-all').addEventListener('click',function(){sel.value='all';u();sf()});u();sf();"
+          "document.addEventListener('click',function(ev){var b=ev.target.closest('[data-cxs]');if(!b)return;var t=document.getElementById(b.dataset.cxs),url=location.origin+location.pathname+'#'+b.dataset.cxs,"
+          "tx=(t.querySelector('h3,h4')||{}).textContent||document.title;"
+          "if(navigator.share&&matchMedia('(pointer: coarse)').matches){navigator.share({title:tx,url:url}).catch(function(){});return}"
+          "(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(function(){b.classList.add('done');b.dataset.msg=document.documentElement.lang==='en'?'Link copied':'Lien copié';setTimeout(function(){b.classList.remove('done')},2000)},function(){prompt(document.documentElement.lang==='en'?'Copy this link:':'Copiez ce lien :',url)})});"
+          "if(location.hash){var t=document.getElementById(location.hash.slice(1));if(t){if(t.hidden){sel.value='all';q.value='';u()}sf();t.classList.add('hl');setTimeout(function(){t.scrollIntoView({block:'center'})},50)}}})()")
 
 
 def understand_page(lang):
@@ -1509,7 +1517,7 @@ def understand_page(lang):
     def art(aid, th, keys, term, dfn, tg, hl="h3", general=False, sr=""):
         q = norm(" ".join([term[0], term[1], dfn[0], dfn[1]] + [_kname(R("fr"), k) + " " + _kname(R("en"), k) for k in keys]))
         return (f'<article class="cx" id="{aid}" data-th="{th}" data-k="{" ".join(keys)}" data-g="{1 if general else 0}" data-q="{e(q)}">'
-                f'<{hl}>{e(r.t(term))}<a class="cx-a" href="#{aid}" aria-label="{r.t(("Lien vers cette notion", "Link to this notion"))}">#</a></{hl}><p>{e(r.t(dfn))}</p>{sr}{tg}</article>')
+                f'<{hl}>{e(r.t(term))}</{hl}><button type="button" class="cx-sh" data-cxs="{aid}" aria-label="{r.t(("Partager cette notion", "Share this notion"))}" title="{r.t(("Partager", "Share"))}">{CX_SHARE}</button><p>{e(r.t(dfn))}</p>{sr}{tg}</article>')
 
     secs = []
     for tid, tname in X.THEMES:
@@ -1528,8 +1536,8 @@ def understand_page(lang):
     ctry = sorted([k for k in set(_map_keys()) | {"france"}], key=lambda k: norm(_kname(r, k)))
     orgs = sorted([k for k in C.COUNTRIES if _is_org(k)], key=lambda k: norm(_kname(r, k)))
     opts = (f'<option value="all">{r.t(("Tous les pays et organisations", "All countries and organisations"))}</option>'
-            f'<optgroup label="{r.t(("Pays", "Countries"))}">' + "".join(f'<option value="{k}">{e(_kname(r, k))}</option>' for k in ctry) + "</optgroup>"
-            f'<optgroup label="{r.t(("Organisations", "Organisations"))}">' + "".join(f'<option value="{k}">{e(_kname(r, k))}</option>' for k in orgs) + "</optgroup>")
+            f'<optgroup label="{r.t(("Pays", "Countries"))}">' + "".join(f'<option value="{k}" data-u="{r.url(k)}">{e(_kname(r, k))}</option>' for k in ctry) + "</optgroup>"
+            f'<optgroup label="{r.t(("Organisations", "Organisations"))}">' + "".join(f'<option value="{k}" data-u="{r.url(k)}">{e(_kname(r, k))}</option>' for k in orgs) + "</optgroup>")
     pills = f'<button type="button" class="pill" data-th-btn="all" aria-pressed="true">{r.t(("Tout", "All"))}</button>' + "".join(
         f'<button type="button" class="pill" data-th-btn="{tid}" aria-pressed="false">{e(r.t(tn))}</button>' for tid, tn in X.THEMES)
     total = len(notions) + sum(len(v) for v in lex.values())
@@ -1548,6 +1556,7 @@ def understand_page(lang):
     <label class="vh" for="cxp">{r.t(('Pays ou organisation', 'Country or organisation'))}</label><select id="cxp">{opts}</select>
   </div>
   <div class="cx-th" role="group" aria-label="{r.t(('Thèmes', 'Themes'))}">{pills}</div>
+  <p class="cx-from" hidden data-t="{e(r.t(("Vous venez de la fiche {f} : seules les notions qui concernent ce pays (ou cette organisation) et les notions générales sont affichées.", "You came from the {f} profile: only the notions relevant to this country (or organisation) and general notions are shown.")))}"><span></span> <button type="button" class="cx-all">{r.t(("Voir toutes les notions", "Show all notions"))}</button></p>
   <p class="cx-count"><b id="cx-n">{total}</b> {r.t(('notions affichées', 'notions shown'))}</p>
   <p class="cx-empty" hidden>{r.t(('Aucune notion ne correspond. Essayez un autre mot ou un autre pays.', 'No notion matches. Try another word or country.'))}</p>
 </div></section>
