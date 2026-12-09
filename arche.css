@@ -78,7 +78,7 @@ ul.clean{margin:0;padding:0;list-style:none}
 .fig svg{display:block;width:100%;min-width:680px;height:auto}
 
 /* hemicycle */
-.hemi{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center}
+.hemi{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center;margin-top:32px}
 .hemi svg{width:100%;height:auto;display:block}
 .legend li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:14.5px}
 .legend i{width:12px;height:12px;border-radius:50%}
