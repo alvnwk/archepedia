@@ -571,3 +571,53 @@ UPPER["thailand"] = ch(("Sénat", "Senate"), ("choisi en juin 2024 par un vote e
     g("NP", "Sénateurs sans étiquette", "Non-partisan senators", 200, APP),
 ], 200, w("Sénat de Thaïlande", "Senate_of_Thailand"),
     maj_t=("Les sénateurs n'ont pas d'étiquette ; selon la presse, une large majorité est proche du parti Bhumjaithai.", "Senators carry no label; according to the press, a large majority is close to the Bhumjaithai party."))
+
+# ---------------------------------------------------------------------------
+# 3. Complément du 9 décembre 2026 (second relevé)
+# ---------------------------------------------------------------------------
+NEW["iraq"] = {"chambers": [
+    ch(("Conseil des représentants", "Council of Representatives"), ("résultats de l'élection du 11 novembre 2025", "results of the 11 November 2025 election"), [
+        g("RDC", "Coalition Reconstruction et développement", "Reconstruction and Development Coalition", 46, "#2e7d32", ("Liste du Premier ministre sortant Mohammed Chia al-Soudani", "List of outgoing Prime Minister Mohammed Shia al-Sudani")),
+        g("SoL", "Coalition de l'État de droit", "State of Law Coalition", 29, "#1565c0", ("Nouri al-Maliki", "Nouri al-Maliki")),
+        g("Sad", "Bloc al-Sadiqoun", "Al-Sadiqoun Bloc", 27, "#6d4c41", ("Asaïb Ahl al-Haq", "Asa'ib Ahl al-Haq")),
+        g("Badr", "Organisation Badr", "Badr Organisation", 18, "#ef6c00"),
+        g("NSF", "Alliance des forces de l'État national", "Alliance of Nation State Forces", 18, "#26a69a", ("Ammar al-Hakim", "Ammar al-Hakim")),
+        g("Autres", "Autres listes", "Other lists", 99, "#cfd8dc", ("Une trentaine de listes, dont al-Siyada 9, Ishraqat Kanoon 8, Coalition fondamentale 8, Tasmim 6, Huqouq 6", "About thirty lists, including al-Siyada 9, Ishraqat Kanoon 8, Fundamental Coalition 8, Tasmim 6, Huqouq 6")),
+        g("Min", "Sièges réservés aux minorités", "Seats reserved for minorities", 9, APP, ("Chrétiens 5, Yézidis, Shabaks, Mandéens et Kurdes faylis 1 chacun", "Christians 5, Yazidis, Shabaks, Mandaeans and Feyli Kurds 1 each")),
+        g("Takadum", "Takadum (Progrès)", "Takadum (Progress)", 27, "#8e24aa", ("Mohammed al-Halboussi", "Mohammed al-Halbousi")),
+        g("Azem", "Alliance Azem", "Azem Alliance", 15, "#ba68c8"),
+        g("PUK", "Union patriotique du Kurdistan", "Patriotic Union of Kurdistan", 15, "#43a047"),
+        g("KDP", "Parti démocratique du Kurdistan", "Kurdistan Democratic Party", 26, "#fbc02d"),
+    ], 329, w("élections législatives irakiennes de 2025", "2025_Iraqi_parliamentary_election"),
+        maj=165, note=("Les listes chiites, sunnites et kurdes se répartissent les postes au sein de larges coalitions ; la composition des blocs évolue après l'élection.", "Shia, Sunni and Kurdish lists share out posts within broad coalitions; bloc membership shifts after the election.")),
+]}
+
+UPPER["chile"] = ch(("Sénat", "Senate"), ("législature ouverte le 11 mars 2026 · moitié renouvelée tous les 4 ans", "term opened on 11 March 2026 · half renewed every 4 years"), [
+    g("FA", "Frente Amplio", "Frente Amplio", 2, "#7b1fa2", ("Opposition", "Opposition")),
+    g("PC", "Parti communiste", "Communist Party", 3, "#c62828", ("Opposition", "Opposition")),
+    g("FREVS", "FREVS", "FREVS", 2, "#66bb6a", ("Opposition", "Opposition")),
+    g("PS", "Parti socialiste", "Socialist Party", 7, "#e53935", ("Opposition", "Opposition")),
+    g("PPD", "PPD", "PPD", 4, "#ffb300", ("Opposition", "Opposition")),
+    g("AutresO", "Libéraux et indépendants d'opposition", "Liberals and opposition independents", 3, "#bcaaa4", ("Parti libéral 1, 2 indépendants", "Liberal Party 1, 2 independents")),
+    g("PDC", "Démocratie chrétienne", "Christian Democrats", 3, "#29b6f6", ("Opposition", "Opposition")),
+    g("IndG", "Indépendant (majorité)", "Independent (government)", 1, GREY),
+    g("Evo", "Evópoli", "Evópoli", 4, "#4fc3f7", ("Gouvernement", "Government")),
+    g("RN", "Rénovation nationale", "National Renewal", 10, "#1e88e5", ("Gouvernement", "Government")),
+    g("UDI", "UDI", "UDI", 5, "#283593", ("Gouvernement", "Government")),
+    g("Rep", "Parti républicain", "Republican Party", 5, "#0d1b5e", ("Parti du président Kast", "President Kast's party")),
+    g("PNL", "Parti national libertarien", "National Libertarian Party", 1, "#5d4037"),
+], 50, ("Wikipédia, Senado de Chile", "https://es.wikipedia.org/wiki/Senado_de_Chile"),
+    note=("Le gouvernement de José Antonio Kast compte 25 sénateurs sur 50.", "José Antonio Kast's government holds 25 of the 50 seats."))
+UPPER["congo"] = ch(("Sénat", "Senate"), ("élu le 20 août 2023 par les conseils locaux · mandat de 6 ans", "elected on 20 August 2023 by local councils · 6-year term"), [
+    g("UPADS", "UPADS", "UPADS", 1, "#26a69a", ("Principal parti d'opposition", "Main opposition party")),
+    g("Autres", "Autres partis", "Other parties", 12, "#bcaaa4", ("RDPS 3, MAR 2, Club 2002 2, PRL, UDLC, MCDDI, Rassemblement citoyen, LCEM", "RDPS 3, MAR 2, Club 2002 2, PRL, UDLC, MCDDI, Citizen Rally, LCEM")),
+    g("Ind", "Indépendants", "Independents", 7, GREY),
+    g("PCT", "Parti congolais du travail", "Congolese Party of Labour", 52, "#c62828", ("Parti du président Sassou Nguesso", "President Sassou Nguesso's party")),
+], 72, w("élections sénatoriales congolaises de 2023", "2023_Republic_of_the_Congo_Senate_election"))
+UPPER["drc"] = ch(("Sénat", "Senate"), ("élu en 2024 par les assemblées provinciales · composition en 2024", "elected in 2024 by the provincial assemblies · composition in 2024"), [
+    g("Ens", "Ensemble pour la République", "Together for the Republic", 3, "#e53935", ("Opposition", "Opposition")),
+    g("Ind", "Indépendants", "Independents", 25, GREY),
+    g("Vie", "Sénateur à vie", "Senator for life", 1, APP, ("Ancien président de la République", "Former president of the Republic")),
+    g("USN", "Union sacrée de la nation", "Sacred Union of the Nation", 70, "#1565c0", ("Coalition du président Tshisekedi", "President Tshisekedi's coalition")),
+    vac(10, "Sièges vacants ou non pourvus", "Vacant or unfilled seats"),
+], 109, ("Wikipédia, Sénat (RDC)", "https://fr.wikipedia.org/wiki/S%C3%A9nat_(r%C3%A9publique_d%C3%A9mocratique_du_Congo)"))
