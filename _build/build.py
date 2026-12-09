@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "43"
+V = "44"
 
 
 def norm(t):
@@ -844,6 +844,7 @@ def home_page(lang):
     <p class="lead">{r.t(("Nous vérifions au moins une fois par semaine qu'aucune information ne soit dépassée. Pour savoir ce qui a changé, reportez-vous à la page des ", "We check at least once a week that no information is out of date. To see what has changed, look at the "))}<a href="{r.url('updates')}">{r.t(("dernières modifications", "latest changes"))}</a>{r.t((" ou au bandeau en haut de chaque fiche.", " page or the banner at the top of each profile."))}</p>
     <dl class="facts">{facts}</dl>
     <div class="tools"><a class="btn" href="#pays">{r.t(('Choisir un pays', 'Choose a country'))}</a><a class="btn" href="{r.url('compare')}">{r.t(('Comparer les pays', 'Compare countries'))}</a><a class="btn" href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a class="btn" href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a class="btn" href="{r.url('understand')}">{r.t(('Comprendre', 'Understand'))}</a><a class="btn" href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a><a class="btn" href="{r.url('france')}#trouver">{r.t(('Trouver mes élus (France)', 'Find my representatives (France)'))}</a><a class="btn" href="{r.url('method')}">{r.t(('Méthode et neutralité', 'Method and neutrality'))}</a></div>
+    <p class="ai-note">{r.t(('Notre position est transparente : voir ', 'Our position is transparent: see '))}<a href="{r.t(('https://novacorporate.eu/fr/ia.html', 'https://novacorporate.eu/ai.html'))}" target="_blank" rel="noopener">{r.t(('notre notice sur l\'IA', 'our notice on AI'))}</a>.</p>
   </div>
 </div>
 

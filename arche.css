@@ -583,3 +583,6 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .issues{max-width:760px;display:grid;gap:26px}
 .iss h3{font-size:19px;margin:0 0 6px;letter-spacing:-.02em;line-height:1.3;padding-left:14px;border-left:3px solid var(--goldf)}
 .iss p{margin:0;color:var(--soft);font-size:16.5px;line-height:1.65}
+.ai-note{margin:22px 0 0;font-size:14.5px;color:#c9cfd9}
+.ai-note a{color:#f3efe6;text-decoration:underline;text-decoration-color:var(--goldf);text-underline-offset:3px}
+.ai-note a:hover{color:var(--goldf)}
