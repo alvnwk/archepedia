@@ -208,7 +208,7 @@ def menu_html(r):
     home = "/fr/" if r.lang == "fr" else "/"
     links = [(home, ("Accueil", "Home")), (home + "#pays", ("Choisir un pays", "Choose a country")), (r.url("compare"), ("Comparer les pays", "Compare countries")),
              (r.url("calendar"), ("Calendrier des élections", "Election calendar")), (r.url("maps"), ("Vu sur les cartes", "Seen on the map")), (r.url("understand"), ("Comprendre", "Understand")),
-             (r.url("updates"), ("Dernières modifications", "Latest changes")), (r.url("method"), ("Méthode et neutralité", "Method and neutrality"))]
+             (r.url("updates"), ("Dernières modifications", "Latest changes"))]
     li = "".join(f'<li><a href="{h}">{r.t(t)}</a></li>' for h, t in links)
     return (f'    <details class="hd-menu"><summary aria-label="{r.t(("Ouvrir le menu", "Open the menu"))}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg><span>Menu</span></summary>'
             f'<ul>{li}</ul></details><script>{MENU_JS}</script>')
