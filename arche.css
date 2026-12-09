@@ -549,10 +549,14 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .cx-sh svg{width:15px;height:15px}.cx-sh:hover,.cx-sh:focus-visible{color:var(--gold);border-color:var(--goldf)}
 .cx-sh.done{color:var(--gold);border-color:var(--goldf)}
 .cx-sh.done::after{content:attr(data-msg);position:absolute;right:0;top:calc(100% + 6px);white-space:nowrap;font-size:12px;background:#101e35;color:#fff;padding:4px 9px;border-radius:8px}
-.cx-from{margin:14px 0 0;padding:10px 14px;border-radius:12px;background:#f4ead8;font-size:14px;line-height:1.5}
-.cx-from a{color:inherit;font-weight:600}
-.cx-all{font:inherit;font-size:13px;margin-left:6px;padding:3px 11px;border-radius:999px;border:1px solid var(--goldf);background:var(--card);color:var(--ink);cursor:pointer}
-.cx-all:hover{color:var(--gold)}
+.cx-from{display:flex;align-items:center;gap:12px 16px;margin:16px 0 0;padding:12px 12px 12px 16px;border:1px solid rgba(201,169,110,.45);border-radius:16px;background:#f7efe1;font-size:14px;line-height:1.5;color:var(--soft)}
+.cx-from[hidden]{display:none}
+.cx-from::before{content:"";flex:0 0 18px;height:18px;background:var(--gold);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 3H2l8 9.46V19l4 2v-8.54L22 3z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 3H2l8 9.46V19l4 2v-8.54L22 3z'/%3E%3C/svg%3E") center/contain no-repeat}
+.cx-from span{flex:1 1 auto}
+.cx-from a{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--goldf);text-underline-offset:2px}
+.cx-all{flex:0 0 auto;font:inherit;font-size:13px;font-weight:500;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;white-space:nowrap;transition:border-color .2s,color .2s}
+.cx-all:hover{border-color:var(--goldf);color:var(--gold)}
+@media (max-width:640px){.cx-from{flex-wrap:wrap}.cx-from::before{align-self:flex-start;margin-top:1px}.cx-from span{flex-basis:calc(100% - 34px)}.cx-all{margin-left:34px}}
 .cx p{margin:0;font-size:15px;line-height:1.55}
 .cx-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px!important;font-size:13px!important}
 .cx-tags span{color:var(--mute);margin-right:2px}
