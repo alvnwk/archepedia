@@ -1,0 +1,141 @@
+"""Archè · Kazakhstan. Vérifié le 9 décembre 2026."""
+from common import ISSUES_I, SECTIONS
+
+D9 = ("9 décembre 2026", "9 December 2026")
+CAS = ("Asie centrale", "Central Asia")
+
+KZ = {
+    "name": ("Kazakhstan", "Kazakhstan"),
+    "date": D9,
+    "region": CAS,
+    "desc": ("La vie politique kazakhe en clair : le président Kassym-Jomart Tokaïev, la nouvelle Constitution de 2026, le Kurultaï élu en août, le parti Adilet, le vice-président Erlan Karin, le gouvernement d'Oljas Bektenov et les enjeux. Archè, une création Nova Civic.",
+             "Kazakh politics explained: President Kassym-Jomart Tokayev, the new 2026 constitution, the Kurultai elected in August, the Adilet party, Vice-President Erlan Karin, Oljas Bektenov's government and the issues. Archè, a Nova Civic creation."),
+    "flag": ["#00afca", "#00afca", "#fec50c", "#00afca", "#00afca"],
+    "lead": ("Plus grand pays d'Asie centrale et premier producteur mondial d'uranium, le Kazakhstan est une république présidentielle. Après trente ans de règne de Noursoultan Nazarbaïev et les émeutes meurtrières de janvier 2022, le président Kassym-Jomart Tokaïev a promis un « Kazakhstan juste ». En 2026, une nouvelle Constitution adoptée par référendum a remplacé le Parlement à deux chambres par un Kurultaï unique de 145 députés, élu à la proportionnelle, et rétabli un poste de vice-président. Le parti présidentiel Adilet y détient 110 sièges ; les observateurs de l'OSCE ont relevé un pluralisme limité.",
+             "Central Asia's largest country and the world's top uranium producer, Kazakhstan is a presidential republic. After Nursultan Nazarbayev's thirty-year rule and the deadly unrest of January 2022, President Kassym-Jomart Tokayev promised a \"Just Kazakhstan\". In 2026, a new constitution adopted by referendum replaced the two-chamber parliament with a single 145-member Kurultai, elected by proportional representation, and restored the post of vice-president. The presidential Adilet party holds 110 seats; OSCE observers noted limited pluralism."),
+    "facts": [
+        (("Régime", "System"), ("République présidentielle", "Presidential republic"), ("Constitution de 2026, en vigueur le 1er juillet", "2026 constitution, in force since 1 July")),
+        (("Président", "President"), ("Kassym-Jomart Tokaïev", "Kassym-Jomart Tokayev"), ("Depuis 2019 ; mandat unique de 7 ans depuis 2022", "Since 2019; single 7-year term since 2022")),
+        (("Vice-président", "Vice-President"), ("Erlan Karin", "Erlan Karin"), ("Poste rétabli par la Constitution de 2026", "Post restored by the 2026 constitution")),
+        (("Premier ministre", "Prime Minister"), ("Oljas Bektenov", "Oljas Bektenov"), ("Depuis février 2024, reconduit le 31 août 2026", "Since February 2024, reappointed on 31 August 2026")),
+        (("Parlement", "Parliament"), ("Kurultaï, 145 députés", "Kurultai, 145 members"), ("Adilet : 110 sièges", "Adilet: 110 seats")),
+        (("Prochaine présidentielle", "Next presidential election"), ("2029", "2029"), ("Tokaïev ne peut pas se représenter", "Tokayev cannot run again")),
+        (("Capitale", "Capital"), ("Astana", "Astana"), ("Environ 20 millions d'habitants", "About 20 million people")),
+        (("Dans le monde", "In the world"), ("OTSC, Union eurasiatique, OCS", "CSTO, Eurasian Union, SCO"), ("Partenaire de la Russie, de la Chine et de l'Occident", "A partner of Russia, China and the West")),
+    ],
+    "sections": SECTIONS,
+    "agenda": {
+        "next": [
+            {"d": ("2029", "2029"), "h": ("Élection présidentielle", "Presidential election"), "p": ("Fin du mandat unique de sept ans de Kassym-Jomart Tokaïev, élu en novembre 2022 : la question de sa succession est ouverte.", "End of Kassym-Jomart Tokayev's single seven-year term, won in November 2022: the question of his succession is open."), "hot": True},
+            {"d": ("2031", "2031"), "h": ("Élections au Kurultaï", "Kurultai election"), "p": ("Les députés sont élus pour cinq ans.", "Members are elected for five years.")},
+        ],
+        "next_src": [("Wikipédia, élections législatives de 2026", "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election")],
+        "news": [
+            {"d": ("31 août 2026", "31 August 2026"), "h": ("Bektenov reconduit", "Bektenov reappointed"), "p": ("Le Kurultaï approuve Oljas Bektenov comme Premier ministre par 137 voix ; Aïbek Dadebaï préside l'assemblée.", "The Kurultai approves Oljas Bektenov as prime minister by 137 votes; Aibek Dadebay chairs the assembly.")},
+            {"d": ("24 août 2026", "24 August 2026"), "h": ("L'OSCE critique un pluralisme limité", "The OSCE criticises limited pluralism"), "p": ("Pour les observateurs, le scrutin était bien préparé, mais sans véritable opposition, avec des moyens publics au service d'Adilet et des écarts entre la participation observée et annoncée.", "Observers found the vote well prepared, but without a genuine opposition, with public resources favouring Adilet and gaps between observed and reported turnout.")},
+            {"d": ("23 août 2026", "23 August 2026"), "h": ("Premier Kurultaï élu", "First Kurultai elected"), "p": ("Adilet obtient 71,2 % des voix et 110 sièges sur 145 ; quatre autres partis, tous favorables au président, entrent à l'assemblée.", "Adilet wins 71.2% of the vote and 110 of 145 seats; four other parties, all supportive of the president, enter the assembly."), "hot": True},
+            {"d": ("1er juillet 2026", "1 July 2026"), "h": ("Nouvelle Constitution en vigueur", "New constitution in force"), "p": ("Le Sénat et le Majilis sont dissous ; Erlan Karin devient vice-président.", "The Senate and the Mazhilis are dissolved; Erlan Karin becomes vice-president.")},
+            {"d": ("15 mars 2026", "15 March 2026"), "h": ("Référendum constitutionnel", "Constitutional referendum"), "p": ("Le nouveau texte, qui réécrit environ 84 % de la Constitution de 1995, est approuvé par 89,9 % des votants, avec 73 % de participation.", "The new text, which rewrites about 84% of the 1995 constitution, is approved by 89.9% of voters, on 73% turnout.")},
+        ],
+        "src": [("Wikipédia, élections de 2026", "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election"), ("Wikipédia, référendum de 2026", "https://en.wikipedia.org/wiki/2026_Kazakh_constitutional_referendum"),
+                ("OSCE/BIDDH, Kazakhstan", "https://www.osce.org/odihr/elections/kazakhstan")],
+    },
+    "regime": {
+        "intro": ("Un régime présidentiel fort, réorganisé par la Constitution de 2026.", "A strong presidential system, reorganised by the 2026 constitution."),
+        "cards": [
+            {"k": ("Le président", "The president"), "h": ("Clé de voûte", "The keystone"), "p": ("Élu au suffrage direct pour un mandat unique de sept ans. Il nomme le gouvernement avec l'accord du Kurultaï, peut gouverner par décret en période d'urgence et nomme de hauts responsables.", "Directly elected for a single seven-year term. He appoints the government with the Kurultai's consent, can rule by decree in emergencies and appoints senior officials.")},
+            {"k": ("Le vice-président", "The vice-president"), "h": ("Nommé par le président", "Appointed by the president"), "p": ("Poste créé en 2026 ; certains analystes y voient un instrument de la future succession.", "Post created in 2026; some analysts see it as a tool for the future succession.")},
+            {"k": ("Le Kurultaï", "The Kurultai"), "h": ("145 députés, chambre unique", "145 members, single chamber"), "p": ("Élus pour cinq ans à la proportionnelle sur listes nationales, avec un seuil de 5 %. Un député qui quitte son parti perd son siège.", "Elected for five years by national-list proportional representation, with a 5% threshold. A member who leaves their party loses their seat.")},
+            {"k": ("Le Conseil du peuple", "The People's Council"), "h": ("Nommé par le président", "Appointed by the president"), "p": ("Organe de dialogue national qui peut proposer des lois.", "A national dialogue body that can propose laws.")},
+            {"k": ("La Cour constitutionnelle", "The Constitutional Court"), "h": ("Recréée en 2023", "Re-created in 2023"), "p": ("Les citoyens peuvent la saisir directement depuis la réforme de 2022.", "Citizens can bring cases to it directly since the 2022 reform.")},
+        ],
+        "callout": ("Les autorités présentent la réforme comme une modernisation ; des ONG de défense des droits humains relèvent la suppression de la primauté des traités internationaux et des restrictions floues au nom de la « morale publique ».", "The authorities present the reform as modernisation; human rights groups point to the removal of the primacy of international treaties and vague restrictions in the name of \"public morality\"."),
+        "src": [("Wikipédia, référendum de 2026", "https://en.wikipedia.org/wiki/2026_Kazakh_constitutional_referendum"), ("Akorda, présidence", "https://www.akorda.kz/en")],
+    },
+    "gov": {
+        "intro": ("Les principales fonctions au 9 décembre 2026.", "The main offices on 9 December 2026."),
+        "people": [
+            {"role": ("Président de la République", "President"), "name": "Kassym-Jomart Tokaïev", "photo": "Kassym-Jomart Tokaïev", "wp": "Kassym-Jomart Tokayev", "photo": "Kassym-Jomart Tokaïev",
+             "text": ("Diplomate de carrière, ancien Premier ministre et ancien directeur général de l'ONU à Genève, désigné par Nazarbaïev en 2019, puis élu.", "A career diplomat, former prime minister and former UN Director-General in Geneva, chosen by Nazarbayev in 2019, then elected."),
+             "facts": [(("En fonction depuis", "In office since"), ("20 mars 2019", "20 March 2019"))]},
+            {"role": ("Vice-président", "Vice-President"), "name": "Erlan Karin", "photo": "Erlan Karin",
+             "text": ("Politologue, ancien conseiller d'État du président.", "A political scientist and former state counsellor to the president."),
+             "facts": [(("En fonction depuis", "In office since"), ("Juillet 2026", "July 2026"))]},
+            {"role": ("Premier ministre", "Prime Minister"), "name": "Oljas Bektenov", "photo": "Oljas Bektenov",
+             "text": ("Ancien chef de l'agence anticorruption, sans étiquette.", "Former head of the anti-corruption agency, no party affiliation."),
+             "facts": [(("En fonction depuis", "In office since"), ("6 février 2024", "6 February 2024"))]},
+            {"role": ("Président du Kurultaï", "Chairman of the Kurultai"), "name": "Aïbek Dadebaï", "photo": "Aïbek Dadebaï", "wp": "Aibek Dadebay", "photo": "Aïbek Dadebaï",
+             "text": ("Chef du parti Adilet depuis mai 2026.", "Leader of the Adilet party since May 2026."),
+             "facts": [(("En fonction depuis", "In office since"), ("Août 2026", "August 2026"))]},
+        ],
+        "table": {"h": ("Les présidents depuis l'indépendance", "Presidents since independence"), "head": [("Nom", "Name"), ("Période", "Period"), ("Fin", "How it ended")],
+                  "rows": [["Noursoultan Nazarbaïev", "1991 - 2019", ("Démission ; reste chef du Conseil de sécurité jusqu'en 2022", "Resigned; stayed Security Council chair until 2022")],
+                           ["Kassym-Jomart Tokaïev", ("depuis 2019", "since 2019"), ("Réélu en 2019 et 2022", "Elected 2019, re-elected 2022")]]},
+        "src": [("Wikipédia, élections de 2026", "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election"), ("Gouvernement du Kazakhstan", "https://www.gov.kz/")],
+    },
+    "parl": {
+        "chambers": [
+            {"name": ("Kurultaï", "Kurultai"), "meta": ("Élu le 23 août 2026", "Elected on 23 August 2026"), "rows": 7, "maj": 73,
+             "groups": [["OSDP", ("Parti social-démocrate national", "National Social Democratic Party"), 8, "#e2231a"], ["Auyl", ("Auyl", "Auyl"), 10, "#3aaa35"],
+                        ["Resp", ("Respublica", "Respublica"), 9, "#f39200"], ["AqJol", ("Aq Jol", "Aq Jol"), 8, "#1d71b8"], ["Adilet", ("Adilet", "Adilet"), 110, "#00a1c1"]],
+             "note": ("Les cinq partis élus soutiennent la politique du président. Le Parti populaire (ex-communiste) et Baytaq n'ont pas franchi le seuil de 5 %.", "All five parties elected support the president's policies. The People's Party (formerly communist) and Baytaq did not clear the 5% threshold."),
+             "src": [("Commission électorale centrale", "https://www.election.gov.kz/"), ("Wikipédia", "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election")]},
+        ],
+    },
+    "parties": {
+        "intro": ("Des partis enregistrés, mais pas d'opposition au président au Parlement.", "Registered parties, but no opposition to the president in parliament."),
+        "list": [
+            (("Adilet", "Adilet"), "", ("Parti présidentiel", "Presidential party"), ("« Justice » : successeur en 2026 d'Amanat (ex-Nour Otan, le parti de Nazarbaïev).", "\"Justice\": the 2026 successor to Amanat (formerly Nur Otan, Nazarbayev's party).")),
+            (("Auyl", "Auyl"), "", ("Agrarien", "Agrarian"), ("Parti du monde rural.", "The party of rural areas.")),
+            (("Respublica", "Respublica"), "", ("Libéral, jeunes entrepreneurs", "Liberal, young entrepreneurs"), ("Créé en 2022.", "Founded in 2022.")),
+            (("Aq Jol", "Aq Jol"), "", ("Centre droit pro-entreprises", "Pro-business centre-right"), ("Présent au Parlement depuis 2004.", "In parliament since 2004.")),
+            (("Parti social-démocrate national", "National Social Democratic Party"), "OSDP", ("Centre gauche", "Centre-left"), ("Ancien parti d'opposition modérée, revenu au Parlement en 2023.", "A former moderate opposition party, back in parliament since 2023.")),
+        ],
+        "src": [("Wikipédia, élections de 2026", "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election")],
+    },
+    "elections": {
+        "intro": ("Les derniers scrutins nationaux.", "The latest national votes."),
+        "list": [
+            {"k": ("Kurultaï, 23 août 2026", "Kurultai, 23 August 2026"), "h": ("Large victoire d'Adilet", "A landslide for Adilet"),
+             "p": ("En % des voix, avec 74,1 % de participation :", "In % of votes, on 74.1% turnout:"),
+             "bars": [("Adilet", 71.17), ("Auyl", 6.26), ("Respublica", 5.56), ("Aq Jol", 5.21), (("Sociaux-démocrates", "Social Democrats"), 5.11)],
+             "src": [("Wikipédia, d'après la Commission électorale centrale", "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election")]},
+            {"k": ("Référendum constitutionnel, 15 mars 2026", "Constitutional referendum, 15 March 2026"), "h": ("Oui à 89,9 %", "89.9% yes"),
+             "p": ("Participation de 73,1 %.", "Turnout of 73.1%."), "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2026_Kazakh_constitutional_referendum")]},
+            {"k": ("Présidentielle anticipée, 20 novembre 2022", "Snap presidential election, 20 November 2022"), "h": ("Tokaïev réélu", "Tokayev re-elected"),
+             "p": ("81,3 % des voix, sans adversaire de poids.", "81.3% of the vote, with no serious challenger."), "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2022_Kazakh_presidential_election")]},
+        ],
+    },
+    "issues": {
+        "intro": ISSUES_I,
+        "list": [
+            (("La succession", "The succession"), ("Tokaïev ne pourra pas se représenter en 2029 ; le rôle du vice-président est scruté.", "Tokayev cannot run again in 2029; the vice-president's role is closely watched.")),
+            (("Les libertés", "Freedoms"), ("Restrictions sur les médias, l'observation électorale et les manifestations, selon les ONG et l'OSCE.", "Restrictions on media, election observation and protests, according to NGOs and the OSCE.")),
+            (("L'équilibre entre puissances", "Balancing the powers"), ("Allié militaire de Moscou, partenaire économique de Pékin, il évite de soutenir la guerre en Ukraine et courtise les investisseurs occidentaux.", "A military ally of Moscow and economic partner of Beijing, it avoids backing the war in Ukraine and courts Western investors.")),
+            (("Le pétrole et l'uranium", "Oil and uranium"), ("Les hydrocarbures et les mines financent l'État ; une première centrale nucléaire est en projet après le référendum de 2024.", "Oil, gas and mining fund the state; a first nuclear power plant is planned after the 2024 referendum.")),
+            (("Les événements de janvier 2022", "The January 2022 events"), ("Plus de 230 morts lors d'émeutes réprimées avec l'aide de troupes de l'OTSC.", "More than 230 dead in unrest put down with help from CSTO troops.")),
+        ],
+        "src": [("Human Rights Watch, Kazakhstan", "https://www.hrw.org/europe/central-asia/kazakhstan"), ("Wikipédia, référendum nucléaire de 2024", "https://en.wikipedia.org/wiki/2024_Kazakh_nuclear_power_plant_referendum")],
+    },
+    "history": [
+        ("1936", ("République socialiste soviétique kazakhe.", "Kazakh Soviet Socialist Republic.")),
+        ("1949", ("Début des essais nucléaires soviétiques à Semipalatinsk.", "Soviet nuclear testing begins at Semipalatinsk.")),
+        ("1991", ("Indépendance ; Noursoultan Nazarbaïev président.", "Independence; Nursultan Nazarbayev president.")),
+        ("1995", ("Constitution présidentielle par référendum.", "Presidential constitution by referendum.")),
+        ("1997", ("La capitale passe d'Almaty à Astana.", "The capital moves from Almaty to Astana.")),
+        ("2019", ("Nazarbaïev démissionne ; Tokaïev lui succède.", "Nazarbayev resigns; Tokayev succeeds him.")),
+        ("2022", ("Émeutes de janvier ; réformes et mandat unique de sept ans.", "January unrest; reforms and a single seven-year term.")),
+        ("2026", ("Nouvelle Constitution ; premier Kurultaï.", "New constitution; first Kurultai.")),
+    ],
+    "lexicon": [
+        (("Kurultaï", "Kurultai"), ("Nom traditionnel des assemblées des peuples turcs et mongols, donné au Parlement unique en 2026.", "The traditional name of Turkic and Mongol assemblies, given to the single-chamber parliament in 2026.")),
+        (("Elbasy", "Elbasy"), ("« Chef de la nation », titre de Nazarbaïev supprimé en 2023.", "\"Leader of the Nation\", Nazarbayev's title, abolished in 2023.")),
+        (("Qandy Qantar", "Qandy Qantar"), ("« Janvier sanglant » : les émeutes de 2022.", "\"Bloody January\": the 2022 unrest.")),
+        (("Mandat impératif", "Imperative mandate"), ("Règle qui fait perdre son siège à un député quittant son parti.", "A rule under which a member loses their seat on leaving their party.")),
+    ],
+    "sources": [
+        (("Présidence (Akorda)", "Presidency (Akorda)"), "https://www.akorda.kz/en"),
+        (("Commission électorale centrale", "Central Election Commission"), "https://www.election.gov.kz/"),
+        (("OSCE/BIDDH, Kazakhstan", "OSCE/ODIHR, Kazakhstan"), "https://www.osce.org/odihr/elections/kazakhstan"),
+    ],
+}

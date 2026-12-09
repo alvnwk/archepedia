@@ -21,16 +21,16 @@ REGIME_CATS = [
 ]
 REGIME = {
     "mon_parl": ["uk", "spain", "netherlands", "belgium", "sweden", "denmark", "norway", "luxembourg", "liechtenstein", "monaco",
-                 "andorra", "canada", "japan", "australia", "morocco"],
-    "mon_abs": ["vatican", "brunei", "saudi-arabia"],
+                 "andorra", "canada", "japan", "australia", "morocco", "thailand", "new-zealand", "malaysia", "jordan"],
+    "mon_abs": ["vatican", "brunei", "saudi-arabia", "uae", "qatar"],
     "rep_parl": ["germany", "italy", "israel", "poland", "greece", "finland", "ireland", "czechia", "hungary", "bulgaria", "croatia",
                  "estonia", "latvia", "malta", "slovakia", "slovenia", "iceland", "moldova", "serbia", "montenegro", "north-macedonia",
                  "albania", "kosovo", "san-marino", "georgia", "armenia", "austria", "bosnia", "switzerland", "iraq", "lebanon", "india",
-                 "pakistan", "south-africa"],
+                 "pakistan", "south-africa", "ethiopia"],
     "rep_semi": ["france", "portugal", "romania", "lithuania", "ukraine", "drc", "russia", "palestine"],
     "rep_pres": ["usa", "cyprus", "turkey", "mexico", "algeria", "congo", "senegal", "brazil", "south-korea", "argentina", "indonesia",
-                 "tunisia", "egypt", "colombia", "chile", "peru", "belarus", "azerbaijan"],
-    "unique": ["china", "cuba", "iran", "afghanistan"],
+                 "tunisia", "egypt", "colombia", "chile", "peru", "belarus", "azerbaijan", "kazakhstan", "nigeria", "kenya", "philippines", "ecuador", "bolivia"],
+    "unique": ["china", "cuba", "iran", "afghanistan", "vietnam"],
     "mil": ["madagascar", "burkina-faso", "mali", "niger", "sudan", "syria", "venezuela"],
 }
 
@@ -46,6 +46,20 @@ ORIENT_CATS = [
 ]
 # clé : (catégorie, qui dirige l'exécutif et son parti)
 ORIENT = {
+    "nigeria": ("cd", "Bola Tinubu, APC"),
+    "kenya": ("cd", "William Ruto, UDA"),
+    "philippines": ("cd", "Ferdinand Marcos Jr., PFP"),
+    "malaysia": ("cg", "Anwar Ibrahim, PKR"),
+    "jordan": ("se", "Le roi Abdallah II et Jafar Hassan, indépendant"),
+    "ecuador": ("cd", "Daniel Noboa, ADN"),
+    "bolivia": ("cd", "Rodrigo Paz, PDC"),
+    "thailand": ("d", "Anutin Charnvirakul, Bhumjaithai"),
+    "new-zealand": ("cd", "Christopher Luxon, Parti national (affaires courantes)"),
+    "kazakhstan": ("se", "Kassym-Jomart Tokaïev, soutenu par Adilet"),
+    "vietnam": ("np", "Tô Lâm, Parti communiste du Vietnam"),
+    "ethiopia": ("se", "Abiy Ahmed, Parti de la prospérité"),
+    "uae": ("np", "Mohammed ben Zayed, président et émir d'Abou Dhabi"),
+    "qatar": ("np", "L'émir Tamim ben Hamad Al Thani"),
     "france": ("c", "Emmanuel Macron et Sébastien Lecornu, Renaissance"),
     "germany": ("cd", "Friedrich Merz, CDU"),
     "uk": ("cg", "Andy Burnham, Parti travailliste"),
@@ -196,7 +210,7 @@ NATO32 = ["albania", "belgium", "bulgaria", "canada", "croatia", "czechia", "den
           "hungary", "iceland", "italy", "latvia", "lithuania", "luxembourg", "montenegro", "netherlands", "north-macedonia", "norway",
           "poland", "portugal", "romania", "slovakia", "slovenia", "spain", "sweden", "turkey", "uk", "usa"]
 # Membres pleins reconnus par l'ensemble des sources (l'Arabie saoudite, invitée, n'a pas confirmé son adhésion)
-BRICS = ["brazil", "russia", "india", "china", "south-africa", "egypt", "iran", "indonesia"]
+BRICS = ["brazil", "russia", "india", "china", "south-africa", "egypt", "iran", "indonesia", "ethiopia", "uae"]
 
 # 6. Indice de démocratie (The Economist Intelligence Unit, édition 2025, publiée en 2026) -----
 DEMO_CATS = [
@@ -206,7 +220,7 @@ DEMO_CATS = [
     ("auth", ("Régime autoritaire (4 ou moins)", "Authoritarian regime (4 or less)"), "#a8433a"),
     ("na", ("Non évalué", "Not rated"), "#d9dce1"),
 ]
-DEMO = {"afghanistan": 0.25, "albania": 6.2, "algeria": 3.55, "argentina": 6.89, "armenia": 5.35, "australia": 8.85, "austria": 8.42,
+DEMO = {"malaysia": 7.11, "philippines": 6.31, "kenya": 5.05, "nigeria": 4.1, "jordan": 3.28, "ecuador": 5.2, "bolivia": 5.38, "thailand": 6.59, "new-zealand": 9.62, "kazakhstan": 2.91, "vietnam": 2.62, "ethiopia": 3.13, "uae": 3.18, "qatar": 3.17, "afghanistan": 0.25, "albania": 6.2, "algeria": 3.55, "argentina": 6.89, "armenia": 5.35, "australia": 8.85, "austria": 8.42,
         "azerbaijan": 2.8, "belarus": 1.99, "belgium": 7.77, "bosnia": 5.23, "brazil": 6.76, "bulgaria": 6.34, "burkina-faso": 2.55,
         "canada": 9.08, "chile": 7.97, "china": 2.24, "colombia": 6.04, "congo": 2.79, "croatia": 6.5, "cuba": 2.58, "cyprus": 7.45,
         "czechia": 8.15, "denmark": 9.42, "drc": 1.92, "egypt": 2.79, "estonia": 8.07, "finland": 9.37, "france": 8.05, "georgia": 4.36,
@@ -233,6 +247,10 @@ DEATH_CATS = [
 ]
 # clé : (catégorie, année d'abolition ou None, dernière exécution ou None, note FR, note EN)
 DEATH = {
+    "thailand": ("P", None, "2018"), "new-zealand": ("A", "1989", "1957"), "kazakhstan": ("A", "2021", "2003"), "vietnam": ("P", None, "2024"),
+    "malaysia": ("P", None, "2017"), "philippines": ("A", "2006", "2000"), "kenya": ("L", None, "1987"), "nigeria": ("P", None, "2016"),
+    "jordan": ("P", None, "2026"), "ecuador": ("A", "1906", "1884"), "bolivia": ("A", "2009", "1973"),
+    "ethiopia": ("P", None, "2007"), "uae": ("P", None, "2025"), "qatar": ("P", None, "2020"),
     "afghanistan": ("P", None, "2021"), "albania": ("A", "2007", "1995"), "algeria": ("L", None, "1993"), "andorra": ("A", "1990", "1943"),
     "argentina": ("A", "2009", "1956"), "armenia": ("A", "1998", None), "australia": ("A", "1985", "1967"), "austria": ("A", "1968", "1950"),
     "azerbaijan": ("A", "1998", "1993"), "belarus": ("P", None, "2024"), "belgium": ("A", "1996", "1950"), "bosnia": ("A", "1998", None),
@@ -274,6 +292,11 @@ SUFF_CATS = [
 # clé : (année, note FR, note EN) ; l'année retenue est la première où les femmes ont voté à l'échelle nationale,
 # même sous conditions ; la note précise quand le droit est devenu égal à celui des hommes.
 SUFF = {
+    "thailand": (1932,), "new-zealand": (1893, "Premier pays au monde", "First country in the world"), "kazakhstan": (1917, "Loi électorale russe de 1917", "1917 Russian electoral law"),
+    "malaysia": (1955,), "philippines": (1937,), "kenya": (1963,), "nigeria": (1958, "Dans le Sud ; le Nord en 1976", "In the South; the North in 1976"),
+    "jordan": (1974,), "ecuador": (1929, "Premier pays d'Amérique du Sud", "First country in South America"), "bolivia": (1952,),
+    "vietnam": (1946,), "ethiopia": (1955,), "uae": (2006, "Collège électoral restreint, hommes et femmes", "Limited electoral college, men and women"),
+    "qatar": (1997, "Pour les élections municipales", "For municipal elections"),
     "afghanistan": (1919, "Élections abolies en 1929 ; aucune élection sous les talibans", "Elections abolished in 1929; no elections under the Taliban"),
     "albania": (1945,), "algeria": (1962, "À l'indépendance", "At independence"), "andorra": (1970,), "argentina": (1947,),
     "armenia": (1917, "Loi russe ; loi arménienne en 1919", "Russian law; Armenian law in 1919"),
@@ -327,6 +350,14 @@ _G = ("Élections générales", "General election")
 _PL = ("Présidentielle et législatives", "Presidential and parliamentary elections")
 # clé : (date FR, date EN, scrutin) ou (catégorie, note FR, note EN) pour les cas sans date
 ELEC = {
+    "thailand": ("Au plus tard début 2030", "By early 2030", _L), "kazakhstan": ("2029", "2029", _P), "vietnam": ("2031", "2031", ("Élections à l'Assemblée nationale", "National Assembly election")),
+    "ethiopia": ("2031", "2031", _G),
+    "nigeria": ("16 janvier 2027", "16 January 2027", _G), "kenya": ("10 août 2027", "10 August 2027", _G),
+    "philippines": ("Mai 2028", "May 2028", ("Élections de mi-mandat", "Midterm elections")), "malaysia": ("Au plus tard février 2028", "By February 2028", _G),
+    "jordan": ("2028", "2028", _L), "ecuador": ("Février 2029", "February 2029", _G), "bolivia": ("2030", "2030", _G),
+    "new-zealand": ("unset", "Parlement sans majorité : nouvelles élections possibles", "Hung parliament: a new election is possible"),
+    "uae": ("none", "Pas d'élections au suffrage universel", "No elections by universal suffrage"),
+    "qatar": ("none", "Conseil de la Choura nommé depuis 2024", "Shura Council appointed since 2024"),
     "albania": ("Au plus tard juin 2029", "By June 2029", _L), "algeria": ("Septembre 2029", "September 2029", _P),
     "andorra": ("Au plus tard juin 2027", "By June 2027", _L), "argentina": ("Octobre 2027", "October 2027", _G),
     "armenia": ("2031", "2031", _L), "australia": ("2028", "2028", ("Élections fédérales", "Federal election")),
