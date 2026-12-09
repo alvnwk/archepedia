@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "35"
+V = "36"
 
 
 def norm(t):
@@ -25,14 +25,26 @@ def norm(t):
     return "".join(c for c in t if unicodedata.category(c) != "Mn").lower()
 
 
-HOME_JS = ("(function(){var N=4,q=document.getElementById('q'),gs=[].slice.call(document.querySelectorAll('.grp')),em=document.querySelector('.empty');"
+HOME_JS = ("(function(){var N=4,q=document.getElementById('q'),gs=[].slice.call(document.querySelectorAll('.grp')),em=document.querySelector('.empty'),box=document.getElementById('q-res'),IX=null,sel=-1,res=[];"
            "function nz(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase()}"
            "function lab(g){var n=g.querySelectorAll('.country').length-N,b=g.querySelector('.more');b.textContent=g.classList.contains('open')?b.dataset.less:b.dataset.more.replace('%n',n)}"
            "gs.forEach(function(g){var b=g.querySelector('.more');b.addEventListener('click',function(){g.classList.toggle('open');lab(g);u()});lab(g)});"
+           "function load(){if(IX)return;IX=[];fetch(box.dataset.src).then(function(r){return r.json()}).then(function(d){IX=d.map(function(x){var l=nz(x[0]);return{x:x,l:l,w:l.split(/[^a-z0-9.]+/),a:(x[4]||'').split(/[^a-z0-9.]+/).filter(Boolean)}});s()}).catch(function(){})}"
+           "function esc(t){return t.replace(/[&<>\"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]})}"
+           "function s(){var v=nz(q.value.trim());res=[];sel=-1;if(v.length<2||!IX||!IX.length){box.hidden=true;q.setAttribute('aria-expanded','false');return}"
+           "IX.forEach(function(e){var sc=e.l.indexOf(v)===0?0:e.w.some(function(w){return w.indexOf(v)===0})?1:e.a.some(function(w){return w.indexOf(v)===0})?2:(v.length>3&&e.l.indexOf(v)>-1)?3:-1;if(sc>-1)res.push([sc,e.x[3],e.x[0],e.x])});"
+           "res.sort(function(a,b){return a[0]-b[0]||a[1]-b[1]||a[2].localeCompare(b[2])});res=res.slice(0,8);"
+           "if(!res.length){box.hidden=true;q.setAttribute('aria-expanded','false');return}"
+           "box.innerHTML=res.map(function(r,i){var x=r[3];return '<li role=\"option\" id=\"qr'+i+'\" class=\"t'+x[3]+'\"><a href=\"'+x[2]+'\"><b>'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></a></li>'}).join('');box.hidden=false;q.setAttribute('aria-expanded','true')}"
+           "function hi(){[].forEach.call(box.children,function(li,i){li.classList.toggle('on',i===sel)});if(sel>-1)q.setAttribute('aria-activedescendant','qr'+sel);else q.removeAttribute('aria-activedescendant')}"
            "function u(){var v=nz(q.value.trim()),any=0;gs.forEach(function(g){var t=[].slice.call(g.querySelectorAll('.country')),c=0;"
            "t.forEach(function(x,i){var m=v?x.dataset.q.indexOf(v)>-1:(g.classList.contains('open')||i<N);x.hidden=!m;if(m)c++});"
-           "g.hidden=!!v&&!c;g.querySelector('.more').hidden=!!v||t.length<=N;any+=c});em.hidden=any>0}"
-           "q.addEventListener('input',u);q.addEventListener('keydown',function(ev){if(ev.key==='Enter'){var s=[].filter.call(document.querySelectorAll('.grp .country'),function(x){return !x.hidden});if(s.length===1)location.href=s[0].href}});u()})()")
+           "g.hidden=!!v&&!c;g.querySelector('.more').hidden=!!v||t.length<=N;any+=c});em.hidden=any>0||!box.hidden}"
+           "q.addEventListener('focus',load);q.addEventListener('input',function(){load();s();u()});"
+           "q.addEventListener('keydown',function(ev){if(!box.hidden&&(ev.key==='ArrowDown'||ev.key==='ArrowUp')){ev.preventDefault();sel=(sel+(ev.key==='ArrowDown'?1:-1)+res.length+1)%(res.length+1)-(0);if(sel===res.length)sel=-1;hi();return}"
+           "if(ev.key==='Escape'){box.hidden=true;return}"
+           "if(ev.key==='Enter'){if(!box.hidden&&res.length){location.href=res[sel>-1?sel:0][3][2];return}var t=[].filter.call(document.querySelectorAll('.grp .country'),function(x){return !x.hidden});if(t.length===1)location.href=t[0].href}});"
+           "document.addEventListener('click',function(ev){if(!ev.target.closest('.seek'))box.hidden=true});u()})()")
 PHOTOS = json.loads((HERE / "photos.json").read_text(encoding="utf-8"))
 
 
@@ -172,7 +184,7 @@ MENU_JS = ("(function(){var m=document.querySelector('.hd-menu');if(!m)return;va
 def menu_html(r):
     home = "/fr/" if r.lang == "fr" else "/"
     links = [(home, ("Accueil", "Home")), (home + "#pays", ("Choisir un pays", "Choose a country")), (r.url("compare"), ("Comparer les pays", "Compare countries")),
-             (r.url("calendar"), ("Calendrier des élections", "Election calendar")), (r.url("maps"), ("Vu sur les cartes", "Seen on the map")),
+             (r.url("calendar"), ("Calendrier des élections", "Election calendar")), (r.url("maps"), ("Vu sur les cartes", "Seen on the map")), (r.url("understand"), ("Comprendre", "Understand")),
              (r.url("updates"), ("Dernières modifications", "Latest changes"))]
     li = "".join(f'<li><a href="{h}">{r.t(t)}</a></li>' for h, t in links)
     return (f'    <details class="hd-menu"><summary aria-label="{r.t(("Ouvrir le menu", "Open the menu"))}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg><span>Menu</span></summary>'
@@ -190,7 +202,7 @@ def footer(r, extra_links=""):
     return f"""<footer class="ft">
   <div class="ft-top">
     <div class="ft-brand">{ARCHE_MARK}<p>{ui(r, 'ft')}</p></div>
-    <div class="ft-col"><p class="eyebrow">Pages</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a>{extra_links}</div>
+    <div class="ft-col"><p class="eyebrow">Pages</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('understand')}">{r.t(('Comprendre', 'Understand'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a>{extra_links}</div>
     <div class="ft-col"><p class="eyebrow">Nova</p><a href="{nova}">Nova Corporate</a><a href="{arche_nova}">{r.t(('Le projet Archè', 'About the project'))}</a><a href="{ventures}">{ui(r, 'projects')}</a><a href="{NOVA}{'/fr/escld.html' if r.lang == 'fr' else '/escld.html'}">ESCLD</a><a href="{nova_legal}">{r.t(('Mentions légales de Nova', 'Nova legal notice'))}</a></div>
     <div class="ft-col"><p class="eyebrow">Archè</p><a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a><a href="{legal}">{r.t(('Mentions légales', 'Legal notice'))}</a></div>
   </div>
@@ -569,6 +581,7 @@ def country_page(slug, d, lang):
         o.append(f"""<section class="s" id="lexique"><div class="wrap">
   <h2 class="t">{r.t(('Lexique', 'Glossary'))}</h2>
   <dl class="lex">{lx}</dl>
+  <p class="src">{r.t(("D'autres notions qui concernent ce pays sont expliquées dans la page ", "More notions relevant to this country are explained on the "))}<a href="{r.url('understand')}?p={slug}">{r.t(("Comprendre", "Understand page"))}</a>.</p>
 </div></section>
 """)
     # Sources
@@ -756,7 +769,7 @@ def home_page(lang):
     <p class="lead">{r.t(C.HOME['lead'])}</p>
     <p class="lead">{r.t(("Nous vérifions au moins une fois par semaine qu'aucune information ne soit dépassée. Pour savoir ce qui a changé, reportez-vous à la page des ", "We check at least once a week that no information is out of date. To see what has changed, look at the "))}<a href="{r.url('updates')}">{r.t(("dernières modifications", "latest changes"))}</a>{r.t((" ou au bandeau en haut de chaque fiche.", " page or the banner at the top of each profile."))}</p>
     <dl class="facts">{facts}</dl>
-    <div class="tools"><a class="btn" href="#pays">{r.t(('Choisir un pays', 'Choose a country'))}</a><a class="btn" href="{r.url('compare')}">{r.t(('Comparer les pays', 'Compare countries'))}</a><a class="btn" href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a class="btn" href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a class="btn" href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a><a class="btn" href="{r.url('france')}#trouver">{r.t(('Trouver mes élus (France)', 'Find my representatives (France)'))}</a></div>
+    <div class="tools"><a class="btn" href="#pays">{r.t(('Choisir un pays', 'Choose a country'))}</a><a class="btn" href="{r.url('compare')}">{r.t(('Comparer les pays', 'Compare countries'))}</a><a class="btn" href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a class="btn" href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a class="btn" href="{r.url('understand')}">{r.t(('Comprendre', 'Understand'))}</a><a class="btn" href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a><a class="btn" href="{r.url('france')}#trouver">{r.t(('Trouver mes élus (France)', 'Find my representatives (France)'))}</a></div>
   </div>
 </div>
 
@@ -765,7 +778,7 @@ def home_page(lang):
   <h2 class="t">{r.t(('Les pays', 'Countries'))}</h2>
   <p class="intro full">{r.t(C.HOME['countries_i'])}</p>
   {map_block(r)}
-  <div class="seek"><label for="q" class="vh">{r.t(('Rechercher un pays ou une organisation', 'Search for a country or an organisation'))}</label><input type="search" id="q" autocomplete="off" placeholder="{r.t(('Rechercher un pays ou une organisation…', 'Search for a country or an organisation…'))}"></div>
+  <div class="seek"><label for="q" class="vh">{r.t(('Rechercher un pays, une organisation, un dirigeant, un parti ou une notion', 'Search for a country, an organisation, a leader, a party or a notion'))}</label><input type="search" id="q" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="q-res" placeholder="{r.t(('Pays, organisation, dirigeant, parti, notion…', 'Country, organisation, leader, party, notion…'))}"><ul id="q-res" class="seek-res" role="listbox" hidden data-src="/search-{lang}.json?v={V}"></ul></div>
   {''.join(groups)}
   <p class="empty" hidden>{r.t(('Aucune fiche ne correspond. Essayez un autre nom, en français ou en anglais.', 'No profile matches. Try another name, in English or French.'))}</p>
 </div></section>
@@ -1114,7 +1127,7 @@ def map_block(r):
     <div class="wmap-c" data-src="/map.svg?v={V}"></div>
     <div class="wmap-tip" hidden></div>
     <p class="src">{r.t(("Fond de carte : Natural Earth (domaine public), frontières internationalement reconnues par l'ONU. Le Sahara occidental, territoire au statut non réglé, est représenté à part. Les micro-États sont figurés par un point.", "Base map: Natural Earth (public domain), borders as recognised by the UN. Western Sahara, a territory whose status is unresolved, is shown separately. Microstates are shown as dots."))}</p>
-    <p class="wmap-more"><a href="{r.url('maps')}">{r.t(('Vu sur les cartes : régimes, gauche et droite, pays en tension, femmes au pouvoir, alliances', 'Seen on the map: systems, left and right, countries under strain, women in power, alliances'))} →</a></p>
+    <p class="wmap-more"><a href="{r.url('maps')}">{r.t(('Vu sur les cartes : régimes, élections, démocratie, peine de mort, vote des femmes et plus', 'Seen on the map: systems, elections, democracy, death penalty, women's vote and more'))} →</a></p>
     <script type="application/json" id="mapdata">{data}</script>
   </div>"""
 
@@ -1374,6 +1387,206 @@ def maps_page(lang):
 
 
 
+
+# ---------------------------------------------------------------------------
+# Comprendre (/fr/comprendre/, /understand/) : notions générales et lexiques des fiches,
+# rangés par thème et par pays (balises), avec filtre par pays, par thème et recherche.
+# ---------------------------------------------------------------------------
+import c_comprendre as X
+C.SLUGS.setdefault("understand", ("comprendre", "understand"))
+_LX_ALIAS = {"semi-presidentiel": "regime-semi-presidentiel", "semi-presidential": "regime-semi-presidentiel",
+             "regime parlementaire": "regime-parlementaire", "parliamentary system": "regime-parlementaire",
+             "regime presidentiel": "regime-presidentiel", "presidential system": "regime-presidentiel",
+             "motion de censure": "motion-de-censure", "censure motion": "motion-de-censure", "motion of no confidence": "motion-de-censure",
+             "vote de confiance": "question-de-confiance", "question de confiance": "question-de-confiance", "confidence vote": "question-de-confiance",
+             "dissolution": "dissolution", "49.3": "49-3", "cohabitation": "cohabitation", "coalition": "coalition",
+             "destitution": "destitution", "impeachment": "destitution", "referendum": "referendum",
+             "proportionnelle": "proportionnelle", "federalisme": "federalisme", "etat federal": "federalisme", "federalism": "federalisme",
+             "bicamerisme": "bicamerisme", "bicameralisme": "bicamerisme", "bicameralism": "bicamerisme", "loi martiale": "etat-urgence", "martial law": "etat-urgence",
+             "droit de veto": "droit-de-veto", "veto": "droit-de-veto", "article 5": "article-5", "majorite qualifiee": "majorite-qualifiee", "qualified majority": "majorite-qualifiee"}
+
+
+def _slugify(t):
+    return _re.sub(r"[^a-z0-9]+", "-", norm(t)).strip("-")[:48]
+
+
+def _france_lexicon():
+    """Lexique de la fiche France : FR lu dans la page écrite à la main, EN dans FRANCE_EN."""
+    page = (ROOT / "fr" / "france" / "index.html").read_text(encoding="utf-8")
+    sec = page.split('id="lexique"', 1)[1].split("</dl>", 1)[0]
+    fr = [(html.unescape(_re.sub(r"<[^>]+>", "", a)), html.unescape(_re.sub(r"<[^>]+>", "", b))) for a, b in _re.findall(r"<dt>(.*?)</dt>\s*<dd>(.*?)</dd>", sec, _re.S)]
+    en = C.FRANCE_EN.get("lexicon", [])
+    return [((a, en[i][0] if i < len(en) else a), (b, en[i][1] if i < len(en) else b)) for i, (a, b) in enumerate(fr)]
+
+
+def understand_data():
+    """Notions (avec balises développées) et lexiques des fiches. Renvoie (notions, lexiques par pays)."""
+    known = set(C.COUNTRIES) | {"france"}
+    notions = []
+    for n in X.NOTIONS:
+        ks = []
+        for t in n["tags"]:
+            for k in (K.REGIME.get(t[2:], []) if t.startswith("R:") else [t]):
+                if k in known and k not in ks:
+                    ks.append(k)
+        notions.append(dict(n, keys=ks))
+    by_id = {n["id"]: n for n in notions}
+    lex = {}
+    srcs = [("france", _france_lexicon())] + [(k, d.get("lexicon") or []) for k, d in C.COUNTRIES.items()]
+    for k, items in srcs:
+        keep = []
+        for term, dfn in items:
+            hit = next((_LX_ALIAS[norm(x)] for x in term if norm(x) in _LX_ALIAS), None)
+            if hit and hit in by_id:
+                if k not in by_id[hit]["keys"]:
+                    by_id[hit]["keys"].append(k)
+                continue
+            keep.append((term, dfn))
+        if keep:
+            lex[k] = keep
+    return notions, lex
+
+
+def _kname(r, k):
+    return r.t(C.COUNTRIES[k]["name"]) if k in C.COUNTRIES else "France"
+
+
+def _is_org(k):
+    return k != "france" and k not in set(_map_keys())
+
+
+UND_JS = ("(function(){var q=document.getElementById('cxq'),sel=document.getElementById('cxp'),th=[].slice.call(document.querySelectorAll('[data-th-btn]')),"
+          "it=[].slice.call(document.querySelectorAll('.cx')),gs=[].slice.call(document.querySelectorAll('.cx-sec,.cx-grp')),n=document.getElementById('cx-n'),em=document.querySelector('.cx-empty'),cur='all';"
+          "function nz(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase()}"
+          "function u(){var v=nz(q.value.trim()),p=sel.value,c=0;it.forEach(function(x){var ok=(!v||x.dataset.q.indexOf(v)>-1)&&(p==='all'||(' '+x.dataset.k+' ').indexOf(' '+p+' ')>-1||(x.dataset.k===''&&x.dataset.g==='1'))&&(cur==='all'||x.dataset.th===cur);x.hidden=!ok;if(ok)c++});"
+          "gs.slice().reverse().forEach(function(g){g.hidden=!g.querySelector('.cx:not([hidden])')});n.textContent=c;em.hidden=c>0;"
+          "var u2=new URL(location.href);if(p==='all')u2.searchParams.delete('p');else u2.searchParams.set('p',p);history.replaceState(null,'',u2.pathname+u2.search+location.hash)}"
+          "q.addEventListener('input',u);sel.addEventListener('change',u);th.forEach(function(b){b.addEventListener('click',function(){cur=b.dataset.thBtn;th.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false')});u()})});"
+          "document.addEventListener('click',function(ev){var b=ev.target.closest('.cx-more');if(b){b.parentNode.classList.add('open');b.remove()}});"
+          "var p0=new URLSearchParams(location.search).get('p');if(p0&&sel.querySelector('option[value=\"'+p0+'\"]'))sel.value=p0;u();"
+          "if(location.hash){var t=document.getElementById(location.hash.slice(1));if(t){if(t.hidden){sel.value='all';q.value='';u()}t.classList.add('hl');setTimeout(function(){t.scrollIntoView({block:'center'})},50)}}})()")
+
+
+def understand_page(lang):
+    r = R(lang)
+    path = r.url("understand")
+    alt = r.other("understand")
+    title = r.t(("Comprendre : les mots de la politique, expliqués · Archè", "Understand: the words of politics, explained · Archè"))
+    desc = r.t(("Régime parlementaire, motion de censure, 49.3, proportionnelle, droit de veto… Les notions de la vie politique expliquées simplement, rangées par thème et par pays.",
+                "Parliamentary system, censure motion, proportional representation, veto power… The notions of political life explained simply, grouped by theme and by country."))
+    home = "/fr/" if lang == "fr" else "/"
+    notions, lex = understand_data()
+
+    def tags(keys, ex, general):
+        if general:
+            return f'<p class="cx-tags"><span>{r.t(("Notion générale, valable dans la plupart des pays", "General notion, relevant in most countries"))}</span></p>'
+        lab = r.t(("Exemples :", "Examples:")) if ex else r.t(("Concerne :", "Applies to:"))
+        ks = sorted(keys, key=lambda k: (_is_org(k), norm(_kname(r, k))))
+        a = [f'<a class="tag{" x" if i >= 10 else ""}" href="{r.url(k)}">{e(_kname(r, k))}</a>' for i, k in enumerate(ks)]
+        more = f'<button type="button" class="tag cx-more">+ {len(ks) - 10}</button>' if len(ks) > 10 else ""
+        return f'<p class="cx-tags"><span>{lab}</span> {"".join(a[:10])}{more}{"".join(a[10:])}</p>'
+
+    def art(aid, th, keys, term, dfn, tg, hl="h3", general=False):
+        q = norm(" ".join([term[0], term[1], dfn[0], dfn[1]] + [_kname(R("fr"), k) + " " + _kname(R("en"), k) for k in keys]))
+        return (f'<article class="cx" id="{aid}" data-th="{th}" data-k="{" ".join(keys)}" data-g="{1 if general else 0}" data-q="{e(q)}">'
+                f'<{hl}>{e(r.t(term))}<a class="cx-a" href="#{aid}" aria-label="{r.t(("Lien vers cette notion", "Link to this notion"))}">#</a></{hl}><p>{e(r.t(dfn))}</p>{tg}</article>')
+
+    secs = []
+    for tid, tname in X.THEMES:
+        if tid == "pays":
+            continue
+        items = "".join(art(n["id"], tid, n["keys"], n["t"], n["d"], tags(n["keys"], n.get("ex"), not n["keys"]), general=not n["keys"]) for n in notions if n["th"] == tid)
+        secs.append(f'<section class="s cx-sec" id="t-{tid}"><div class="wrap"><h2 class="t">{e(r.t(tname))}</h2><div class="cx-list">{items}</div></div></section>')
+    order = sorted(lex, key=lambda k: (_is_org(k), norm(_kname(r, k))))
+    grps = []
+    for k in order:
+        items = "".join(art(f"lx-{k}-{_slugify(t[0])}", "pays", [k], t, d_, "", hl="h4") for t, d_ in lex[k])
+        grps.append(f'<div class="cx-grp" data-k="{k}"><h3 class="sub"><a href="{r.url(k)}#lexique">{e(_kname(r, k))}</a></h3><div class="cx-list">{items}</div></div>')
+    pname = dict(X.THEMES)["pays"]
+    secs.append(f'<section class="s cx-sec alt" id="t-pays"><div class="wrap"><h2 class="t">{e(r.t(pname))}</h2>'
+                f'<p class="intro">{r.t(("Les mots propres à chaque pays ou organisation, repris du lexique de sa fiche.", "Terms specific to each country or organisation, taken from its profile glossary."))}</p>{"".join(grps)}</div></section>')
+    ctry = sorted([k for k in set(_map_keys()) | {"france"}], key=lambda k: norm(_kname(r, k)))
+    orgs = sorted([k for k in C.COUNTRIES if _is_org(k)], key=lambda k: norm(_kname(r, k)))
+    opts = (f'<option value="all">{r.t(("Tous les pays et organisations", "All countries and organisations"))}</option>'
+            f'<optgroup label="{r.t(("Pays", "Countries"))}">' + "".join(f'<option value="{k}">{e(_kname(r, k))}</option>' for k in ctry) + "</optgroup>"
+            f'<optgroup label="{r.t(("Organisations", "Organisations"))}">' + "".join(f'<option value="{k}">{e(_kname(r, k))}</option>' for k in orgs) + "</optgroup>")
+    pills = f'<button type="button" class="pill" data-th-btn="all" aria-pressed="true">{r.t(("Tout", "All"))}</button>' + "".join(
+        f'<button type="button" class="pill" data-th-btn="{tid}" aria-pressed="false">{e(r.t(tn))}</button>' for tid, tn in X.THEMES)
+    total = len(notions) + sum(len(v) for v in lex.values())
+    o = [head(r, title, desc, path, alt), header(r, "", alt, r.t(("Comprendre", "Understand")))]
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap">
+    <p class="crumb"><a href="{home}">Archè</a> / {r.t(('Comprendre', 'Understand'))}</p>
+    <h1 class="t">{r.t(('Comprendre', 'Understand'))}</h1>
+    <p class="lead">{r.t((f"Les mots de la vie politique, expliqués simplement : {total} notions, rangées par thème et rattachées aux pays qu'elles concernent. Choisissez un pays pour ne voir que ce qui le concerne.", f"The words of political life, explained simply: {total} notions, grouped by theme and linked to the countries they concern. Choose a country to see only what applies to it."))}</p>
+  </div>
+</div>
+<main>
+<section class="s cx-top"><div class="wrap">
+  <div class="cx-ctl">
+    <label class="vh" for="cxq">{r.t(('Rechercher une notion', 'Search for a notion'))}</label><input type="search" id="cxq" autocomplete="off" placeholder="{r.t(('Rechercher une notion…', 'Search for a notion…'))}">
+    <label class="vh" for="cxp">{r.t(('Pays ou organisation', 'Country or organisation'))}</label><select id="cxp">{opts}</select>
+  </div>
+  <div class="cx-th" role="group" aria-label="{r.t(('Thèmes', 'Themes'))}">{pills}</div>
+  <p class="cx-count"><b id="cx-n">{total}</b> {r.t(('notions affichées', 'notions shown'))}</p>
+  <p class="cx-empty" hidden>{r.t(('Aucune notion ne correspond. Essayez un autre mot ou un autre pays.', 'No notion matches. Try another word or country.'))}</p>
+</div></section>
+{"".join(secs)}
+<section class="s"><div class="wrap"><p class="src">{r.t(("Notions rédigées par Archè à partir des constitutions et des sites officiels ; les lexiques viennent des fiches, elles-mêmes sourcées. Mis à jour le ", "Notions written by Archè from constitutions and official websites; glossaries come from the profiles, which are themselves sourced. Updated on "))}{e(r.t(X.DATE))}.</p></div></section>
+</main>
+""")
+    o.append(footer(r))
+    o.append(f'<script src="/arche.js?v={V}"></script>\n<script>{UND_JS}</script>\n</body>\n</html>\n')
+    return path, "".join(o)
+
+
+# ---------------------------------------------------------------------------
+# Index de recherche de l'accueil (search-fr.json, search-en.json), chargé à la première frappe :
+# pays et organisations, dirigeants, partis et notions de « Comprendre ».
+# Format : [libellé, précision, adresse, type (0 fiche, 1 personne, 2 parti, 3 notion), texte de recherche en plus]
+# ---------------------------------------------------------------------------
+def _france_people_fr():
+    page = (ROOT / "fr" / "france" / "index.html").read_text(encoding="utf-8")
+    sec = page.split('id="gouvernent"', 1)[1].split("</section>", 1)[0]
+    return [(html.unescape(a), html.unescape(b)) for a, b in _re.findall(r'<article class="person[^"]*">.*?<span class="k">(.*?)</span><h3>(.*?)</h3>', sec, _re.S)]
+
+
+def search_index(lang):
+    r = R(lang)
+    out = []
+    keys = ["france"] + list(C.COUNTRIES)
+    for k in keys:
+        d = C.FRANCE_EN if k == "france" else C.COUNTRIES[k]
+        name = _kname(r, k)
+        alias = C.SEARCH_ALIASES.get(k, "")
+        other = d["name"][1] if lang == "fr" else d["name"][0]
+        out.append([name, r.t(("Organisation", "Organisation")) if _is_org(k) else r.t(("Pays", "Country")), r.url(k), 0, norm(f"{other} {alias}")])
+        if k == "france":
+            ppl = _france_people_fr() if lang == "fr" else [(p["role"], p["name"]) for p in C.FRANCE_EN["gov"]["people"]]
+            parties = [((X.FRANCE_PARTIES_FR.get(ab, n) if lang == "fr" else n), ab) for n, ab, *_ in C.FRANCE_EN["parties"]["list"]]
+        else:
+            ppl = [(r.t(p["role"]), r.t(p["name"])) for p in (d.get("gov") or {}).get("people", [])]
+            parties = [(r.t(x[0]), r.t(x[1]) if isinstance(x[1], tuple) else x[1]) for x in (d.get("parties") or {}).get("list", [])]
+        for role, pn in ppl:
+            out.append([pn, f"{role} · {name}", r.url(k) + "#gouvernent", 1, ""])
+        for pn, ab in parties:
+            lab = pn if norm(pn) == norm(ab) else f"{pn} ({ab})"
+            out.append([lab, r.t(("Parti", "Party")) + f" · {name}", r.url(k) + "#partis", 2, norm(ab)])
+    notions, lex = understand_data()
+    u = r.url("understand")
+    for n in notions:
+        out.append([r.t(n["t"]), r.t(("Comprendre", "Understand")), f"{u}#{n['id']}", 3, ""])
+    for k, items in lex.items():
+        for t, _ in items:
+            out.append([r.t(t), r.t(("Comprendre", "Understand")) + f" · {_kname(r, k)}", f"{u}#lx-{k}-{_slugify(t[0])}", 3, ""])
+    seen, res = set(), []
+    for x in out:
+        key = (norm(x[0]), x[2])
+        if key not in seen:
+            seen.add(key)
+            res.append(x)
+    return res
+
 # ---------------------------------------------------------------------------
 # Mentions légales d'Archè (/fr/mentions-legales/, /legal-notice/)
 # ---------------------------------------------------------------------------
@@ -1536,6 +1749,8 @@ def main():
         write(*updates_page(lang))
         write(*maps_page(lang))
         write(*legal_page(lang))
+        write(*understand_page(lang))
+        (ROOT / f"search-{lang}.json").write_text(json.dumps(search_index(lang), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     map_svg()
     verification_json()
     def stub(src, dst, lang="en"):
