@@ -1127,7 +1127,7 @@ def map_block(r):
     <div class="wmap-c" data-src="/map.svg?v={V}"></div>
     <div class="wmap-tip" hidden></div>
     <p class="src">{r.t(("Fond de carte : Natural Earth (domaine public), frontières internationalement reconnues par l'ONU. Le Sahara occidental, territoire au statut non réglé, est représenté à part. Les micro-États sont figurés par un point.", "Base map: Natural Earth (public domain), borders as recognised by the UN. Western Sahara, a territory whose status is unresolved, is shown separately. Microstates are shown as dots."))}</p>
-    <p class="wmap-more"><a href="{r.url('maps')}">{r.t(('Vu sur les cartes : régimes, élections, démocratie, peine de mort, vote des femmes et plus', 'Seen on the map: systems, elections, democracy, death penalty, women's vote and more'))} →</a></p>
+    <p class="wmap-more"><a href="{r.url('maps')}">{r.t(('Vu sur les cartes : régimes, élections, démocratie, peine de mort, vote des femmes et plus', 'Seen on the map: systems, elections, democracy, death penalty, women’s vote and more'))} →</a></p>
     <script type="application/json" id="mapdata">{data}</script>
   </div>"""
 
