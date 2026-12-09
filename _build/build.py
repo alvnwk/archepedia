@@ -208,7 +208,7 @@ def menu_html(r):
     home = "/fr/" if r.lang == "fr" else "/"
     links = [(home, ("Accueil", "Home")), (home + "#pays", ("Choisir un pays", "Choose a country")), (r.url("compare"), ("Comparer les pays", "Compare countries")),
              (r.url("calendar"), ("Calendrier des élections", "Election calendar")), (r.url("maps"), ("Vu sur les cartes", "Seen on the map")), (r.url("understand"), ("Comprendre", "Understand")),
-             (r.url("updates"), ("Dernières modifications", "Latest changes"))]
+             (r.url("updates"), ("Dernières modifications", "Latest changes")), (r.url("method"), ("Méthode et neutralité", "Method and neutrality"))]
     li = "".join(f'<li><a href="{h}">{r.t(t)}</a></li>' for h, t in links)
     return (f'    <details class="hd-menu"><summary aria-label="{r.t(("Ouvrir le menu", "Open the menu"))}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg><span>Menu</span></summary>'
             f'<ul>{li}</ul></details><script>{MENU_JS}</script>')
@@ -225,7 +225,7 @@ def footer(r, extra_links=""):
     return f"""<footer class="ft">
   <div class="ft-top">
     <div class="ft-brand">{ARCHE_MARK}<p>{ui(r, 'ft')}</p></div>
-    <div class="ft-col"><p class="eyebrow">Pages</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('understand')}">{r.t(('Comprendre', 'Understand'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a>{extra_links}</div>
+    <div class="ft-col"><p class="eyebrow">Pages</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('understand')}">{r.t(('Comprendre', 'Understand'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a><a href="{r.url('method')}">{r.t(('Méthode et neutralité', 'Method and neutrality'))}</a>{extra_links}</div>
     <div class="ft-col"><p class="eyebrow">Nova</p><a href="{nova}">Nova Corporate</a><a href="{arche_nova}">{r.t(('Le projet Archè', 'About the project'))}</a><a href="{ventures}">{ui(r, 'projects')}</a><a href="{NOVA}{'/fr/escld.html' if r.lang == 'fr' else '/escld.html'}">ESCLD</a><a href="{nova_legal}">{r.t(('Mentions légales de Nova', 'Nova legal notice'))}</a></div>
     <div class="ft-col"><p class="eyebrow">Archè</p><a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a><a href="{legal}">{r.t(('Mentions légales', 'Legal notice'))}</a></div>
   </div>
@@ -593,6 +593,10 @@ def country_page(slug, d, lang):
     if el:
       blocks = "".join(f'<div style="margin-top:{0 if i == 0 else 16}px">{election(r, x)}</div>' for i, x in enumerate(el["list"]))
       sys_ = f'<h3 class="sub">{r.t(("Les modes de scrutin", "Voting systems"))}</h3>' + cards(r, el["systems"]) if el.get("systems") else ""
+      pw = C.POUVOIR.get(slug)
+      if pw and not sys_:
+          sys_ = (f'<h3 class="sub">{r.t(("Comment le pouvoir se transmet", "How power changes hands"))}</h3>'
+                  f'<p class="intro">{e(r.t(pw["intro"]))}</p>' + cards(r, pw["cards"]) + src(r, d["regime"].get("src")))
       o.append(f"""<section class="s" id="elections"><div class="wrap">
   <h2 class="t">{L('elections', 'elections')}</h2>
   <p class="intro">{e(r.t(el['intro']))}</p>
@@ -1787,6 +1791,104 @@ def legal_sections():
     ]
 
 
+# ---------------------------------------------------------------------------
+# Méthode et neutralité (/fr/methode/, /method/) : comment Archè choisit ses sources, vérifie, écrit et corrige.
+# ---------------------------------------------------------------------------
+C.SLUGS.setdefault("method", ("methode", "method"))
+METHOD_DATE = ("9 décembre 2026", "9 December 2026")
+
+
+def method_sections(r):
+    upd = f'<a href="{r.url("updates")}">{r.t(("Dernières modifications", "Latest changes"))}</a>'
+    ia = _ext(NOVA + ("/fr/ia.html" if r.lang == "fr" else "/ai.html"), r.t(("notice sur l'intelligence artificielle de Nova", "Nova's artificial intelligence notice")))
+    maps = f'<a href="{r.url("maps")}">{r.t(("Vu sur les cartes", "Seen on the map"))}</a>'
+    return [
+        ("principe", ("Notre principe", "Our principle"), [
+            ("Archè explique comment chaque pays est gouverné : le régime, les personnes au pouvoir, le Parlement, les partis, les élections et les enjeux du moment. Notre règle tient en une phrase : <b>des faits, des dates et des sources, sans prise de position</b>.",
+             "Archè explains how each country is governed: its system, the people in power, parliament, parties, elections and current issues. Our rule fits in one sentence: <b>facts, dates and sources, without taking sides</b>."),
+            ("Archè ne soutient aucun parti, aucun candidat ni aucune cause, et ne publie pas de sondages : ils changent trop vite et se prêtent mal à une présentation neutre.",
+             "Archè supports no party, candidate or cause, and does not publish opinion polls: they change too fast and lend themselves poorly to neutral presentation."),
+        ]),
+        ("sources", ("D'où viennent les informations", "Where the information comes from"), [
+            ("Nous partons d'abord des <b>sources officielles</b> : constitutions, sites des parlements, des gouvernements et des commissions électorales, résultats proclamés, données ouvertes. Viennent ensuite les organisations internationales (ONU, OSCE, Union africaine…), la presse de référence et les encyclopédies, pour le contexte et pour les pays où les sources officielles manquent ou ne sont pas fiables.",
+             "We start from <b>official sources</b>: constitutions, the websites of parliaments, governments and electoral commissions, declared results, open data. Then come international organisations (UN, OSCE, African Union…), reference media and encyclopedias, for context and for countries where official sources are missing or unreliable."),
+            ("<b>Chaque section cite ses sources</b> à la fin, avec un lien quand il existe. Les portraits viennent de Wikimedia Commons, sous licences libres, avec le crédit sous chaque photo ; le fond des cartes vient de Natural Earth (domaine public).",
+             "<b>Every section cites its sources</b> at the end, with a link where one exists. Portraits come from Wikimedia Commons under free licences, credited under each photo; the base maps come from Natural Earth (public domain)."),
+        ]),
+        ("verification", ("Comment nous vérifions", "How we check"), [
+            ("Chaque fiche porte en haut sa <b>date de dernière vérification</b>. Notre objectif est de revérifier chaque fiche au moins une fois par semaine, et dès que possible après un événement important : élection, changement de gouvernement, crise.",
+             "Each profile shows its <b>date of last check</b> at the top. Our aim is to re-check every profile at least once a week, and as soon as possible after any major event: an election, a change of government, a crisis."),
+            ("Les échéances passées disparaissent d'elles-mêmes de la rubrique « À venir » chaque nuit ; leur résultat est ajouté une fois vérifié dans les sources.",
+             "Past dates drop out of the “Coming up” section automatically every night; their outcome is added once checked against the sources."),
+            (f"Toutes les modifications sont visibles sur la page {upd}, avec, pour chaque page, ce qui a été retiré et ce qui a été ajouté.",
+             f"Every change is visible on the {upd} page, showing for each page what was removed and what was added."),
+        ]),
+        ("ecriture", ("Comment nous écrivons", "How we write"), [
+            ("<b>Décrire plutôt que qualifier.</b> Nous disons ce que prévoient les textes et ce qui se passe en pratique, sans adjectifs de jugement. Quand les deux s'écartent, nous montrons les deux.",
+             "<b>Describe rather than judge.</b> We say what the texts provide for and what happens in practice, without judgemental adjectives. When the two diverge, we show both."),
+            ("<b>Attribuer ce qui est contesté.</b> Quand un fait est disputé (résultat d'élection, bilan d'un conflit, accusation), nous indiquons qui l'affirme : les autorités, l'opposition, des observateurs indépendants. Quand les chiffres officiels et indépendants diffèrent, nous donnons les deux.",
+             "<b>Attribute what is disputed.</b> When a fact is contested (an election result, a conflict's toll, an accusation), we say who claims it: the authorities, the opposition, independent observers. When official and independent figures differ, we give both."),
+            ("<b>La même grille pour tous.</b> Chaque pays est présenté avec les mêmes rubriques, qu'il soit une démocratie établie, un régime autoritaire ou un pays en transition. Pour les pays sans élections libres, la section Élections explique comment le pouvoir se transmet.",
+             "<b>The same grid for all.</b> Every country is presented with the same sections, whether it is an established democracy, an authoritarian regime or a country in transition. For countries without free elections, the Elections section explains how power changes hands."),
+            ("<b>Les frontières reconnues par l'ONU.</b> Les cartes suivent les frontières internationalement reconnues ; les territoires au statut non réglé, comme le Sahara occidental, sont signalés comme tels.",
+             "<b>UN-recognised borders.</b> Maps follow internationally recognised borders; territories whose status is unresolved, such as Western Sahara, are marked as such."),
+        ]),
+        ("avertissements", ("Les fiches à surveiller", "Profiles to watch"), [
+            ("Un bandeau rouge et le signe ⚠️ signalent les pays <b>en guerre, en crise grave ou dont la situation peut changer d'un jour à l'autre</b> (par exemple un gouvernement en formation). Le bandeau indique sa propre date de vérification. Il est retiré quand la situation se stabilise.",
+             "A red banner and the ⚠️ sign flag countries <b>at war, in serious crisis or whose situation can change from one day to the next</b> (for example a government being formed). The banner shows its own date of check. It is removed once the situation settles."),
+            ("Ce signe n'est pas un jugement sur le pays ou son régime : il invite seulement à vérifier les sources avant de se fier à une information.",
+             "This sign is not a judgement on the country or its system: it simply invites you to check the sources before relying on a piece of information."),
+        ]),
+        ("classements", ("Cartes et classements", "Maps and groupings"), [
+            (f"Sur la page {maps}, les familles de régimes et l'orientation politique des gouvernements sont un classement d'Archè, établi à partir des fiches ; il est indicatif. Les indices venant d'organismes extérieurs, comme l'indice de démocratie, restent l'évaluation de leurs auteurs, que nous citons.",
+             f"On the {maps} page, the families of government and the political leaning of governments are an Archè grouping, based on the profiles; it is indicative. Indices taken from outside bodies, such as the Democracy Index, remain their authors' assessment, which we cite."),
+        ]),
+        ("outils", ("Nos outils, dont l'intelligence artificielle", "Our tools, including artificial intelligence"), [
+            (f"Suivre la vie politique de plus de cent pays demande beaucoup de travail pour une petite équipe. L'intelligence artificielle nous aide à préparer et à vérifier une partie des contenus, à partir des sources citées sur chaque fiche. Elle reste un outil : ce qui est publié est relu, choisi et validé par nous. Notre position complète est dans la {ia}.",
+             f"Following the politics of more than a hundred countries is a lot of work for a small team. Artificial intelligence helps us prepare and check part of the content, based on the sources cited on each profile. It remains a tool: what we publish is reviewed, chosen and approved by us. Our full position is in {ia}."),
+        ]),
+        ("corrections", ("Erreurs et corrections", "Errors and corrections"), [
+            ("Une petite équipe, comme une machine, peut se tromper, et la vie politique change vite. Si une information vous semble fausse ou dépassée, utilisez le bouton <b>« Proposer une modification »</b> en bas de chaque section, ou écrivez-nous à " + MAIL_A + ". Chaque proposition est lue et vérifiée dans les sources avant d'être publiée ; rien n'est publié automatiquement.",
+             "A small team, like a machine, can make mistakes, and politics changes fast. If something looks wrong or out of date, use the <b>“Suggest an edit”</b> button at the end of each section, or write to " + MAIL_A + ". Every suggestion is read and checked against the sources before it is published; nothing is published automatically."),
+            ("Une erreur corrigée apparaît dans les dernières modifications, comme tout autre changement.",
+             "A corrected error appears in the latest changes, like any other change."),
+        ]),
+    ]
+
+
+def method_page(lang):
+    r = R(lang)
+    path = r.url("method")
+    alt = r.other("method")
+    name = r.t(("Méthode et neutralité", "Method and neutrality"))
+    title = r.t(("Méthode et neutralité : comment Archè vérifie ses informations · Archè", "Method and neutrality: how Archè checks its information · Archè"))
+    desc = r.t(("D'où viennent les informations d'Archè, comment elles sont vérifiées, écrites et corrigées, et ce que signifient les avertissements ⚠️.",
+                "Where Archè's information comes from, how it is checked, written and corrected, and what the ⚠️ warnings mean."))
+    home = "/fr/" if lang == "fr" else "/"
+    secs = method_sections(r)
+    ld = [{"@type": "AboutPage", "url": SITE + path, "name": name, "description": desc, "inLanguage": lang, "publisher": PUBLISHER},
+          crumbs_ld([("Archè", home), (name, path)])]
+    o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
+    toc = "".join(f'<a href="#{sid}">{e(r.t(t_))}</a>' for sid, t_, _ in secs)
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap">
+    <p class="crumb"><a href="{home}">Archè</a> / {e(name)}</p>
+    <h1 class="t">{e(name)}</h1>
+    <p class="lead">{r.t(("Comment Archè choisit ses sources, vérifie, écrit et corrige ses fiches. Dernière mise à jour le ", "How Archè chooses its sources, and checks, writes and corrects its profiles. Last updated on "))}{r.t(METHOD_DATE)}.</p>
+  </div>
+</div>
+<nav class="secnav" aria-label="{r.t(('Sections de la page', 'Sections of this page'))}"><div class="wrap">{toc}</div></nav>
+<main>
+""")
+    for i, (sid, t_, paras) in enumerate(secs, 1):
+        body = "".join(f"<p>{r.t(p_)}</p>" for p_ in paras)
+        o.append(f'<section class="s{" alt" if i % 2 == 0 else ""}" id="{sid}"><div class="wrap">\n  <h2 class="t">{e(r.t(t_))}</h2>\n  <div class="prose">{body}</div>\n</div></section>\n')
+    o.append("</main>\n")
+    o.append(footer(r))
+    o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
+    return path, "".join(o)
+
+
 def legal_page(lang):
     r = R(lang)
     path = r.url("legal")
@@ -1936,6 +2038,7 @@ def main():
         write(*updates_page(lang))
         write(*maps_page(lang))
         write(*legal_page(lang))
+        write(*method_page(lang))
         write(*understand_page(lang))
         (ROOT / f"search-{lang}.json").write_text(json.dumps(search_index(lang), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     map_svg()

@@ -1044,6 +1044,13 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/methode/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/methode/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/method/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/method/"/>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/mexique/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/mexique/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/mexico/"/>
@@ -1637,6 +1644,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/mercosur/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/mercosur/"/>
     <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/method/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/methode/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/method/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/method/"/>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/mexico/</loc>
