@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "36"
+V = "37"
 
 
 def norm(t):
@@ -1447,6 +1447,14 @@ def understand_data():
     return notions, lex
 
 
+def _first_src(k):
+    """La première source citée par la fiche (en général l'institution officielle)."""
+    if k == "france":
+        return [X._CONST]
+    lst = C.COUNTRIES[k].get("sources") or []
+    return [(lab, url) for lab, url in lst[:1]]
+
+
 def _kname(r, k):
     return r.t(C.COUNTRIES[k]["name"]) if k in C.COUNTRIES else "France"
 
@@ -1486,21 +1494,33 @@ def understand_page(lang):
         more = f'<button type="button" class="tag cx-more">+ {len(ks) - 10}</button>' if len(ks) > 10 else ""
         return f'<p class="cx-tags"><span>{lab}</span> {"".join(a[:10])}{more}{"".join(a[10:])}</p>'
 
-    def art(aid, th, keys, term, dfn, tg, hl="h3", general=False):
+    def srcs(lst, fiche=None):
+        """Sources en petit sous le paragraphe : liste [(libellé, url)], et pour les lexiques la fiche d'origine."""
+        a = []
+        if fiche:
+            a.append(f'<a href="{r.url(fiche)}#sources">{e(r.t(("Fiche ", "")))}{e(_kname(r, fiche))}{e(r.t((" et ses sources", " profile and its sources")))}</a>')
+        for lab, url in lst or []:
+            a.append(f'<a href="{e(url)}" rel="noopener" target="_blank">{e(r.t(lab) if isinstance(lab, tuple) else lab)}</a>')
+        if not a:
+            return ""
+        w = r.t(("Sources", "Sources")) if len(a) > 1 else r.t(("Source", "Source"))
+        return f'<p class="cx-src">{w} : {" · ".join(a)}</p>' if r.lang == "fr" else f'<p class="cx-src">{w}: {" · ".join(a)}</p>'
+
+    def art(aid, th, keys, term, dfn, tg, hl="h3", general=False, sr=""):
         q = norm(" ".join([term[0], term[1], dfn[0], dfn[1]] + [_kname(R("fr"), k) + " " + _kname(R("en"), k) for k in keys]))
         return (f'<article class="cx" id="{aid}" data-th="{th}" data-k="{" ".join(keys)}" data-g="{1 if general else 0}" data-q="{e(q)}">'
-                f'<{hl}>{e(r.t(term))}<a class="cx-a" href="#{aid}" aria-label="{r.t(("Lien vers cette notion", "Link to this notion"))}">#</a></{hl}><p>{e(r.t(dfn))}</p>{tg}</article>')
+                f'<{hl}>{e(r.t(term))}<a class="cx-a" href="#{aid}" aria-label="{r.t(("Lien vers cette notion", "Link to this notion"))}">#</a></{hl}><p>{e(r.t(dfn))}</p>{sr}{tg}</article>')
 
     secs = []
     for tid, tname in X.THEMES:
         if tid == "pays":
             continue
-        items = "".join(art(n["id"], tid, n["keys"], n["t"], n["d"], tags(n["keys"], n.get("ex"), not n["keys"]), general=not n["keys"]) for n in notions if n["th"] == tid)
+        items = "".join(art(n["id"], tid, n["keys"], n["t"], n["d"], tags(n["keys"], n.get("ex"), not n["keys"]), general=not n["keys"], sr=srcs(n.get("src"))) for n in notions if n["th"] == tid)
         secs.append(f'<section class="s cx-sec" id="t-{tid}"><div class="wrap"><h2 class="t">{e(r.t(tname))}</h2><div class="cx-list">{items}</div></div></section>')
     order = sorted(lex, key=lambda k: (_is_org(k), norm(_kname(r, k))))
     grps = []
     for k in order:
-        items = "".join(art(f"lx-{k}-{_slugify(t[0])}", "pays", [k], t, d_, "", hl="h4") for t, d_ in lex[k])
+        items = "".join(art(f"lx-{k}-{_slugify(t[0])}", "pays", [k], t, d_, "", hl="h4", sr=srcs(_first_src(k) if k == "france" else [], fiche=k)) for t, d_ in lex[k])
         grps.append(f'<div class="cx-grp" data-k="{k}"><h3 class="sub"><a href="{r.url(k)}#lexique">{e(_kname(r, k))}</a></h3><div class="cx-list">{items}</div></div>')
     pname = dict(X.THEMES)["pays"]
     secs.append(f'<section class="s cx-sec alt" id="t-pays"><div class="wrap"><h2 class="t">{e(r.t(pname))}</h2>'

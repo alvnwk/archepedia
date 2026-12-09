@@ -554,3 +554,6 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .cx-tags .tag.x{display:none}.cx-tags.open .tag.x{display:inline-block}
 .cx-grp{margin-top:26px}.cx-grp h3.sub a{color:inherit;text-decoration:none}.cx-grp h3.sub a:hover{color:var(--gold)}
 .cx-empty{margin-top:16px}
+.cx-src{margin-top:8px!important;font-size:12px!important;line-height:1.5;color:var(--mute)}
+.cx-src a{color:var(--mute);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:2px}
+.cx-src a:hover{color:var(--gold)}

@@ -168,3 +168,50 @@ NOTIONS = [
 FRANCE_PARTIES_FR = {"PCF": "Parti communiste français", "LFI": "La France insoumise", "LE": "Les Écologistes", "PS": "Parti socialiste",
                      "PP": "Place publique", "RE": "Renaissance", "MoDem": "Mouvement démocrate", "HOR": "Horizons", "LR": "Les Républicains",
                      "UDR": "Union des droites pour la République", "RN": "Rassemblement national", "REC": "Reconquête"}
+
+# Sources de chaque notion, affichées en petit sous le paragraphe. Adresses vérifiées le 9 décembre 2026.
+_VP = "https://www.vie-publique.fr/"
+_BR = "https://www.britannica.com/topic/"
+_CONST = (("Constitution de 1958, Conseil constitutionnel", "French Constitution, Constitutional Council"), "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur")
+_SCRUTINS = (("Vie publique, les modes de scrutin", "Vie publique, voting systems (FR)"), _VP + "fiches/23948-les-differents-modes-de-scrutin-et-leurs-effets")
+_HUNG = (("Britannica, Parlement sans majorité", "Britannica, Hung Parliament"), _BR + "hung-Parliament")
+SRC = {
+    "regime-parlementaire": [(("Britannica, régime parlementaire", "Britannica, Parliamentary system"), _BR + "parliamentary-system")],
+    "regime-presidentiel": [(("Britannica, l'exécutif", "Britannica, The executive"), _BR + "political-system/The-executive")],
+    "regime-semi-presidentiel": [(("Britannica, démocratie représentative", "Britannica, Representative democracy"), _BR + "representative-democracy"), _CONST],
+    "monarchie-parlementaire": [(("Britannica, monarchie constitutionnelle et absolue", "Britannica, Constitutional vs absolute monarchy"), _BR + "How-does-a-constitutional-monarchy-differ-from-an-absolute-monarchy")],
+    "monarchie-absolue": [(("Britannica, absolutisme", "Britannica, Absolutism"), _BR + "absolutism-political-system")],
+    "parti-unique": [(("Britannica, État à parti unique", "Britannica, One-party state"), _BR + "one-party-state")],
+    "transition-militaire": [(("Britannica, dictature", "Britannica, Dictatorship"), _BR + "political-system/Dictatorship")],
+    "federalisme": [(("Britannica, fédéralisme", "Britannica, Federalism"), _BR + "federalism")],
+    "separation-des-pouvoirs": [(("Britannica, freins et contrepoids", "Britannica, Checks and balances"), _BR + "checks-and-balances")],
+    "chef-etat-gouvernement": [(("Britannica, chef du gouvernement", "Britannica, Head of government"), _BR + "head-of-government")],
+    "cour-constitutionnelle": [(("Britannica, contrôle de constitutionnalité", "Britannica, Judicial review"), _BR + "judicial-review"),
+                               (("Britannica, cours constitutionnelles", "Britannica, Constitutional courts"), _BR + "court-law/Constitutional-courts")],
+    "destitution": [(("Britannica, impeachment", "Britannica, Impeachment"), _BR + "impeachment")],
+    "etat-urgence": [(("Vie publique, l'état d'urgence", "Vie publique, state of emergency (FR)"), _VP + "eclairage/279542-les-etats-durgence-des-regimes-dexception-controverses"),
+                     (("Légifrance, loi du 3 avril 1955", "Légifrance, Act of 3 April 1955 (FR)"), "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000695350/")],
+    "referendum": [(("Vie publique, les types de référendum", "Vie publique, types of referendum (FR)"), _VP + "fiches/23963-quels-sont-les-differents-types-de-referendum")],
+    "cohabitation": [(("Vie publique, la cohabitation", "Vie publique, cohabitation (FR)"), _VP + "eclairage/38007-la-cohabitation-quelle-situation-institutionnelle")],
+    "49-3": [(("Vie publique, le recours au 49.3", "Vie publique, use of Article 49.3 (FR)"), _VP + "fiches/19494-le-recours-larticle-493-de-la-constitution"), _CONST],
+    "bicamerisme": [(("Britannica, bicamérisme", "Britannica, Bicameral system"), _BR + "bicameral-system"), (("Vie publique, définir le Parlement", "Vie publique, defining Parliament (FR)"), _VP + "node/19485")],
+    "motion-de-censure": [(("Vie publique, la motion de censure", "Vie publique, censure motion (FR)"), _VP + "node/19523"), (("Britannica, vote de confiance", "Britannica, Vote of confidence"), _BR + "vote-of-confidence")],
+    "question-de-confiance": [(("Britannica, vote de confiance", "Britannica, Vote of confidence"), _BR + "vote-of-confidence"), (("Vie publique, comment prend fin un gouvernement", "Vie publique, how a government ends (FR)"), _VP + "node/19458")],
+    "dissolution": [(("Vie publique, la dissolution", "Vie publique, dissolution (FR)"), _VP + "node/19442"), _CONST],
+    "coalition": [_HUNG],
+    "gouvernement-minoritaire": [_HUNG],
+    "majorite-absolue": [(("Britannica, systèmes majoritaires", "Britannica, Plurality and majority systems"), _BR + "election-political-science/Plurality-and-majority-systems")],
+    "scrutin-majoritaire": [(("Britannica, systèmes majoritaires", "Britannica, Plurality and majority systems"), _BR + "election-political-science/Plurality-and-majority-systems"), _SCRUTINS],
+    "proportionnelle": [(("Britannica, représentation proportionnelle", "Britannica, Proportional representation"), _BR + "proportional-representation"), _SCRUTINS],
+    "scrutin-mixte": [(("Britannica, système mixte", "Britannica, Additional-member system"), _BR + "additional-member-system"), _SCRUTINS],
+    "seuil-electoral": [(("Britannica, systèmes électoraux", "Britannica, Electoral system"), _BR + "electoral-system"), (("ACE, réseau de savoir électoral", "ACE Electoral Knowledge Network"), "https://aceproject.org/ace-en/topics/es/topic_index")],
+    "suffrage-indirect": [(("Britannica, collège électoral", "Britannica, Electoral College"), _BR + "electoral-college")],
+    "droit-de-veto": [(("Conseil de sécurité de l'ONU, système de vote", "UN Security Council, voting system"), "https://main.un.org/securitycouncil/en/content/voting-system"),
+                      (("ONU, Charte, article 27", "UN Charter, Article 27"), "https://legal.un.org/repertory/art27.shtml")],
+    "article-5": [(("OTAN, défense collective et article 5", "NATO, Collective defence and Article 5"), "https://www.nato.int/en/what-we-do/introduction-to-nato/collective-defence-and-article-5")],
+    "majorite-qualifiee": [(("Conseil de l'UE, majorité qualifiée", "Council of the EU, Qualified majority"), "https://www.consilium.europa.eu/en/council-eu/how-does-the-council-vote/qualified-majority/")],
+    "codecision": [(("Parlement européen, procédure législative ordinaire", "European Parliament, Ordinary legislative procedure"), "https://www.europarl.europa.eu/olp/en/ordinary-legislative-procedure/overview")],
+    "sanctions": [(("Conseil de sécurité de l'ONU, sanctions", "UN Security Council, Sanctions"), "https://main.un.org/securitycouncil/en/sanctions/information")],
+}
+for _n in NOTIONS:
+    _n.setdefault("src", SRC.get(_n["id"], []))
