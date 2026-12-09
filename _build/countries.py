@@ -519,3 +519,26 @@ HOME = {
         {"k": ("Fraîcheur", "Freshness"), "h": ("Daté et mis à jour", "Dated and updated"), "p": ("Chaque fiche porte sa date de vérification ; la liste des élus français se met à jour chaque semaine.", "Each profile carries its check date; the list of French members updates every week.")},
     ],
 }
+
+
+# Hémicycles ajoutés le 9 décembre 2026 (c_hemi.py)
+import c_hemi as _H
+for _k, _v in _H.NEW.items():
+    _d = COUNTRIES[_k]
+    if _d.get("parl"):
+        assert not _d["parl"]["chambers"], _k
+        _d["parl"]["chambers"] = _v["chambers"]
+    else:
+        _d["parl"] = {"intro": _v["intro"], "chambers": _v["chambers"]}
+for _k, (_intro, _cards) in _H.NOPARL.items():
+    assert not COUNTRIES[_k].get("parl"), _k
+    COUNTRIES[_k]["parl"] = {"intro": _intro, "chambers": [], "cards": _cards}
+for _k, _c in _H.UPPER.items():
+    _ch = COUNTRIES[_k]["parl"]["chambers"]
+    assert len(_ch) == 1, _k
+    _ch.append(_c)
+for _k in list(_H.NEW) + list(_H.NOPARL):
+    _s = COUNTRIES[_k]["sections"]
+    if not any(s[0] == "parlement" for s in _s):
+        _i = [s[0] for s in _s].index("gouvernent") + 1
+        _s.insert(_i, ("parlement", ("Parlement", "Parliament")))
