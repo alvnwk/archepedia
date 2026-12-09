@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "42"
+V = "43"
 
 
 def norm(t):
@@ -479,12 +479,15 @@ def country_page(slug, d, lang):
     if d.get("interactive"):
         extra_tools = f'<a class="btn" href="#trouver">{r.t(("Trouver mes élus", "Find my representatives"))}</a><a class="btn" href="#grands-votes">{r.t(("Les grands votes", "Key votes"))}</a>'
     about_btn = f'<a class="btn w" href="{about_url(r, slug)}">{r.t(ABOUT_LABEL)}</a>' if slug in C.ABOUT else ""
+    loc = loc_map(r, slug, name)
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / {e(r.t(d.get('region', UI['europe'])))} / {e(name)}</p>
+    <div class="hero{' has-loc' if loc else ''}"><div class="hero-t">
     <div class="flag" aria-hidden="true">{flag}</div>
     <h1 class="t">{e(name)}</h1>
     <p class="lead">{e(r.t(d['lead']))}</p>
+    </div>{loc or ''}</div>
     <dl class="facts">{facts}</dl>
     <div class="tools">{extra_tools}{cmp_btn}{about_btn}{upd_btn(r, slug)}<button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
     <p class="print-note">{ui(r, 'print_note', u=path, d=date)}</p>
@@ -606,11 +609,11 @@ def country_page(slug, d, lang):
 """)
     # Issues
     iss = d["issues"]
-    ic = "".join(f'<div class="card issue"><h3>{e(r.t(x[0]))}</h3><p>{e(r.t(x[1]))}</p></div>' for x in iss["list"])
+    ic = "".join(f'<div class="iss"><h3>{e(r.t(x[0]))}</h3><p>{e(r.t(x[1]))}</p></div>' for x in iss["list"])
     o.append(f"""<section class="s" id="enjeux"><div class="wrap">
   <h2 class="t">{L('enjeux', 'issues')}</h2>
   <p class="intro">{e(r.t(iss['intro']))}</p>
-  <div class="grid2">{ic}</div>
+  <div class="issues">{ic}</div>
   {src(r, iss.get('src'))}
 </div></section>
 """)
@@ -1201,6 +1204,63 @@ def map_svg():
     (ROOT / "map.svg").write_text(svg + "\n", encoding="utf-8")
     print("écrit map.svg", round(len(svg) / 1024), "Ko")
 
+
+
+# ---------------------------------------------------------------------------
+# Carte de situation en haut des fiches pays (même fond que la carte du monde).
+# ---------------------------------------------------------------------------
+_LOC = {}
+
+
+def _loc_world():
+    if not _LOC:
+        M = json.loads((HERE / "worldmap.json").read_text(encoding="utf-8"))
+        rows = []
+        for c in M["countries"]:
+            subs = []
+            for sp in re.findall(r"M[^M]*", c["d"]):
+                n = list(map(float, re.findall(r"-?\d+(?:\.\d+)?", sp)))
+                xs, ys = n[0::2], n[1::2]
+                if xs:
+                    subs.append((min(xs), min(ys), max(xs), max(ys)))
+            rows.append((c, subs))
+        _LOC["rows"] = rows
+        _LOC["by"] = {MAP_NAMES[c["n"]]: (c, subs) for c, subs in rows if c["n"] in MAP_NAMES}
+    return _LOC
+
+
+def loc_map(r, slug, name):
+    """SVG en ligne : le pays en couleur, ses voisins en gris. None si le pays n'a pas de forme (organisations)."""
+    W = _loc_world()
+    if slug in W["by"]:
+        c, subs = W["by"][slug]
+        # le plus grand morceau (évite que l'outre-mer ou une île lointaine élargisse le cadrage)
+        x0, y0, x1, y1 = max(subs, key=lambda b: (b[2] - b[0]) * (b[3] - b[1]))
+        dot = None
+    elif slug in MAP_MICRO:
+        from mapgen import point
+        cx, cy = point(*MAP_MICRO[slug])
+        x0, y0, x1, y1 = cx, cy, cx, cy
+        c, dot = None, (cx, cy)
+    else:
+        return None
+    dim = max(x1 - x0, (y1 - y0) * 1.25)
+    span = max(dim * 1.7, dim + 46)
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    w, h = span, span / 1.25
+    vx, vy = cx - w / 2, cy - h / 2
+    keep = []
+    for cc, ss in W["rows"]:
+        if cc is c:
+            continue
+        if any(b[2] >= vx and b[0] <= vx + w and b[3] >= vy and b[1] <= vy + h for b in ss):
+            keep.append(f'<path d="{cc["d"]}"/>')
+    sw = w / 400
+    me = (f'<path class="me" d="{c["d"]}"/>' if c else
+          f'<circle class="me" cx="{dot[0]:.1f}" cy="{dot[1]:.1f}" r="{w / 60:.2f}"/><circle class="ring" cx="{dot[0]:.1f}" cy="{dot[1]:.1f}" r="{w / 22:.2f}"/>')
+    label = r.t(("Carte : situation de {n}", "Map: where {n} is")).format(n=name)
+    return (f'<figure class="loc"><svg viewBox="{vx:.1f} {vy:.1f} {w:.1f} {h:.1f}" role="img" aria-label="{e(label)}" style="--sw:{sw:.3f}">'
+            f'<g class="nb">{"".join(keep)}</g>{me}</svg></figure>')
 
 MAP_JS = ("(function(){var b=document.querySelector('.wmap'),box=b.querySelector('.wmap-c'),tip=b.querySelector('.wmap-tip'),D=JSON.parse(document.getElementById('mapdata').textContent);"
           "fetch(box.dataset.src).then(function(r){return r.text()}).then(function(t){box.innerHTML=t;var s=box.querySelector('svg');s.setAttribute('role','img');s.setAttribute('aria-label',b.dataset.label);"
