@@ -50,10 +50,10 @@ KE = {
     "gov": {
         "intro": ("Les principales fonctions au 9 décembre 2026.", "The main offices on 9 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "William Ruto",
+            {"role": ("Président de la République", "President"), "name": "William Ruto", "photo": "William Ruto",
              "text": ("Ancien vice-président d'Uhuru Kenyatta (2013-2022), il s'est présenté en « débrouillard » (hustler) face aux dynasties politiques.", "Uhuru Kenyatta's former deputy (2013-2022), he ran as a \"hustler\" against the political dynasties."),
              "facts": [(("En fonction depuis", "In office since"), ("13 septembre 2022", "13 September 2022"))]},
-            {"role": ("Vice-président", "Deputy President"), "name": "Kithure Kindiki",
+            {"role": ("Vice-président", "Deputy President"), "name": "Kithure Kindiki", "photo": "Kithure Kindiki",
              "text": ("Ancien ministre de l'Intérieur, nommé après la destitution de Rigathi Gachagua par le Parlement.", "A former interior minister, appointed after parliament impeached Rigathi Gachagua."),
              "facts": [(("En fonction depuis", "In office since"), ("1er novembre 2024", "1 November 2024"))]},
         ],

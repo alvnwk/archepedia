@@ -51,10 +51,10 @@ JO = {
     "gov": {
         "intro": ("Les principales fonctions au 9 décembre 2026.", "The main offices on 9 December 2026."),
         "people": [
-            {"role": ("Roi", "King"), "name": "Abdallah II", "wp": "Abdullah II of Jordan",
+            {"role": ("Roi", "King"), "name": "Abdallah II", "photo": "Abdallah II", "wp": "Abdullah II of Jordan",
              "text": ("Fils du roi Hussein, il règne depuis 1999. Il fixe les grandes orientations, notamment en politique étrangère et de défense.", "Son of King Hussein, he has reigned since 1999. He sets the main policy lines, especially on foreign affairs and defence."),
              "facts": [(("Sur le trône depuis", "On the throne since"), ("7 février 1999", "7 February 1999"))]},
-            {"role": ("Premier ministre", "Prime Minister"), "name": "Jafar Hassan",
+            {"role": ("Premier ministre", "Prime Minister"), "name": "Jafar Hassan", "photo": "Jafar Hassan",
              "text": ("Ancien directeur du cabinet du roi et ancien ministre du Plan, sans étiquette. Il est aussi ministre de la Défense.", "Former head of the king's office and former planning minister, with no party label. He is also defence minister."),
              "facts": [(("En fonction depuis", "In office since"), ("15 septembre 2024", "15 September 2024"))]},
         ],

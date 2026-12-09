@@ -53,10 +53,10 @@ NG = {
     "gov": {
         "intro": ("Les principales fonctions au 9 décembre 2026.", "The main offices on 9 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Bola Tinubu",
+            {"role": ("Président de la République", "President"), "name": "Bola Tinubu", "photo": "Bola Tinubu",
              "text": ("Ancien gouverneur de Lagos (1999-2007), artisan de la fusion qui a créé l'APC en 2013.", "Former governor of Lagos (1999-2007), architect of the merger that created the APC in 2013."),
              "facts": [(("En fonction depuis", "In office since"), ("29 mai 2023", "29 May 2023"))]},
-            {"role": ("Vice-président", "Vice-President"), "name": "Kashim Shettima",
+            {"role": ("Vice-président", "Vice-President"), "name": "Kashim Shettima", "photo": "Kashim Shettima",
              "text": ("Ancien gouverneur de l'État de Borno.", "Former governor of Borno State."),
              "facts": [(("En fonction depuis", "In office since"), ("29 mai 2023", "29 May 2023"))]},
         ],

@@ -52,10 +52,10 @@ BO = {
     "gov": {
         "intro": ("Les principales fonctions au 9 décembre 2026.", "The main offices on 9 December 2026."),
         "people": [
-            {"role": ("Président", "President"), "name": "Rodrigo Paz", "wp": "Rodrigo Paz Pereira",
+            {"role": ("Président", "President"), "name": "Rodrigo Paz", "photo": "Rodrigo Paz", "wp": "Rodrigo Paz Pereira",
              "text": ("Sénateur et ancien maire de Tarija, fils de l'ancien président Jaime Paz Zamora, né en exil en Espagne. Il promet un « capitalisme pour tous » et l'ouverture aux investisseurs.", "A senator and former mayor of Tarija, son of former president Jaime Paz Zamora, born in exile in Spain. He promises \"capitalism for all\" and openness to investors."),
              "facts": [(("En fonction depuis", "In office since"), ("8 novembre 2025", "8 November 2025"))]},
-            {"role": ("Vice-président", "Vice President"), "name": "Edmand Lara",
+            {"role": ("Vice-président", "Vice President"), "name": "Edmand Lara", "photo": "Edmand Lara",
              "text": ("Ancien capitaine de police devenu célèbre en dénonçant la corruption sur les réseaux sociaux. Il critique ouvertement le président depuis les premières semaines du mandat.", "A former police captain who became famous by denouncing corruption on social media. He has openly criticised the president since the first weeks of the term."),
              "facts": [(("En fonction depuis", "In office since"), ("8 novembre 2025", "8 November 2025"))]},
         ],

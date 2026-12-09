@@ -52,10 +52,10 @@ MY = {
     "gov": {
         "intro": ("Les principales fonctions au 9 décembre 2026.", "The main offices on 9 December 2026."),
         "people": [
-            {"role": ("Premier ministre", "Prime Minister"), "name": "Anwar Ibrahim",
+            {"role": ("Premier ministre", "Prime Minister"), "name": "Anwar Ibrahim", "photo": "Anwar Ibrahim",
              "text": ("Vice-Premier ministre limogé en 1998, emprisonné à deux reprises, chef de l'opposition réformatrice, il accède au pouvoir en 2022. Il est aussi ministre des Finances.", "Sacked as deputy prime minister in 1998 and jailed twice, the leader of the reformist opposition took power in 2022. He is also finance minister."),
              "facts": [(("En fonction depuis", "In office since"), ("24 novembre 2022", "24 November 2022"))]},
-            {"role": ("Roi", "King"), "name": "Sultan Ibrahim", "wp": "Ibrahim Iskandar of Johor",
+            {"role": ("Roi", "King"), "name": "Sultan Ibrahim", "photo": "Sultan Ibrahim", "wp": "Ibrahim Iskandar of Johor",
              "text": ("Sultan de Johor, 17e roi de Malaisie.", "Sultan of Johor, the 17th King of Malaysia."),
              "facts": [(("Sur le trône depuis", "On the throne since"), ("31 janvier 2024", "31 January 2024"))]},
         ],

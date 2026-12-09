@@ -2782,14 +2782,14 @@
   "page": "https://commons.wikimedia.org/wiki/File:Kao_Kim_Hourn_in_2024_(cropped).jpg"
  },
  "Ferdinand Marcos Jr.": {
-  "file": "Portrait of President Ferdinand R. Marcos, Jr (cropped).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Portrait_of_President_Ferdinand_R._Marcos%2C_Jr_%28cropped%29.jpg/500px-Portrait_of_President_Ferdinand_R._Marcos%2C_Jr_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "file": "Portrait of President Ferdinand R. Marcos, Jr (cropped2).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Portrait_of_President_Ferdinand_R._Marcos%2C_Jr_%28cropped2%29.jpg/500px-Portrait_of_President_Ferdinand_R._Marcos%2C_Jr_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 500,
-  "h": 666,
+  "h": 657,
   "lic": "Public domain",
   "artist": "Office of the President of the Philippines",
   "date": "2023-07-24",
-  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_President_Ferdinand_R._Marcos,_Jr_(cropped).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_President_Ferdinand_R._Marcos,_Jr_(cropped2).jpg"
  },
  "Nabil Fahmy": {
   "file": "Nabil Fahmi.jpg",
@@ -3010,5 +3010,135 @@
   "artist": "UK Government",
   "date": "2024-01-25",
   "page": "https://commons.wikimedia.org/wiki/File:Mohammed_bin_Abdulrahman_Al-Thani_of_Qatar_on_25_January_2024_-_2_(cropped).jpg"
+ },
+ "Bola Tinubu": {
+  "file": "Bola Tinubu portrait.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/500px-Bola_Tinubu_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 625,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Nosa Asemota",
+  "date": "2023-05-29",
+  "page": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg"
+ },
+ "Kashim Shettima": {
+  "file": "Kashim Shettima office portrait.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kashim_Shettima_office_portrait.jpg/500px-Kashim_Shettima_office_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 686,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Opeyemi Adelani",
+  "date": "2023-08-09",
+  "page": "https://commons.wikimedia.org/wiki/File:Kashim_Shettima_office_portrait.jpg"
+ },
+ "William Ruto": {
+  "file": "President Ruto Potrait 2022 (cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/President_Ruto_Potrait_2022_%28cropped%29.jpg/500px-President_Ruto_Potrait_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 616,
+  "lic": "Public domain",
+  "artist": "Government of Kenya",
+  "date": "2022-09-13",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Ruto_Potrait_2022_(cropped).jpg"
+ },
+ "Kithure Kindiki": {
+  "file": "Kithure Kindiki.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Kithure_Kindiki.jpg/500px-Kithure_Kindiki.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 500,
+  "lic": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "date": "2024-11-01",
+  "page": "https://commons.wikimedia.org/wiki/File:Kithure_Kindiki.jpg"
+ },
+ "Sara Duterte": {
+  "file": "Vice President Sara Z. Duterte (6x9 cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Vice_President_Sara_Z._Duterte_%286x9_cropped%29.jpg/500px-Vice_President_Sara_Z._Duterte_%286x9_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 751,
+  "lic": "Public domain",
+  "artist": "Office of the Vice President of the Philippines",
+  "date": "2022-07-23",
+  "page": "https://commons.wikimedia.org/wiki/File:Vice_President_Sara_Z._Duterte_(6x9_cropped).jpg"
+ },
+ "Anwar Ibrahim": {
+  "file": "Anwar Ibrahim in June 2026.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Anwar_Ibrahim_in_June_2026.jpg/500px-Anwar_Ibrahim_in_June_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 665,
+  "lic": "CC BY 4.0",
+  "artist": "Cabinet Public Relations Office of the Cabinet Secretariat",
+  "date": "2026-06-10",
+  "page": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim_in_June_2026.jpg"
+ },
+ "Sultan Ibrahim": {
+  "file": "King Ibrahim of Malaysia August 2025.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/King_Ibrahim_of_Malaysia_August_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 500,
+  "h": 667,
+  "lic": "CC BY 4.0",
+  "artist": "Mikhail Tereshchenko",
+  "date": "2025-08-06",
+  "page": "https://commons.wikimedia.org/wiki/File:King_Ibrahim_of_Malaysia_August_2025.jpg"
+ },
+ "Abdallah II": {
+  "file": "Abdullah II portrait crop 3 at 10 Downing Street June 2025.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Abdullah_II_portrait_crop_3_at_10_Downing_Street_June_2025.jpg/500px-Abdullah_II_portrait_crop_3_at_10_Downing_Street_June_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 666,
+  "lic": "OGL 3",
+  "artist": "Number 10",
+  "date": "2025-06-05",
+  "page": "https://commons.wikimedia.org/wiki/File:Abdullah_II_portrait_crop_3_at_10_Downing_Street_June_2025.jpg"
+ },
+ "Jafar Hassan": {
+  "file": "HE Jafar Hassan (cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/HE_Jafar_Hassan_%28cropped%29.jpg/500px-HE_Jafar_Hassan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 666,
+  "lic": "CC BY 4.0",
+  "artist": "رئاسة الوزراء",
+  "date": "2024-09-22",
+  "page": "https://commons.wikimedia.org/wiki/File:HE_Jafar_Hassan_(cropped).jpg"
+ },
+ "Daniel Noboa": {
+  "file": "Noboa en 24 mayo de 2026.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Noboa_en_24_mayo_de_2026.jpg/500px-Noboa_en_24_mayo_de_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 688,
+  "lic": "CC0",
+  "artist": "Juan Montenegro/Presidencia de la República",
+  "date": "2026-05-24",
+  "page": "https://commons.wikimedia.org/wiki/File:Noboa_en_24_mayo_de_2026.jpg"
+ },
+ "María José Pinto": {
+  "file": "Mar%C3%ADa Jos%C3%A9 Pinto 2025.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/81/Mar%C3%ADa_Jos%C3%A9_Pinto_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 500,
+  "h": 671,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Lula Oficial",
+  "date": "2025-11-06",
+  "page": "https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_Jos%C3%A9_Pinto_2025.jpg"
+ },
+ "Rodrigo Paz": {
+  "file": "Rodrigo Paz enero 2026.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Rodrigo_Paz_enero_2026.jpg/500px-Rodrigo_Paz_enero_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 674,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Lula Oficial",
+  "date": "2026-01-28",
+  "page": "https://commons.wikimedia.org/wiki/File:Rodrigo_Paz_enero_2026.jpg"
+ },
+ "Edmand Lara": {
+  "file": "Edmand Lara 2025 (cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Edmand_Lara_2025_%28cropped%29.jpg/500px-Edmand_Lara_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 667,
+  "lic": "CC BY 3.0 cl",
+  "artist": "Sebastián Rodríguez / Presidencia de Chile",
+  "date": "2025-11-08",
+  "page": "https://commons.wikimedia.org/wiki/File:Edmand_Lara_2025_(cropped).jpg"
  }
 }

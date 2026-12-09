@@ -55,10 +55,10 @@ PH = {
     "gov": {
         "intro": ("Les principales fonctions au 9 décembre 2026.", "The main offices on 9 December 2026."),
         "people": [
-            {"role": ("Président de la République", "President"), "name": "Ferdinand Marcos Jr.",
+            {"role": ("Président de la République", "President"), "name": "Ferdinand Marcos Jr.", "photo": "Ferdinand Marcos Jr.",
              "text": ("Fils de l'ancien dictateur Ferdinand Marcos, renversé en 1986, ancien sénateur.", "Son of former dictator Ferdinand Marcos, ousted in 1986, and a former senator."),
              "facts": [(("En fonction depuis", "In office since"), ("30 juin 2022", "30 June 2022"))]},
-            {"role": ("Vice-présidente", "Vice-President"), "name": "Sara Duterte",
+            {"role": ("Vice-présidente", "Vice-President"), "name": "Sara Duterte", "photo": "Sara Duterte",
              "text": ("Ancienne maire de Davao, fille de Rodrigo Duterte ; ministre de l'Éducation jusqu'en 2024, avant sa rupture avec Marcos.", "Former mayor of Davao and daughter of Rodrigo Duterte; education secretary until 2024, before her break with Marcos."),
              "facts": [(("En fonction depuis", "In office since"), ("30 juin 2022", "30 June 2022"))]},
         ],

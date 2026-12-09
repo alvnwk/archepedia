@@ -54,10 +54,10 @@ EC = {
     "gov": {
         "intro": ("Les principales fonctions au 9 décembre 2026.", "The main offices on 9 December 2026."),
         "people": [
-            {"role": ("Président", "President"), "name": "Daniel Noboa",
+            {"role": ("Président", "President"), "name": "Daniel Noboa", "photo": "Daniel Noboa",
              "text": ("Fils du magnat de la banane Álvaro Noboa, élu en 2023 à 35 ans. Sa politique de sécurité très dure est populaire mais critiquée par les défenseurs des droits humains.", "Son of banana magnate Álvaro Noboa, elected in 2023 at 35. His hard-line security policy is popular but criticised by human-rights groups."),
              "facts": [(("En fonction depuis", "In office since"), ("23 novembre 2023", "23 November 2023"))]},
-            {"role": ("Vice-présidente", "Vice President"), "name": "María José Pinto",
+            {"role": ("Vice-présidente", "Vice President"), "name": "María José Pinto", "photo": "María José Pinto",
              "text": ("Ancienne responsable de la lutte contre la malnutrition infantile.", "Formerly in charge of fighting child malnutrition."),
              "facts": [(("En fonction depuis", "In office since"), ("24 mai 2025", "24 May 2025"))]},
         ],
