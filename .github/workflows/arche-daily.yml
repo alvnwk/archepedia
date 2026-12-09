@@ -1,0 +1,46 @@
+name: Archè · actualisation quotidienne
+
+# Chaque nuit, juste après minuit (heure de Paris), régénère le site avec la date du jour :
+# les échéances passées sortent d'elles-mêmes de « À venir » (accueil, fiches, calendrier)
+# et l'accueil se complète avec les prochaines échéances majeures.
+# Les résultats, eux, sont ajoutés à la main : une alerte ntfy « à compléter » le rappelle chaque matin.
+on:
+  schedule:
+    - cron: "5 23 * * *"   # 0 h 05 à Paris en hiver
+    - cron: "5 22 * * *"   # 0 h 05 à Paris en été (sans effet en hiver : rien ne change)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arche-daily
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Régénérer le site à la date du jour
+        run: python3 _build/build.py > /dev/null
+      - name: Enregistrer si quelque chose a changé
+        run: |
+          # Les pages « Dernières modifications » seules ne justifient pas un envoi.
+          git checkout -- updates/index.html fr/modifications/index.html 2>/dev/null || true
+          if git diff --quiet; then
+            echo "Aucun changement."
+          else
+            git config user.name "archè-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add -A
+            git commit -m "Archè : échéances passées retirées ($(TZ=Europe/Paris date +%F))"
+            git pull --rebase
+            git push
+          fi

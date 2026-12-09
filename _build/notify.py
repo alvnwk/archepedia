@@ -3,7 +3,7 @@
 
   python3 _build/notify.py news      actualité politique mondiale (Wikipédia, « Current events »)
   python3 _build/notify.py agenda    rappels du calendrier : échéances d'aujourd'hui et de demain
-  python3 _build/notify.py verify    le dimanche : fiches à revérifier (verification.json)
+  python3 _build/notify.py verify    le dimanche : fiches à revérifier (verification.json) et échéances passées à compléter
   ajouter --dry pour tout afficher sans rien envoyer.
 
 Le sujet ntfy privé est lu dans la variable d'environnement NTFY_TOPIC (secret GitHub).
@@ -233,6 +233,48 @@ def agenda():
         first = x["p"].split(". ")[0].rstrip(".") + "." if x["p"] else ""
         send(f"{'🗳️' if x['el'] else '📅'} {when} · {x['name']}", f"{x['h']} ({x['d']})\n{first}".strip(),
              click=SITE + r.url(x["k"]) + "#agenda", priority=4 if (x["el"] or x["hot"]) else 3)
+    complete_alert(today)
+
+
+def to_complete(today):
+    """Échéances terminées mais toujours écrites dans « Prochaines échéances » d'une fiche :
+    le site les masque déjà, il reste à ajouter le résultat dans l'actualité de la fiche."""
+    r = B.R("fr")
+    t = (today.year, today.month, today.day)
+    return [x for x in B.calendar_items(r, include_past=True) if B.is_past(x["end"], t)]
+
+
+def ended_yesterday(today):
+    """Échéances terminées hier (ou, le 1er du mois, celles datées du mois écoulé)."""
+    y = today - dt.timedelta(days=1)
+    out = []
+    for x in to_complete(today):
+        e = x["end"]
+        if e[2] and e[1] <= 12 and e == (y.year, y.month, y.day):
+            out.append(x)
+        elif today.day == 1 and not e[2] and e[:2] == (y.year, y.month):
+            out.append(x)
+    return out
+
+
+def complete_alert(today):
+    done = ended_yesterday(today)
+    r = B.R("fr")
+    if len(done) > 3:
+        lines = [f"• {x['name']} : {x['h']} ({x['d']})" for x in done]
+        send(f"📝 Archè · {len(done)} échéances passées à compléter",
+             "Elles ont déjà été retirées de « À venir ». Ajoute leur résultat dans les fiches :\n" + "\n".join(lines),
+             click=SITE + r.url("calendar"), tags=["memo"], priority=4)
+    else:
+        for x in done:
+            first = x["p"].split(". ")[0].rstrip(".") + "." if x["p"] else ""
+            send(f"📝 À compléter · {x['name']}",
+                 f"Échéance passée : {x['h']} ({x['d']}). "
+                 + ("Ajoute le résultat et retire-la des « Prochaines échéances » : la fiche France est écrite à la main."
+                    if x["k"] == "france" else "Ajoute le résultat dans la fiche ; elle a déjà été retirée de « À venir ».")
+                 + (f"\n{first}" if first else ""),
+                 click=SITE + r.url(x["k"]) + "#agenda", tags=["memo"], priority=4 if (x["el"] or x["hot"]) else 3)
+    print(f"{len(done)} échéance(s) à compléter.")
 
 
 def verify():
@@ -251,7 +293,7 @@ def verify():
             soon.append((age, name))
     late.sort(key=lambda x: (-x[0], B.norm(x[1]))); soon.sort(key=lambda x: (-x[0], B.norm(x[1])))
     click = NOVA + "/saas/arche/#recheck"
-    if not late and not soon:
+    if not late and not soon and not to_complete(today):
         send("✅ Archè · tout est à jour", f"Les {len(pages)} fiches ont été vérifiées il y a moins de 5 jours.", click=click, tags=["white_check_mark"], priority=3)
         return
     def lines(xs, n=12):
@@ -262,8 +304,14 @@ def verify():
         msg += [f"En retard ({len(late)}) :"] + lines(late)
     if soon:
         msg += ([""] if msg else []) + [f"À vérifier aujourd'hui ({len(soon)}) :"] + lines(soon, 8)
+    backlog = to_complete(today)
+    if backlog:
+        names = sorted({x["name"] for x in backlog}, key=B.norm)
+        msg += ([""] if msg else []) + [f"Échéances passées à compléter ({len(backlog)}) : " + ", ".join(names[:15]) + (" …" if len(names) > 15 else "")]
     n = len(late) + len(soon)
     title = f"🔎 Archè · {n} fiche{'s' if n > 1 else ''} à vérifier aujourd'hui" + (f", dont {len(late)} en retard" if late else "")
+    if not n:
+        title = f"📝 Archè · {len(backlog)} échéance{'s' if len(backlog) > 1 else ''} passée{'s' if len(backlog) > 1 else ''} à compléter"
     print(f"{len(late)} en retard, {len(soon)} bientôt.")
     send(title, "\n".join(msg), click=click, tags=["mag"], priority=4 if late else 3)
 

@@ -470,7 +470,7 @@ def country_page(slug, d, lang):
 """)
     # Agenda
     a = d["agenda"]
-    nxt = "".join(f'<li{" class=\"hot\"" if x.get("hot") else ""}><b>{e(r.t(x["d"]))}</b><span><strong>{e(r.t(x["h"]))}</strong>{e(r.t(x["p"]))}</span></li>' for x in a["next"])
+    nxt = "".join(f'<li{" class=\"hot\"" if x.get("hot") else ""}><b>{e(r.t(x["d"]))}</b><span><strong>{e(r.t(x["h"]))}</strong>{e(r.t(x["p"]))}</span></li>' for x in upcoming(a["next"])) or f'<li><span>{r.t(("Aucune échéance datée pour le moment.", "No dated event for now."))}</span></li>'
     news = "".join(f'<div class="card"><time>{e(r.t(x["d"]))}</time><h3>{e(r.t(x["h"]))}</h3><p>{e(r.t(x["p"]))}</p></div>' for x in by_recent(a["news"]))
     o.append(f"""<section class="s" id="agenda"><div class="wrap">
   <h2 class="t">{L('agenda', 'agenda')}</h2>
@@ -722,7 +722,25 @@ def news_block(r):
         it = next((x for x in d if x["h"][1] == kt[1]), None)
         return news_key(it["d"]) if it else (0, 0, 0)
     rec = "".join(item(k, t, "recent") for k, t in sorted(N["recent"], key=recent_key, reverse=True))
-    nxt = "".join(item(k, t, "next") for k, t in N["next"])
+    # À venir : les échéances choisies qui ne sont pas encore passées, complétées par les prochaines
+    # échéances majeures du calendrier, pour en afficher toujours autant.
+    want = len(N["next"])
+    picked = []
+    for k, t in N["next"]:
+        it = next((x for x in (C.COUNTRIES.get(k) or {}).get("agenda", {}).get("next", []) if x["h"][1] == t), None)
+        if it and not is_past(end_key(it["d"])):
+            picked.append((k, t))
+    seen = {k for k, _ in picked}
+    for x in calendar_items(r):
+        if len(picked) >= want:
+            break
+        if x["k"] in seen or x["k"] == "france" or not (x["hot"] or x["el"]) or not x["key"][2]:
+            continue
+        it = next((y for y in C.COUNTRIES[x["k"]]["agenda"]["next"] if r.t(y["h"]) == x["h"]), None)
+        if it:
+            picked.append((x["k"], it["h"][1])); seen.add(x["k"])
+    picked.sort(key=lambda kt: end_key(next(y for y in C.COUNTRIES[kt[0]]["agenda"]["next"] if y["h"][1] == kt[1])["d"]) or (9999, 0, 0))
+    nxt = "".join(item(k, t, "next") for k, t in picked)
     return f"""<section class="s home" id="actualites"><div class="wrap">
   <h2 class="t">{r.t(('Actualités récentes et à venir', 'Recent and upcoming news'))}</h2>
   <p class="intro">{r.t(('Une sélection tirée des fiches, où chaque fait est sourcé. Mise à jour le ', 'A selection from the profiles, where every fact is sourced. Updated on '))}{e(r.t(N['updated']))}.</p>
@@ -808,7 +826,16 @@ def home_page(lang):
 # ---------------------------------------------------------------------------
 import re as _re
 
-TODAY = (2026, 12, 6)
+def _today():
+    """Date du jour à Paris (ou ARCHE_TODAY=AAAA-MM-JJ pour tester) : les échéances passées disparaissent toutes seules."""
+    import datetime as _dt, os as _os
+    from zoneinfo import ZoneInfo as _ZI
+    s = _os.environ.get("ARCHE_TODAY")
+    d = _dt.date.fromisoformat(s) if s else _dt.datetime.now(_ZI("Europe/Paris")).date()
+    return (d.year, d.month, d.day)
+
+
+TODAY = _today()
 _MONTHS = {m: i + 1 for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"])}
 _MONTHS.update({m: i + 1 for i, m in enumerate(["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"])})
 _SEASON = {"early": (2, 0), "début": (2, 0), "spring": (4, 0), "printemps": (4, 0), "mid": (6, 30), "summer": (7, 0), "été": (7, 0), "second half": (9, 0),
@@ -818,7 +845,7 @@ _ELEC = _re.compile(r"election|élection|referendum|référendum|primar|run-off|
 
 def date_key(s):
     """Clé de tri (année, mois, jour) d'une date écrite en toutes lettres ; None si elle n'est pas datée."""
-    t = s.lower().strip()
+    t = _re.sub(r"^(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|monday|tuesday|wednesday|thursday|friday|saturday|sunday),?\s+", "", s.lower().strip())
     if _re.match(r"^(until|every|ongoing|not set|then|to come|chaque|tous les|en cours|non fixée|ensuite|à venir|jusqu)", t):
         return None
     after = t.startswith(("après ", "after "))
@@ -869,7 +896,32 @@ def by_recent(items):
     return sorted(items, key=lambda x: news_key(x["d"]), reverse=True)
 
 
-def calendar_items(r):
+def end_key(d):
+    """Dernier jour d'une échéance (pour une période, le dernier jour) ; None si elle n'est pas datée."""
+    k = news_key(d)
+    if k == (0, 0, 0) and isinstance(d, tuple):
+        k = news_key(d[0])
+    return None if k == (0, 0, 0) else k
+
+
+def is_past(key, today=None):
+    """Vrai si l'échéance est terminée : jour passé, mois passé (date au mois près) ou année passée."""
+    today = today or TODAY
+    if not key:
+        return False
+    if key[2] and key[1] <= 12:
+        return key < today
+    if key[1] <= 12:
+        return key[:2] < today[:2]
+    return key[0] < today[0]
+
+
+def upcoming(lst):
+    """Les « Prochaines échéances » d'une fiche, sans celles qui sont déjà passées."""
+    return [x for x in lst if not is_past(end_key(x["d"]))]
+
+
+def calendar_items(r, include_past=False):
     group_of = {k: g for g, ks in C.GROUPS for k in ks}
     src = [("france", C.FRANCE_EN, _france_items(r.lang))]
     src += [(k, d, (d.get("agenda") or {}).get("next", [])) for k, d in C.COUNTRIES.items() if not d.get("no_cal")]
@@ -879,10 +931,11 @@ def calendar_items(r):
             key = date_key(r.t(it["d"])) or date_key(it["d"][1] if isinstance(it["d"], tuple) else it["d"])
             if not key:
                 continue
-            if (key[2] and key < TODAY) or (key[1] <= 12 and key[:2] < TODAY[:2]):
+            end = end_key(it["d"]) or key
+            if not include_past and is_past(end):
                 continue
             txt = r.t(it.get("p", ("", ""))) or ""
-            items.append({"k": k, "key": key, "d": r.t(it["d"]), "h": r.t(it["h"]), "p": txt, "hot": it.get("hot", False),
+            items.append({"k": k, "key": key, "end": end, "d": r.t(it["d"]), "h": r.t(it["h"]), "p": txt, "hot": it.get("hot", False),
                           "el": bool(_ELEC.search(r.t(it["h"]) + " " + (it["h"][1] if isinstance(it["h"], tuple) else ""))),
                           "g": group_of.get(k, C.GROUPS[0][0]), "name": r.t(d["name"]), "flag": d.get("flag", [])})
     items.sort(key=lambda x: (x["key"], x["name"]))

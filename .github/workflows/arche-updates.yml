@@ -10,7 +10,7 @@ on:
       - "updates.json"
       - "updates-diff.json"
   workflow_run:
-    workflows: ["Archè · mise à jour des élus"]
+    workflows: ["Archè · mise à jour des élus", "Archè · actualisation quotidienne"]
     types: [completed]
   workflow_dispatch:
 
