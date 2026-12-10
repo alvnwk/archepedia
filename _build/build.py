@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "51"
+V = "52"
 
 
 def norm(t):
@@ -2191,14 +2191,15 @@ def leaders_page(lang):
                 why = DR.NO_COHAB_OVR.get(k) or DR.NO_COHAB.get(reg)
                 if why:
                     rl += f'<span class="ld-coh">{r.t(("Cohabitation", "Cohabitation"))}{r.t((" : ", ": "))}<b>{r.t(("sans objet", "not applicable"))}</b> · {e(r.t(why))}</span>'
-            cards_.append(f'<article class="ld" data-g="{reg}" data-w="{int(women)}" data-s="{e(" ".join(words).lower())}">'
-                          f'<header><span class="flag" aria-hidden="true">{flag}</span><a href="{r.url(k)}#gouvernent">{e(cname)}</a></header>'
+            cid = C.SLUGS[k][0 if lang == "fr" else 1] if k in C.SLUGS else k
+            shb = f'<button type="button" class="cx-sh" data-cxs="{cid}" aria-label="{r.t(("Partager", "Share"))} : {e(cname)}" title="{r.t(("Partager", "Share"))}">{CX_SHARE}</button>'
+            cards_.append(f'<article class="ld" id="{cid}" data-g="{reg}" data-w="{int(women)}" data-s="{e(" ".join(words).lower())}">'
+                          f'<header><span class="flag" aria-hidden="true">{flag}</span><a href="{r.url(k)}#gouvernent">{e(cname)}</a>{shb}</header>'
                           f'{rl}<ul>{"".join(rows)}</ul></article>')
         if cards_:
             opts_reg.append(f'<option value="{gi}">{e(r.t(gname))}</option>')
             sid = re.sub(r"[^a-z]+", "-", unicodedata.normalize("NFD", r.t(gname).lower()).encode("ascii", "ignore").decode()).strip("-").replace("-et-", "-")
-            shb = f'<button type="button" class="cx-sh" data-cxs="{sid}" aria-label="{r.t(("Partager cette région", "Share this region"))} : {e(r.t(gname))}" title="{r.t(("Partager", "Share"))}">{CX_SHARE}</button>'
-            sections.append(f'<section class="ld-sec" id="{sid}" data-r="{gi}"><h2 class="sub">{e(r.t(gname))} <span class="aw-n">{len(cards_)}</span>{shb}</h2><div class="ld-grid">{"".join(cards_)}</div></section>')
+            sections.append(f'<section class="ld-sec" id="{sid}" data-r="{gi}"><h2 class="sub">{e(r.t(gname))} <span class="aw-n">{len(cards_)}</span></h2><div class="ld-grid">{"".join(cards_)}</div></section>')
     n_mon = sum(1 for c in ("mon_parl", "mon_abs") for k in K.REGIME.get(c, []))
     opts_g = "".join(f'<option value="{c}">{e(r.t(lab))}</option>' for c, lab, _ in K.REGIME_CATS)
     cred = "".join(f'<li>{e(n)} : <a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph.get("artist") or "Wikimedia Commons")}</a>, {e(ph.get("lic", ""))}</li>' for n, ph in sorted(credits.items()))
@@ -2243,7 +2244,8 @@ def leaders_page(lang):
              "var h=new URLSearchParams(location.search);if(h.get('q')){q.value=h.get('q');run()}})()</script>\n")
     o.append("<script>document.addEventListener('click',function(ev){var b=ev.target.closest('[data-cxs]');if(!b)return;var url=location.origin+location.pathname+'#'+b.dataset.cxs;"
              "if(navigator.share&&matchMedia('(pointer: coarse)').matches){navigator.share({url:url}).catch(function(){});return}"
-             "(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(function(){b.classList.add('done');b.dataset.msg=document.documentElement.lang==='en'?'Link copied':'Lien copié';setTimeout(function(){b.classList.remove('done')},2000)},function(){prompt(document.documentElement.lang==='en'?'Copy this link:':'Copiez ce lien :',url)})})</script>\n")
+             "(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(function(){b.classList.add('done');b.dataset.msg=document.documentElement.lang==='en'?'Link copied':'Lien copié';setTimeout(function(){b.classList.remove('done')},2000)},function(){prompt(document.documentElement.lang==='en'?'Copy this link:':'Copiez ce lien :',url)})});"
+             "if(location.hash){var t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t&&t.classList.contains('ld'))t.classList.add('hl')}</script>\n")
     o.append(footer(r))
     o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
     return path, "".join(o)

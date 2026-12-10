@@ -670,7 +670,7 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .ld-pol b,.ld-coh b{font-weight:600;color:var(--ink)}
 .ld-pol i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
 .ld-coh.on b{color:#8a6a2f}
-.ld-sec .sub{position:relative;padding-right:44px}
-.ld-sec .sub .cx-sh{top:50%;right:0;transform:translateY(-50%);width:36px;height:36px;border-color:var(--line);background:#fff}
-.ld-sec .sub .cx-sh svg{width:16px;height:16px}
+.ld{position:relative;scroll-margin-top:96px}.ld header{padding-right:30px}
+.ld .cx-sh{top:14px;right:10px}
+.ld.hl{border-color:var(--goldf);box-shadow:0 0 0 3px var(--goldbg)}
 .ld-sec{scroll-margin-top:90px}
