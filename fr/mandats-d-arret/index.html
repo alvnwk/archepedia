@@ -18,7 +18,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://archepedia.eu/fr/mandats-d-arret/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/arche.css?v=50">
+<link rel="stylesheet" href="/arche.css?v=51">
 </head>
 <body>
 <p class="notice" role="note"><b>La vie politique change vite.</b> Informations vérifiées le 10 décembre 2026 ; chaque bloc indique sa source. Un doute ? Vérifiez la source avant de vous y fier.</p>
@@ -59,7 +59,7 @@
 <section class="s alt" id="carte"><div class="wrap">
   <h2 class="t">Où ces mandats doivent être exécutés</h2>
   <p class="intro">Parmi les pays couverts par Archè, ceux qui sont tenus d'arrêter une personne visée si elle entre sur leur territoire.</p>
-  <div class="wmap tm" data-src="/map.svg?v=50" data-label="Carte : États tenus d&#x27;exécuter les mandats de la CPI" data-col='{&quot;party&quot;: &quot;#2f6f8f&quot;, &quot;leaving&quot;: &quot;#e0a040&quot;, &quot;withdrew&quot;: &quot;#b9daea&quot;, &quot;out&quot;: &quot;#9b3a30&quot;}'>
+  <div class="wmap tm" data-src="/map.svg?v=51" data-label="Carte : États tenus d&#x27;exécuter les mandats de la CPI" data-col='{&quot;party&quot;: &quot;#2f6f8f&quot;, &quot;leaving&quot;: &quot;#e0a040&quot;, &quot;withdrew&quot;: &quot;#b9daea&quot;, &quot;out&quot;: &quot;#9b3a30&quot;}'>
     <div class="wmap-bar"><span class="wmap-lg">Gris clair : pays sans fiche</span>
       <span class="wmap-v"><button type="button" class="pill" data-view="world" aria-pressed="true">Monde</button><button type="button" class="pill" data-view="europe" aria-pressed="false">Europe</button></span></div>
     <div class="wmap-c"></div>
@@ -96,7 +96,7 @@
   </div>
   <div class="ft-bottom"><span>© 2026 Nova Corporate</span><a href="https://novacorporate.eu/fr/">novacorporate.eu</a><a href="#top">Haut de page</a></div>
 </footer>
-<script src="/arche.js?v=50"></script>
+<script src="/arche.js?v=51"></script>
 <script>(function(){var bs=[].slice.call(document.querySelectorAll('.tm'));if(!bs.length)return;fetch(bs[0].dataset.src).then(function(r){return r.text()}).then(function(t){bs.forEach(function(b){var box=b.querySelector('.wmap-c'),tip=b.querySelector('.wmap-tip'),D=JSON.parse(b.querySelector('script').textContent),col=JSON.parse(b.dataset.col);box.innerHTML=t;var s=box.querySelector('svg');s.setAttribute('role','img');s.setAttribute('aria-label',b.dataset.label);[].forEach.call(s.querySelectorAll('[data-k]'),function(p){var d=D[p.dataset.k];if(!d){p.removeAttribute('class');p.removeAttribute('data-k');return}p.style.setProperty('fill',col[d[2]],'important')});function hide(){tip.hidden=true;[].forEach.call(s.querySelectorAll('.hv'),function(x){x.classList.remove('hv')})}function show(ev,k){hide();var d=D[k];if(!d)return;[].forEach.call(s.querySelectorAll('[data-k="'+k+'"]'),function(x){x.classList.add('hv')});tip.innerHTML='<b></b><span></span><em></em>';tip.children[0].textContent=d[0];tip.children[1].textContent=d[3];tip.children[2].textContent=d[4]||'';tip.hidden=false;var R=b.getBoundingClientRect();tip.style.left=Math.max(6,Math.min(ev.clientX-R.left+14,R.width-tip.offsetWidth-6))+'px';tip.style.top=(ev.clientY-R.top+14)+'px'}s.addEventListener('mousemove',function(ev){var k=ev.target.dataset&&ev.target.dataset.k;if(k)show(ev,k);else hide()});s.addEventListener('mouseleave',hide);s.addEventListener('click',function(ev){var k=ev.target.dataset&&ev.target.dataset.k;if(k&&D[k])location.href=D[k][1]});[].forEach.call(b.querySelectorAll('[data-view]'),function(v){v.addEventListener('click',function(){s.setAttribute('viewBox',s.dataset[v.dataset.view]);b.classList.toggle('eu',v.dataset.view==='europe');[].forEach.call(b.querySelectorAll('[data-view]'),function(o){o.setAttribute('aria-pressed',o===v?'true':'false')})})})})})})()</script>
 <script>document.addEventListener('click',function(ev){var b=ev.target.closest('[data-cxs]');if(!b)return;var url=location.origin+location.pathname+'#'+b.dataset.cxs;if(navigator.share&&matchMedia('(pointer: coarse)').matches){navigator.share({url:url}).catch(function(){});return}(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(function(){b.classList.add('done');b.dataset.msg=document.documentElement.lang==='en'?'Link copied':'Lien copié';setTimeout(function(){b.classList.remove('done')},2000)},function(){prompt(document.documentElement.lang==='en'?'Copy this link:':'Copiez ce lien :',url)})});if(location.hash){var t=document.getElementById(location.hash.slice(1));if(t&&t.classList.contains('aw'))t.classList.add('hl')}</script>
 </body>
