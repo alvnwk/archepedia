@@ -216,7 +216,7 @@ def nav_groups(r):
         ]),
         (("Suivre", "Follow"), [
             (r.url("elections"), ("Prochaines élections", "Upcoming elections")),
-            (r.url("calendar"), ("Calendrier des élections", "Election calendar")),
+            (r.url("calendar"), ("Calendrier politique", "Political calendar"), "nomenu"),
             (r.url("maps"), ("Vu sur les cartes", "Seen on the map")),
             (r.url("warrants"), ("Mandats d'arrêt internationaux", "International arrest warrants")),
             (r.url("updates"), ("Dernières modifications", "Latest changes")),
@@ -232,7 +232,7 @@ def menu_html(r):
     home = "/fr/" if r.lang == "fr" else "/"
     li = f'<li><a href="{home}">{r.t(("Accueil", "Home"))}</a></li>'
     for g, links in nav_groups(r):
-        li += f'<li class="mh" aria-hidden="true">{r.t(g)}</li>' + "".join(f'<li><a href="{h}">{r.t(t)}</a></li>' for h, t in links)
+        li += f'<li class="mh" aria-hidden="true">{r.t(g)}</li>' + "".join(f'<li><a href="{h}">{r.t(t)}</a></li>' for h, t, *fl in links if not fl)
     return (f'    <details class="hd-menu"><summary aria-label="{r.t(("Ouvrir le menu", "Open the menu"))}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg><span>Menu</span></summary>'
             f'<ul>{li}</ul></details><script>{MENU_JS}</script>')
 
@@ -247,7 +247,7 @@ def footer(r, extra_links=""):
         if g[0] == "Comprendre":
             links = links + [(r.url("legal"), ("Mentions légales", "Legal notice"))]
             g = ("Comprendre Archè", "About Archè")
-        cols.append(f'<div class="ft-col"><p class="eyebrow">{r.t(g)}</p>' + "".join(f'<a href="{h}">{r.t(t)}</a>' for h, t in links)
+        cols.append(f'<div class="ft-col"><p class="eyebrow">{r.t(g)}</p>' + "".join(f'<a href="{h}">{r.t(t)}</a>' for h, t, *_fl in links)
                     + ('<a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a>' if g[0] == "Comprendre Archè" else "") + "</div>")
     return f"""<footer class="ft">
   <div class="ft-top">
@@ -869,7 +869,7 @@ def home_page(lang):
     <p class="lead">{r.t(C.HOME['lead'])}</p>
     <p class="lead">{r.t(("Nous vérifions au moins une fois par semaine qu'aucune information ne soit dépassée. Pour savoir ce qui a changé, reportez-vous à la page des ", "We check at least once a week that no information is out of date. To see what has changed, look at the "))}<a href="{r.url('updates')}">{r.t(("dernières modifications", "latest changes"))}</a>{r.t((" ou au bandeau en haut de chaque fiche.", " page or the banner at the top of each profile."))}</p>
     <dl class="facts">{facts}</dl>
-    <div class="tools">{"".join(f'<a class="btn" href="{h}">{r.t(t)}</a>' for _g, ls in nav_groups(r) for h, t in ls)}</div>
+    <div class="tools">{"".join(f'<a class="btn" href="{h}">{r.t(t)}</a>' for _g, ls in nav_groups(r) for h, t, *fl in ls if not fl)}</div>
     <p class="ai-note">{r.t(('Notre position est transparente : voir ', 'Our position is transparent: see '))}<a href="{r.t(('https://novacorporate.eu/fr/ia.html', 'https://novacorporate.eu/ai.html'))}" target="_blank" rel="noopener">{r.t(('notre notice sur l\'IA', 'our notice on AI'))}</a>.</p>
   </div>
 </div>
@@ -904,7 +904,7 @@ def home_page(lang):
 
 
 # ---------------------------------------------------------------------------
-# Calendrier des élections et des grandes échéances (/calendar/, /fr/calendrier/)
+# Calendrier politique : élections et grandes échéances (/calendar/, /fr/calendrier/)
 # Il reprend les « Prochaines échéances » de chaque fiche : rien n'est saisi deux fois.
 # ---------------------------------------------------------------------------
 import re as _re
@@ -1028,7 +1028,7 @@ def calendar_page(lang):
     r = R(lang)
     path = r.url("calendar")
     alt = r.other("calendar")
-    title = r.t(("Calendrier des élections et des grandes échéances · Archè", "Calendar of elections and key dates · Archè"))
+    title = r.t(("Calendrier politique : élections et grandes échéances · Archè", "Political calendar: elections and key dates · Archè"))
     desc = r.t(("Toutes les élections et les grandes échéances politiques à venir dans les pays et les organisations d'Archè, par date, avec leur source.",
                 "Every upcoming election and key political date in the countries and organisations covered by Archè, by date, with its source."))
     items = calendar_items(r)
@@ -1057,9 +1057,9 @@ def calendar_page(lang):
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / {r.t(('Calendrier', 'Calendar'))}</p>
-    <h1 class="t">{r.t(('Calendrier des élections et des grandes échéances', 'Calendar of elections and key dates'))}</h1>
+    <h1 class="t">{r.t(('Calendrier politique', 'Political calendar'))}</h1>
     <p class="lead">{r.t((f"{len(items)} échéances à venir, dont {n_el} élections ou référendums, réunies à partir des fiches de chaque pays et organisation. Chaque date renvoie à la fiche, où elle est sourcée.", f"{len(items)} upcoming dates, including {n_el} elections or referendums, gathered from each country and organisation profile. Each date links to the profile, where it is sourced."))}</p>
-    <div class="tools"><button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
+    <div class="tools"><a class="btn" href="{r.url('elections')}">{r.t(("Seulement les élections nationales, avec compte à rebours →", "National elections only, with countdown →"))}</a><button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
     <p class="print-note">{ui(r, 'print_note', u=path, d=r.t(C.HOME_NEWS['updated']))}</p>
   </div>
 </div>
@@ -1156,7 +1156,7 @@ def updates_page(lang):
         groups.append(f'<div class="grp"><h3 class="sub">{e(r.t(gname))} <span style="font-weight:400;color:var(--mute)">· {len(items)}</span></h3>'
                       f'<div class="updl">{"".join(t for _, t in items)}</div></div>')
     gen = [(r.t(("Accueil", "Home")), home, ["/fr/", "/"], "", "home"),
-           (r.t(("Calendrier des élections", "Election calendar")), r.url("calendar"), [fr.url("calendar"), en.url("calendar")], "", "calendar"),
+           (r.t(("Calendrier politique", "Political calendar")), r.url("calendar"), [fr.url("calendar"), en.url("calendar")], "", "calendar"),
            (r.t(("Comparer les pays", "Compare countries")), r.url("compare"), [fr.url("compare"), en.url("compare")], "", "compare")]
     gen.sort(key=lambda x: norm(x[0]))
     groups.insert(0, f'<div class="grp"><h3 class="sub">{r.t(("Pages générales", "General pages"))} <span style="font-weight:400;color:var(--mute)">· {len(gen)}</span></h3>'
@@ -1457,8 +1457,8 @@ def maps_data(r):
                  ("Quand chaque pays élit-il à nouveau son parlement ou son président ? On retient le prochain scrutin national au suffrage direct ; les élections locales et européennes, les référendums et les présidents élus par le parlement ne sont pas comptés.",
                   "When does each country next elect its parliament or president? The map shows the next direct national vote; local and European elections, referendums and presidents chosen by parliament are not counted."),
                  K.ELEC_CATS, ed,
-                 ("Source : les échéances indiquées dans chaque fiche Archè et le calendrier des élections. Une élection anticipée peut avancer ces dates.",
-                  "Source: the dates given in each Archè profile and the election calendar. A snap election can bring these dates forward.")))
+                 ("Source : les échéances indiquées dans chaque fiche Archè et le calendrier politique. Une élection anticipée peut avancer ces dates.",
+                  "Source: the dates given in each Archè profile and the political calendar. A snap election can bring these dates forward.")))
     # 7. indice de démocratie
     dd = {}
     for k in keys:
