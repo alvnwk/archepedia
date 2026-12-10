@@ -16,7 +16,11 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
+<<<<<<< Updated upstream
 V = "45"
+=======
+V = "40"
+>>>>>>> Stashed changes
 
 
 def norm(t):
@@ -207,7 +211,7 @@ MENU_JS = ("(function(){var m=document.querySelector('.hd-menu');if(!m)return;va
 def menu_html(r):
     home = "/fr/" if r.lang == "fr" else "/"
     links = [(home, ("Accueil", "Home")), (home + "#pays", ("Choisir un pays", "Choose a country")), (r.url("compare"), ("Comparer les pays", "Compare countries")),
-             (r.url("calendar"), ("Calendrier des élections", "Election calendar")), (r.url("maps"), ("Vu sur les cartes", "Seen on the map")), (r.url("understand"), ("Comprendre", "Understand")),
+             (r.url("calendar"), ("Calendrier des élections", "Election calendar")), (r.url("maps"), ("Vu sur les cartes", "Seen on the map")), (r.url("understand"), ("Comprendre", "Understand")), (r.url("warrants"), ("Mandats d'arrêt internationaux", "International arrest warrants")),
              (r.url("updates"), ("Dernières modifications", "Latest changes"))]
     li = "".join(f'<li><a href="{h}">{r.t(t)}</a></li>' for h, t in links)
     return (f'    <details class="hd-menu"><summary aria-label="{r.t(("Ouvrir le menu", "Open the menu"))}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg><span>Menu</span></summary>'
@@ -225,7 +229,11 @@ def footer(r, extra_links=""):
     return f"""<footer class="ft">
   <div class="ft-top">
     <div class="ft-brand">{ARCHE_MARK}<p>{ui(r, 'ft')}</p></div>
+<<<<<<< Updated upstream
     <div class="ft-col"><p class="eyebrow">Pages</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('understand')}">{r.t(('Comprendre', 'Understand'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a><a href="{r.url('method')}">{r.t(('Méthode et neutralité', 'Method and neutrality'))}</a>{extra_links}</div>
+=======
+    <div class="ft-col"><p class="eyebrow">Pages</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('understand')}">{r.t(('Comprendre', 'Understand'))}</a><a href="{r.url('warrants')}">{r.t(("Mandats d'arrêt", 'Arrest warrants'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a>{extra_links}</div>
+>>>>>>> Stashed changes
     <div class="ft-col"><p class="eyebrow">Nova</p><a href="{nova}">Nova Corporate</a><a href="{arche_nova}">{r.t(('Le projet Archè', 'About the project'))}</a><a href="{ventures}">{ui(r, 'projects')}</a><a href="{NOVA}{'/fr/escld.html' if r.lang == 'fr' else '/escld.html'}">ESCLD</a><a href="{nova_legal}">{r.t(('Mentions légales de Nova', 'Nova legal notice'))}</a></div>
     <div class="ft-col"><p class="eyebrow">Archè</p><a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a><a href="{legal}">{r.t(('Mentions légales', 'Legal notice'))}</a></div>
   </div>
@@ -258,8 +266,8 @@ def person(r, p, lead=False):
     if p.get("facts"):
         dl = "<dl>" + "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}</dd></div>" for k, v in p["facts"]) + "</dl>"
     return f"""    <article class="person{' lead2' if lead else ''}">
-      {fig}
-      <div class="b"><span class="k">{e(r.t(p['role']))}</span><h3>{e(r.t(p['name']))}</h3>
+      {fig.replace('</figure>', _aw_flag(r, p, 'on-fig') + '</figure>') if fig else ''}
+      <div class="b">{_aw_flag(r, p, 'on-txt' if fig else '')}<span class="k">{e(r.t(p['role']))}</span><h3>{e(r.t(p['name']))}</h3>
         <p>{e(r.t(p['text']))}</p>{dl}
         {cr}</div>
     </article>
@@ -1779,6 +1787,152 @@ def search_index(lang):
 # ---------------------------------------------------------------------------
 # Mentions légales d'Archè (/fr/mentions-legales/, /legal-notice/)
 # ---------------------------------------------------------------------------
+# Mandats d'arrêt internationaux (/fr/mandats-d-arret/, /arrest-warrants/) : données dans c_mandats.py
+# ---------------------------------------------------------------------------
+import c_mandats as W  # noqa: E402
+C.SLUGS.setdefault("warrants", ("mandats-d-arret", "arrest-warrants"))
+_SIT = {s[0]: s for s in W.SITUATIONS}
+
+
+def _aw_flag(r, p, cls=""):
+    """Mention sous le portrait d'une personne visée par un mandat de la CPI encore en cours."""
+    nm = p["name"] if isinstance(p["name"], str) else p["name"][1]
+    wid = W.BADGE.get(nm)
+    if not wid:
+        return ""
+    return (f'<p class="aw-flag {cls}"><span aria-hidden="true">🚨</span> <a href="{r.url("warrants")}#{wid}">'
+            f'{r.t(("Mandat d’arrêt international en cours", "International arrest warrant outstanding"))}</a></p>')
+
+
+def warrants_page(lang):
+    r = R(lang)
+    path = r.url("warrants")
+    alt = r.other("warrants")
+    title = r.t(("Mandats d'arrêt internationaux : qui est recherché par la Cour pénale internationale · Archè", "International arrest warrants: who is wanted by the International Criminal Court · Archè"))
+    desc = r.t(("Les mandats d'arrêt publics de la Cour pénale internationale : les personnes recherchées, les charges, leur statut, les États tenus de les arrêter et ceux qui ne l'ont pas fait.",
+                "The International Criminal Court's public arrest warrants: who is wanted, the charges, their status, the states bound to arrest them and those that did not."))
+    home = "/fr/" if lang == "fr" else "/"
+    fug = [w for w in W.WANTED if w[6] == "fug"]
+    n_fug = len(fug)
+    sep = " : " if lang == "fr" else ": "
+
+    def kname(k):
+        return _kname(r, k)
+
+    def card(w):
+        wid, nm, role, sit, d, ch, st, note, k = w
+        stl = (r.t(("Décès signalé, procédure non close", "Reported dead, case not closed")), "dead") if st == "dead" else (r.t(("En fuite", "At large")), "fug")
+        links = []
+        if k:
+            links.append(f'<a href="{r.url(k)}#gouvernent">{r.t(("Fiche ", ""))}{e(kname(k))}{r.t(("", " profile"))}</a>')
+        nt = f'<p class="aw-note">{e(r.t(note))}</p>' if note else ""
+        lk = f'<p class="aw-links">{" · ".join(links)}</p>' if links else ""
+        return (f'<article class="card aw" id="{wid}"><div class="aw-top"><span class="aw-st {stl[1]}">{stl[0]}</span><time>{r.t(("Mandat du ", "Warrant of "))}{e(r.t(d))}</time></div>'
+                f'<h3>{e(r.t(nm))}</h3><p class="aw-role">{e(r.t(role))}</p><p><b>{r.t(("Charges", "Charges"))}{sep}</b>{e(r.t(ch))}</p>{nt}{lk}'
+                f'<button type="button" class="cx-sh" data-cxs="{wid}" aria-label="{r.t(("Partager ce mandat", "Share this warrant"))}" title="{r.t(("Partager", "Share"))}">{CX_SHARE}</button></article>')
+
+    groups = []
+    for sid, sname, sk, sdesc in W.SITUATIONS:
+        ws = [w for w in W.WANTED if w[3] == sid]
+        if not ws:
+            continue
+        sl = f' <a class="aw-sk" href="{r.url(sk)}">{r.t(("Voir la fiche", "See the profile"))} →</a>' if sk else ""
+        groups.append(f'<div class="aw-grp"><h3 class="sub">{e(r.t(sname))} <span class="aw-n">{len(ws)}</span></h3><p class="aw-sd">{e(r.t(sdesc))}{sl}</p>'
+                      f'<div class="aw-list">{"".join(card(w) for w in ws)}</div></div>')
+    held = "".join(f'<div class="card"><span class="k">{e(r.t(_SIT[s][1]))}</span><h3>{e(r.t(n))}</h3><p class="aw-role">{e(r.t(ro))}</p><p>{e(r.t(t))}</p></div>' for n, ro, s, t in W.HELD)
+    na = "".join(f'<div class="card"><time>{e(r.t(d))}</time><h3>{(f"<a href={chr(34)}{r.url(k)}{chr(34)}>{e(r.t(c))}</a>") if k else e(r.t(c))}</h3><p>{e(r.t(t))}</p></div>' for d, c, k, t in W.NOT_ARRESTED)
+    # carte
+    cat = {k: "party" for k in _map_keys()}
+    cat.update({k: "out" for k in W.NOT_PARTY})
+    cat.update({k: "leaving" for k in W.LEAVING})
+    cat.update({k: "withdrew" for k in W.WITHDREW})
+    lab = {c: r.t(n) for c, n, _ in W.MAP_CATS}
+    D = {k: [kname(k), r.url(k), cat[k], lab[cat[k]], ""] for k in _map_keys()}
+    counts = {c: sum(1 for v in cat.values() if v == c) for c, *_ in W.MAP_CATS}
+    col = {c: colr for c, _, colr in W.MAP_CATS}
+    lg = "".join(f'<li><i style="background:{colr}"></i>{e(r.t(name))} <b>{counts[c]}</b></li>' for c, name, colr in W.MAP_CATS)
+    data = json.dumps(D, ensure_ascii=False).replace("</", "<\\/")
+    srcs = " · ".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(r.t(l))}</a>' for l, u in W.SOURCES)
+    info = [
+        (("Qu'est-ce qu'un mandat d'arrêt ?", "What is an arrest warrant?"), ("Une décision de juges qui ordonne d'arrêter une personne et de la remettre à la justice. La Cour pénale internationale en délivre quand il existe des « motifs raisonnables de croire » qu'une personne a commis un génocide, un crime contre l'humanité, un crime de guerre ou un crime d'agression.", "A decision by judges ordering that a person be arrested and handed over to justice. The International Criminal Court issues one when there are \"reasonable grounds to believe\" that a person committed genocide, crimes against humanity, war crimes or the crime of aggression.")),
+        (("Un mandat n'est pas une condamnation", "A warrant is not a conviction"), ("Toute personne visée est présumée innocente. Les charges doivent encore être confirmées puis prouvées lors d'un procès, et la Cour ne juge personne en son absence.", "Everyone named is presumed innocent. The charges must still be confirmed and then proven at trial, and the Court tries no one in their absence.")),
+        (("Qui doit arrêter ?", "Who must make the arrest?"), ("La Cour n'a pas de police. Elle dépend des 125 États parties au Statut de Rome, tenus d'arrêter les personnes visées qui se trouvent sur leur territoire. Les autres États n'y sont pas obligés.", "The Court has no police force. It relies on the 125 states parties to the Rome Statute, which must arrest wanted persons on their territory. Other states are under no such obligation.")),
+        (("Une liste incomplète par nature", "An incomplete list by nature"), ("Certains mandats sont délivrés sous scellés, pour ne pas alerter la personne visée. Ils n'apparaissent ici qu'une fois rendus publics par la Cour.", "Some warrants are issued under seal so as not to alert the person concerned. They appear here only once the Court makes them public.")),
+    ]
+    infos = "".join(f'<div class="card"><h3>{e(r.t(a))}</h3><p>{e(r.t(b))}</p></div>' for a, b in info)
+    toc = [("savoir", ("Ce qu'il faut savoir", "Key facts")), ("en-cours", ("Mandats en cours", "Outstanding warrants")), ("arretes", ("Personnes arrêtées", "People in custody")),
+           ("carte", ("Qui doit arrêter", "Who must arrest")), ("sans-arrestation", ("Visites sans arrestation", "Visits without arrest")), ("autres", ("Autres mandats", "Other warrants")), ("sources", ("Sources", "Sources"))]
+    o = [head(r, title, desc, path, alt)]
+    o.append(f'<p class="notice" role="note">{ui(r, "notice", d=r.t(W.DATE))}</p>\n\n')
+    o.append(header(r, "", alt, r.t(("Mandats d'arrêt", "Arrest warrants"))))
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap">
+    <p class="crumb"><a href="{home}">Archè</a> / {r.t(("Mandats d'arrêt internationaux", "International arrest warrants"))}</p>
+    <h1 class="t">{r.t(("Mandats d'arrêt internationaux", "International arrest warrants"))}</h1>
+    <p class="lead">{r.t((f"Les personnes visées par un mandat d'arrêt public de la Cour pénale internationale : {n_fug} sont aujourd'hui en fuite, dont un chef d'État en exercice et un chef de gouvernement. Pour chacune, les charges retenues par la Cour, son statut et les États tenus de l'arrêter.", f"People named in a public arrest warrant from the International Criminal Court: {n_fug} are currently at large, including a sitting head of state and a head of government. For each, the charges brought by the Court, their status and the states bound to arrest them."))}</p>
+  </div>
+</div>
+<nav class="secnav" aria-label="{r.t(("Sections de la page", "Page sections"))}"><div class="wrap">{"".join(f'<a href="#{a}">{e(r.t(b))}</a>' for a, b in toc)}</div></nav>
+<main>
+<section class="s" id="savoir"><div class="wrap">
+  <h2 class="t">{r.t(("Ce qu'il faut savoir", "Key facts"))}</h2>
+  <div class="grid2">{infos}</div>
+  <div class="callout"><b>{r.t(("Présomption d'innocence.", "Presumption of innocence."))}</b> {r.t(("Archè reprend les charges telles que formulées par la Cour, sans les commenter. Les personnes visées et leurs gouvernements contestent souvent ces accusations ou la compétence de la Cour.", "Archè reports the charges as worded by the Court, without comment. Those named and their governments often dispute the accusations or the Court's jurisdiction."))}</div>
+  <p class="src">{r.t(("Voir aussi la fiche ", "See also the "))}<a href="{r.url("icc")}">{r.t(("Cour pénale internationale", "International Criminal Court profile"))}</a>{r.t((" et la page ", " and the "))}<a href="{r.url("understand")}">{r.t(("Comprendre", "Understand page"))}</a>.</p>
+</div></section>
+<section class="s alt" id="en-cours"><div class="wrap">
+  <h2 class="t">{r.t(("Mandats en cours", "Outstanding warrants"))}</h2>
+  <p class="intro">{r.t((f"{n_fug} personnes visées par un mandat public de la Cour n'ont pas été arrêtées, classées par enquête. Les fonctions indiquées sont celles d'aujourd'hui ou, à défaut, celles exercées au moment des faits.", f"{n_fug} people named in a public Court warrant have not been arrested, grouped by investigation. Positions shown are current ones or, failing that, those held at the time."))}</p>
+  {"".join(groups)}
+</div></section>
+<section class="s" id="arretes"><div class="wrap">
+  <h2 class="t">{r.t(("Personnes arrêtées dont l'affaire est en cours", "People in custody whose case is ongoing"))}</h2>
+  <p class="intro">{r.t(("Depuis 2002, la Cour a inculpé publiquement 76 personnes. Voici celles qui ont été arrêtées et dont le procès ou l'appel n'est pas terminé.", "Since 2002 the Court has publicly indicted 76 people. These are the ones who have been arrested and whose trial or appeal is not over."))}</p>
+  <div class="grid3">{held}</div>
+</div></section>
+<section class="s alt" id="carte"><div class="wrap">
+  <h2 class="t">{r.t(("Où ces mandats doivent être exécutés", "Where these warrants must be enforced"))}</h2>
+  <p class="intro">{r.t(("Parmi les pays couverts par Archè, ceux qui sont tenus d'arrêter une personne visée si elle entre sur leur territoire.", "Among the countries covered by Archè, those bound to arrest a wanted person who enters their territory."))}</p>
+  <div class="wmap tm" data-src="/map.svg?v={V}" data-label="{e(r.t(("Carte : États tenus d'exécuter les mandats de la CPI", "Map: states bound to enforce ICC warrants")))}" data-col='{e(json.dumps(col))}'>
+    <div class="wmap-bar"><span class="wmap-lg">{r.t(("Gris clair : pays sans fiche", "Light grey: no profile yet"))}</span>
+      <span class="wmap-v"><button type="button" class="pill" data-view="world" aria-pressed="true">{r.t(("Monde", "World"))}</button><button type="button" class="pill" data-view="europe" aria-pressed="false">Europe</button></span></div>
+    <div class="wmap-c"></div>
+    <div class="wmap-tip" hidden></div>
+    <script type="application/json">{data}</script>
+  </div>
+  <ul class="clean tm-lg">{lg}</ul>
+  <p class="src">{r.t(("Sources", "Sources"))}{sep}<a href="{W.ICC_STATES}" target="_blank" rel="noopener">{r.t(("Wikipédia, États parties au Statut de Rome", "Wikipedia, states parties to the Rome Statute"))}</a>. {r.t(("Les talibans contestent l'adhésion de l'Afghanistan, qui reste juridiquement membre.", "The Taliban dispute Afghanistan's membership, which legally remains in force."))}</p>
+</div></section>
+<section class="s" id="sans-arrestation"><div class="wrap">
+  <h2 class="t">{r.t(("Visites sans arrestation", "Visits without arrest"))}</h2>
+  <p class="intro">{r.t(("Des personnes visées se sont rendues dans des États membres de la Cour sans y être arrêtées. La Cour peut alors constater un manquement et le signaler à l'Assemblée des États parties, mais elle n'a pas de moyen de sanction.", "Wanted persons have travelled to member states of the Court without being arrested. The Court can then find a failure to comply and report it to the Assembly of States Parties, but it has no means of sanction."))}</p>
+  <div class="grid3">{na}</div>
+  <p class="src">{r.t(("Sources", "Sources"))}{sep}<a href="{W.ICC_STATES}" target="_blank" rel="noopener">{r.t(("Wikipédia, États parties et retraits", "Wikipedia, states parties and withdrawals"))}</a>, <a href="{W.W_LIST}" target="_blank" rel="noopener">{r.t(("Wikipédia, personnes inculpées par la CPI", "Wikipedia, people indicted by the ICC"))}</a>.</p>
+</div></section>
+<section class="s alt" id="autres"><div class="wrap">
+  <h2 class="t">{r.t(("Les autres mandats internationaux", "Other international warrants"))}</h2>
+  <div class="grid2">
+    <div class="card"><h3>{r.t(("Les mandats nationaux", "National warrants"))}</h3><p>{r.t(("Des juges nationaux peuvent aussi viser des dirigeants étrangers, au nom de la compétence universelle (c'est le cas en France, en Allemagne ou en Argentine). Ces mandats ne s'imposent qu'au pays qui les délivre ; ils ne figurent pas ici, faute de liste officielle complète.", "National judges can also target foreign leaders under universal jurisdiction (as in France, Germany or Argentina). Such warrants bind only the issuing country; they are not listed here, as no complete official list exists."))}</p></div>
+    <div class="card"><h3>{r.t(("Les notices rouges d'Interpol", "Interpol red notices"))}</h3><p>{r.t(("Une notice rouge n'est pas un mandat : c'est une demande de localisation diffusée à la police des autres pays, à partir d'un mandat national. La plupart ne sont pas publiques, et Interpol refuse celles qui ont un caractère politique.", "A red notice is not a warrant: it is a request to locate a person, circulated to other countries' police on the basis of a national warrant. Most are not public, and Interpol refuses those of a political nature."))}</p></div>
+  </div>
+</div></section>
+<section class="s" id="sources"><div class="wrap">
+  <h2 class="t">{r.t(("Sources", "Sources"))}</h2>
+  <p class="cx-src aw-srcs">{srcs}</p>
+  <p class="src">{r.t(("Liste établie à partir des mandats publics de la Cour pénale internationale. Mise à jour le ", "List compiled from the International Criminal Court's public warrants. Updated on "))}{e(r.t(W.DATE))}.</p>
+</div></section>
+</main>
+""")
+    o.append(footer(r))
+    share_js = ("document.addEventListener('click',function(ev){var b=ev.target.closest('[data-cxs]');if(!b)return;var url=location.origin+location.pathname+'#'+b.dataset.cxs;"
+                "if(navigator.share&&matchMedia('(pointer: coarse)').matches){navigator.share({url:url}).catch(function(){});return}"
+                "(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(function(){b.classList.add('done');b.dataset.msg=document.documentElement.lang==='en'?'Link copied':'Lien copié';setTimeout(function(){b.classList.remove('done')},2000)},function(){prompt(document.documentElement.lang==='en'?'Copy this link:':'Copiez ce lien :',url)})});"
+                "if(location.hash){var t=document.getElementById(location.hash.slice(1));if(t&&t.classList.contains('aw'))t.classList.add('hl')}")
+    o.append(f'<script src="/arche.js?v={V}"></script>\n<script>{MAPS_JS}</script>\n<script>{share_js}</script>\n</body>\n</html>\n')
+    return path, "".join(o)
+
+
+# ---------------------------------------------------------------------------
 C.SLUGS.setdefault("legal", ("mentions-legales", "legal-notice"))
 LEGAL_DATE = ("8 décembre 2026", "8 December 2026")
 MAIL_A = '<a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a>'
@@ -2101,6 +2255,7 @@ def main():
         write(*legal_page(lang))
         write(*method_page(lang))
         write(*understand_page(lang))
+        write(*warrants_page(lang))
         (ROOT / f"search-{lang}.json").write_text(json.dumps(search_index(lang), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     map_svg()
     verification_json()
