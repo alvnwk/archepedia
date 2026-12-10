@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "49"
+V = "50"
 
 
 def norm(t):
@@ -2107,6 +2107,21 @@ def _lphoto(k, name):
 
 
 _LPIDX = {}
+import c_dirigeants as DR  # noqa: E402
+_LGOV = re.compile(r"^(Premier ministre|Première ministre|Chancelier|Président du gouvernement|Président du Conseil|Présidente du Conseil|Taoiseach|Chef du gouvernement|Cheffe du gouvernement|Gouvernement$|Vice-président et Premier ministre|Prince héritier)")
+
+
+def _lrole(k, key, reg, has_gov):
+    """Rôle et attributions d'une fonction : précision propre au pays, sinon modèle selon le type de fonction et le régime."""
+    if (k, key) in DR.OVR:
+        return DR.OVR[(k, key)]
+    if _LGOV.search(key):
+        typ = "gov"
+    elif "et du gouvernement" in key or (not has_gov and reg in ("rep_pres", "mil", "mon_abs")):
+        typ = "both"
+    else:
+        typ = "state"
+    return DR.ROLE.get((typ, reg)) or DR.ROLE.get((typ, "rep_parl"), ("", ""))
 
 
 def _lwoman(k, name, key):
@@ -2158,9 +2173,24 @@ def leaders_page(lang):
                     av = f'<span class="ld-ini" aria-hidden="true">{e(ini)}</span>'
                 words += [nm, r.t(x["k"])]
                 dd = f'<small>{e(r.t(x["d"]))}</small>' if r.t(x["d"]) else ""
+                role = _lrole(k, x["k"][0], regime_of.get(k, ""), any(_LGOV.search(y["k"][0]) for y in ls))
+                if r.t(role):
+                    dd += f'<small class="ld-role">{e(r.t(role))}</small>'
                 rows.append(f'<li>{av}<div><span class="k">{e(r.t(x["k"]))}</span><b>{e(nm)}</b>{dd}</div></li>')
             reg = regime_of.get(k, "")
             rl = f'<span class="ld-reg">{e(r.t(rlabel[reg]))}</span>' if reg else ""
+            oc = K.ORIENT.get(k)
+            if oc:
+                cat = next(c for c in K.ORIENT_CATS if c[0] == oc[0])
+                who = oc[1] if lang == "fr" else _orient_en(oc[1])
+                rl += (f'<span class="ld-pol"><i style="background:{cat[2]}" aria-hidden="true"></i>{r.t(("Couleur politique", "Political colour"))}{r.t((" : ", ": "))}<b>{e(r.t(cat[1]))}</b> · {e(who)}</span>')
+            if k in DR.COHAB:
+                yes, cf, ce = DR.COHAB[k]
+                rl += f'<span class="ld-coh{" on" if yes else ""}">{r.t(("Cohabitation", "Cohabitation"))}{r.t((" : ", ": "))}<b>{r.t(("oui", "yes") if yes else ("non", "no"))}</b> · {e(r.t((cf, ce)))}</span>'
+            elif reg:
+                why = DR.NO_COHAB_OVR.get(k) or DR.NO_COHAB.get(reg)
+                if why:
+                    rl += f'<span class="ld-coh">{r.t(("Cohabitation", "Cohabitation"))}{r.t((" : ", ": "))}<b>{r.t(("sans objet", "not applicable"))}</b> · {e(r.t(why))}</span>'
             cards_.append(f'<article class="ld" data-g="{reg}" data-w="{int(women)}" data-s="{e(" ".join(words).lower())}">'
                           f'<header><span class="flag" aria-hidden="true">{flag}</span><a href="{r.url(k)}#gouvernent">{e(cname)}</a></header>'
                           f'{rl}<ul>{"".join(rows)}</ul></article>')
