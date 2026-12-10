@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "53"
+V = "54"
 
 
 def norm(t):
@@ -215,6 +215,7 @@ def nav_groups(r):
             (r.url("france") + "#trouver", ("Trouver mes élus (France)", "Find my representatives (France)")),
         ]),
         (("Suivre", "Follow"), [
+            (r.url("elections"), ("Prochaines élections", "Upcoming elections")),
             (r.url("calendar"), ("Calendrier des élections", "Election calendar")),
             (r.url("maps"), ("Vu sur les cartes", "Seen on the map")),
             (r.url("warrants"), ("Mandats d'arrêt internationaux", "International arrest warrants")),
@@ -2131,6 +2132,63 @@ def _lwoman(k, name, key):
     return any(n and n in w for ws in K.WOMEN.values() for w in ws.values())
 
 
+def _ld_card(r, k, credits, regime_of=None, rlabel=None):
+    """Carte d'un pays (dirigeants, régime, couleur politique, cohabitation), pour Dirigeants du monde et les pages d'élection."""
+    regime_of = regime_of or {kk: cat for cat, ks in K.REGIME.items() for kk in ks}
+    rlabel = rlabel or {c: lab for c, lab, _ in K.REGIME_CATS}
+    ls = leaders_of(k)
+    d = _cdata(k)
+    cname = r.t(d["name"])
+    flag = "".join(f'<span style="background:{c}"></span>' for c in d["flag"][:3])
+    rows, women, seen, words = [], False, set(), [cname]
+    n_lead = n_fem = 0
+    for x in ls:
+        nm = r.t(x["name"])
+        w = _lwoman(k, x["name"][0], x["k"][0])
+        women = women or w
+        key_ = _lclean(x["name"][1])
+        if key_ not in seen:
+            n_lead += 1
+            n_fem += w
+            seen.add(key_)
+        ph, pn = _lphoto(k, x["name"])
+        if ph:
+            credits[pn] = ph
+            av = f'<img src="{e(ph["thumb"].split("?")[0])}" alt="" loading="lazy" width="44" height="44">'
+        else:
+            ini = "".join(p[0] for p in _lclean(nm).replace("-", " ").split()[:2] if p[:1].isalpha()).upper() or "·"
+            av = f'<span class="ld-ini" aria-hidden="true">{e(ini)}</span>'
+        words += [nm, r.t(x["k"])]
+        dd = f'<small>{e(r.t(x["d"]))}</small>' if r.t(x["d"]) else ""
+        role = _lrole(k, x["k"][0], regime_of.get(k, ""), any(_LGOV.search(y["k"][0]) for y in ls))
+        if r.t(role):
+            dd += f'<small class="ld-role">{e(r.t(role))}</small>'
+        wid = W.BADGE.get(_lclean(x["name"][1]))
+        aw = (f'<a class="ld-aw" href="{r.url("warrants")}#{wid}" title="{r.t(("Mandat d’arrêt international en cours", "International arrest warrant outstanding"))}">'
+              f'<span aria-hidden="true">🚨</span><span class="vh">{r.t(("Mandat d’arrêt international en cours", "International arrest warrant outstanding"))}</span></a> ') if wid else ""
+        rows.append(f'<li>{av}<div><span class="k">{e(r.t(x["k"]))}</span><b>{aw}{e(nm)}</b>{dd}</div></li>')
+    reg = regime_of.get(k, "")
+    rl = f'<span class="ld-reg">{e(r.t(rlabel[reg]))}</span>' if reg else ""
+    oc = K.ORIENT.get(k)
+    if oc:
+        cat = next(c for c in K.ORIENT_CATS if c[0] == oc[0])
+        who = oc[1] if r.lang == "fr" else _orient_en(oc[1])
+        rl += (f'<span class="ld-pol"><i style="background:{cat[2]}" aria-hidden="true"></i>{r.t(("Couleur politique", "Political colour"))}{r.t((" : ", ": "))}<b>{e(r.t(cat[1]))}</b> · {e(who)}</span>')
+    if k in DR.COHAB:
+        yes, cf, ce = DR.COHAB[k]
+        rl += f'<span class="ld-coh{" on" if yes else ""}">{r.t(("Cohabitation", "Cohabitation"))}{r.t((" : ", ": "))}<b>{r.t(("oui", "yes") if yes else ("non", "no"))}</b> · {e(r.t((cf, ce)))}</span>'
+    elif reg:
+        why = DR.NO_COHAB_OVR.get(k) or DR.NO_COHAB.get(reg)
+        if why:
+            rl += f'<span class="ld-coh">{r.t(("Cohabitation", "Cohabitation"))}{r.t((" : ", ": "))}<b>{r.t(("sans objet", "not applicable"))}</b> · {e(r.t(why))}</span>'
+    cid = C.SLUGS[k][0 if r.lang == "fr" else 1] if k in C.SLUGS else k
+    shb = f'<button type="button" class="cx-sh" data-cxs="{cid}" aria-label="{r.t(("Partager", "Share"))} : {e(cname)}" title="{r.t(("Partager", "Share"))}">{CX_SHARE}</button>'
+    html_ = (f'<article class="ld" id="{cid}" data-g="{reg}" data-w="{int(women)}" data-s="{e(" ".join(words).lower())}">'
+                  f'<header><span class="flag" aria-hidden="true">{flag}</span><a href="{r.url(k)}#gouvernent">{e(cname)}</a>{shb}</header>'
+                  f'{rl}<ul>{"".join(rows)}</ul></article>')
+    return html_, n_lead, n_fem
+
+
 def leaders_page(lang):
     r = R(lang)
     path = r.url("leaders")
@@ -2147,58 +2205,13 @@ def leaders_page(lang):
     for gi, (gname, ks) in enumerate(C.GROUPS[:5]):
         cards_ = []
         for k in ks:
-            ls = leaders_of(k)
-            if not ls:
+            if not leaders_of(k):
                 continue
             n_country += 1
-            d = _cdata(k)
-            cname = r.t(d["name"])
-            flag = "".join(f'<span style="background:{c}"></span>' for c in d["flag"][:3])
-            rows, women, seen, words = [], False, set(), [cname]
-            for x in ls:
-                nm = r.t(x["name"])
-                w = _lwoman(k, x["name"][0], x["k"][0])
-                women = women or w
-                key_ = _lclean(x["name"][1])
-                if key_ not in seen:
-                    n_lead += 1
-                    n_fem += w
-                    seen.add(key_)
-                ph, pn = _lphoto(k, x["name"])
-                if ph:
-                    credits[pn] = ph
-                    av = f'<img src="{e(ph["thumb"].split("?")[0])}" alt="" loading="lazy" width="44" height="44">'
-                else:
-                    ini = "".join(p[0] for p in _lclean(nm).replace("-", " ").split()[:2] if p[:1].isalpha()).upper() or "·"
-                    av = f'<span class="ld-ini" aria-hidden="true">{e(ini)}</span>'
-                words += [nm, r.t(x["k"])]
-                dd = f'<small>{e(r.t(x["d"]))}</small>' if r.t(x["d"]) else ""
-                role = _lrole(k, x["k"][0], regime_of.get(k, ""), any(_LGOV.search(y["k"][0]) for y in ls))
-                if r.t(role):
-                    dd += f'<small class="ld-role">{e(r.t(role))}</small>'
-                wid = W.BADGE.get(_lclean(x["name"][1]))
-                aw = (f'<a class="ld-aw" href="{r.url("warrants")}#{wid}" title="{r.t(("Mandat d’arrêt international en cours", "International arrest warrant outstanding"))}">'
-                      f'<span aria-hidden="true">🚨</span><span class="vh">{r.t(("Mandat d’arrêt international en cours", "International arrest warrant outstanding"))}</span></a> ') if wid else ""
-                rows.append(f'<li>{av}<div><span class="k">{e(r.t(x["k"]))}</span><b>{aw}{e(nm)}</b>{dd}</div></li>')
-            reg = regime_of.get(k, "")
-            rl = f'<span class="ld-reg">{e(r.t(rlabel[reg]))}</span>' if reg else ""
-            oc = K.ORIENT.get(k)
-            if oc:
-                cat = next(c for c in K.ORIENT_CATS if c[0] == oc[0])
-                who = oc[1] if lang == "fr" else _orient_en(oc[1])
-                rl += (f'<span class="ld-pol"><i style="background:{cat[2]}" aria-hidden="true"></i>{r.t(("Couleur politique", "Political colour"))}{r.t((" : ", ": "))}<b>{e(r.t(cat[1]))}</b> · {e(who)}</span>')
-            if k in DR.COHAB:
-                yes, cf, ce = DR.COHAB[k]
-                rl += f'<span class="ld-coh{" on" if yes else ""}">{r.t(("Cohabitation", "Cohabitation"))}{r.t((" : ", ": "))}<b>{r.t(("oui", "yes") if yes else ("non", "no"))}</b> · {e(r.t((cf, ce)))}</span>'
-            elif reg:
-                why = DR.NO_COHAB_OVR.get(k) or DR.NO_COHAB.get(reg)
-                if why:
-                    rl += f'<span class="ld-coh">{r.t(("Cohabitation", "Cohabitation"))}{r.t((" : ", ": "))}<b>{r.t(("sans objet", "not applicable"))}</b> · {e(r.t(why))}</span>'
-            cid = C.SLUGS[k][0 if lang == "fr" else 1] if k in C.SLUGS else k
-            shb = f'<button type="button" class="cx-sh" data-cxs="{cid}" aria-label="{r.t(("Partager", "Share"))} : {e(cname)}" title="{r.t(("Partager", "Share"))}">{CX_SHARE}</button>'
-            cards_.append(f'<article class="ld" id="{cid}" data-g="{reg}" data-w="{int(women)}" data-s="{e(" ".join(words).lower())}">'
-                          f'<header><span class="flag" aria-hidden="true">{flag}</span><a href="{r.url(k)}#gouvernent">{e(cname)}</a>{shb}</header>'
-                          f'{rl}<ul>{"".join(rows)}</ul></article>')
+            h_, nl, nf = _ld_card(r, k, credits, regime_of, rlabel)
+            n_lead += nl
+            n_fem += nf
+            cards_.append(h_)
         if cards_:
             opts_reg.append(f'<option value="{gi}">{e(r.t(gname))}</option>')
             sid = re.sub(r"[^a-z]+", "-", unicodedata.normalize("NFD", r.t(gname).lower()).encode("ascii", "ignore").decode()).strip("-").replace("-et-", "-")
@@ -2252,6 +2265,248 @@ def leaders_page(lang):
     o.append(footer(r))
     o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
     return path, "".join(o)
+
+
+# ---------------------------------------------------------------------------
+# Prochaines élections (/fr/prochaines-elections/, /upcoming-elections/) et une page par pays
+# (/fr/prochaines-elections/<pays>/) : tirées des rubriques « À venir » des fiches ; heures dans c_elections.py.
+# ---------------------------------------------------------------------------
+import c_elections as EL  # noqa: E402
+import datetime as _dt  # noqa: E402
+C.SLUGS.setdefault("elections", ("prochaines-elections", "upcoming-elections"))
+_EL_LOCAL_EN = re.compile(r"(local|municipal|regional|provincial|governor|departmental|inauguration|by-election|partial|primar|Council for|State of|Popular votes|possible|^European elections$)", re.I)
+_DAYS = (("lundi", "Monday"), ("mardi", "Tuesday"), ("mercredi", "Wednesday"), ("jeudi", "Thursday"), ("vendredi", "Friday"), ("samedi", "Saturday"), ("dimanche", "Sunday"))
+_MOIS = (("janvier", "January"), ("février", "February"), ("mars", "March"), ("avril", "April"), ("mai", "May"), ("juin", "June"), ("juillet", "July"),
+         ("août", "August"), ("septembre", "September"), ("octobre", "October"), ("novembre", "November"), ("décembre", "December"))
+
+
+def election_items(r, years=2):
+    """Élections nationales à venir dans les pays d'Archè, des deux prochaines années civiles au plus pour les dates approximatives."""
+    countries = {k for _g, ks in C.GROUPS[:5] for k in ks}
+    rf = R("fr")
+    fr_h = {(x["k"], x["key"]): x["h"] for x in calendar_items(rf)}
+    out = []
+    for x in calendar_items(r):
+        if not x["el"] or x["k"] not in countries:
+            continue
+        h_fr = fr_h.get((x["k"], x["key"]), x["h"])
+        if EL.LOCAL.search(h_fr) or _EL_LOCAL_EN.search(x["h"]):
+            continue
+        y, m, dd = x["key"]
+        exact = 1 <= m <= 12 and dd > 0 and not re.search(r"plus tard|by|au |before|avant", x["d"], re.I)
+        if not exact and y > TODAY[0] + years:
+            continue
+        iso = f"{y:04d}-{m:02d}-{dd:02d}" if exact else ""
+        hrs = EL.HOURS.get((x["k"], iso)) if exact else None
+        out.append(dict(x, exact=exact, iso=iso, hrs=hrs))
+    return out
+
+
+def _el_when(r, x):
+    """Date en toutes lettres, cible du compte à rebours (ISO avec fuseau) et heure de fermeture."""
+    if not x["exact"]:
+        return x["d"], "", ""
+    y, m, dd = x["key"]
+    wd = _dt.date(y, m, dd).weekday()
+    day = r.t(_DAYS[wd])
+    txt = (f"{day.capitalize()} {1 if False else dd}{'er' if dd == 1 else ''} {r.t(_MOIS[m - 1])} {y}" if r.lang == "fr"
+           else f"{day}, {dd} {r.t(_MOIS[m - 1])} {y}")
+    tz, op, cl = (x["hrs"] or (None, None, None))[:3]
+    tz = tz or "+00:00"
+    start = f"{x['iso']}T{op or '00:00'}:00{tz}"
+    end = f"{x['iso']}T{cl}:00{tz}" if cl else ""
+    return txt, start, end
+
+
+def _el_hours(r, x, long=False):
+    if not x["hrs"]:
+        return ""
+    tz, op, cl, note, _src = x["hrs"]
+    utc = "UTC" + (tz[0] + str(int(tz[1:3])) if tz != "+00:00" else "")
+    if op and cl:
+        hh = lambda t: (f"{int(t[:2])} h" + (f" {t[3:]}" if t[3:] != "00" else "")) if r.lang == "fr" else t
+        s_ = r.t((f"Bureaux de vote ouverts de {hh(op)} à {hh(cl)}, heure locale ({utc})", f"Polls open {op}–{cl} local time ({utc})"))
+    else:
+        s_ = ""
+    if long and note:
+        s_ = (s_ + ". " if s_ else "") + r.t(note)
+    return s_
+
+
+def _el_flag(x):
+    k = x["k"]
+    if k in FLAG_ISO:
+        return f'<img src="/img/flags/{FLAG_ISO[k]}.svg" alt="" width="28" height="20" loading="lazy">'
+    return '<span class="flag">' + "".join(f'<span style="background:{c}"></span>' for c in x["flag"][:3]) + "</span>"
+
+
+def _el_url(r, k):
+    return r.url("elections") + C.SLUGS[k][r.i] + "/" if k != "france" else r.url("elections") + "france/"
+
+
+def _el_cd(r, start, end, big=False):
+    if not start:
+        return ""
+    if big:
+        units = (("j", "days", "jours"), ("h", "hours", "heures"), ("m", "minutes", "minutes"), ("s", "seconds", "secondes"))
+        boxes = "".join(f'<div><b data-u="{u}">–</b><span>{r.t((fr, en))}</span></div>' for u, en, fr in units)
+        return f'<div class="el-cd big" data-t="{start}" data-e="{end}" aria-live="off"><div class="el-boxes">{boxes}</div><p class="el-st" hidden></p></div>'
+    return f'<p class="el-cd" data-t="{start}" data-e="{end}"><span class="el-in">–</span><span class="el-st" hidden></span></p>'
+
+
+def _el_js(r):
+    L = {"fr": ("dans ", " j ", " h ", " min", "Bureaux de vote ouverts", "Scrutin en cours", "Scrutin terminé : résultats à suivre sur la fiche"),
+         "en": ("in ", "d ", "h ", "min", "Polls are open", "Voting under way", "Voting has ended: follow the results on the profile")}[r.lang]
+    return ("<script>(function(){var L=" + json.dumps(L, ensure_ascii=False) + ";var els=[].slice.call(document.querySelectorAll('.el-cd'));if(!els.length)return;"
+            "function tick(){var now=Date.now();els.forEach(function(el){var t=Date.parse(el.dataset.t),e=el.dataset.e?Date.parse(el.dataset.e):t+864e5,d=t-now,st=el.querySelector('.el-st');"
+            "if(d<=0){var box=el.querySelector('.el-boxes'),inn=el.querySelector('.el-in');if(box)box.hidden=true;if(inn)inn.hidden=true;st.hidden=false;"
+            "st.textContent=now<e?(el.dataset.e?L[4]:L[5]):L[6];el.classList.add(now<e?'live':'over');return}"
+            "var s=Math.floor(d/1e3),dd=Math.floor(s/86400),hh=Math.floor(s%86400/3600),mm=Math.floor(s%3600/60),ss=s%60;"
+            "if(el.classList.contains('big')){var v={j:dd,h:hh,m:mm,s:ss};[].forEach.call(el.querySelectorAll('[data-u]'),function(b){b.textContent=(b.dataset.u==='j'?v.j:('0'+v[b.dataset.u]).slice(-2))})}"
+            "else el.querySelector('.el-in').textContent=L[0]+(dd?dd+L[1]:'')+hh+L[2]+('0'+mm).slice(-2)+L[3]})}"
+            "tick();setInterval(tick,1000)})()</script>\n")
+
+
+def _el_square(r, x, feat=False):
+    when, start, end = _el_when(r, x)
+    hrs = _el_hours(r, x)
+    tag = f'<span class="el-tag">{r.t(("Prochain scrutin", "Next vote"))}</span>' if feat else ""
+    return (f'<article class="el-sq{" feat" if feat else ""}{" hot" if x["hot"] else ""}">{tag}'
+            f'<header>{_el_flag(x)}<span>{e(x["name"])}</span></header>'
+            f'<h3>{e(x["h"])}</h3><p class="el-date">{e(when)}</p>{f"<p class=el-hrs>{e(hrs)}</p>" if hrs else ""}'
+            f'{_el_cd(r, start, end) if start else "<p class=el-tbc>" + r.t(("Date à préciser", "Date to be confirmed")) + "</p>"}'
+            f'<a class="btn el-more" href="{_el_url(r, x["k"])}">{r.t(("En apprendre plus", "Learn more"))}</a></article>')
+
+
+def elections_page(lang):
+    r = R(lang)
+    path = r.url("elections")
+    alt = r.other("elections")
+    name = r.t(("Prochaines élections", "Upcoming elections"))
+    title = r.t(("Prochaines élections dans le monde : dates, horaires et compte à rebours · Archè", "Upcoming elections around the world: dates, polling hours and countdown · Archè"))
+    desc = r.t(("Les prochaines élections nationales dans les pays d'Archè : date, heures d'ouverture des bureaux, compte à rebours et, pour chacune, ce qui est en jeu et comment on vote.",
+                "The next national elections in the countries covered by Archè: date, polling hours, countdown and, for each one, what is at stake and how the vote works."))
+    home = "/fr/" if lang == "fr" else "/"
+    items = election_items(r)
+    fixed = [x for x in items if x["exact"]]
+    approx = [x for x in items if not x["exact"]]
+    n_countries = len({x["k"] for x in items})
+    first = fixed[0] if fixed else None
+    sq_fixed = "".join(_el_square(r, x, feat=(i == 0)) for i, x in enumerate(fixed))
+    sq_approx = "".join(_el_square(r, x) for x in approx)
+    stat = lambda v, l, s="": f'<div><dt>{e(r.t(l))}</dt><dd>{v}{f"<small>{s}</small>" if s else ""}</dd></div>'
+    nxt = stat(e(first["name"]), ("Prochain scrutin", "Next vote"), e(_el_when(r, first)[0])) if first else ""
+    ld = [{"@type": "CollectionPage", "url": SITE + path, "name": name, "description": desc, "inLanguage": lang, "publisher": PUBLISHER},
+          crumbs_ld([("Archè", home), (name, path)])]
+    o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap">
+    <p class="logo"><span class="brand">{ARCHE_MARK}<b>Arch<em>è</em></b></span><span class="by">{r.t(("Prochaines élections", "Upcoming elections"))}</span></p>
+    <h1 class="t">{r.t(("Les prochains rendez-vous des électeurs.", "Where voters go next."))}</h1>
+    <p class="lead">{r.t(("Les prochaines élections nationales dans les pays présentés sur Archè : la date, les heures d'ouverture des bureaux de vote quand elles sont connues, un compte à rebours et, pour chacune, une page qui explique ce qui est en jeu et comment on vote.",
+                          "The next national elections in the countries covered by Archè: the date, polling hours where known, a countdown and, for each one, a page explaining what is at stake and how the vote works."))}</p>
+    <dl class="facts">{nxt}{stat(len(fixed), ("Scrutins à date fixée", "Votes with a set date"))}{stat(len(approx), ("Dates encore à préciser", "Dates still to be confirmed"), r.t((f"d'ici fin {TODAY[0] + 2}", f"by the end of {TODAY[0] + 2}")))}{stat(n_countries, ("Pays concernés", "Countries"))}</dl>
+    <div class="tools"><a class="btn" href="#fixees">{r.t(("Dates fixées", "Set dates"))}</a><a class="btn" href="#a-preciser">{r.t(("Dates à préciser", "Dates to be confirmed"))}</a><a class="btn" href="{r.url("calendar")}">{r.t(("Calendrier complet", "Full calendar"))}</a><a class="btn" href="{r.url("maps")}#elections">{r.t(("La carte des élections", "The elections map"))}</a></div>
+  </div>
+</div>
+<main>
+<section class="s" id="fixees"><div class="wrap">
+  <h2 class="t">{r.t(("Les scrutins à date fixée", "Votes with a set date"))}</h2>
+  <p class="intro">{r.t(("Par ordre chronologique. Le compte à rebours vise l'ouverture des bureaux de vote, heure locale ; quand elle n'est pas connue, minuit le jour du scrutin.",
+                         "In date order. The countdown is to the opening of the polls, local time; where that is not known, to midnight on election day."))}</p>
+  <div class="el-grid">{sq_fixed}</div>
+</div></section>
+<section class="s alt" id="a-preciser"><div class="wrap">
+  <h2 class="t">{r.t(("Les dates encore à préciser", "Dates still to be confirmed"))}</h2>
+  <p class="intro">{r.t((f"Élections attendues d'ici fin {TODAY[0] + 2} dont le jour exact n'est pas encore fixé, ou qui doivent avoir lieu au plus tard à une date donnée.",
+                         f"Elections expected by the end of {TODAY[0] + 2} whose exact day has not yet been set, or which must take place by a given date."))}</p>
+  <div class="el-grid sm">{sq_approx}</div>
+  <div class="callout"><b>{r.t(("À savoir.", "Good to know."))}</b> {r.t(("Seules les élections nationales figurent ici. Les scrutins locaux et les autres échéances sont dans le ", "Only national elections are listed here. Local votes and other key dates are in the "))}<a href="{r.url("calendar")}">{r.t(("calendrier complet", "full calendar"))}</a>{r.t((". Archè ne publie pas de sondages.", ". Archè does not publish opinion polls."))}</div>
+</div></section>
+</main>
+""")
+    o.append(footer(r))
+    o.append(f'<script src="/arche.js?v={V}"></script>\n{_el_js(r)}</body>\n</html>\n')
+    return path, "".join(o)
+
+
+def election_country_page(lang, k, xs):
+    r = R(lang)
+    path = _el_url(r, k)
+    alt = _el_url(R("en" if lang == "fr" else "fr"), k)
+    d = _cdata(k)
+    cname = r.t(d["name"])
+    x0 = next((x for x in xs if x["exact"]), xs[0])
+    home = "/fr/" if lang == "fr" else "/"
+    base = r.url("elections")
+    title = r.t((f"{x0['h']} : {cname} · Prochaines élections · Archè", f"{x0['h']}: {cname} · Upcoming elections · Archè"))
+    when, start, end = _el_when(r, x0)
+    desc = r.t((f"{x0['h']} ({cname}), {when} : ce qui est en jeu, comment on vote, qui gouverne aujourd'hui et le résultat de la dernière élection.",
+                f"{x0['h']} ({cname}), {when}: what is at stake, how the vote works, who governs today and the result of the last election."))
+    hrs = _el_hours(r, x0, long=True)
+    ld = [{"@type": "Event", "name": f"{cname} : {x0['h']}" if lang == "fr" else f"{cname}: {x0['h']}", "startDate": start or x0["iso"] or str(x0["key"][0]),
+           "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+           "location": {"@type": "Place", "name": cname}, "url": SITE + path, "inLanguage": lang},
+          crumbs_ld([("Archè", home), (r.t(("Prochaines élections", "Upcoming elections")), base), (cname, path)])]
+    o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, cname)]
+    flag = "".join(f'<span style="background:{c}"></span>' for c in d["flag"])
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap">
+    <p class="crumb"><a href="{home}">Archè</a> / <a href="{base}">{r.t(("Prochaines élections", "Upcoming elections"))}</a> / {e(cname)}</p>
+    <div class="flag" aria-hidden="true">{flag}</div>
+    <p class="el-eyebrow">{e(cname)}</p>
+    <h1 class="t">{e(x0['h'])}</h1>
+    <p class="lead el-when">{e(when)}{f"<br><small>{e(hrs)}</small>" if hrs else ""}</p>
+    {_el_cd(r, start, end, big=True) if start else '<p class="el-tbc big">' + r.t(("Date exacte à préciser", "Exact date to be confirmed")) + '</p>'}
+    <div class="tools"><a class="btn" href="{r.url(k)}">{r.t(("Voir la fiche ", "See the "))}{e(cname)}{r.t(("", " profile"))}</a><a class="btn" href="{base}">{r.t(("Toutes les prochaines élections", "All upcoming elections"))}</a></div>
+  </div>
+</div>
+<main>
+""")
+    # 1. Les scrutins à venir
+    sc = "".join(f'<div class="card el-ev{" on" if x is x0 else ""}"><span class="k">{e(_el_when(r, x)[0])}</span><h3>{e(x["h"])}</h3><p>{e(x["p"])}</p></div>' for x in xs)
+    last = max(x["key"] for x in xs)
+    steps = [y for y in calendar_items(r) if y["k"] == k and y["key"] <= last]
+    tl = ""
+    if len(steps) > len(xs):
+        tl = (f'<h3 class="sub">{r.t(("Les étapes jusqu\'au scrutin", "The steps to the vote"))}</h3><ol class="el-tl">'
+              + "".join(f'<li{" class=el" if y["el"] else ""}><span>{e(y["d"])}</span><b>{e(y["h"])}</b>{f"<small>{e(y[chr(112)])}</small>" if y["p"] else ""}</li>' for y in steps) + "</ol>")
+    nsrc = (d.get("agenda") or {}).get("next_src") if k != "france" else None
+    o.append(f'<section class="s" id="scrutin"><div class="wrap">\n  <h2 class="t">{r.t(("Ce qui est en jeu", "What is at stake"))}</h2>\n  <div class="grid2">{sc}</div>\n  {tl}\n  {src(r, nsrc)}\n</div></section>\n')
+    # 2. Comment on vote
+    el = d.get("elections") or {}
+    syst = EL.FRANCE_SYSTEMS if k == "france" else el.get("systems")
+    if syst:
+        o.append(f'<section class="s alt" id="mode"><div class="wrap">\n  <h2 class="t">{r.t(("Comment on vote", "How the vote works"))}</h2>\n  {cards(r, syst)}\n  {src(r, EL.FRANCE_SRC) if k == "france" else ""}\n</div></section>\n')
+    # 3. Qui gouverne aujourd'hui
+    credits = {}
+    card, _a, _b = _ld_card(r, k, credits)
+    o.append(f'<section class="s" id="pouvoir"><div class="wrap">\n  <h2 class="t">{r.t(("Qui gouverne aujourd\'hui", "Who governs today"))}</h2>\n  <p class="intro">{r.t(("Les dirigeants en place avant le scrutin, leur rôle, la couleur politique de l\'exécutif.", "The leaders in office before the vote, their role and the political colour of the executive."))}</p>\n  <div class="el-ld">{card}</div>\n</div></section>\n')
+    # 4. Forces politiques
+    pa = d.get("parties")
+    if pa and pa.get("list"):
+        pc = "".join(f'<div class="card party"><span class="pos">{e(r.t(p_[2]))}</span><h3>{e(r.t(p_[0]))} <span style="font-weight:400;color:var(--mute)">{e(r.t(p_[1]))}</span></h3><p>{e(r.t(p_[3]))}</p></div>' for p_ in pa["list"])
+        o.append(f'<section class="s alt" id="forces"><div class="wrap">\n  <h2 class="t">{r.t(("Les forces politiques", "The political forces"))}</h2>\n  <p class="intro">{e(r.t(pa.get("intro", ("", ""))))}</p>\n  <div class="parties">{pc}</div>\n  {src(r, pa.get("src"))}\n</div></section>\n')
+    # 5. Dernière élection
+    if el.get("list"):
+        o.append(f'<section class="s" id="derniere"><div class="wrap">\n  <h2 class="t">{r.t(("La dernière élection", "The last election"))}</h2>\n  {election(r, el["list"][0])}\n</div></section>\n')
+    elif k == "france":
+        o.append(f'<section class="s" id="derniere"><div class="wrap">\n  <h2 class="t">{r.t(("Pour aller plus loin", "Find out more"))}</h2>\n  <p class="intro">{r.t(("Les candidats déclarés, les partis et les résultats de 2022 sont détaillés sur la fiche France.", "Declared candidates, parties and the 2022 results are covered in the France profile."))}</p>\n  <div class="tools"><a class="btn" href="{r.url("france")}#y2027">{r.t(("Présidentielle 2027 sur la fiche France", "The 2027 election in the France profile"))}</a></div>\n</div></section>\n')
+    o.append(f'<section class="s alt"><div class="wrap"><div class="callout"><b>{r.t(("Neutralité.", "Neutrality."))}</b> {r.t(("Archè ne soutient aucun candidat et ne publie pas de sondages. Les informations viennent de la fiche du pays, vérifiée et sourcée ; voir aussi notre ", "Archè supports no candidate and does not publish opinion polls. The information comes from the country profile, checked and sourced; see also our "))}<a href="{r.url("method")}">{r.t(("méthode", "method"))}</a>.</div></div></section>\n')
+    o.append("</main>\n")
+    o.append(footer(r))
+    o.append(f'<script src="/arche.js?v={V}"></script>\n{_el_js(r)}</body>\n</html>\n')
+    return path, "".join(o)
+
+
+def elections_pages(lang):
+    r = R(lang)
+    yield elections_page(lang)
+    by = {}
+    for x in election_items(r):
+        by.setdefault(x["k"], []).append(x)
+    for k, xs in by.items():
+        yield election_country_page(lang, k, xs)
 
 
 # ---------------------------------------------------------------------------
@@ -2501,6 +2756,8 @@ def main():
         write(*understand_page(lang))
         write(*warrants_page(lang))
         write(*leaders_page(lang))
+        for pg in elections_pages(lang):
+            write(*pg)
         (ROOT / f"search-{lang}.json").write_text(json.dumps(search_index(lang), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     map_svg()
     verification_json()
