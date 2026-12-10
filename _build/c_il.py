@@ -19,7 +19,7 @@ IL = {
         (("Siège des institutions", "Seat of institutions"), ("Jérusalem", "Jerusalem"), ("Statut contesté au niveau international", "Status disputed internationally")),
         (("Dans le monde", "In the world"), ("Membre de l'ONU depuis 1949", "UN member since 1949"), ("Membre de l'OCDE", "Member of the OECD")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
                  ("parlement", ("Knesset", "Knesset")), ("partis", ("Partis", "Parties")), ("elections", ("Élections", "Elections")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {

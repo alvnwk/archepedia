@@ -80,7 +80,7 @@ UI = {
                "<b>Politics moves fast.</b> Information checked on {d}; each section names its source. In doubt? Check the source before relying on it."),
     "back": ("Retour sur Nova", "Back to Nova"),
     "nova": (NOVA + "/fr/", NOVA + "/"),
-    "agenda": ("Prochaines dates et actualité", "Upcoming dates and news"),
+    "agenda": ("Prochaines dates et actualités", "Upcoming dates and news"),
     "agenda_i": ("Ce qui arrive, et ce qui s'est passé ces derniers mois.", "What is coming up, and what happened in recent months."),
     "next": ("À venir", "Coming up"), "next_h": ("Les prochaines échéances", "Key dates ahead"),
     "regime": ("Le régime en clair", "The system, plainly"),
@@ -962,8 +962,8 @@ def _france_items(lang):
 def news_key(d):
     """Clé de tri d'une actualité passée : pour une période, c'est le dernier jour qui compte."""
     s = d[1] if isinstance(d, tuple) else d
-    s = _re.sub(r"(\d{1,2})(?:st|nd|rd|th|er)?\s*(?:-|–|to|and|à|au|et)\s*(\d{1,2})", r"\2", s)
-    s = _re.sub(r"\b([A-Za-zéû]+)\s*(?:-|–|to|and|et|à)\s*([A-Za-zéû]+)(\s+\d{4})", r"\2\3", s)
+    s = _re.sub(r"(\d{1,2})(?:st|nd|rd|th|er)?(?:\s*[-–]\s*|\s+(?:to|and|à|au|et)\s+)(\d{1,2})", r"\2", s)
+    s = _re.sub(r"\b([A-Za-zéû]+)(?:\s*[-–]\s*|\s+(?:to|and|et|à)\s+)([A-Za-zéû]+)(\s+\d{4})", r"\2\3", s)
     return date_key(s) or (0, 0, 0)
 
 
@@ -1078,7 +1078,7 @@ def calendar_page(lang):
   </ul>
   {''.join(blocks)}
   <p class="empty cal-empty" hidden>{r.t(('Aucune échéance pour ce filtre.', 'No date for this filter.'))}</p>
-  <p class="src">{r.t(("Sources : la section « Dates et actualité » de chaque fiche, où chaque date est sourcée. Mis à jour le ", "Sources: the “Dates and news” section of each profile, where every date is sourced. Updated on "))}{e(r.t(C.HOME_NEWS['updated']))}.</p>
+  <p class="src">{r.t(("Sources : la section « Dates et actualités » de chaque fiche, où chaque date est sourcée. Mis à jour le ", "Sources: the “Dates and news” section of each profile, where every date is sourced. Updated on "))}{e(r.t(C.HOME_NEWS['updated']))}.</p>
 </div></section>
 </main>
 """)

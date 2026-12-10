@@ -22,7 +22,7 @@ NATO = {
         (("Siège", "Headquarters"), ("Bruxelles", "Brussels"), ("Commandement militaire à Mons (SHAPE)", "Military command in Mons (SHAPE)")),
         (("Dernier membre", "Newest member"), ("La Suède", "Sweden"), ("Depuis le 7 mars 2024, après la Finlande en 2023", "Since 7 March 2024, after Finland in 2023")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Le fonctionnement", "How it works")), ("gouvernent", ("Qui dirige", "Who leads")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Le fonctionnement", "How it works")), ("gouvernent", ("Qui dirige", "Who leads")),
                  ("parlement", ("Les Alliés", "The Allies")), ("partis", ("Les structures", "The structures")), ("elections", ("Sommets et nominations", "Summits and appointments")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {

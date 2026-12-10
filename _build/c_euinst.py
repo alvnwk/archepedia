@@ -64,7 +64,7 @@ EUCO = {
         (("Siège", "Seat"), ("Bruxelles", "Brussels"), ("Le bâtiment Europa", "The Europa building")),
         (("Prochaine échéance", "Next milestone"), ("Mai 2027", "May 2027"), ("Fin du premier mandat d'António Costa", "End of António Costa's first term")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Comment il fonctionne", "How it works")), ("gouvernent", ("Ses membres", "Its members")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Comment il fonctionne", "How it works")), ("gouvernent", ("Ses membres", "Its members")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
@@ -187,7 +187,7 @@ CONSEIL = {
         (("Base juridique", "Legal basis"), ("Article 16 du traité sur l'UE", "Article 16 of the Treaty on EU"), ("Et articles 237 à 243 du traité sur le fonctionnement", "And Articles 237 to 243 of the Functioning Treaty")),
         (("Siège", "Seat"), ("Bruxelles", "Brussels"), ("Réunions d'avril, juin et octobre à Luxembourg", "April, June and October meetings in Luxembourg")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Comment il décide", "How it decides")), ("gouvernent", ("Qui le dirige", "Who runs it")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Comment il décide", "How it decides")), ("gouvernent", ("Qui le dirige", "Who runs it")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
@@ -329,7 +329,7 @@ COMMISSION = {
         (("Siège", "Seat"), ("Bruxelles", "Brussels"), ("Le Berlaymont ; des services à Luxembourg", "The Berlaymont; some services in Luxembourg")),
         (("Contrôle", "Oversight"), ("Le Parlement européen", "The European Parliament"), ("Peut la renverser par une motion de censure", "Can dismiss it by a censure motion")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Ce qu'elle fait", "What it does")), ("gouvernent", ("Le collège", "The College")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Ce qu'elle fait", "What it does")), ("gouvernent", ("Le collège", "The College")),
                  ("elections", ("Investiture et censure", "Confirmation and censure")), ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")),
                  ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
@@ -471,7 +471,7 @@ PARLEMENT = {
         (("Mi-mandat", "Mid-term"), ("Janvier 2027", "January 2027"), ("Élection de la présidence pour deux ans et demi", "Election of the presidency for two and a half years")),
         (("Prochaine élection", "Next election"), ("Juin 2029", "June 2029"), ("Dans les 27 pays", "In all 27 countries")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Ses pouvoirs", "Its powers")), ("gouvernent", ("Qui le dirige", "Who leads it")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Ses pouvoirs", "Its powers")), ("gouvernent", ("Qui le dirige", "Who leads it")),
                  ("parlement", ("L'hémicycle", "The chamber")), ("partis", ("Groupes", "Groups")), ("elections", ("Élections", "Elections")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {

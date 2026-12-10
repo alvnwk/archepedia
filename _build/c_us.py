@@ -18,7 +18,7 @@ US = {
         (("Capitale", "Capital"), ("Washington, D.C.", "Washington, D.C."), ("Siège des institutions fédérales", "Seat of the federal institutions")),
         (("Dans le monde", "In the world"), ("Membre permanent du Conseil de sécurité", "Permanent member of the Security Council"), ("Membre de l'OTAN et du G7", "Member of NATO and the G7")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
                  ("parlement", ("Congrès", "Congress")), ("partis", ("Partis", "Parties")), ("elections", ("Élections", "Elections")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {

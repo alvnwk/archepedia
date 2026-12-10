@@ -23,7 +23,7 @@ CN = {
         (("Dans le monde", "In the world"), ("Membre permanent du Conseil de sécurité", "Permanent member of the Security Council"), ("Avec droit de veto", "With a veto")),
     ],
     "own_titles": True,
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
                  ("parlement", ("Parlement", "Parliament")), ("partis", ("Le Parti et les partis", "The Party and the parties")), ("elections", ("Désignations", "Appointments")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {

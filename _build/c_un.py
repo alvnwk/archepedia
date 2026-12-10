@@ -24,7 +24,7 @@ UN = {
         (("Siège", "Headquarters"), ("New York", "New York"), ("Et Genève, Vienne, Nairobi", "Plus Geneva, Vienna, Nairobi")),
         (("Budget ordinaire 2026", "2026 regular budget"), ("3,45 milliards de dollars", "$3.45 billion"), ("Hors maintien de la paix : 5,38 milliards pour 12 missions", "Excluding peacekeeping: $5.38 billion for 12 missions")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Les organes", "The organs")), ("gouvernent", ("Qui dirige", "Who leads")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Les organes", "The organs")), ("gouvernent", ("Qui dirige", "Who leads")),
                  ("parlement", ("Assemblée et Conseil", "Assembly and Council")), ("partis", ("Groupes régionaux", "Regional groups")), ("elections", ("Élections", "Elections")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {

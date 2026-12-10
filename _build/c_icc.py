@@ -22,7 +22,7 @@ ICC = {
         (("Siège", "Seat"), ("La Haye", "The Hague"), ("Pays-Bas", "Netherlands")),
         (("Non membres", "Non-members"), ("Chine, États-Unis, Inde, Russie…", "China, India, Russia, United States…"), ("Ils ne reconnaissent pas sa compétence", "They do not recognise its jurisdiction")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Le fonctionnement", "How it works")), ("gouvernent", ("Qui dirige", "Who leads")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Le fonctionnement", "How it works")), ("gouvernent", ("Qui dirige", "Who leads")),
                  ("parlement", ("Assemblée des États parties", "Assembly of States Parties")), ("partis", ("Les grandes affaires", "Major cases")), ("elections", ("Élections et votes", "Elections and votes")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {

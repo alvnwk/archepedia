@@ -22,7 +22,7 @@ OSCE = {
         (("Siège", "Headquarters"), ("Vienne", "Vienna"), ("Institutions à Varsovie, La Haye et Copenhague", "Institutions in Warsaw, The Hague and Copenhagen")),
         (("Statut", "Status"), ("Sans personnalité juridique", "No legal personality"), ("Les engagements sont politiques, pas juridiques", "Commitments are political, not legal")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Le fonctionnement", "How it works")), ("gouvernent", ("Qui dirige", "Who leads")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Le fonctionnement", "How it works")), ("gouvernent", ("Qui dirige", "Who leads")),
                  ("partis", ("Les institutions", "The institutions")), ("elections", ("Observer les élections", "Observing elections")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {

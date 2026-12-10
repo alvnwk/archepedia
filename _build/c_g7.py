@@ -2,7 +2,7 @@
 from common import D6, ISSUES_I
 from c_un import ORG
 
-S = lambda *k: [x for x in [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Le fonctionnement", "How it works")), ("gouvernent", ("Qui dirige", "Who leads")),
+S = lambda *k: [x for x in [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Le fonctionnement", "How it works")), ("gouvernent", ("Qui dirige", "Who leads")),
                 ("parlement", k[0] if k else None), ("partis", k[1] if len(k) > 1 else None), ("elections", k[2] if len(k) > 2 else None),
                 ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))] if x[1]]
 

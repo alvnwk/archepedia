@@ -17,7 +17,7 @@ ES = {
         (("Capitale", "Capital"), ("Madrid", "Madrid"), ("Siège des institutions", "Seat of the institutions")),
         (("Dans le monde", "In the world"), ("Membre de l'UE depuis 1986", "EU member since 1986"), ("Membre de l'OTAN depuis 1982", "NATO member since 1982")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
                  ("parlement", ("Parlement", "Parliament")), ("partis", ("Partis", "Parties")), ("elections", ("Élections", "Elections")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {

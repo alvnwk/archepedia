@@ -1,6 +1,6 @@
 """Shared pieces for the country files."""
 D6 = ("6 décembre 2026", "6 December 2026")
-SECTIONS = [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
+SECTIONS = [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
             ("parlement", ("Parlement", "Parliament")), ("partis", ("Partis", "Parties")), ("elections", ("Élections", "Elections")),
             ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))]
 ISSUES_I = ("Des faits sourcés, sans prise de position. Archè ne soutient aucun parti.", "Sourced facts, without taking sides. Archè supports no party.")

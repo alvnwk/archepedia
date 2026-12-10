@@ -17,7 +17,7 @@ DE = {
         (("Capitale", "Capital"), ("Berlin", "Berlin"), ("Certains ministères restent à Bonn", "Some ministries remain in Bonn")),
         (("Dans le monde", "In the world"), ("Membre fondateur de l'UE", "Founding member of the EU"), ("Membre de l'OTAN et du G7", "Member of NATO and the G7")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
                  ("parlement", ("Parlement", "Parliament")), ("partis", ("Partis", "Parties")), ("elections", ("Élections", "Elections")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {

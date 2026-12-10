@@ -18,7 +18,7 @@ EU = {
         (("Sièges", "Seats"), ("Bruxelles, Strasbourg, Luxembourg", "Brussels, Strasbourg, Luxembourg"), ("Et Francfort pour la BCE", "And Frankfurt for the ECB")),
         (("Monnaie", "Currency"), ("L'euro", "The euro"), ("Dans 21 pays en 2026", "In 21 countries in 2026")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Les institutions", "The institutions")), ("gouvernent", ("Qui dirige", "Who leads")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Les institutions", "The institutions")), ("gouvernent", ("Qui dirige", "Who leads")),
                  ("parlement", ("Parlement", "Parliament")), ("partis", ("Groupes", "Groups")), ("elections", ("Élections", "Elections")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {

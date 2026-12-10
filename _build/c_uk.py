@@ -17,7 +17,7 @@ UK = {
         (("Capitale", "Capital"), ("Londres", "London"), ("Parlements à Édimbourg, Cardiff et Belfast", "Parliaments in Edinburgh, Cardiff and Belfast")),
         (("Dans le monde", "In the world"), ("Sorti de l'UE en 2020", "Left the EU in 2020"), ("Membre permanent du Conseil de sécurité de l'ONU", "Permanent member of the UN Security Council")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
                  ("parlement", ("Parlement", "Parliament")), ("partis", ("Partis", "Parties")), ("elections", ("Élections", "Elections")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {

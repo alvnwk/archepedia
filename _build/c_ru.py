@@ -18,7 +18,7 @@ RU = {
         (("Capitale", "Capital"), ("Moscou", "Moscow"), ("Siège des institutions", "Seat of the institutions")),
         (("Dans le monde", "In the world"), ("Membre permanent du Conseil de sécurité", "Permanent member of the Security Council"), ("Exclue du Conseil de l'Europe en 2022", "Expelled from the Council of Europe in 2022")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Le régime", "The system")), ("gouvernent", ("Qui gouverne", "Who governs")),
                  ("parlement", ("Parlement", "Parliament")), ("partis", ("Partis", "Parties")), ("elections", ("Élections", "Elections")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {

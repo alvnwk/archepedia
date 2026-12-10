@@ -22,7 +22,7 @@ COE = {
         (("Siège", "Headquarters"), ("Strasbourg", "Strasbourg"), ("Palais de l'Europe", "Palace of Europe")),
         (("Exclusion", "Expulsion"), ("La Russie", "Russia"), ("Exclue le 16 mars 2022, après l'invasion de l'Ukraine", "Expelled on 16 March 2022, after invading Ukraine")),
     ],
-    "sections": [("agenda", ("Dates et actualité", "Dates and news")), ("regime", ("Les institutions", "The institutions")), ("gouvernent", ("Qui dirige", "Who leads")),
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Les institutions", "The institutions")), ("gouvernent", ("Qui dirige", "Who leads")),
                  ("parlement", ("Assemblée parlementaire", "Parliamentary Assembly")), ("partis", ("Groupes politiques", "Political groups")), ("elections", ("Élections", "Elections")),
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
