@@ -16,11 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-<<<<<<< Updated upstream
-V = "45"
-=======
-V = "40"
->>>>>>> Stashed changes
+V = "46"
 
 
 def norm(t):
@@ -229,11 +225,7 @@ def footer(r, extra_links=""):
     return f"""<footer class="ft">
   <div class="ft-top">
     <div class="ft-brand">{ARCHE_MARK}<p>{ui(r, 'ft')}</p></div>
-<<<<<<< Updated upstream
-    <div class="ft-col"><p class="eyebrow">Pages</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('understand')}">{r.t(('Comprendre', 'Understand'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a><a href="{r.url('method')}">{r.t(('Méthode et neutralité', 'Method and neutrality'))}</a>{extra_links}</div>
-=======
-    <div class="ft-col"><p class="eyebrow">Pages</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('understand')}">{r.t(('Comprendre', 'Understand'))}</a><a href="{r.url('warrants')}">{r.t(("Mandats d'arrêt", 'Arrest warrants'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a>{extra_links}</div>
->>>>>>> Stashed changes
+    <div class="ft-col"><p class="eyebrow">Pages</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('understand')}">{r.t(('Comprendre', 'Understand'))}</a><a href="{r.url('warrants')}">{r.t(("Mandats d'arrêt", 'Arrest warrants'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a><a href="{r.url('method')}">{r.t(('Méthode et neutralité', 'Method and neutrality'))}</a>{extra_links}</div>
     <div class="ft-col"><p class="eyebrow">Nova</p><a href="{nova}">Nova Corporate</a><a href="{arche_nova}">{r.t(('Le projet Archè', 'About the project'))}</a><a href="{ventures}">{ui(r, 'projects')}</a><a href="{NOVA}{'/fr/escld.html' if r.lang == 'fr' else '/escld.html'}">ESCLD</a><a href="{nova_legal}">{r.t(('Mentions légales de Nova', 'Nova legal notice'))}</a></div>
     <div class="ft-col"><p class="eyebrow">Archè</p><a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a><a href="{legal}">{r.t(('Mentions légales', 'Legal notice'))}</a></div>
   </div>

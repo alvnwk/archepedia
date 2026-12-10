@@ -85,6 +85,13 @@
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/arrest-warrants/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/mandats-d-arret/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/arrest-warrants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/arrest-warrants/"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/asean/about/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/asean/about/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/asean/about/"/>
@@ -526,7 +533,6 @@
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
-<<<<<<< Updated upstream
     <loc>https://archepedia.eu/fr/bosnie-herzegovine/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/bosnie-herzegovine/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/bosnia/"/>
@@ -574,30 +580,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/canada/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/canada/"/>
     <lastmod>2026-12-09</lastmod>
-=======
-    <loc>https://archepedia.eu/arrest-warrants/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/arrest-warrants/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/mandats-d-arret/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/arrest-warrants/"/>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://archepedia.eu/fr/mandats-d-arret/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/arrest-warrants/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/mandats-d-arret/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/arrest-warrants/"/>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://archepedia.eu/maps/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/maps/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cartes/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/maps/"/>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.6</priority>
->>>>>>> Stashed changes
   </url>
   <url>
     <loc>https://archepedia.eu/fr/cartes/</loc>
@@ -1039,6 +1021,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/malta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/malta/"/>
     <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/mandats-d-arret/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/mandats-d-arret/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/arrest-warrants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/arrest-warrants/"/>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/maroc/</loc>

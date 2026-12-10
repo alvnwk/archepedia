@@ -570,7 +570,6 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .cx-src{margin-top:8px!important;font-size:12px!important;line-height:1.5;color:var(--mute)}
 .cx-src a{color:var(--mute);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:2px}
 .cx-src a:hover{color:var(--gold)}
-<<<<<<< Updated upstream
 /* Carte de situation en haut des fiches pays */
 .hero.has-loc{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,340px);gap:40px;align-items:end}
 .loc{margin:0;border-radius:16px;overflow:hidden;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12)}
@@ -587,7 +586,6 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .ai-note{margin:43px 0 -21px;font-size:14.5px;color:#c9cfd9}
 .ai-note a{color:#f3efe6;text-decoration:underline;text-decoration-color:var(--goldf);text-underline-offset:3px}
 .ai-note a:hover{color:var(--goldf)}
-=======
 /* Mandats d'arrêt internationaux */
 .aw-flag{margin:0 0 10px;padding:6px 10px;border-radius:10px;background:#f7e3df;font-size:13px;font-weight:600;line-height:1.4;color:#9b2c22}
 .aw-flag a{color:inherit;text-decoration:underline;text-decoration-color:rgba(155,44,34,.35);text-underline-offset:2px}
@@ -615,4 +613,3 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .aw-note{color:var(--soft);font-size:13.5px!important}
 .aw-links a{color:var(--gold);text-decoration:none;font-size:13.5px}.aw-links a:hover{text-decoration:underline}
 .aw-srcs a{display:inline-block;margin:2px 0}
->>>>>>> Stashed changes
