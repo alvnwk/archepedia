@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "52"
+V = "53"
 
 
 def norm(t):
@@ -2176,7 +2176,10 @@ def leaders_page(lang):
                 role = _lrole(k, x["k"][0], regime_of.get(k, ""), any(_LGOV.search(y["k"][0]) for y in ls))
                 if r.t(role):
                     dd += f'<small class="ld-role">{e(r.t(role))}</small>'
-                rows.append(f'<li>{av}<div><span class="k">{e(r.t(x["k"]))}</span><b>{e(nm)}</b>{dd}</div></li>')
+                wid = W.BADGE.get(_lclean(x["name"][1]))
+                aw = (f'<a class="ld-aw" href="{r.url("warrants")}#{wid}" title="{r.t(("Mandat d’arrêt international en cours", "International arrest warrant outstanding"))}">'
+                      f'<span aria-hidden="true">🚨</span><span class="vh">{r.t(("Mandat d’arrêt international en cours", "International arrest warrant outstanding"))}</span></a> ') if wid else ""
+                rows.append(f'<li>{av}<div><span class="k">{e(r.t(x["k"]))}</span><b>{aw}{e(nm)}</b>{dd}</div></li>')
             reg = regime_of.get(k, "")
             rl = f'<span class="ld-reg">{e(r.t(rlabel[reg]))}</span>' if reg else ""
             oc = K.ORIENT.get(k)

@@ -674,3 +674,4 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .ld .cx-sh{top:14px;right:10px}
 .ld.hl{border-color:var(--goldf);box-shadow:0 0 0 3px var(--goldbg)}
 .ld-sec{scroll-margin-top:90px}
+.ld-aw{text-decoration:none}.ld-aw:hover{filter:drop-shadow(0 0 3px rgba(163,52,42,.5))}
