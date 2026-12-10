@@ -66,7 +66,7 @@ ORIENT = {
     "spain": ("cg", "Pedro Sánchez, PSOE"),
     "italy": ("d", "Giorgia Meloni, Fratelli d'Italia"),
     "usa": ("d", "Donald Trump, Parti républicain"),
-    "israel": ("d", "Benjamin Netanyahu, Likoud"),
+    "israel": ("c", "Gadi Eisenkot, Yashar (coalition minoritaire allant de la gauche aux ultra-orthodoxes)"),
     "russia": ("se", "Vladimir Poutine, sans étiquette (soutenu par Russie unie)"),
     "netherlands": ("c", "Rob Jetten, D66"),
     "belgium": ("cd", "Bart De Wever, N-VA"),
@@ -151,7 +151,7 @@ ORIENT = {
     "cuba": ("np", "Miguel Díaz-Canel, Parti communiste de Cuba"),
 }
 ORIENT_EN = {
-    "Parti travailliste": "Labour Party", "Parti républicain": "Republican Party", "sans étiquette": "independent",
+    "Parti travailliste": "Labour Party", "coalition minoritaire allant de la gauche aux ultra-orthodoxes": "minority coalition from the left to the ultra-Orthodox", "Parti républicain": "Republican Party", "sans étiquette": "independent",
     "soutenu par Russie unie": "backed by United Russia", "Coalition civique": "Civic Coalition", "Modérés": "Moderates",
     "Nouvelle Démocratie": "New Democracy", "sociaux-démocrates": "Social Democrats", "Coalition nationale": "National Coalition",
     "indépendant": "independent", "indépendants": "independents", "Conseil fédéral collégial": "Collegial Federal Council",

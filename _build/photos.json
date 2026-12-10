@@ -3290,5 +3290,25 @@
   "artist": "Government of the Philippines",
   "date": "2016-07-15",
   "page": "https://commons.wikimedia.org/wiki/File:President_Rodrigo_Duterte_portrait_(cropped).jpg"
+ },
+ "Yair Lapid": {
+  "file": "Yair_Lapid_(D1237-011).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Yair_Lapid_%28D1237-011%29.jpg/500px-Yair_Lapid_%28D1237-011%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 683,
+  "lic": "CC BY-SA 3.0",
+  "artist": "Avi Ohayon",
+  "date": "Taken on 30 June 202",
+  "page": "https://commons.wikimedia.org/wiki/File:Yair_Lapid_(D1237-011).jpg"
+ },
+ "Avigdor Lieberman": {
+  "file": "Avigdor_Lieberman_2017.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Avigdor_Lieberman_2017.jpg/500px-Avigdor_Lieberman_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 683,
+  "lic": "Public domain",
+  "artist": "Jim Mattis",
+  "date": "2017-03-07 13:15",
+  "page": "https://commons.wikimedia.org/wiki/File:Avigdor_Lieberman_2017.jpg"
  }
 }
