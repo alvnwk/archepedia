@@ -613,3 +613,10 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .aw-note{color:var(--soft);font-size:13.5px!important}
 .aw-links a{color:var(--gold);text-decoration:none;font-size:13.5px}.aw-links a:hover{text-decoration:underline}
 .aw-srcs a{display:inline-block;margin:2px 0}
+.aw-head{display:flex;align-items:center;gap:14px;margin-top:12px}
+.aw-head h3{margin:0!important}
+.card.aw .aw-head h3{padding-right:0}
+.aw-ph{flex:0 0 64px;width:64px;height:80px;object-fit:cover;object-position:50% 20%;border-radius:12px;background:#e9e6df}
+.aw-h .aw-head{margin-top:8px}
+.aw-cr{display:block;margin-top:10px;font-size:11.5px;color:var(--mute)}
+.aw-cr a{color:var(--mute)}

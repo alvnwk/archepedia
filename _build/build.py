@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "46"
+V = "47"
 
 
 def norm(t):
@@ -1796,6 +1796,17 @@ def _aw_flag(r, p, cls=""):
             f'{r.t(("Mandat d’arrêt international en cours", "International arrest warrant outstanding"))}</a></p>')
 
 
+def _aw_photo(r, nm):
+    """Vignette et crédit d'une personne de la page Mandats (photos.json, clé = nom anglais)."""
+    ph = PHOTOS.get(nm[1] if isinstance(nm, tuple) else nm)
+    if not ph or not ph.get("thumb"):
+        return "", ""
+    alt = r.t(("Portrait de ", "Portrait of ")) + r.t(nm)
+    img = f'<img class="aw-ph" src="{e(ph["thumb"].split("?")[0])}" alt="{e(alt)}" loading="lazy" width="{ph.get("w", 400)}" height="{ph.get("h", 500)}">'
+    cr = f'<small class="cr aw-cr">{ui(r, "photo")}{" : " if r.lang == "fr" else ": "}<a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph.get("artist") or "Wikimedia Commons")}</a>, {e(ph.get("lic", ""))}, via Wikimedia Commons.</small>'
+    return img, cr
+
+
 def warrants_page(lang):
     r = R(lang)
     path = r.url("warrants")
@@ -1819,8 +1830,9 @@ def warrants_page(lang):
             links.append(f'<a href="{r.url(k)}#gouvernent">{r.t(("Fiche ", ""))}{e(kname(k))}{r.t(("", " profile"))}</a>')
         nt = f'<p class="aw-note">{e(r.t(note))}</p>' if note else ""
         lk = f'<p class="aw-links">{" · ".join(links)}</p>' if links else ""
+        ph, cr = _aw_photo(r, nm)
         return (f'<article class="card aw" id="{wid}"><div class="aw-top"><span class="aw-st {stl[1]}">{stl[0]}</span><time>{r.t(("Mandat du ", "Warrant of "))}{e(r.t(d))}</time></div>'
-                f'<h3>{e(r.t(nm))}</h3><p class="aw-role">{e(r.t(role))}</p><p><b>{r.t(("Charges", "Charges"))}{sep}</b>{e(r.t(ch))}</p>{nt}{lk}'
+                f'<div class="aw-head">{ph}<div><h3>{e(r.t(nm))}</h3><p class="aw-role">{e(r.t(role))}</p></div></div><p><b>{r.t(("Charges", "Charges"))}{sep}</b>{e(r.t(ch))}</p>{nt}{lk}{cr}'
                 f'<button type="button" class="cx-sh" data-cxs="{wid}" aria-label="{r.t(("Partager ce mandat", "Share this warrant"))}" title="{r.t(("Partager", "Share"))}">{CX_SHARE}</button></article>')
 
     groups = []
@@ -1831,7 +1843,10 @@ def warrants_page(lang):
         sl = f' <a class="aw-sk" href="{r.url(sk)}">{r.t(("Voir la fiche", "See the profile"))} →</a>' if sk else ""
         groups.append(f'<div class="aw-grp"><h3 class="sub">{e(r.t(sname))} <span class="aw-n">{len(ws)}</span></h3><p class="aw-sd">{e(r.t(sdesc))}{sl}</p>'
                       f'<div class="aw-list">{"".join(card(w) for w in ws)}</div></div>')
-    held = "".join(f'<div class="card"><span class="k">{e(r.t(_SIT[s][1]))}</span><h3>{e(r.t(n))}</h3><p class="aw-role">{e(r.t(ro))}</p><p>{e(r.t(t))}</p></div>' for n, ro, s, t in W.HELD)
+    def heldc(n, ro, s_, t):
+        ph, cr = _aw_photo(r, n)
+        return f'<div class="card aw-h"><span class="k">{e(r.t(_SIT[s_][1]))}</span><div class="aw-head">{ph}<div><h3>{e(r.t(n))}</h3><p class="aw-role">{e(r.t(ro))}</p></div></div><p>{e(r.t(t))}</p>{cr}</div>'
+    held = "".join(heldc(*x) for x in W.HELD)
     na = "".join(f'<div class="card"><time>{e(r.t(d))}</time><h3>{(f"<a href={chr(34)}{r.url(k)}{chr(34)}>{e(r.t(c))}</a>") if k else e(r.t(c))}</h3><p>{e(r.t(t))}</p></div>' for d, c, k, t in W.NOT_ARRESTED)
     # carte
     cat = {k: "party" for k in _map_keys()}
