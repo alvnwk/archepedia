@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "47"
+V = "48"
 
 
 def norm(t):
@@ -204,30 +204,55 @@ MENU_JS = ("(function(){var m=document.querySelector('.hd-menu');if(!m)return;va
            "document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}})})()")
 
 
+def nav_groups(r):
+    """Les liens du site, rangés en trois groupes : menu, pied de page et boutons de l'accueil s'en servent."""
+    home = "/fr/" if r.lang == "fr" else "/"
+    return [
+        (("Explorer", "Explore"), [
+            (home + "#pays", ("Choisir un pays", "Choose a country")),
+            (r.url("leaders"), ("Dirigeants du monde", "World leaders")),
+            (r.url("compare"), ("Comparer les pays", "Compare countries")),
+            (r.url("france") + "#trouver", ("Trouver mes élus (France)", "Find my representatives (France)")),
+        ]),
+        (("Suivre", "Follow"), [
+            (r.url("calendar"), ("Calendrier des élections", "Election calendar")),
+            (r.url("maps"), ("Vu sur les cartes", "Seen on the map")),
+            (r.url("warrants"), ("Mandats d'arrêt internationaux", "International arrest warrants")),
+            (r.url("updates"), ("Dernières modifications", "Latest changes")),
+        ]),
+        (("Comprendre", "Understand"), [
+            (r.url("understand"), ("Les notions expliquées", "Key notions explained")),
+            (r.url("method"), ("Méthode et neutralité", "Method and neutrality")),
+        ]),
+    ]
+
+
 def menu_html(r):
     home = "/fr/" if r.lang == "fr" else "/"
-    links = [(home, ("Accueil", "Home")), (home + "#pays", ("Choisir un pays", "Choose a country")), (r.url("compare"), ("Comparer les pays", "Compare countries")),
-             (r.url("calendar"), ("Calendrier des élections", "Election calendar")), (r.url("maps"), ("Vu sur les cartes", "Seen on the map")), (r.url("understand"), ("Comprendre", "Understand")), (r.url("warrants"), ("Mandats d'arrêt internationaux", "International arrest warrants")),
-             (r.url("updates"), ("Dernières modifications", "Latest changes"))]
-    li = "".join(f'<li><a href="{h}">{r.t(t)}</a></li>' for h, t in links)
+    li = f'<li><a href="{home}">{r.t(("Accueil", "Home"))}</a></li>'
+    for g, links in nav_groups(r):
+        li += f'<li class="mh" aria-hidden="true">{r.t(g)}</li>' + "".join(f'<li><a href="{h}">{r.t(t)}</a></li>' for h, t in links)
     return (f'    <details class="hd-menu"><summary aria-label="{r.t(("Ouvrir le menu", "Open the menu"))}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg><span>Menu</span></summary>'
             f'<ul>{li}</ul></details><script>{MENU_JS}</script>')
 
 
 def footer(r, extra_links=""):
-    home = "/fr/" if r.lang == "fr" else "/"
-    cmp = r.url("compare")
     nova = ui(r, "nova")
     ventures = NOVA + ("/fr/ventures.html" if r.lang == "fr" else "/ventures.html")
     arche_nova = NOVA + ("/fr/arche.html" if r.lang == "fr" else "/arche/")
-    legal = r.url("legal")
     nova_legal = NOVA + ("/fr/mentions-legales.html" if r.lang == "fr" else "/legal-notice.html")
+    cols = []
+    for g, links in nav_groups(r):
+        if g[0] == "Comprendre":
+            links = links + [(r.url("legal"), ("Mentions légales", "Legal notice"))]
+            g = ("Comprendre Archè", "About Archè")
+        cols.append(f'<div class="ft-col"><p class="eyebrow">{r.t(g)}</p>' + "".join(f'<a href="{h}">{r.t(t)}</a>' for h, t in links)
+                    + ('<a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a>' if g[0] == "Comprendre Archè" else "") + "</div>")
     return f"""<footer class="ft">
   <div class="ft-top">
     <div class="ft-brand">{ARCHE_MARK}<p>{ui(r, 'ft')}</p></div>
-    <div class="ft-col"><p class="eyebrow">Pages</p><a href="{home}">{ui(r, 'all')}</a><a href="{cmp}">{r.t(('Comparer', 'Compare'))}</a><a href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a href="{r.url('understand')}">{r.t(('Comprendre', 'Understand'))}</a><a href="{r.url('warrants')}">{r.t(("Mandats d'arrêt", 'Arrest warrants'))}</a><a href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a><a href="{r.url('method')}">{r.t(('Méthode et neutralité', 'Method and neutrality'))}</a>{extra_links}</div>
+    {"".join(cols)}
     <div class="ft-col"><p class="eyebrow">Nova</p><a href="{nova}">Nova Corporate</a><a href="{arche_nova}">{r.t(('Le projet Archè', 'About the project'))}</a><a href="{ventures}">{ui(r, 'projects')}</a><a href="{NOVA}{'/fr/escld.html' if r.lang == 'fr' else '/escld.html'}">ESCLD</a><a href="{nova_legal}">{r.t(('Mentions légales de Nova', 'Nova legal notice'))}</a></div>
-    <div class="ft-col"><p class="eyebrow">Archè</p><a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a><a href="{legal}">{r.t(('Mentions légales', 'Legal notice'))}</a></div>
   </div>
   <div class="ft-bottom"><span>© 2026 Nova Corporate</span><a href="{nova}">novacorporate.eu</a><a href="#top">{ui(r, 'top')}</a></div>
 </footer>
@@ -843,7 +868,7 @@ def home_page(lang):
     <p class="lead">{r.t(C.HOME['lead'])}</p>
     <p class="lead">{r.t(("Nous vérifions au moins une fois par semaine qu'aucune information ne soit dépassée. Pour savoir ce qui a changé, reportez-vous à la page des ", "We check at least once a week that no information is out of date. To see what has changed, look at the "))}<a href="{r.url('updates')}">{r.t(("dernières modifications", "latest changes"))}</a>{r.t((" ou au bandeau en haut de chaque fiche.", " page or the banner at the top of each profile."))}</p>
     <dl class="facts">{facts}</dl>
-    <div class="tools"><a class="btn" href="#pays">{r.t(('Choisir un pays', 'Choose a country'))}</a><a class="btn" href="{r.url('compare')}">{r.t(('Comparer les pays', 'Compare countries'))}</a><a class="btn" href="{r.url('calendar')}">{r.t(('Calendrier des élections', 'Election calendar'))}</a><a class="btn" href="{r.url('maps')}">{r.t(('Vu sur les cartes', 'Seen on the map'))}</a><a class="btn" href="{r.url('understand')}">{r.t(('Comprendre', 'Understand'))}</a><a class="btn" href="{r.url('warrants')}">{r.t(("Mandats d'arrêt internationaux", 'International arrest warrants'))}</a><a class="btn" href="{r.url('updates')}">{r.t(('Dernières modifications', 'Latest changes'))}</a><a class="btn" href="{r.url('france')}#trouver">{r.t(('Trouver mes élus (France)', 'Find my representatives (France)'))}</a><a class="btn" href="{r.url('method')}">{r.t(('Méthode et neutralité', 'Method and neutrality'))}</a></div>
+    <div class="tools">{"".join(f'<a class="btn" href="{h}">{r.t(t)}</a>' for _g, ls in nav_groups(r) for h, t in ls)}</div>
     <p class="ai-note">{r.t(('Notre position est transparente : voir ', 'Our position is transparent: see '))}<a href="{r.t(('https://novacorporate.eu/fr/ia.html', 'https://novacorporate.eu/ai.html'))}" target="_blank" rel="noopener">{r.t(('notre notice sur l\'IA', 'our notice on AI'))}</a>.</p>
   </div>
 </div>
@@ -1949,18 +1974,35 @@ def _ext(href, txt):
     return f'<a href="{href}" target="_blank" rel="noopener">{txt}</a>'
 
 
+LEGAL_FACTS = {"editeur": [(("Dénomination", "Name"), ("Nova Corporate, pôle Nova Civic", "Nova Corporate, Nova Civic division")),
+                            (("Directeur de la publication", "Publication director"), ("Alvin Nowakowski", "Alvin Nowakowski")),
+                            (("E-mail", "Email"), (MAIL_A, MAIL_A))],
+               "hebergement": [(("Hébergeur", "Host"), ("GitHub, Inc. (GitHub Pages)", "GitHub, Inc. (GitHub Pages)")),
+                               (("Adresse", "Address"), ("88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis", "88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States"))]}
+
+
+def doc_sections(r, secs, facts=None):
+    """Pages de texte (mentions légales, méthode) : un seul bloc, sections numérotées séparées par un filet, comme sur novacorporate.eu."""
+    out = []
+    for i, (sid, t_, paras) in enumerate(secs, 1):
+        body = "".join(f"<p>{r.t(p_)}</p>" for p_ in paras)
+        dl = ""
+        if facts and facts.get(sid):
+            dl = '<dl class="doc-facts">' + "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{r.t(v)}</dd></div>" for k, v in facts[sid]) + "</dl>"
+        out.append(f'<section class="doc-s" id="{sid}"><span class="doc-n" aria-hidden="true">{i:02d}</span><div><h2>{e(r.t(t_))}</h2>{body}{dl}</div></section>\n')
+    return f'<section class="s doc"><div class="wrap">\n{"".join(out)}</div></section>\n'
+
+
 def legal_sections():
     nova = _ext("https://novacorporate.eu", "novacorporate.eu")
     return [
         ("editeur", ("Éditeur", "Publisher"), [
             (f"Archè, consultable à l'adresse archepedia.eu, est un site d'information sur la vie politique des pays et des grandes organisations internationales. Il est édité par <b>Nova Corporate</b>, au sein de son pôle Nova Civic ({nova}).",
              f"Archè, available at archepedia.eu, is an information site about the political life of countries and major international organisations. It is published by <b>Nova Corporate</b>, through its Nova Civic division ({nova})."),
-            (f"Directeur de la publication : Alvin Nowakowski. Contact : {MAIL_A}.",
-             f"Publication director: Alvin Nowakowski. Contact: {MAIL_A}."),
         ]),
         ("hebergement", ("Hébergement", "Hosting"), [
-            (f"Le site est hébergé par GitHub, Inc., via le service GitHub Pages : 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis ({_ext('https://github.com', 'github.com')}).",
-             f"The site is hosted by GitHub, Inc., through GitHub Pages: 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States ({_ext('https://github.com', 'github.com')})."),
+            (f"Le site est hébergé par GitHub, Inc., via le service GitHub Pages ({_ext('https://github.com', 'github.com')}).",
+             f"The site is hosted by GitHub, Inc., through GitHub Pages ({_ext('https://github.com', 'github.com')})."),
         ]),
         ("propriete", ("Propriété intellectuelle", "Intellectual property"), [
             ("Le nom Archè, son logo, la structure et la présentation des fiches, les textes rédigés, les hémicycles, cartes, graphiques et comparateurs, ainsi que le code du site, sont la propriété de Nova Corporate. Ils sont protégés par le droit d'auteur et le droit des marques.",
@@ -2011,6 +2053,165 @@ def legal_sections():
              f"This legal notice is governed by French law. In the event of a dispute, and failing an amicable solution, the French courts have sole jurisdiction. For any question: {MAIL_A}."),
         ]),
     ]
+
+
+# ---------------------------------------------------------------------------
+# Dirigeants du monde (/fr/dirigeants-du-monde/, /world-leaders/) : tiré des chiffres clés de chaque fiche pays,
+# donc toujours à jour avec les fiches. Seuls quelques cas particuliers sont réglés ici.
+# ---------------------------------------------------------------------------
+C.SLUGS.setdefault("leaders", ("dirigeants-du-monde", "world-leaders"))
+_LKEY = re.compile(r"^(Chef|Cheffe|Chefs|Président|Présidente|Premier ministre|Première ministre|Roi|Reine|Sultan|Empereur|Émir|Guide suprême|Taoiseach|Chancelier|Secrétaire général|Premier secrétaire|Gouvernement|Gouvernorat|Présidence|Vice-président et Premier|Prince héritier)")
+_LNOT = re.compile(r"(Vice-président$|Vice-présidente|Vice-présidence|opposition|renversé|Ancien|forces|depuis 2016|Chambre|Assemblée|Parlement)")
+_LDROP = {"switzerland": {"Gouvernement"}, "south-africa": {"Gouvernement"}, "brunei": {"Premier ministre"}}
+_LFEM = re.compile(r"^(Cheffe|Présidente|Première|Reine)")
+_LPRE = re.compile(r"^(Le roi |La reine |Le prince |Le grand-duc |Le pape |Capitaine |Colonel |Général |Sœur |Sultan )")
+
+
+def _cdata(k):
+    return C.FRANCE if k == "france" else C.COUNTRIES[k]
+
+
+def leaders_of(k):
+    out = []
+    for f in _cdata(k).get("facts", []):
+        key = f[0][0]
+        if not _LKEY.search(key) or _LNOT.search(key) or key in _LDROP.get(k, ()):
+            continue
+        out.append({"k": f[0], "name": f[1], "d": f[2] if len(f) > 2 else ("", "")})
+    return out
+
+
+def _lclean(n):
+    return _LPRE.sub("", re.sub(r"\s*\(.*?\)", "", n)).split(",")[0].strip()
+
+
+def _lphoto(k, name):
+    """Photo d'un dirigeant : celle de sa fiche (rubrique « Qui gouverne »), sinon photos.json par son nom."""
+    n = _lclean(name[1])
+    for p in (_cdata(k).get("gov") or {}).get("people", []):
+        pn = p["name"][1] if isinstance(p["name"], tuple) else p["name"]
+        if p.get("photo") and (pn == n or n in pn or pn in n):
+            ph = PHOTOS.get(p["photo"])
+            if ph and ph.get("thumb"):
+                return ph, pn
+    if not _LPIDX:
+        for kk in list(C.COUNTRIES) + ["france"]:
+            for p in (_cdata(kk).get("gov") or {}).get("people", []):
+                pn = p["name"][1] if isinstance(p["name"], tuple) else p["name"]
+                if p.get("photo"):
+                    _LPIDX.setdefault(pn, p["photo"])
+        _LPIDX.update({"Emmanuel Macron": "_macron", "Sébastien Lecornu": "_lecornu"})
+    key = _LPIDX.get(n) or next((v for pn, v in _LPIDX.items() if len(n) > 6 and (n in pn or pn in n)), n)
+    ph = PHOTOS.get(key)
+    return (ph, n) if ph and ph.get("thumb") else (None, n)
+
+
+_LPIDX = {}
+
+
+def _lwoman(k, name, key):
+    if _LFEM.search(key) or name.startswith("Sœur ") or _lclean(name) in ("Borjana Krišto",):
+        return True
+    n = _lclean(name)
+    return any(n and n in w for ws in K.WOMEN.values() for w in ws.values())
+
+
+def leaders_page(lang):
+    r = R(lang)
+    path = r.url("leaders")
+    alt = r.other("leaders")
+    name = r.t(("Dirigeants du monde", "World leaders"))
+    title = r.t(("Dirigeants du monde : qui dirige chaque pays · Archè", "World leaders: who leads each country · Archè"))
+    desc = r.t(("Les chefs d'État et de gouvernement de tous les pays présentés sur Archè : fonction, date d'entrée en fonction, régime. Filtrer par région, régime ou femmes au pouvoir.",
+                "The heads of state and government of every country covered by Archè: office, date in office, system. Filter by region, system or women in power."))
+    home = "/fr/" if lang == "fr" else "/"
+    regime_of = {k: cat for cat, ks in K.REGIME.items() for k in ks}
+    rlabel = {c: lab for c, lab, _ in K.REGIME_CATS}
+    credits, n_lead, n_fem, sections, opts_reg = {}, 0, 0, [], []
+    n_country = 0
+    for gi, (gname, ks) in enumerate(C.GROUPS[:5]):
+        cards_ = []
+        for k in ks:
+            ls = leaders_of(k)
+            if not ls:
+                continue
+            n_country += 1
+            d = _cdata(k)
+            cname = r.t(d["name"])
+            flag = "".join(f'<span style="background:{c}"></span>' for c in d["flag"][:3])
+            rows, women, seen, words = [], False, set(), [cname]
+            for x in ls:
+                nm = r.t(x["name"])
+                w = _lwoman(k, x["name"][0], x["k"][0])
+                women = women or w
+                key_ = _lclean(x["name"][1])
+                if key_ not in seen:
+                    n_lead += 1
+                    n_fem += w
+                    seen.add(key_)
+                ph, pn = _lphoto(k, x["name"])
+                if ph:
+                    credits[pn] = ph
+                    av = f'<img src="{e(ph["thumb"].split("?")[0])}" alt="" loading="lazy" width="44" height="44">'
+                else:
+                    ini = "".join(p[0] for p in _lclean(nm).replace("-", " ").split()[:2] if p[:1].isalpha()).upper() or "·"
+                    av = f'<span class="ld-ini" aria-hidden="true">{e(ini)}</span>'
+                words += [nm, r.t(x["k"])]
+                dd = f'<small>{e(r.t(x["d"]))}</small>' if r.t(x["d"]) else ""
+                rows.append(f'<li>{av}<div><span class="k">{e(r.t(x["k"]))}</span><b>{e(nm)}</b>{dd}</div></li>')
+            reg = regime_of.get(k, "")
+            rl = f'<span class="ld-reg">{e(r.t(rlabel[reg]))}</span>' if reg else ""
+            cards_.append(f'<article class="ld" data-g="{reg}" data-w="{int(women)}" data-s="{e(" ".join(words).lower())}">'
+                          f'<header><span class="flag" aria-hidden="true">{flag}</span><a href="{r.url(k)}#gouvernent">{e(cname)}</a></header>'
+                          f'{rl}<ul>{"".join(rows)}</ul></article>')
+        if cards_:
+            opts_reg.append(f'<option value="{gi}">{e(r.t(gname))}</option>')
+            sections.append(f'<section class="ld-sec" data-r="{gi}"><h2 class="sub">{e(r.t(gname))} <span class="aw-n">{len(cards_)}</span></h2><div class="ld-grid">{"".join(cards_)}</div></section>')
+    n_mon = sum(1 for c in ("mon_parl", "mon_abs") for k in K.REGIME.get(c, []))
+    opts_g = "".join(f'<option value="{c}">{e(r.t(lab))}</option>' for c, lab, _ in K.REGIME_CATS)
+    cred = "".join(f'<li>{e(n)} : <a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph.get("artist") or "Wikimedia Commons")}</a>, {e(ph.get("lic", ""))}</li>' for n, ph in sorted(credits.items()))
+    stat = lambda v, l: f'<div><dt>{e(r.t(l))}</dt><dd>{v}</dd></div>'
+    ld = [{"@type": "CollectionPage", "url": SITE + path, "name": name, "description": desc, "inLanguage": lang, "publisher": PUBLISHER},
+          crumbs_ld([("Archè", home), (name, path)])]
+    o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap">
+    <p class="crumb"><a href="{home}">Archè</a> / {e(name)}</p>
+    <h1 class="t">{e(name)}</h1>
+    <p class="lead">{r.t(("Qui dirige chaque pays présenté sur Archè : le chef de l'État, le chef du gouvernement et, quand le pouvoir est ailleurs, celui qui le détient réellement. Les informations viennent des fiches pays, vérifiées et sourcées ; elles se mettent à jour avec elles.",
+                          "Who leads each country covered by Archè: the head of state, the head of government and, where power lies elsewhere, whoever actually holds it. The information comes from the country profiles, checked and sourced, and updates with them."))}</p>
+    <dl class="facts ld-stats">{stat(n_country, ("Pays", "Countries"))}{stat(n_lead, ("Dirigeants", "Leaders"))}{stat(n_fem, ("Femmes", "Women"))}{stat(n_mon, ("Monarchies", "Monarchies"))}</dl>
+  </div>
+</div>
+<main>
+<section class="s"><div class="wrap">
+  <form class="ld-f" role="search" onsubmit="return false">
+    <label class="ld-q"><input type="search" id="ld-q" aria-label="{r.t(("Rechercher un pays ou un dirigeant", "Search for a country or leader"))}" placeholder="{r.t(("Un pays, un nom, une fonction…", "A country, a name, an office…"))}" autocomplete="off"></label>
+    <select id="ld-r" aria-label="{r.t(("Région", "Region"))}"><option value="">{r.t(("Toutes les régions", "All regions"))}</option>{"".join(opts_reg)}</select>
+    <select id="ld-g" aria-label="{r.t(("Régime", "System"))}"><option value="">{r.t(("Tous les régimes", "All systems"))}</option>{opts_g}</select>
+    <label class="ld-w"><input type="checkbox" id="ld-w"> {r.t(("Femmes au pouvoir", "Women in power"))}</label>
+  </form>
+  <p class="ld-n" id="ld-n" aria-live="polite"></p>
+  {"".join(sections)}
+  <p class="ld-empty" id="ld-empty" hidden>{r.t(("Aucun pays ne correspond à ces critères.", "No country matches these filters."))}</p>
+  <div class="callout"><b>{r.t(("À savoir.", "Good to know."))}</b> {r.t(("Le régime indiqué est le classement indicatif de la page ", "The system shown is the indicative grouping from the "))}<a href="{r.url("maps")}#regime">{r.t(("Vu sur les cartes", "Seen on the map"))}</a>{r.t((". Pour les détails, les dates exactes et les sources, ouvrez la fiche du pays.", " page. For details, exact dates and sources, open the country profile."))}</div>
+  {f'<details class="ld-cr"><summary>{r.t(("Crédits photo", "Photo credits"))}</summary><p>{r.t(("Portraits issus de Wikimedia Commons, sous licences libres :", "Portraits from Wikimedia Commons, under free licences:"))}</p><ul>{cred}</ul></details>' if cred else ''}
+</div></section>
+</main>
+""")
+    lbl = r.t(("{n} pays affichés sur {t}", "{n} of {t} countries shown"))
+    o.append("<script>(function(){var q=document.getElementById('ld-q'),rg=document.getElementById('ld-r'),g=document.getElementById('ld-g'),w=document.getElementById('ld-w'),n=document.getElementById('ld-n'),em=document.getElementById('ld-empty');"
+             "var all=[].slice.call(document.querySelectorAll('.ld')),secs=[].slice.call(document.querySelectorAll('.ld-sec'));"
+             "function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')}"
+             "all.forEach(function(a){a._s=norm(a.dataset.s)});"
+             "function run(){var v=norm(q.value.trim()),c=0;secs.forEach(function(s){var sh=0,okR=!rg.value||rg.value===s.dataset.r;"
+             "[].forEach.call(s.querySelectorAll('.ld'),function(a){var ok=okR&&(!v||a._s.indexOf(v)>-1)&&(!g.value||a.dataset.g===g.value)&&(!w.checked||a.dataset.w==='1');a.hidden=!ok;if(ok){sh++;c++}});s.hidden=!sh});"
+             f"em.hidden=c>0;n.textContent=(q.value||rg.value||g.value||w.checked)?{json.dumps(lbl)}.replace('{{n}}',c).replace('{{t}}',all.length):''}}"
+             "[q,rg,g,w].forEach(function(x){x.addEventListener(x===q?'input':'change',run)});"
+             "var h=new URLSearchParams(location.search);if(h.get('q')){q.value=h.get('q');run()}})()</script>\n")
+    o.append(footer(r))
+    o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
+    return path, "".join(o)
 
 
 # ---------------------------------------------------------------------------
@@ -2091,7 +2292,7 @@ def method_page(lang):
     ld = [{"@type": "AboutPage", "url": SITE + path, "name": name, "description": desc, "inLanguage": lang, "publisher": PUBLISHER},
           crumbs_ld([("Archè", home), (name, path)])]
     o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
-    toc = "".join(f'<a href="#{sid}">{e(r.t(t_))}</a>' for sid, t_, _ in secs)
+    toc = "".join(f'<a href="#{sid}">{i}. {e(r.t(t_))}</a>' for i, (sid, t_, _) in enumerate(secs, 1))
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / {e(name)}</p>
@@ -2102,9 +2303,7 @@ def method_page(lang):
 <nav class="secnav" aria-label="{r.t(('Sections de la page', 'Sections of this page'))}"><div class="wrap">{toc}</div></nav>
 <main>
 """)
-    for i, (sid, t_, paras) in enumerate(secs, 1):
-        body = "".join(f"<p>{r.t(p_)}</p>" for p_ in paras)
-        o.append(f'<section class="s{" alt" if i % 2 == 0 else ""}" id="{sid}"><div class="wrap">\n  <h2 class="t">{e(r.t(t_))}</h2>\n  <div class="prose">{body}</div>\n</div></section>\n')
+    o.append(doc_sections(r, secs))
     o.append("</main>\n")
     o.append(footer(r))
     o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
@@ -2132,9 +2331,7 @@ def legal_page(lang):
 <nav class="secnav" aria-label="{r.t(('Sections de la page', 'Sections of this page'))}"><div class="wrap">{toc}</div></nav>
 <main>
 """)
-    for i, (sid, t_, paras) in enumerate(secs, 1):
-        body = "".join(f"<p>{r.t(p_)}</p>" for p_ in paras)
-        o.append(f'<section class="s{" alt" if i % 2 == 0 else ""}" id="{sid}"><div class="wrap">\n  <h2 class="t">{i}. {e(r.t(t_))}</h2>\n  <div class="prose">{body}</div>\n</div></section>\n')
+    o.append(doc_sections(r, secs, facts=LEGAL_FACTS))
     o.append("</main>\n")
     o.append(footer(r))
     o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
@@ -2263,6 +2460,7 @@ def main():
         write(*method_page(lang))
         write(*understand_page(lang))
         write(*warrants_page(lang))
+        write(*leaders_page(lang))
         (ROOT / f"search-{lang}.json").write_text(json.dumps(search_index(lang), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     map_svg()
     verification_json()
