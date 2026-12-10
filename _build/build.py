@@ -1003,7 +1003,8 @@ def calendar_items(r, include_past=False):
     items = []
     for k, d, lst in src:
         for it in lst:
-            key = date_key(r.t(it["d"])) or date_key(it["d"][1] if isinstance(it["d"], tuple) else it["d"])
+            # même clé de date dans les deux langues : le français d'abord, l'anglais en secours
+            key = date_key(it["d"][0] if isinstance(it["d"], tuple) else it["d"]) or date_key(it["d"][1] if isinstance(it["d"], tuple) else it["d"])
             if not key:
                 continue
             end = end_key(it["d"]) or key
@@ -1011,7 +1012,7 @@ def calendar_items(r, include_past=False):
                 continue
             txt = r.t(it.get("p", ("", ""))) or ""
             items.append({"k": k, "key": key, "end": end, "d": r.t(it["d"]), "h": r.t(it["h"]), "p": txt, "hot": it.get("hot", False),
-                          "el": bool(_ELEC.search(r.t(it["h"]) + " " + (it["h"][1] if isinstance(it["h"], tuple) else ""))),
+                          "el": bool(_ELEC.search(" ".join(it["h"]) if isinstance(it["h"], tuple) else it["h"])),
                           "g": group_of.get(k, C.GROUPS[0][0]), "name": r.t(d["name"]), "flag": d.get("flag", [])})
     items.sort(key=lambda x: (x["key"], x["name"]))
     return items
