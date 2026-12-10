@@ -1840,7 +1840,7 @@ def warrants_page(lang):
         ws = [w for w in W.WANTED if w[3] == sid]
         if not ws:
             continue
-        sl = f' <a class="aw-sk" href="{r.url(sk)}">{r.t(("Voir la fiche", "See the profile"))} →</a>' if sk else ""
+        sl = f' <a class="aw-sk" href="{r.url(sk)}">{r.t(("Voir la fiche", "See the profile"))}</a>.' if sk else ""
         groups.append(f'<div class="aw-grp"><h3 class="sub">{e(r.t(sname))} <span class="aw-n">{len(ws)}</span></h3><p class="aw-sd">{e(r.t(sdesc))}{sl}</p>'
                       f'<div class="aw-list">{"".join(card(w) for w in ws)}</div></div>')
     def heldc(n, ro, s_, t):
