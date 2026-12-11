@@ -2647,7 +2647,7 @@ def legal_page(lang):
 
 # ---------------------------------------------------------------------------
 # Dates de vérification de chaque fiche (verification.json), lues par l'espace Archè du SaaS
-# (/saas/arche/, onglet « To re-check ») : rien de nouveau n'y est publié, ce sont les dates des bandeaux.
+# (/saas-arche/, page « To re-check ») : rien de nouveau n'y est publié, ce sont les dates des bandeaux.
 # ---------------------------------------------------------------------------
 def _vdate(label):
     m = _re.match(r"(\d{1,2})(?:er)?\s+([a-zéû]+)\s+(\d{4})", label.strip().lower())
@@ -2677,6 +2677,56 @@ def verification_json():
     out.sort(key=lambda x: (x["date"], norm(x["name"][0])))
     f = ROOT / "verification.json"
     f.write_text(json.dumps({"pages": out}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    print("écrit", f.relative_to(ROOT))
+
+
+# Alertes de l'espace Archè du SaaS (alerts.json, lu par /saas-arche/ sur novacorporate.eu) :
+# bandeaux rouges, échéances des prochains jours et échéances passées à compléter. Tout est déjà public
+# sur le site ; le sujet ntfy des notifications, lui, reste un secret GitHub et n'apparaît nulle part ici.
+# ---------------------------------------------------------------------------
+def alerts_json(days=45):
+    import datetime as _dt
+    fr, en = R("fr"), R("en")
+    plain = lambda x: html.unescape(_re.sub(r"<[^>]+>", "", x)).strip()
+    banners = []
+    for k, al in C.ALERTS.items():
+        d = C.FRANCE if k == "france" else C.COUNTRIES.get(k)
+        if not d:
+            continue
+        banners.append({"k": k, "name": list(d["name"]), "date": _vdate(al["d"][0]), "label": list(al["d"]),
+                        "text": [plain(al["t"][0]), plain(al["t"][1])], "fr": fr.url(k), "en": en.url(k)})
+    banners.sort(key=lambda x: (x["date"], norm(x["name"][0])))
+    # mêmes échéances dans les deux langues : appariées par fiche et par date, dans l'ordre des fiches
+    def grouped(r):
+        g = {}
+        for x in calendar_items(r, include_past=True):
+            g.setdefault((x["k"], x["key"], x["end"]), []).append(x)
+        return g
+    gf, ge = grouped(fr), grouped(en)
+    today = _dt.date(*TODAY)
+    limit = today + _dt.timedelta(days=days)
+    def iso(key):
+        return f"{key[0]:04d}-{key[1]:02d}-{key[2]:02d}" if key[2] and key[1] <= 12 else None
+    upcoming, done = [], []
+    for gk, xs in gf.items():
+        ys = ge.get(gk, xs)
+        for i, x in enumerate(xs):
+            y = ys[i] if i < len(ys) else x
+            k, key, end = gk
+            row = {"k": k, "name": [x["name"], y["name"]], "d": [x["d"], y["d"]], "h": [x["h"], y["h"]],
+                   "date": iso(key), "end": iso(end), "month": f"{key[0]:04d}-{min(key[1], 12):02d}" if key[1] <= 12 else None,
+                   "el": x["el"], "hot": bool(x["hot"]), "fr": fr.url(k), "en": en.url(k)}
+            if is_past(end):
+                done.append(row)
+            elif row["date"] and _dt.date.fromisoformat(row["date"]) <= limit:
+                upcoming.append(row)
+            elif not row["date"] and key[1] <= 12 and (key[0], key[1]) == today.timetuple()[:2]:
+                upcoming.append(row)
+    upcoming.sort(key=lambda x: (x["date"] or x["month"] + "-32", norm(x["name"][0])))
+    done.sort(key=lambda x: (x["end"] or x["month"] or "", norm(x["name"][0])), reverse=True)
+    f = ROOT / "alerts.json"
+    f.write_text(json.dumps({"today": today.isoformat(), "days": days, "banners": banners, "upcoming": upcoming, "to_complete": done},
+                            ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print("écrit", f.relative_to(ROOT))
 
 
@@ -2774,6 +2824,7 @@ def main():
         (ROOT / f"search-{lang}.json").write_text(json.dumps(search_index(lang), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     map_svg()
     verification_json()
+    alerts_json()
     def stub(src, dst, lang="en"):
         f = ROOT / src.strip("/") / "index.html"
         f.parent.mkdir(parents=True, exist_ok=True)

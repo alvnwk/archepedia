@@ -264,7 +264,7 @@ def complete_alert(today):
         lines = [f"• {x['name']} : {x['h']} ({x['d']})" for x in done]
         send(f"📝 Archè · {len(done)} échéances passées à compléter",
              "Elles ont déjà été retirées de « À venir ». Ajoute leur résultat dans les fiches :\n" + "\n".join(lines),
-             click=SITE + r.url("calendar"), tags=["memo"], priority=4)
+             click=NOVA + "/saas-arche/#alerts/to-complete", tags=["memo"], priority=4)
     else:
         for x in done:
             first = x["p"].split(". ")[0].rstrip(".") + "." if x["p"] else ""
@@ -279,7 +279,7 @@ def complete_alert(today):
 def verify():
     """Le dimanche, jour de vérification : fiches vérifiées il y a 5 à 7 jours (à faire aujourd'hui)
     et fiches de plus de 7 jours (en retard, oubliées le dimanche précédent).
-    Mêmes règles que l'onglet « To re-check » de l'espace Archè du SaaS (saas/assets/arche-admin.js)."""
+    Mêmes règles que l'onglet « To re-check » de l'espace Archè du SaaS (saas/assets/arche-workspace.js)."""
     pages = json.loads((HERE.parent / "verification.json").read_text(encoding="utf-8"))["pages"]
     today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=1)).date()
     late, soon = [], []
@@ -291,7 +291,7 @@ def verify():
         elif age >= 5:
             soon.append((age, name))
     late.sort(key=lambda x: (-x[0], B.norm(x[1]))); soon.sort(key=lambda x: (-x[0], B.norm(x[1])))
-    click = NOVA + "/saas/arche/#recheck"
+    click = NOVA + "/saas-arche/#to-recheck"
     if not late and not soon and not to_complete(today):
         send("✅ Archè · tout est à jour", f"Les {len(pages)} fiches ont été vérifiées il y a moins de 5 jours.", click=click, tags=["white_check_mark"], priority=3)
         return
