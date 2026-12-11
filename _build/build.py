@@ -314,7 +314,7 @@ def bars(r, items):
 
 def stack(r, items, aria):
     a = ", ".join(f"{r.t(l)} {n}" for l, n, _ in items)
-    s = "".join(f'<span style="flex:{n};background:{c}">{e(r.t(l))} {n}</span>' for l, n, c in items)
+    s = "".join(f'<span style="flex:{n};background:{c}" title="{e(r.t(l))} : {n}">{n}</span>' for l, n, c in items)
     lg = "".join(f'<span><i style="background:{c}"></i>{e(r.t(l))} : {n}</span>' if r.lang == "fr" else f'<span><i style="background:{c}"></i>{e(r.t(l))}: {n}</span>' for l, n, c in items)
     return f'<div class="stack" role="img" aria-label="{e(r.t(aria))} : {e(a)}">{s}</div><div class="stack-l">{lg}</div>'
 
