@@ -902,7 +902,7 @@ def home_page(lang):
     <div>
       <h2 id="escld-h">{r.t(("Rejoignez l'association European Student Council for Law and Diplomacy", "Join the European Student Council for Law and Diplomacy"))}</h2>
       <p>{r.t(("L'association rassemble des étudiants et des jeunes qui souhaitent approfondir leur compréhension du droit, de la diplomatie, des relations internationales et des affaires européennes.", "The association brings together students and young people who want to deepen their understanding of law, diplomacy, international relations and European affairs."))}</p>
-      <p class="escld-m">{r.t(("Du droit naissent les voix… qui rapprochent les nations.", "From law rise the voices… that bring nations together."))}</p>
+      <p class="escld-m">{r.t(("Du droit naissent les voix qui rapprochent les nations.", "From law rise the voices that bring nations together."))}</p>
       <a class="escld-btn" href="https://escld.eu" target="_blank" rel="noopener">{r.t(("Découvrir l'association", "Discover the association"))}</a>
     </div>
   </div>
