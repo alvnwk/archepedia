@@ -18,7 +18,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://archepedia.eu/fr/comprendre/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/arche.css?v=55">
+<link rel="stylesheet" href="/arche.css?v=56">
 </head>
 <body>
 <header class="hd">
@@ -58,7 +58,7 @@
   </div>
   <div class="ft-bottom"><span>© 2026 Nova Corporate</span><a href="https://novacorporate.eu/fr/">novacorporate.eu</a><a href="#top">Haut de page</a></div>
 </footer>
-<script src="/arche.js?v=55"></script>
+<script src="/arche.js?v=56"></script>
 <script>(function(){var q=document.getElementById('cxq'),sel=document.getElementById('cxp'),th=[].slice.call(document.querySelectorAll('[data-th-btn]')),it=[].slice.call(document.querySelectorAll('.cx')),gs=[].slice.call(document.querySelectorAll('.cx-sec,.cx-grp')),n=document.getElementById('cx-n'),em=document.querySelector('.cx-empty'),cur='all';function nz(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}function u(){var v=nz(q.value.trim()),p=sel.value,c=0;it.forEach(function(x){var ok=(!v||x.dataset.q.indexOf(v)>-1)&&(p==='all'||(' '+x.dataset.k+' ').indexOf(' '+p+' ')>-1||(x.dataset.k===''&&x.dataset.g==='1'))&&(cur==='all'||x.dataset.th===cur);x.hidden=!ok;if(ok)c++});gs.slice().reverse().forEach(function(g){g.hidden=!g.querySelector('.cx:not([hidden])')});n.textContent=c;em.hidden=c>0;var u2=new URL(location.href);if(p==='all')u2.searchParams.delete('p');else u2.searchParams.set('p',p);history.replaceState(null,'',u2.pathname+u2.search+location.hash)}q.addEventListener('input',u);sel.addEventListener('change',u);th.forEach(function(b){b.addEventListener('click',function(){cur=b.dataset.thBtn;th.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false')});u()})});document.addEventListener('click',function(ev){var b=ev.target.closest('.cx-more');if(b){b.parentNode.classList.add('open');b.remove()}});var fr=document.querySelector('.cx-from'),p0=new URLSearchParams(location.search).get('p'),o0=p0&&sel.querySelector('option[value="'+p0+'"]');function sf(){fr.hidden=!(o0&&sel.value===p0)}if(o0){sel.value=p0;var a=document.createElement('a');a.href=o0.dataset.u;a.textContent=o0.textContent;var pt=fr.dataset.t.split('{f}');var sp=fr.querySelector('span');sp.append(pt[0],a,pt[1]||'')}sel.addEventListener('change',sf);fr.querySelector('.cx-all').addEventListener('click',function(){sel.value='all';u();sf()});u();sf();document.addEventListener('click',function(ev){var b=ev.target.closest('[data-cxs]');if(!b)return;var t=document.getElementById(b.dataset.cxs),url=location.origin+location.pathname+'#'+b.dataset.cxs,tx=(t.querySelector('h3,h4')||{}).textContent||document.title;if(navigator.share&&matchMedia('(pointer: coarse)').matches){navigator.share({title:tx,url:url}).catch(function(){});return}(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(function(){b.classList.add('done');b.dataset.msg=document.documentElement.lang==='en'?'Link copied':'Lien copié';setTimeout(function(){b.classList.remove('done')},2000)},function(){prompt(document.documentElement.lang==='en'?'Copy this link:':'Copiez ce lien :',url)})});if(location.hash){var t=document.getElementById(location.hash.slice(1));if(t){if(t.hidden){sel.value='all';q.value='';u()}sf();t.classList.add('hl');setTimeout(function(){t.scrollIntoView({block:'center'})},50)}}})()</script>
 </body>
 </html>
