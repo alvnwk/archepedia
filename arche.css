@@ -720,3 +720,10 @@ a.cmp4i:hover{border-color:var(--goldf)}
 .el-tl span{display:block;font-size:13px;font-weight:600;color:var(--gold)}
 .el-tl b{display:block;font-size:16px}
 .el-tl small{display:block;color:var(--soft);font-size:14px;line-height:1.45;margin-top:2px}
+.escld{padding-top:8px}
+.escld-b{display:flex;gap:28px;align-items:center;background:var(--navy);color:#f3efe6;border-radius:22px;padding:28px 32px}
+.escld-b picture{flex:none}.escld-b img{display:block;width:120px;height:120px;border-radius:16px}
+.escld-b h2{font-size:clamp(20px,2.4vw,26px);line-height:1.2;letter-spacing:-.01em;margin:0 0 10px;color:#f3efe6}
+.escld-b p{font-size:16.5px;line-height:1.55;color:#c9d0db;margin:0;max-width:none}
+.escld-b .escld-m{font-size:13.5px;font-style:italic;color:var(--goldf);margin-top:10px}
+@media(max-width:640px){.escld-b{align-items:flex-start;gap:16px;padding:22px 20px}.escld-b img{width:64px;height:64px;border-radius:12px}.escld-b h2{font-size:19px}.escld-b p{font-size:15px}}

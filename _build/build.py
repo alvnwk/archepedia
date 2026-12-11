@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "54"
+V = "55"
 
 
 def norm(t):
@@ -894,6 +894,17 @@ def home_page(lang):
 <section class="s home"><div class="wrap">
   <h2 class="t">{r.t(('Notre méthode', 'Our method'))}</h2>
   {cards(r, C.HOME['method'])}
+</div></section>
+
+<section class="s home escld" aria-labelledby="escld-h"><div class="wrap">
+  <div class="escld-b">
+    <picture><source srcset="/img/escld.webp" type="image/webp"><img src="/img/escld.png" alt="{r.t(('Logo de l’ESCLD', 'ESCLD logo'))}" width="120" height="120" loading="lazy"></picture>
+    <div>
+      <h2 id="escld-h">{r.t(("Rejoignez l'association European Student Council for Law and Diplomacy", "Join the European Student Council for Law and Diplomacy"))}</h2>
+      <p>{r.t(("L'association rassemble des étudiants et des jeunes qui souhaitent approfondir leur compréhension du droit, de la diplomatie, des relations internationales et des affaires européennes.", "The association brings together students and young people who want to deepen their understanding of law, diplomacy, international relations and European affairs."))}</p>
+      <p class="escld-m">{r.t(("Du droit naissent les voix… qui rapprochent les nations.", "From law rise the voices… that bring nations together."))}</p>
+    </div>
+  </div>
 </div></section>
 </main>
 
