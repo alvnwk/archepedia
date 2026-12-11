@@ -39,11 +39,11 @@ FRANCE = {'interactive': True,
               ('lexique', ('Lexique', 'Glossary')),
               ('sources', ('Sources', 'Sources'))],
  'own_titles': False,
- 'date': ('8 décembre 2026', '8 December 2026'),
- 'agenda': {'next': [{'d': ('Vendredi 11 décembre 2026', 'Friday 11 December 2026'),
-                      'h': ('Vote sur la motion de censure', 'Vote on the motion of no confidence'),
-                      'p': ('Déposée par la gauche après le 49.3 sur la Sécurité sociale. Si elle échoue, le texte est considéré comme adopté ; si elle obtient 289 voix, le gouvernement tombe.',
-                            'Tabled by the left after the 49.3 on social security. If it fails, the text is deemed adopted; if it wins 289 votes, the government falls.'),
+ 'date': ('11 décembre 2026', '11 December 2026'),
+ 'agenda': {'next': [{'d': ('Semaine du 14 décembre 2026', 'Week of 14 December 2026'),
+                      'h': ('Nouvelles motions de censure possibles', 'Possible new motions of no confidence'),
+                      'p': ("Après le deuxième 49.3, sur les recettes du budget de la Sécurité sociale, les députés ont 24 heures pour déposer une motion de censure, examinée en début de semaine. Si elle échoue, cette partie du texte est considérée comme adoptée ; si elle réunit la majorité absolue des députés, le gouvernement tombe.",
+                            'After the second 49.3, on the revenue part of the social security budget, deputies have 24 hours to table a motion of no confidence, to be debated early in the week. If it fails, that part of the bill is deemed adopted; if it wins an absolute majority of deputies, the government falls.'),
                       'hot': True},
                      {'d': ("Jusqu'au 19 décembre 2026", 'By 19 December 2026'),
                       'h': ('Adoption visée des budgets 2027', 'Target date for adopting the 2027 budgets'),
@@ -77,7 +77,11 @@ FRANCE = {'interactive': True,
                      {'d': ('2029', '2029'),
                       'h': ('Européennes, sénatoriales, législatives', 'European, Senate and legislative elections'),
                       'p': ('Les législatives au plus tard, sauf dissolution.', 'Legislative elections at the latest, barring a dissolution.')}],
-            'news': [{'d': ('8 décembre 2026', '8 December 2026'),
+            'news': [{'d': ('11 décembre 2026', '11 December 2026'),
+                      'h': ('Censure rejetée, nouveau 49.3', 'No-confidence motions rejected, a second 49.3'),
+                      'p': ("Les deux motions de censure sont rejetées : celle de La France insoumise, des écologistes et des communistes obtient 125 voix, celle des socialistes 172, loin des 288 nécessaires. Le RN ne les a pas votées. La première partie du budget de la Sécurité sociale est considérée comme adoptée, et Sébastien Lecornu engage aussitôt un deuxième 49.3, sur la partie « recettes ».",
+                            'Both motions of no confidence are rejected: the one from La France insoumise, the Greens and the Communists wins 125 votes, the Socialists\' 172, far short of the 288 required. The RN did not vote for them. The first part of the social security budget is deemed adopted, and Sébastien Lecornu immediately triggers a second 49.3, on the "revenue" part.')},
+                     {'d': ('8 décembre 2026', '8 December 2026'),
                       'h': ('Sébastien Lecornu déclenche le 49.3', 'Sébastien Lecornu triggers Article 49.3'),
                       'p': ('Le Premier ministre engage la responsabilité du gouvernement sur la première partie du budget de la Sécurité sociale. La gauche dépose une motion de censure ; le RN '
                             "laisse entendre qu'il ne la votera pas.",
@@ -123,7 +127,7 @@ FRANCE = {'interactive': True,
                             'lose ground.')}],
             'next_src_html': ('Dates de 2027 : prévues, à confirmer par décret. Sources : franceinfo, Wikipédia, Code électoral.',
                               '2027 dates: planned, to be confirmed by decree. Sources: franceinfo, Wikipedia, Electoral Code.'),
-            'src_html': ('Sources : <a '
+            'src_html': ('Sources : <a href="https://lcp.fr/actualites/budget-de-la-securite-sociale-les-motions-de-censure-de-gauche-rejetees-par-l-assemblee" target="_blank" rel="noopener">LCP</a>, <a href="https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html" target="_blank" rel="noopener">franceinfo, 11 décembre</a>, <a href="https://www.ouest-france.fr/elections/presidentielle/direct-budget-les-deux-motions-de-censure-rejetees-sebastien-lecornu-engage-sa-responsabilite-avec-un-nouveau-49-3-3a2a244b-3215-43e7-a137-c7b0f21eb158" target="_blank" rel="noopener">Ouest-France, 11 décembre</a>, <a '
                          'href="https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html" '
                          'target="_blank" rel="noopener">franceinfo</a>, <a '
                          'href="https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-face-a-limpasse-sebastien-lecornu-se-dit-desormais-pret-a-utiliser-le-49-3-et-risquer-une-censure-avant-la-presidentielle-bfe51d9e-ee1c-11f1-a017-cdc15e202018" '
@@ -132,8 +136,8 @@ FRANCE = {'interactive': True,
                          'href="https://www.publicsenat.fr/actualites/politique/en-direct-elections-senatoriales-2026-suivez-tous-les-resultats-les-enjeux-les-reactions-politiques" target="_blank" '
                          'rel="noopener">Public Sénat</a>, Wikipédia (<a href="https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II" target="_blank" rel="noopener">gouvernement Lecornu II</a>, <a '
                          'href="https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027" target="_blank" rel="noopener">présidentielle 2027</a>, <a '
-                         'href="https://fr.wikipedia.org/wiki/%C3%89lections_municipales_fran%C3%A7aises_de_2026" target="_blank" rel="noopener">municipales 2026</a>). Consultés le 5 décembre 2026.',
-                         'Sources: <a '
+                         'href="https://fr.wikipedia.org/wiki/%C3%89lections_municipales_fran%C3%A7aises_de_2026" target="_blank" rel="noopener">municipales 2026</a>). Consultés le 11 décembre 2026.',
+                         'Sources: <a href="https://lcp.fr/actualites/budget-de-la-securite-sociale-les-motions-de-censure-de-gauche-rejetees-par-l-assemblee" target="_blank" rel="noopener">LCP</a>, <a href="https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html" target="_blank" rel="noopener">franceinfo, 11 December</a>, <a href="https://www.ouest-france.fr/elections/presidentielle/direct-budget-les-deux-motions-de-censure-rejetees-sebastien-lecornu-engage-sa-responsabilite-avec-un-nouveau-49-3-3a2a244b-3215-43e7-a137-c7b0f21eb158" target="_blank" rel="noopener">Ouest-France, 11 December</a>, <a '
                          'href="https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html" '
                          'target="_blank" rel="noopener">franceinfo</a>, <a '
                          'href="https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-face-a-limpasse-sebastien-lecornu-se-dit-desormais-pret-a-utiliser-le-49-3-et-risquer-une-censure-avant-la-presidentielle-bfe51d9e-ee1c-11f1-a017-cdc15e202018" '
@@ -143,4 +147,4 @@ FRANCE = {'interactive': True,
                          'rel="noopener">Public Sénat</a>, Wikipedia (<a href="https://fr.wikipedia.org/wiki/Gouvernement_Lecornu_II" target="_blank" rel="noopener">Lecornu II government</a>, <a '
                          'href="https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027" target="_blank" rel="noopener">2027 presidential election</a>, <a '
                          'href="https://fr.wikipedia.org/wiki/%C3%89lections_municipales_fran%C3%A7aises_de_2026" target="_blank" rel="noopener">2026 municipal elections</a>), in French. Accessed on '
-                         '5 December 2026.')}}
+                         '11 December 2026.')}}

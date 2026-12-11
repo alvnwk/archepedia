@@ -277,10 +277,10 @@ GROUPS = [
 # Accueil : « Actualités récentes et à venir ». Chaque entrée renvoie à un fait déjà daté et sourcé
 # dans une fiche (repéré par son titre anglais) : la date, le titre et le texte sont repris de la fiche.
 HOME_NEWS = {
-    "updated": ("7 décembre 2026", "7 December 2026"),
-    "recent": [("sweden", "The second Kristersson government takes office"), ("osce", "Lugano Ministerial Council"),
+    "updated": ("11 décembre 2026", "11 December 2026"),
+    "recent": [("france", "No-confidence motions rejected, a second 49.3"), ("sweden", "The second Kristersson government takes office"), ("osce", "Lugano Ministerial Council"),
                ("un", "Tenth straw poll: Rebeca Grynspan leads"), ("spain", "PP first, the right in the majority"),
-               ("israel", "Gadi Eisenkot sworn in as Prime Minister"), ("cyprus", "Northern Cyprus: supporters of reunification come first"), ("morocco", "First woman head of government"), ("usa", "Midterms: a Democratic wave")],
+               ("israel", "Gadi Eisenkot sworn in as Prime Minister"), ("cyprus", "Northern Cyprus: supporters of reunification come first"), ("morocco", "First woman head of government")],
     "next": [("switzerland", "Federal Council election"), ("g20", "Miami summit"), ("serbia", "Presidential election"),
              ("un", "New Secretary-General and new Council members"), ("usa", "The 120th Congress is sworn in"),
              ("germany", "Federal presidential election"), ("estonia", "General election"), ("mexico", "Midterm elections")],
