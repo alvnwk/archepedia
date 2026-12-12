@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "56"
+V = "57"
 
 
 def norm(t):
@@ -372,8 +372,20 @@ WHO = {
 }
 
 
+UN_FAMILY = ["un", "unga", "unsc", "unsg", "ecosoc", "icj"]
+WHO_UN = {
+    "unga": (("193 États, une voix chacun", "193 states, one vote each"), ("Débat de tout, vote le budget, élit les autres organes. Recommande.", "Debates everything, adopts the budget, elects the other organs. Recommends.")),
+    "unsc": (("15 membres, dont 5 avec veto", "15 members, 5 with a veto"), ("Seul organe aux décisions obligatoires : sanctions, missions, force.", "The only organ with binding decisions: sanctions, missions, force.")),
+    "unsg": (("Le Secrétaire général et l'administration", "The Secretary-General and staff"), ("Fait tourner l'organisation, alerte, négocie.", "Runs the organisation, raises the alarm, mediates.")),
+    "ecosoc": (("54 États élus pour trois ans", "54 states elected for three years"), ("Coordonne les agences, l'économie, le social, les ONG.", "Coordinates agencies, economy, social affairs, NGOs.")),
+    "icj": (("15 juges indépendants", "15 independent judges"), ("Tranche les différends entre États, donne des avis.", "Settles disputes between states, gives opinions.")),
+}
+
+
 def related(r, slug):
-    """Bloc « Qui fait quoi dans l'UE ? » : les quatre institutions côte à côte, la page en cours signalée."""
+    """Bloc « Qui fait quoi dans l'UE ? » (ou « à l'ONU ? ») : les institutions côte à côte, la page en cours signalée."""
+    if slug in UN_FAMILY:
+        return related_un(r, slug)
     if slug not in EU_FAMILY:
         return ""
     out = []
@@ -386,6 +398,19 @@ def related(r, slug):
     return (f'<div class="cmp4w"><h3 class="sub">{r.t(("Qui fait quoi dans l'UE ?", "Who does what in the EU?"))}</h3>'
             f'<p class="cmp4n">{r.t(("Quatre institutions aux noms proches, quatre rôles différents.", "Four institutions with similar names, four different roles."))} {eu}</p>'
             f'<div class="cmp4">{"".join(out)}</div></div>')
+
+
+def related_un(r, slug):
+    out = []
+    for k, (who, does) in WHO_UN.items():
+        here = k == slug
+        tag = f'<span class="here">{r.t(("Vous êtes ici", "You are here"))}</span>' if here else ""
+        inner = f'{tag}<b>{e(r.t(C.COUNTRIES[k]["name"]))}</b><span class="w1">{e(r.t(who))}</span><span class="w2">{e(r.t(does))}</span>'
+        out.append(f'<div class="cmp4i on">{inner}</div>' if here else f'<a class="cmp4i" href="{r.url(k)}">{inner}</a>')
+    un = f'<a href="{r.url("un")}">{r.t(("Voir la fiche ONU", "See the United Nations profile"))}</a>' if slug != "un" else ""
+    return (f'<div class="cmp4w"><h3 class="sub">{r.t(("Qui fait quoi à l\'ONU ?", "Who does what at the UN?"))}</h3>'
+            f'<p class="cmp4n">{r.t(("Cinq organes principaux, cinq rôles différents. Le sixième, le Conseil de tutelle, est en sommeil depuis 1994.", "Five principal organs, five different roles. The sixth, the Trusteeship Council, has been dormant since 1994."))} {un}</p>'
+            f'<div class="cmp4 cmp5">{"".join(out)}</div></div>')
 
 
 def table_html(r, t):
@@ -571,7 +596,7 @@ def country_page(slug, d, lang):
 """)
     # Who governs
     w = d["gov"]
-    people = "".join(person(r, p, lead=i < 2) for i, p in enumerate(w["people"]))
+    people = "".join(person(r, p, lead=i < 2) for i, p in enumerate(w.get("people", [])))
     extra = "".join(f'<div class="card{" wide" if x.get("wide") else ""}"><span class="k">{e(r.t(x["k"]))}</span><b style="font-size:20px;letter-spacing:-.025em">{e(r.t(x["name"]))}</b><p style="margin-top:6px">{e(r.t(x["p"]))}</p></div>' for x in w.get("extra", []))
     govlist = ""
     if w.get("list"):
