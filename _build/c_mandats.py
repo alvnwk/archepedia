@@ -135,3 +135,37 @@ SOURCES = [
 
 # Les fiches Archè dont un portrait porte la mention « Mandat d'arrêt international en cours » : nom affiché -> id du mandat
 BADGE = {"Vladimir Putin": "poutine", "Benjamin Netanyahu": "netanyahou", "Hibatullah Akhundzada": "akhundzada"}
+
+# Lien vers le mandat sur le site de la CPI : la page de la personne (/defendant/...) ou de l'affaire quand elle existe,
+# sinon le communiqué de la Cour annonçant le mandat. Relevé le 12 décembre 2026 (le site de la CPI bloque les robots :
+# adresses trouvées via les sources de Wikipédia et la recherche). Pas d'entrée = aucune page fiable trouvée.
+_N = "https://www.icc-cpi.int/news/"
+_D = "https://www.icc-cpi.int/defendant/"
+_UA1 = _N + "situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and"
+_UA2 = _N + "situation-ukraine-icc-judges-issue-arrest-warrants-against-sergei-ivanovich-kobylash-and"
+_UA3 = _N + "situation-ukraine-icc-judges-issue-arrest-warrants-against-sergei-kuzhugetovich-shoigu-and"
+_PS = _N + "situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges"
+_AF1 = _N + "situation-afghanistan-icc-pre-trial-chamber-ii-issues-arrest-warrants-haibatullah-akhundzada"
+_AF2 = _N + "icc-pre-trial-chamber-ii-unseals-four-arrest-warrants-situation-afghanistan"
+_TH = _N + "libya-situation-icc-pre-trial-chamber-i-unseals-six-arrest-warrants"
+_GE = _N + "situation-georgia-icc-pre-trial-chamber-delivers-three-arrest-warrants"
+ICC_URL = {
+    "poutine": _UA1, "lvova-belova": _UA1, "kobylach": _UA2, "sokolov": _UA2, "choigou": _UA3, "guerassimov": _UA3,
+    "netanyahou": _PS, "gallant": _PS, "akhundzada": _AF1, "haqqani": _AF1, "agha": _AF2, "nadim": _AF2,
+    "dela-rosa": _N + "situation-philippines-icc-judges-unseal-arrest-warrant-against-ronald-marapon-dela-rosa",
+    "bechir": "https://www.icc-cpi.int/sites/default/files/CaseInformationSheets/AlBashirEng.pdf",
+    "kadhafi": _D + "saif-al-islam-gaddafi",
+    "njeem": _N + "situation-libya-icc-arrest-warrant-against-osama-elmasry-njeem-alleged-crimes-against-humanity",
+    "sneidel": _D + "sneidel", "douma": _D + "douma", "al-kani": _D + "al-khani", "al-zinkal": _D + "al-zinkal",
+    "al-lahsa": _TH, "salheen": _TH, "al-shaqaqi": _TH,
+    "guchmazov": _GE, "mindzaev": _GE, "sanakoev": _GE,
+    "ag-ghaly": _N + "situation-mali-icc-unseals-arrest-warrant-against-iyad-ag-ghaly",
+    "adam": _D + "nouradine", "kony": "https://www.icc-cpi.int/uganda/kony",
+    "bett": _D + "bett",
+}
+# Personnes arrêtées (clé = nom anglais)
+ICC_HELD = {
+    "Khaled El Hishri": "https://www.icc-cpi.int/libya/el-hishri",
+    "Ali Kushayb": "https://www.icc-cpi.int/darfur/abd-al-rahman",
+    "Alfred Yekatom and Patrice-Edouard Ngaïssona": "https://www.icc-cpi.int/carII/yekatom-nga%C3%AFssona",
+}
