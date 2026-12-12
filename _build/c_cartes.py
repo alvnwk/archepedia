@@ -22,16 +22,16 @@ REGIME_CATS = [
 REGIME = {
     "mon_parl": ["uk", "spain", "netherlands", "belgium", "sweden", "denmark", "norway", "luxembourg", "liechtenstein", "monaco",
                  "andorra", "canada", "japan", "australia", "morocco", "thailand", "new-zealand", "malaysia", "jordan"],
-    "mon_abs": ["vatican", "brunei", "saudi-arabia", "uae", "qatar"],
+    "mon_abs": ["vatican", "brunei", "saudi-arabia", "uae", "qatar", "kuwait", "oman", "bahrain"],
     "rep_parl": ["germany", "italy", "israel", "poland", "greece", "finland", "ireland", "czechia", "hungary", "bulgaria", "croatia",
                  "estonia", "latvia", "malta", "slovakia", "slovenia", "iceland", "moldova", "serbia", "montenegro", "north-macedonia",
                  "albania", "kosovo", "san-marino", "georgia", "armenia", "austria", "bosnia", "switzerland", "iraq", "lebanon", "india",
-                 "pakistan", "south-africa", "ethiopia", "bangladesh", "singapore"],
+                 "pakistan", "south-africa", "ethiopia", "bangladesh", "singapore", "mongolia"],
     "rep_semi": ["taiwan", "france", "portugal", "romania", "lithuania", "ukraine", "drc", "russia", "palestine"],
     "rep_pres": ["usa", "cyprus", "turkey", "mexico", "algeria", "congo", "senegal", "brazil", "south-korea", "argentina", "indonesia",
-                 "tunisia", "egypt", "colombia", "chile", "peru", "belarus", "azerbaijan", "kazakhstan", "nigeria", "kenya", "philippines", "ecuador", "bolivia", "ivory-coast", "ghana", "uruguay"],
-    "unique": ["china", "cuba", "iran", "afghanistan", "vietnam"],
-    "mil": ["madagascar", "burkina-faso", "mali", "niger", "sudan", "syria", "venezuela"],
+                 "tunisia", "egypt", "colombia", "chile", "peru", "belarus", "azerbaijan", "kazakhstan", "nigeria", "kenya", "philippines", "ecuador", "bolivia", "ivory-coast", "ghana", "uruguay", "rwanda", "paraguay"],
+    "unique": ["china", "cuba", "iran", "afghanistan", "vietnam", "north-korea"],
+    "mil": ["yemen", "madagascar", "burkina-faso", "mali", "niger", "sudan", "syria", "venezuela"],
 }
 
 # 2. Orientation politique de l'exécutif -----------------------------------
@@ -46,6 +46,14 @@ ORIENT_CATS = [
 ]
 # clé : (catégorie, qui dirige l'exécutif et son parti)
 ORIENT = {
+    "yemen": ("se", "Rachad al-Alimi, Conseil présidentiel (Houthis à Sanaa)"),
+    "kuwait": ("np", "L'émir Michaal al-Ahmad al-Sabah"),
+    "oman": ("np", "Le sultan Haitham ben Tariq"),
+    "bahrain": ("np", "Le roi Hamad ben Issa Al Khalifa"),
+    "rwanda": ("se", "Paul Kagame, FPR (parti dominant)"),
+    "paraguay": ("d", "Pedro Alliana, Parti colorado"),
+    "north-korea": ("np", "Kim Jong-un, Parti du travail de Corée"),
+    "mongolia": ("cg", "Nyam-Osor Uchral, Parti du peuple mongol"),
     "nigeria": ("cd", "Bola Tinubu, APC"),
     "kenya": ("cd", "William Ruto, UDA"),
     "bangladesh": ("cd", "Tarique Rahman, Parti nationaliste du Bangladesh"),
@@ -157,6 +165,8 @@ ORIENT = {
     "cuba": ("np", "Miguel Díaz-Canel, Parti communiste de Cuba"),
 }
 ORIENT_EN = {
+    "Conseil présidentiel (Houthis à Sanaa)": "Presidential Council (Houthis in Sanaa)", "L'émir": "Emir", "Le roi": "King",
+    "Parti colorado": "Colorado Party", "Parti du travail de Corée": "Workers' Party of Korea", "Parti du peuple mongol": "Mongolian People's Party",
     "Parti travailliste": "Labour Party", "coalition minoritaire allant de la gauche aux ultra-orthodoxes": "minority coalition from the left to the ultra-Orthodox", "Parti républicain": "Republican Party", "sans étiquette": "independent",
     "soutenu par Russie unie": "backed by United Russia", "Coalition civique": "Civic Coalition", "Modérés": "Moderates",
     "Nouvelle Démocratie": "New Democracy", "sociaux-démocrates": "Social Democrats", "Coalition nationale": "National Coalition",
@@ -226,7 +236,7 @@ DEMO_CATS = [
     ("auth", ("Régime autoritaire (4 ou moins)", "Authoritarian regime (4 or less)"), "#a8433a"),
     ("na", ("Non évalué", "Not rated"), "#d9dce1"),
 ]
-DEMO = {"bangladesh": 4.27, "taiwan": 8.78, "singapore": 6.18, "ivory-coast": 4.24, "ghana": 6.24, "uruguay": 8.92, "malaysia": 7.11, "philippines": 6.31, "kenya": 5.05, "nigeria": 4.1, "jordan": 3.28, "ecuador": 5.2, "bolivia": 5.38, "thailand": 6.59, "new-zealand": 9.62, "kazakhstan": 2.91, "vietnam": 2.62, "ethiopia": 3.13, "uae": 3.18, "qatar": 3.17, "afghanistan": 0.25, "albania": 6.2, "algeria": 3.55, "argentina": 6.89, "armenia": 5.35, "australia": 8.85, "austria": 8.42,
+DEMO = {"yemen": 1.95, "kuwait": 2.78, "oman": 3.05, "bahrain": 2.45, "rwanda": 3.34, "paraguay": 6.04, "north-korea": 1.08, "mongolia": 6.5, "bangladesh": 4.27, "taiwan": 8.78, "singapore": 6.18, "ivory-coast": 4.24, "ghana": 6.24, "uruguay": 8.92, "malaysia": 7.11, "philippines": 6.31, "kenya": 5.05, "nigeria": 4.1, "jordan": 3.28, "ecuador": 5.2, "bolivia": 5.38, "thailand": 6.59, "new-zealand": 9.62, "kazakhstan": 2.91, "vietnam": 2.62, "ethiopia": 3.13, "uae": 3.18, "qatar": 3.17, "afghanistan": 0.25, "albania": 6.2, "algeria": 3.55, "argentina": 6.89, "armenia": 5.35, "australia": 8.85, "austria": 8.42,
         "azerbaijan": 2.8, "belarus": 1.99, "belgium": 7.77, "bosnia": 5.23, "brazil": 6.76, "bulgaria": 6.34, "burkina-faso": 2.55,
         "canada": 9.08, "chile": 7.97, "china": 2.24, "colombia": 6.04, "congo": 2.79, "croatia": 6.5, "cuba": 2.58, "cyprus": 7.45,
         "czechia": 8.15, "denmark": 9.42, "drc": 1.92, "egypt": 2.79, "estonia": 8.07, "finland": 9.37, "france": 8.05, "georgia": 4.36,
@@ -253,6 +263,8 @@ DEATH_CATS = [
 ]
 # clé : (catégorie, année d'abolition ou None, dernière exécution ou None, note FR, note EN)
 DEATH = {
+    "yemen": ("P", None, "2025"), "kuwait": ("P", None, "2025"), "oman": ("P", None, "2024"), "bahrain": ("P", None, "2019"),
+    "rwanda": ("A", "2007", "1998"), "paraguay": ("A", "1992", "1928"), "north-korea": ("P", None, "2025"), "mongolia": ("A", "2017", "2008"),
     "thailand": ("P", None, "2018"), "new-zealand": ("A", "1989", "1957"), "kazakhstan": ("A", "2021", "2003"), "vietnam": ("P", None, "2024"),
     "bangladesh": ("P", None, "2023"), "taiwan": ("P", None, "2025"), "singapore": ("P", None, "2025"),
     "ivory-coast": ("A", "2015", "1960"), "ghana": ("E", "2023", "1993"), "uruguay": ("A", "1907", None),
@@ -300,6 +312,8 @@ SUFF_CATS = [
 # clé : (année, note FR, note EN) ; l'année retenue est la première où les femmes ont voté à l'échelle nationale,
 # même sous conditions ; la note précise quand le droit est devenu égal à celui des hommes.
 SUFF = {
+    "yemen": (1967, "Yémen du Sud ; Yémen du Nord en 1970", "South Yemen; North Yemen in 1970"), "kuwait": (2005,), "oman": (2002, "Vote municipal à Mascate dès 1994", "Municipal vote in Muscat from 1994"),
+    "bahrain": (2002, "Aucune élection entre 1973 et 2002", "No elections between 1973 and 2002"), "rwanda": (1961,), "paraguay": (1961,), "north-korea": (1946,), "mongolia": (1924,),
     "thailand": (1932,), "new-zealand": (1893, "Premier pays au monde", "First country in the world"), "kazakhstan": (1917, "Loi électorale russe de 1917", "1917 Russian electoral law"),
     "bangladesh": (1947, "Dans le cadre du Pakistan", "As part of Pakistan"), "taiwan": (1947,), "singapore": (1947,),
     "ivory-coast": (1952,), "ghana": (1954,), "uruguay": (1938, "Droit de vote accordé en 1932", "Right to vote granted in 1932"),
@@ -360,6 +374,11 @@ _G = ("Élections générales", "General election")
 _PL = ("Présidentielle et législatives", "Presidential and parliamentary elections")
 # clé : (date FR, date EN, scrutin) ou (catégorie, note FR, note EN) pour les cas sans date
 ELEC = {
+    "yemen": ("none", "Pas d'élection depuis 2012 en raison de la guerre", "No election since 2012 because of the war"),
+    "kuwait": ("none", "Assemblée nationale suspendue depuis 2024", "National Assembly suspended since 2024"),
+    "oman": ("Octobre 2027", "October 2027", ("Élections au Conseil de la Choura", "Shura Council election")),
+    "bahrain": ("Fin 2027", "Late 2027", _L), "rwanda": ("Juillet 2029", "July 2029", _G), "paraguay": ("Avril 2028", "April 2028", _G),
+    "north-korea": ("none", "Scrutins à candidat unique", "Single-candidate votes"), "mongolia": ("Février 2027", "February 2027", _P),
     "thailand": ("Au plus tard début 2030", "By early 2030", _L), "kazakhstan": ("2029", "2029", _P), "vietnam": ("2031", "2031", ("Élections à l'Assemblée nationale", "National Assembly election")),
     "ethiopia": ("2031", "2031", _G),
     "bangladesh": ("Février 2031", "February 2031", _L), "taiwan": ("Janvier 2028", "January 2028", _PL), "singapore": ("2029", "2029", _P),
