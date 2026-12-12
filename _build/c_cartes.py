@@ -26,10 +26,10 @@ REGIME = {
     "rep_parl": ["germany", "italy", "israel", "poland", "greece", "finland", "ireland", "czechia", "hungary", "bulgaria", "croatia",
                  "estonia", "latvia", "malta", "slovakia", "slovenia", "iceland", "moldova", "serbia", "montenegro", "north-macedonia",
                  "albania", "kosovo", "san-marino", "georgia", "armenia", "austria", "bosnia", "switzerland", "iraq", "lebanon", "india",
-                 "pakistan", "south-africa", "ethiopia"],
-    "rep_semi": ["france", "portugal", "romania", "lithuania", "ukraine", "drc", "russia", "palestine"],
+                 "pakistan", "south-africa", "ethiopia", "bangladesh", "singapore"],
+    "rep_semi": ["taiwan", "france", "portugal", "romania", "lithuania", "ukraine", "drc", "russia", "palestine"],
     "rep_pres": ["usa", "cyprus", "turkey", "mexico", "algeria", "congo", "senegal", "brazil", "south-korea", "argentina", "indonesia",
-                 "tunisia", "egypt", "colombia", "chile", "peru", "belarus", "azerbaijan", "kazakhstan", "nigeria", "kenya", "philippines", "ecuador", "bolivia"],
+                 "tunisia", "egypt", "colombia", "chile", "peru", "belarus", "azerbaijan", "kazakhstan", "nigeria", "kenya", "philippines", "ecuador", "bolivia", "ivory-coast", "ghana", "uruguay"],
     "unique": ["china", "cuba", "iran", "afghanistan", "vietnam"],
     "mil": ["madagascar", "burkina-faso", "mali", "niger", "sudan", "syria", "venezuela"],
 }
@@ -48,6 +48,12 @@ ORIENT_CATS = [
 ORIENT = {
     "nigeria": ("cd", "Bola Tinubu, APC"),
     "kenya": ("cd", "William Ruto, UDA"),
+    "bangladesh": ("cd", "Tarique Rahman, Parti nationaliste du Bangladesh"),
+    "taiwan": ("cg", "Lai Ching-te, Parti démocrate progressiste"),
+    "singapore": ("cd", "Lawrence Wong, Parti d'action populaire"),
+    "ivory-coast": ("cd", "Alassane Ouattara, RHDP"),
+    "ghana": ("cg", "John Mahama, NDC"),
+    "uruguay": ("g", "Yamandú Orsi, Frente Amplio"),
     "philippines": ("cd", "Ferdinand Marcos Jr., PFP"),
     "malaysia": ("cg", "Anwar Ibrahim, PKR"),
     "jordan": ("se", "Le roi Abdallah II et Jafar Hassan, indépendant"),
@@ -168,7 +174,7 @@ ORIENT_EN = {
     "Parti des travailleurs": "Workers' Party", "Le roi Salmane et le prince héritier Mohammed ben Salmane": "King Salman and Crown Prince Mohammed bin Salman",
     "Parti démocrate": "Democratic Party", "pouvoir de transition": "transitional authority", "Général": "General",
     "(intérim)": "(interim)", "junte": "junta", "talibans": "Taliban", "Défenseurs de la patrie": "Defenders of the Homeland",
-    "Force populaire": "Popular Force", "Parti communiste de Cuba": "Communist Party of Cuba", " et ": " and ",
+    "Force populaire": "Popular Force", "Parti communiste de Cuba": "Communist Party of Cuba", "Parti nationaliste du Bangladesh": "Bangladesh Nationalist Party", "Parti démocrate progressiste": "Democratic Progressive Party", "Parti d'action populaire": "People's Action Party", " et ": " and ",
 }
 
 # 3. Alertes : reprises des avertissements des fiches (C.ALERTS) -------------
@@ -220,7 +226,7 @@ DEMO_CATS = [
     ("auth", ("Régime autoritaire (4 ou moins)", "Authoritarian regime (4 or less)"), "#a8433a"),
     ("na", ("Non évalué", "Not rated"), "#d9dce1"),
 ]
-DEMO = {"malaysia": 7.11, "philippines": 6.31, "kenya": 5.05, "nigeria": 4.1, "jordan": 3.28, "ecuador": 5.2, "bolivia": 5.38, "thailand": 6.59, "new-zealand": 9.62, "kazakhstan": 2.91, "vietnam": 2.62, "ethiopia": 3.13, "uae": 3.18, "qatar": 3.17, "afghanistan": 0.25, "albania": 6.2, "algeria": 3.55, "argentina": 6.89, "armenia": 5.35, "australia": 8.85, "austria": 8.42,
+DEMO = {"bangladesh": 4.27, "taiwan": 8.78, "singapore": 6.18, "ivory-coast": 4.24, "ghana": 6.24, "uruguay": 8.92, "malaysia": 7.11, "philippines": 6.31, "kenya": 5.05, "nigeria": 4.1, "jordan": 3.28, "ecuador": 5.2, "bolivia": 5.38, "thailand": 6.59, "new-zealand": 9.62, "kazakhstan": 2.91, "vietnam": 2.62, "ethiopia": 3.13, "uae": 3.18, "qatar": 3.17, "afghanistan": 0.25, "albania": 6.2, "algeria": 3.55, "argentina": 6.89, "armenia": 5.35, "australia": 8.85, "austria": 8.42,
         "azerbaijan": 2.8, "belarus": 1.99, "belgium": 7.77, "bosnia": 5.23, "brazil": 6.76, "bulgaria": 6.34, "burkina-faso": 2.55,
         "canada": 9.08, "chile": 7.97, "china": 2.24, "colombia": 6.04, "congo": 2.79, "croatia": 6.5, "cuba": 2.58, "cyprus": 7.45,
         "czechia": 8.15, "denmark": 9.42, "drc": 1.92, "egypt": 2.79, "estonia": 8.07, "finland": 9.37, "france": 8.05, "georgia": 4.36,
@@ -248,6 +254,8 @@ DEATH_CATS = [
 # clé : (catégorie, année d'abolition ou None, dernière exécution ou None, note FR, note EN)
 DEATH = {
     "thailand": ("P", None, "2018"), "new-zealand": ("A", "1989", "1957"), "kazakhstan": ("A", "2021", "2003"), "vietnam": ("P", None, "2024"),
+    "bangladesh": ("P", None, "2023"), "taiwan": ("P", None, "2025"), "singapore": ("P", None, "2025"),
+    "ivory-coast": ("A", "2015", "1960"), "ghana": ("E", "2023", "1993"), "uruguay": ("A", "1907", None),
     "malaysia": ("P", None, "2017"), "philippines": ("A", "2006", "2000"), "kenya": ("L", None, "1987"), "nigeria": ("P", None, "2016"),
     "jordan": ("P", None, "2026"), "ecuador": ("A", "1906", "1884"), "bolivia": ("A", "2009", "1973"),
     "ethiopia": ("P", None, "2007"), "uae": ("P", None, "2025"), "qatar": ("P", None, "2020"),
@@ -293,6 +301,8 @@ SUFF_CATS = [
 # même sous conditions ; la note précise quand le droit est devenu égal à celui des hommes.
 SUFF = {
     "thailand": (1932,), "new-zealand": (1893, "Premier pays au monde", "First country in the world"), "kazakhstan": (1917, "Loi électorale russe de 1917", "1917 Russian electoral law"),
+    "bangladesh": (1947, "Dans le cadre du Pakistan", "As part of Pakistan"), "taiwan": (1947,), "singapore": (1947,),
+    "ivory-coast": (1952,), "ghana": (1954,), "uruguay": (1938, "Droit de vote accordé en 1932", "Right to vote granted in 1932"),
     "malaysia": (1955,), "philippines": (1937,), "kenya": (1963,), "nigeria": (1958, "Dans le Sud ; le Nord en 1976", "In the South; the North in 1976"),
     "jordan": (1974,), "ecuador": (1929, "Premier pays d'Amérique du Sud", "First country in South America"), "bolivia": (1952,),
     "vietnam": (1946,), "ethiopia": (1955,), "uae": (2006, "Collège électoral restreint, hommes et femmes", "Limited electoral college, men and women"),
@@ -352,6 +362,8 @@ _PL = ("Présidentielle et législatives", "Presidential and parliamentary elect
 ELEC = {
     "thailand": ("Au plus tard début 2030", "By early 2030", _L), "kazakhstan": ("2029", "2029", _P), "vietnam": ("2031", "2031", ("Élections à l'Assemblée nationale", "National Assembly election")),
     "ethiopia": ("2031", "2031", _G),
+    "bangladesh": ("Février 2031", "February 2031", _L), "taiwan": ("Janvier 2028", "January 2028", _PL), "singapore": ("2029", "2029", _P),
+    "ivory-coast": ("Octobre 2030", "October 2030", _P), "ghana": ("7 décembre 2028", "7 December 2028", _G), "uruguay": ("Octobre 2029", "October 2029", _G),
     "nigeria": ("16 janvier 2027", "16 January 2027", _G), "kenya": ("10 août 2027", "10 August 2027", _G),
     "philippines": ("Mai 2028", "May 2028", ("Élections de mi-mandat", "Midterm elections")), "malaysia": ("Au plus tard février 2028", "By February 2028", _G),
     "jordan": ("2028", "2028", _L), "ecuador": ("Février 2029", "February 2029", _G), "bolivia": ("2030", "2030", _G),
