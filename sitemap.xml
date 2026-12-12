@@ -729,6 +729,13 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/cour-penale-internationale/about/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cour-penale-internationale/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/international-criminal-court/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/international-criminal-court/about/"/>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/cour-penale-internationale/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cour-penale-internationale/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/international-criminal-court/"/>
@@ -1196,6 +1203,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/osce/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/osce/"/>
     <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/otan/about/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/otan/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/nato/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/nato/about/"/>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/otan/</loc>
@@ -1933,6 +1947,13 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/international-criminal-court/about/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cour-penale-internationale/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/international-criminal-court/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/international-criminal-court/about/"/>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/international-criminal-court/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cour-penale-internationale/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/international-criminal-court/"/>
@@ -2148,6 +2169,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/morocco/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/morocco/"/>
     <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/nato/about/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/otan/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/nato/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/nato/about/"/>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/nato/</loc>

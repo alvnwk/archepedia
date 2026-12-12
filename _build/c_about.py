@@ -508,3 +508,5 @@ for _k, _lst in FOUND.items():
 
 from c_about_reg import ABOUT_REG  # noqa: E402
 ABOUT.update(ABOUT_REG)
+from c_about_org import ABOUT_ORG  # noqa: E402
+ABOUT.update(ABOUT_ORG)
