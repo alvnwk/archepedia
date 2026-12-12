@@ -304,7 +304,7 @@ HOME_NEWS = {
              ("un", "New Secretary-General and new Council members"), ("usa", "The 120th Congress is sworn in"),
              ("germany", "Federal presidential election"), ("estonia", "General election"), ("mexico", "Midterm elections")],
 }
-GROUP_LEAD = {"Europe": ["france", "germany", "uk", "italy"], "International organisations": ["un", "eu", "nato", "coe"], "Internal institutions and organs": ["euco", "council", "commission", "ep", "unga", "unsc", "unsg", "ecosoc", "icj"]}
+GROUP_LEAD = {"Europe": ["france", "germany", "uk", "italy"], "International organisations": ["un", "eu", "nato", "coe"]}
 # Petit tag sur les boutons de la rubrique « Institutions et organes internes » : à quelle organisation appartient la fiche.
 INNER_TAG = {**{k: ("eu", ("UE", "EU")) for k in ["euco", "council", "commission", "ep"]},
              **{k: ("un", ("ONU", "UN")) for k in ["unga", "unsc", "unsg", "ecosoc", "icj"]}}

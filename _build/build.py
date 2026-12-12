@@ -883,7 +883,7 @@ def home_page(lang):
         return f'<a class="country on" href="{r.url(k)}" data-q="{e(bothnames(k))}"><b>{e(dname(k))}{otag(k, g)}</b><span>{'<i class="warn" title="' + e(r.t(("Situation de crise ou en évolution rapide", "Crisis or fast-moving situation"))) + '">⚠️</i> ' if k in C.ALERTS else ''}{r.t(("Lire la fiche", "Read the profile"))}</span></a>'
     groups = []
     for gname, keys in C.GROUPS:
-        ks = sorted(keys, key=lambda k: dname(k).replace("É", "E").replace("Î", "I"))
+        ks = sorted(keys, key=lambda k: norm(dname(k)))
         lead = [k for k in C.GROUP_LEAD.get(gname[1], []) if k in ks]
         ks = lead + [k for k in ks if k not in lead]
         more = r.t(("Voir les %n autres", "Show the %n others"))
