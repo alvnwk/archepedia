@@ -1902,7 +1902,7 @@ def warrants_page(lang):
         if k:
             links.append(f'<a href="{r.url(k)}#gouvernent">{r.t(("Fiche ", ""))}{e(kname(k))}{r.t(("", " profile"))}</a>')
         if wid in W.ICC_URL:
-            links.append(f'<a href="{e(W.ICC_URL[wid])}" target="_blank" rel="noopener">{r.t(("Le mandat sur le site de la CPI", "The warrant on the ICC website"))} ↗</a>')
+            links.append(f'<a href="{e(W.ICC_URL[wid])}" target="_blank" rel="noopener">{r.t(("Le mandat sur le site de la CPI", "The warrant on the ICC website"))}</a>')
         nt = f'<p class="aw-note">{e(r.t(note))}</p>' if note else ""
         lk = f'<p class="aw-links">{" · ".join(links)}</p>' if links else ""
         ph, cr = _aw_photo(r, nm)
@@ -1921,7 +1921,7 @@ def warrants_page(lang):
     def heldc(n, ro, s_, t):
         ph, cr = _aw_photo(r, n)
         u = W.ICC_HELD.get(n[1] if isinstance(n, tuple) else n)
-        lk = f'<p class="aw-links"><a href="{e(u)}" target="_blank" rel="noopener">{r.t(("L\'affaire sur le site de la CPI", "The case on the ICC website"))} ↗</a></p>' if u else ""
+        lk = f'<p class="aw-links"><a href="{e(u)}" target="_blank" rel="noopener">{r.t(("L\'affaire sur le site de la CPI", "The case on the ICC website"))}</a></p>' if u else ""
         return f'<div class="card aw-h"><span class="k">{e(r.t(_SIT[s_][1]))}</span><div class="aw-head">{ph}<div><h3>{e(r.t(n))}</h3><p class="aw-role">{e(r.t(ro))}</p></div></div><p>{e(r.t(t))}</p>{lk}{cr}</div>'
     held = "".join(heldc(*x) for x in W.HELD)
     na = "".join(f'<div class="card"><time>{e(r.t(d))}</time><h3>{(f"<a href={chr(34)}{r.url(k)}{chr(34)}>{e(r.t(c))}</a>") if k else e(r.t(c))}</h3><p>{e(r.t(t))}</p></div>' for d, c, k, t in W.NOT_ARRESTED)
