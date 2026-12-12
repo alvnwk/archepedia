@@ -74,7 +74,7 @@ def watchlist():
              "france": ["French", "Élysée"], "israel": ["Israeli", "Knesset", "Gaza"], "turkey": ["Turkish", "Türkiye"], "italy": ["Italian"],
              "spain": ["Spanish"], "poland": ["Polish"], "canada": ["Canadian"], "mexico": ["Mexican"], "algeria": ["Algerian"],
              "morocco": ["Moroccan"], "eu": ["European Union", "European Commission", "European Parliament"], "un": ["United Nations", "Security Council"],
-             "nato": ["NATO"], "icc": ["International Criminal Court", "ICC"], "imf": ["IMF", "International Monetary Fund"], "wb": ["World Bank"],
+             "nato": ["NATO"], "icc": ["International Criminal Court", "ICC"], "icj": ["International Court of Justice", "ICJ"], "imf": ["IMF", "International Monetary Fund"], "wb": ["World Bank"],
              "wto": ["WTO", "World Trade Organization"], "oecd": ["OECD"], "osce": ["OSCE"], "coe": ["Council of Europe", "European Court of Human Rights"],
              "g7": ["G7"], "g20": ["G20"], "serbia": ["Serbian"], "hungary": ["Hungarian"], "romania": ["Romanian"], "greece": ["Greek"],
              "netherlands": ["Dutch"], "belgium": ["Belgian"], "sweden": ["Swedish"], "norway": ["Norwegian"], "finland": ["Finnish"],
