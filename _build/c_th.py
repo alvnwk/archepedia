@@ -1,4 +1,4 @@
-"""Archè · Thaïlande / Thailand. Vérifié le 9 décembre 2026."""
+"""Archè · Thaïlande / Thailand. Vérifié le 12 décembre 2026."""
 from common import ISSUES_I, SECTIONS
 from c_bn import SEA
 
@@ -6,7 +6,7 @@ D9 = ("9 décembre 2026", "9 December 2026")
 
 TH = {
     "name": ("Thaïlande", "Thailand"),
-    "date": D9,
+    "date": ('12 décembre 2026', '12 December 2026'),
     "region": SEA,
     "desc": ("La vie politique thaïlandaise en clair : le roi Vajiralongkorn, le Premier ministre Anutin Charnvirakul et sa coalition, le Parti du peuple dans l'opposition, les élections de février 2026, la future Constitution, la motion de censure de décembre et les enjeux. Archè, une création Nova Civic.",
              "Thai politics explained: King Vajiralongkorn, Prime Minister Anutin Charnvirakul and his coalition, the opposition People's Party, the February 2026 election, the future constitution, the December censure motion and the issues. Archè, a Nova Civic creation."),
@@ -18,7 +18,7 @@ TH = {
         (("Roi", "King"), ("Maha Vajiralongkorn (Rama X)", "Maha Vajiralongkorn (Rama X)"), ("Depuis octobre 2016", "Since October 2016")),
         (("Premier ministre", "Prime Minister"), ("Anutin Charnvirakul (Bhumjaithai)", "Anutin Charnvirakul (Bhumjaithai)"), ("Depuis septembre 2025, réélu le 19 mars 2026", "Since September 2025, re-elected on 19 March 2026")),
         (("Chef de l'opposition", "Leader of the Opposition"), ("Natthaphong Ruengpanyawut", "Natthaphong Ruengpanyawut"), ("Parti du peuple", "People's Party")),
-        (("Parlement", "Parliament"), ("Chambre (500) et Sénat (200)", "House (500) and Senate (200)"), ("Coalition : environ 292 députés sur 499", "Coalition: about 292 of 499 MPs")),
+        (("Parlement", "Parliament"), ("Chambre (500) et Sénat (200)", "House (500) and Senate (200)"), ("Coalition majoritaire, sans le Ruam Thai Sang Chart depuis le 11 décembre", "Majority coalition, without Ruam Thai Sang Chart since 11 December")),
         (("Participation en 2026", "2026 turnout"), ("71,4 %", "71.4%"), ("Élections du 8 février", "Election of 8 February")),
         (("Capitale", "Capital"), ("Bangkok", "Bangkok"), ("Environ 66 millions d'habitants", "About 66 million people")),
         (("Dans le monde", "In the world"), ("Membre de l'ASEAN", "ASEAN member"), ("Allié des États-Unis depuis 1954", "A US ally since 1954")),
@@ -26,12 +26,12 @@ TH = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("11 décembre 2026", "11 December 2026"), "h": ("Vote sur la motion de censure", "Vote on the censure motion"), "p": ("Après quatre jours de débat (7-10 décembre), les députés votent sur la défiance envers Anutin Charnvirakul et 17 ministres. Il faut plus de la moitié des membres de la Chambre pour renverser un ministre.", "After four days of debate (7-10 December), MPs vote on no confidence in Anutin Charnvirakul and 17 ministers. Removing a minister requires more than half of the House's members."), "hot": True},
             {"d": ("2027", "2027"), "h": ("Suite du chantier constitutionnel", "Next steps on the constitution"), "p": ("Selon la Cour constitutionnelle, la rédaction d'une nouvelle Constitution suppose trois référendums : le premier a eu lieu en février 2026.", "According to the Constitutional Court, drafting a new constitution requires three referendums: the first was held in February 2026.")},
             {"d": ("2030", "2030"), "h": ("Élections législatives", "General election"), "p": ("Au plus tard à la fin de la législature de quatre ans, sauf dissolution anticipée.", "At the latest at the end of the four-year term, unless parliament is dissolved early.")},
         ],
         "next_src": [("Nation Thailand, calendrier de la censure", "https://www.nationthailand.com/news/politics/40072840"), ("Prachatai, novembre 2026", "https://prachataienglish.com/node/12090")],
         "news": [
+            {"d": ("11 décembre 2026", "11 December 2026"), "h": ("Anutin survit à la censure", "Anutin survives the censure vote"), "p": ("Le Premier ministre obtient 346 voix contre 148 (5 abstentions) ; il en fallait 250 pour le renverser. Les 17 ministres visés restent aussi en place, avec l'appui des 57 députés du Kla Tham, qui n'est pas au gouvernement. Le même jour, le Ruam Thai Sang Chart, parti de l'ancien Premier ministre Prayut Chan-o-cha, quitte la coalition.", "The prime minister wins 346 votes to 148 (5 abstentions); 250 were needed to remove him. The 17 targeted ministers also survive, backed by the 57 MPs of Kla Tham, which is not in government. The same day, Ruam Thai Sang Chart, the party of former prime minister Prayut Chan-o-cha, leaves the coalition."), "hot": True},
             {"d": ("7 décembre 2026", "7 December 2026"), "h": ("Ouverture du débat de censure", "Censure debate begins"), "p": ("Le Parti du peuple accuse le gouvernement de fraude dans l'élection du Sénat, de corruption dans des concours de la fonction publique locale et de mauvaise gestion de l'économie et des inondations.", "The People's Party accuses the government of fraud in the Senate selection, corruption in local civil service exams and mismanagement of the economy and the floods."), "hot": True},
             {"d": ("14 novembre 2026", "14 November 2026"), "h": ("Anutin promet de répondre « par les faits »", "Anutin promises to answer \"with facts\""), "p": ("Le Premier ministre affirme que gagner le vote ne suffira pas à dissiper les doutes de l'opinion.", "The prime minister says winning the vote will not be enough to dispel public doubts.")},
             {"d": ("28 septembre 2026", "28 September 2026"), "h": ("Les élections validées", "Election upheld"), "p": ("La Cour constitutionnelle rejette un recours visant à annuler le scrutin de février à cause des codes-barres permettant de tracer les bulletins.", "The Constitutional Court rejects a petition to annul the February vote over barcodes that made ballots traceable.")},
@@ -39,7 +39,7 @@ TH = {
             {"d": ("19 mars 2026", "19 March 2026"), "h": ("Anutin réélu Premier ministre", "Anutin re-elected prime minister"), "p": ("293 voix contre 119 pour Natthaphong Ruengpanyawut ; Kla Tham et les démocrates s'abstiennent. Le gouvernement prête serment le 6 avril.", "293 votes to 119 for Natthaphong Ruengpanyawut; Kla Tham and the Democrats abstain. The government is sworn in on 6 April.")},
             {"d": ("8 février 2026", "8 February 2026"), "h": ("Élections et référendum", "Election and referendum"), "p": ("Le Bhumjaithai remporte 192 sièges ; 60 % des votants approuvent l'idée d'une nouvelle Constitution.", "Bhumjaithai wins 192 seats; 60% of voters back the idea of a new constitution.")},
         ],
-        "src": [("Reuters via ThePrint, novembre 2026", "https://theprint.in/world/thai-pm-to-face-his-first-censure-debate-in-december/3088890/"), ("Nation Thailand, 14 novembre 2026", "https://www.nationthailand.com/news/40073496"),
+        "src": [('Nation Thailand', 'https://www.nationthailand.com/news/politics/40074513'), ('Bangkok Post, 11 décembre 2026', 'https://www.bangkokpost.com/thailand/politics/3370570/anutin-17-other-cabinet-members-cruise-past-censure-vote'), ("Reuters via ThePrint, novembre 2026", "https://theprint.in/world/thai-pm-to-face-his-first-censure-debate-in-december/3088890/"), ("Nation Thailand, 14 novembre 2026", "https://www.nationthailand.com/news/40073496"),
                 ("Wikipédia, élections de 2026", "https://en.wikipedia.org/wiki/2026_Thai_general_election"), ("Wikipédia, second cabinet Anutin", "https://en.wikipedia.org/wiki/Second_Anutin_cabinet")],
     },
     "regime": {

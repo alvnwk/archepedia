@@ -1,11 +1,11 @@
-"""Archè · Cédéao / ECOWAS. Vérifié le 8 décembre 2026."""
+"""Archè · Cédéao / ECOWAS. Vérifié le 12 décembre 2026."""
 from common import ISSUES_I
 from c_g7 import S
 from c_regorgs_common import D8, REG
 
 ECOWAS = {
     "name": ("Cédéao", "ECOWAS"),
-    "date": D8,
+    "date": ('12 décembre 2026', '12 December 2026'),
     "region": REG,
     "own_titles": True,
     "desc": ("La Cédéao en clair : 12 États d'Afrique de l'Ouest après le départ du Mali, du Burkina Faso et du Niger, la présidence du Sénégalais Bassirou Diomaye Faye, la Commission du général Birame Diop, la monnaie Eco et la force antiterroriste. Archè, une création Nova Civic.",
@@ -27,16 +27,16 @@ ECOWAS = {
     "agenda": {
         "next": [
             {"d": ("Décembre 2026", "December 2026"), "h": ("Sommet ordinaire de fin d'année", "Year-end ordinary summit"), "p": ("La Cédéao réunit habituellement ses chefs d'État à la mi-décembre. Date et lieu non confirmés au 8 décembre.", "ECOWAS usually gathers its heads of state in mid-December. Date and venue not confirmed as of 8 December."), "hot": True},
-            {"d": ("6 décembre 2026", "6 December 2026"), "h": ("Élections en Guinée-Bissau", "Guinea-Bissau elections"), "p": ("Élections générales prévues après le coup d'État de novembre 2025, que la Cédéao suit de près. Résultats à confirmer.", "General elections planned after the November 2025 coup, closely monitored by ECOWAS. Results to be confirmed.")},
             {"d": ("Juillet 2027", "July 2027"), "h": ("Force antiterroriste", "Counter-terrorism force"), "p": ("Échéance fixée pour une première brigade, revue à 1 650 soldats.", "Deadline set for a first brigade, revised to 1,650 troops.")},
         ],
         "next_src": [("Cédéao, communiqué final, juillet 2026", "https://www.ecowas.int/wp-content/uploads/2026/07/Final-Communique_-ENG.pdf")],
         "news": [
+            {"d": ("Novembre 2026", "November 2026"), "h": ("Guinée-Bissau : élections reportées", "Guinea-Bissau: elections postponed"), "p": ("Le scrutin prévu le 6 décembre 2026 n'a pas eu lieu. Selon un décret rapporté par la presse, la junte l'a repoussé au 26 novembre 2028, invoquant le manque de moyens. La Cédéao réclamait une transition courte.", "The vote planned for 6 December 2026 did not take place. According to a decree reported in the press, the junta pushed it back to 26 November 2028, citing a lack of resources. ECOWAS had called for a short transition.")},
             {"d": ("1er septembre 2026", "1 September 2026"), "h": ("Birame Diop prend la tête de la Commission", "Birame Diop heads the Commission"), "p": ("L'ancien ministre sénégalais des Forces armées succède au Gambien Omar Alieu Touray.", "Senegal's former armed forces minister succeeds Gambia's Omar Alieu Touray.")},
             {"d": ("19 juillet 2026", "19 July 2026"), "h": ("Bassirou Diomaye Faye président en exercice", "Bassirou Diomaye Faye becomes chair"), "p": ("Le 69e sommet, en Sierra Leone, élit le président sénégalais, qui succède à Julius Maada Bio.", "The 69th summit, in Sierra Leone, elects the Senegalese president, succeeding Julius Maada Bio."), "hot": True},
             {"d": ("14 décembre 2025", "14 December 2025"), "h": ("Sommet d'Abuja", "Abuja summit"), "p": ("Les chefs d'État condamnent le coup d'État en Guinée-Bissau et suspendent le pays des organes de décision.", "Heads of state condemn the coup in Guinea-Bissau and suspend the country from decision-making bodies.")},
         ],
-        "src": [("AllAfrica, juillet 2026", "https://allafrica.com/stories/202607220080.html"), ("ISS, rapport CPS", "https://issafrica.org/pscreport/psc-insights/can-the-incoming-ecowas-commission-reclaim-regional-relevance"),
+        "src": [('IOL, 27 novembre 2026', 'https://iol.co.za/news/brics/2026-11-27-guinea-bissaus-junta-pushes-elections-to-2028-tripling-its-own-transition/'), ("AllAfrica, juillet 2026", "https://allafrica.com/stories/202607220080.html"), ("ISS, rapport CPS", "https://issafrica.org/pscreport/psc-insights/can-the-incoming-ecowas-commission-reclaim-regional-relevance"),
                 ("AllAfrica, décembre 2025", "https://allafrica.com/stories/202512160085.html")],
     },
     "regime": {

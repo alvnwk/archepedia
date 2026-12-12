@@ -1,4 +1,4 @@
-"""Archè · Espagne / Spain. Vérifié le 5 décembre 2026."""
+"""Archè · Espagne / Spain. Vérifié le 12 décembre 2026."""
 
 ES = {
     "name": ("Espagne", "Spain"),
@@ -22,18 +22,18 @@ ES = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("4 au 7 décembre 2026", "4 to 7 December 2026"), "h": ("Recensement officiel des voix", "Official count"), "p": ("Les commissions électorales vérifient les résultats, y compris le vote des Espagnols de l'étranger.", "Electoral boards verify the results, including the votes of Spaniards abroad.")},
             {"d": ("23 décembre 2026", "23 December 2026"), "h": ("Ouverture de la XVIe législature", "The 16th legislature opens"), "p": ("Les nouvelles chambres élisent leurs présidents et leurs bureaux.", "The new chambers elect their presidents and governing boards."), "hot": True},
             {"d": ("Ensuite", "Then"), "h": ("Consultations du roi", "The King's consultations"), "p": ("Felipe VI reçoit les représentants des partis puis propose un candidat à l'investiture.", "Felipe VI meets party representatives, then proposes a candidate for investiture.")},
             {"d": ("Début 2027", "Early 2027"), "h": ("Vote d'investiture", "Investiture vote"), "p": ("Le candidat doit obtenir la majorité absolue (176 voix), ou la majorité simple 48 heures plus tard. Sans investiture deux mois après le premier vote, de nouvelles élections sont convoquées.", "The candidate needs an absolute majority (176 votes), or a simple majority 48 hours later. With no investiture two months after the first vote, new elections are called."), "hot": True},
         ],
         "next_src": [("Constitution, article 99", "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"), ("Wikipédia", "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026")],
         "news": [
+            {"d": ("12 décembre 2026", "12 December 2026"), "h": ("Retour de Carles Puigdemont", "Carles Puigdemont returns"), "p": ("L'ancien président de la Généralité, chef de Junts, rentre à Barcelone après neuf ans en Belgique. Le Tribunal suprême avait levé en octobre son mandat d'arrêt en appliquant la loi d'amnistie.", "The former Catalan president and Junts leader returns to Barcelona after nine years in Belgium. In October, the Supreme Court lifted his arrest warrant under the amnesty law.")},
             {"d": ("29 novembre 2026", "29 November 2026"), "h": ("Le PP en tête, la droite majoritaire", "PP first, the right in the majority"), "p": ("Le Parti populaire d'Alberto Núñez Feijóo obtient 132 sièges, le PSOE 117 et Vox 52. Avec l'UPN, le bloc de droite atteint 186 sièges sur 350 ; Podemos disparaît du Congrès.", "Alberto Núñez Feijóo's People's Party wins 132 seats, the PSOE 117 and Vox 52. With UPN, the right-wing bloc reaches 186 of 350 seats; Podemos leaves Congress.")},
             {"d": ("29 novembre 2026", "29 November 2026"), "h": ("Majorité absolue du PP au Sénat", "PP absolute majority in the Senate"), "p": ("Le PP remporte 126 des 209 sièges de sénateurs élus au suffrage direct, le PSOE 64.", "The PP wins 126 of the 209 directly elected Senate seats, the PSOE 64.")},
             {"d": ("5 octobre 2026", "5 October 2026"), "h": ("Dissolution des Cortes", "The Cortes are dissolved"), "p": ("Pedro Sánchez convoque des élections anticipées après le rejet par le Congrès de deux décrets-lois sur le logement et une vague de manifestations.", "Pedro Sánchez calls a snap election after Congress rejected two housing decree-laws and amid a wave of protests.")},
         ],
-        "src": [("Ministère de l'Intérieur, résultats", "https://resultados.29neleccionesgenerales.es/"), ("Wikipédia", "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026")],
+        "src": [('Infobae, 12 décembre 2026', 'https://www.infobae.com/espana/2026/12/12/ultima-hora-del-regreso-de-carles-puigdemont-a-espana-en-directo-su-vuelo-va-ya-camino-de-barcelona/'), ("Ministère de l'Intérieur, résultats", "https://resultados.29neleccionesgenerales.es/"), ("Wikipédia", "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026")],
     },
     "regime": {
         "intro": ("La Constitution de 1978 a organisé la transition démocratique après la dictature franquiste : une monarchie parlementaire et un État des autonomies.",

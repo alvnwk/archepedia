@@ -1,9 +1,9 @@
-"""Archè · Suisse / Switzerland. Vérifié le 6 décembre 2026."""
+"""Archè · Suisse / Switzerland. Vérifié le 12 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
 
 CH = {
     "name": ("Suisse", "Switzerland"),
-    "date": D6,
+    "date": ('12 décembre 2026', '12 December 2026'),
     "desc": ("La vie politique suisse en clair : État fédéral, Conseil fédéral à sept, formule magique, démocratie directe, Conseil national et Conseil des États, élection du 9 décembre 2026, partis et enjeux. Archè, une création Nova Civic.",
              "Swiss politics explained: federal state, the seven-member Federal Council, the magic formula, direct democracy, the National Council and the Council of States, the 9 December 2026 election, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#d52b1e", "#f3efe6", "#d52b1e"],
@@ -22,17 +22,18 @@ CH = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("9 décembre 2026", "9 December 2026"), "h": ("Élection au Conseil fédéral", "Federal Council election"), "p": ("L'Assemblée fédérale élit un membre de l'UDC pour succéder à Guy Parmelin, et désigne le président de la Confédération pour 2027.", "The Federal Assembly elects an SVP member to succeed Guy Parmelin and chooses the President of the Confederation for 2027."), "hot": True},
+            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Marco Chiesa entre au Conseil fédéral", "Marco Chiesa joins the Federal Council"), "p": ("Ignazio Cassis devient président de la Confédération pour un an.", "Ignazio Cassis becomes President of the Confederation for one year.")},
             {"d": ("2027", "2027"), "h": ("Accords avec l'UE", "Agreements with the EU"), "p": ("Le Parlement examine le nouveau paquet d'accords bilatéraux, qui sera soumis au peuple.", "Parliament is examining the new package of bilateral agreements, which will go to a popular vote.")},
             {"d": ("24 octobre 2027", "24 October 2027"), "h": ("Élections fédérales", "Federal election"), "p": ("Renouvellement des deux chambres.", "Election of both chambers.")},
         ],
         "next_src": [("Chancellerie fédérale", "https://www.bk.admin.ch/bk/fr/home.html")],
         "news": [
+            {"d": ("9 décembre 2026", "9 December 2026"), "h": ("Marco Chiesa élu au Conseil fédéral", "Marco Chiesa elected to the Federal Council"), "p": ("Le Tessinois, ancien président de l'UDC, est élu au troisième tour avec 132 voix (majorité absolue : 123), devant Thomas Aeschi et Céline Amaudruz. Il succède à Guy Parmelin le 1er janvier 2027. Ignazio Cassis (PLR) présidera la Confédération en 2027, avec Albert Rösti (UDC) comme vice-président.", "The Ticino politician and former SVP president is elected in the third round with 132 votes (absolute majority: 123), ahead of Thomas Aeschi and Céline Amaudruz. He succeeds Guy Parmelin on 1 January 2027. Ignazio Cassis (FDP) will be President of the Confederation in 2027, with Albert Rösti (SVP) as vice-president."), "hot": True},
             {"d": ("2 octobre 2026", "2 October 2026"), "h": ("Guy Parmelin se retire", "Guy Parmelin steps down"), "p": ("Le président de la Confédération annonce son départ du Conseil fédéral au 31 décembre.", "The President of the Confederation announces he will leave the Federal Council on 31 December.")},
             {"d": ("14 juin 2026", "14 June 2026"), "h": ("Non à l'initiative « 10 millions »", "No to the “10 million” initiative"), "p": ("Le peuple rejette le plafonnement de la population voulu par l'UDC.", "Voters reject the population cap sought by the SVP.")},
             {"d": ("12 mars 2025", "12 March 2025"), "h": ("Martin Pfister élu", "Martin Pfister elected"), "p": ("Le Centriste zougois succède à Viola Amherd à la Défense.", "The Centre politician from Zug succeeds Viola Amherd at Defence.")},
         ],
-        "src": [("Conseil fédéral", "https://www.admin.ch/gov/fr/accueil.html")],
+        "src": [('admin.ch', 'https://www.admin.ch/fr/election-au-conseil-federal-9-decembre-2026'), ('Parlement suisse, élection du 9 décembre 2026', 'https://www.parlament.ch/fr/ratsbetrieb/elections/election-remplacement-cf-parmelin'), ("Conseil fédéral", "https://www.admin.ch/gov/fr/accueil.html")],
     },
     "regime": {
         "intro": ("La Constitution de 1848, refondue en 1999, a fait de la Suisse un État fédéral où les cantons gardent de larges compétences.", "The 1848 Constitution, rewritten in 1999, made Switzerland a federal state where the cantons keep wide powers."),
@@ -51,7 +52,7 @@ CH = {
         "intro": ("Le président de la Confédération et le Conseil fédéral au 6 décembre 2026.", "The President of the Confederation and the Federal Council on 6 December 2026."),
         "people": [
             {"role": ("Président de la Confédération 2026", "President of the Confederation 2026"), "name": "Guy Parmelin", "photo": "Guy Parmelin",
-             "text": ("Vigneron vaudois de l'UDC, conseiller fédéral depuis 2016, chef de l'Économie ; il quitte le gouvernement le 31 décembre 2026.", "A winegrower from Vaud (SVP), federal councillor since 2016, head of Economic Affairs; he leaves the government on 31 December 2026."),
+             "text": ("Vigneron vaudois de l'UDC, conseiller fédéral depuis 2016, chef de l'Économie ; il quitte le gouvernement le 31 décembre 2026 ; Marco Chiesa, élu le 9 décembre, lui succède.", "A winegrower from Vaud (SVP), federal councillor since 2016, head of Economic Affairs; he leaves the government on 31 December 2026."),
              "facts": [(("Au Conseil fédéral depuis", "On the Federal Council since"), ("1er janvier 2016", "1 January 2016")), (("Parti", "Party"), ("UDC", "SVP")), (("Né en", "Born"), ("1959, à Bursins", "1959, in Bursins"))]},
         ],
         "list_h": ("Le Conseil fédéral", "The Federal Council"),
@@ -131,7 +132,7 @@ CH = {
         ("1971", ("Droit de vote des femmes au niveau fédéral.", "Women gain the vote at federal level.")),
         ("1992", ("Non à l'Espace économique européen.", "No to the European Economic Area.")),
         ("2002", ("Adhésion à l'ONU.", "Joins the United Nations.")),
-        ("2026", ("Départ annoncé de Guy Parmelin.", "Guy Parmelin announces his departure.")),
+        ("2026", ("Départ de Guy Parmelin ; Marco Chiesa élu pour lui succéder.", "Guy Parmelin steps down; Marco Chiesa elected to succeed him.")),
     ],
     "lexicon": [
         (("Formule magique", "Magic formula"), ("Répartition des sept sièges du Conseil fédéral entre les grands partis.", "The sharing of the seven Federal Council seats among the main parties.")),

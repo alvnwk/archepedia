@@ -310,7 +310,7 @@ COLLEGE = [
 
 COMMISSION = {
     "name": ("Commission européenne", "European Commission"),
-    "date": D6,
+    "date": ("12 décembre 2026", "12 December 2026"),
     "region": EUI,
     "own_titles": True,
     "no_cal": True,
@@ -336,17 +336,18 @@ COMMISSION = {
         "next": [
             {"d": ("2027", "2027"), "h": ("Négocier son projet de budget 2028-2034", "Negotiating its 2028-2034 budget plan"), "p": ("Proposé en juillet 2025 pour environ 2 000 milliards d'euros, il doit être adopté à l'unanimité des États avec l'accord du Parlement.", "Proposed in July 2025 at about €2 trillion, it must be adopted unanimously by member states with Parliament's consent."), "hot": True},
             {"d": ("Juin 2029", "June 2029"), "h": ("Élections européennes", "European elections"), "p": ("Le résultat pèse sur le choix de la prochaine présidence de la Commission.", "The result weighs on the choice of the next Commission President.")},
-            {"d": ("Fin 2029", "Late 2029"), "h": ("Fin du mandat de la Commission von der Leyen II", "End of the second von der Leyen Commission"), "p": ("Le nouveau collège doit être auditionné puis approuvé par le Parlement.", "The new College must be heard and then approved by Parliament.")},
+            {"d": ("Fin 2029", "Late 2029"), "h": ("Fin du mandat de la Commission von der Leyen II", "End of the second von der Leyen Commission"), "p": ("Ursula von der Leyen a annoncé qu'elle ne se représentera pas. Le nouveau collège doit être auditionné puis approuvé par le Parlement.", "Ursula von der Leyen has said she will not run again. The new College must be heard and then approved by Parliament.")},
         ],
         "next_src": [("Commission européenne", "https://commission.europa.eu/")],
         "news": [
+            {"d": ("10 décembre 2026", "10 December 2026"), "h": ("Pas de troisième mandat pour von der Leyen", "No third term for von der Leyen"), "p": ("La présidente de la Commission annonce qu'elle ne briguera pas un nouveau mandat et partira à la fin de l'actuel, en 2029, pour des raisons familiales. Les traités ne limitent pas le nombre de mandats.", "The Commission President says she will not seek another term and will leave at the end of the current one, in 2029, for family reasons. The treaties set no limit on the number of terms."), "hot": True},
             {"d": ("9 octobre 2025", "9 October 2025"), "h": ("Deux nouvelles motions de censure rejetées", "Two more censure motions rejected"), "p": ("Déposées par les Patriotes pour l'Europe et par la Gauche, elles sont repoussées par une large majorité.", "Tabled by Patriots for Europe and by the Left, they are rejected by a large majority.")},
             {"d": ("16 juillet 2025", "16 July 2025"), "h": ("Projet de budget 2028-2034", "Draft 2028-2034 budget"), "p": ("Environ 2 000 milliards d'euros sur sept ans, avec des plans nationaux qui regroupent agriculture et cohésion.", "About €2 trillion over seven years, with national plans that merge agriculture and cohesion funding.")},
             {"d": ("10 juillet 2025", "10 July 2025"), "h": ("Première motion de censure contre von der Leyen", "First censure motion against von der Leyen"), "p": ("175 voix pour, 360 contre et 18 abstentions : loin des deux tiers requis.", "175 votes for, 360 against and 18 abstentions: far from the two-thirds required.")},
             {"d": ("14 mai 2025", "14 May 2025"), "h": ("Les SMS avec Pfizer devant la justice", "The Pfizer text messages in court"), "p": ("Le Tribunal de l'UE annule le refus de la Commission de donner accès aux messages échangés avec le patron de Pfizer, sur plainte du New York Times.", "The EU General Court annuls the Commission's refusal to grant access to messages exchanged with Pfizer's chief, following a New York Times complaint.")},
             {"d": ("1er décembre 2024", "1 December 2024"), "h": ("La Commission von der Leyen II entre en fonction", "The second von der Leyen Commission takes office"), "p": ("Approuvée le 27 novembre par 370 voix, 282 contre et 36 abstentions, le soutien le plus faible depuis 1993.", "Approved on 27 November by 370 votes, 282 against and 36 abstentions, the weakest support since 1993.")},
         ],
-        "src": [("Parlement européen, votes en plénière", "https://www.europarl.europa.eu/plenary/fr/votes.html"), ("Curia, affaire T-36/23", "https://curia.europa.eu/")],
+        "src": [("US News / Reuters, 10 décembre 2026", "https://www.usnews.com/news/world/articles/2026-12-10/eu-commission-president-von-der-leyen-says-she-will-not-seek-third-term"), ("Parlement européen, votes en plénière", "https://www.europarl.europa.eu/plenary/fr/votes.html"), ("Curia, affaire T-36/23", "https://curia.europa.eu/")],
     },
     "regime": {
         "intro": ("Elle « promeut l'intérêt général de l'Union » (article 17 du traité sur l'UE). Ses membres sont tenus à une stricte indépendance envers leur gouvernement.",

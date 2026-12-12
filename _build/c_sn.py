@@ -1,4 +1,4 @@
-"""Archè · Sénégal. Vérifié le 7 décembre 2026."""
+"""Archè · Sénégal. Vérifié le 12 décembre 2026."""
 from common import ISSUES_I, SECTIONS
 
 D7 = ("7 décembre 2026", "7 December 2026")
@@ -6,7 +6,7 @@ WAF = ("Afrique de l'Ouest", "West Africa")
 
 SN = {
     "name": ("Sénégal", "Senegal"),
-    "date": D7,
+    "date": ('12 décembre 2026', '12 December 2026'),
     "region": WAF,
     "desc": ("La vie politique sénégalaise en clair : la rupture entre le président Bassirou Diomaye Faye et Ousmane Sonko, le gouvernement Lô, l'Assemblée nationale dominée par le Pastef, la dissolution possible depuis le 2 décembre 2026, la dette, les partis et les enjeux. Archè, une création Nova Civic.",
              "Senegalese politics explained: the split between President Bassirou Diomaye Faye and Ousmane Sonko, the Lô government, the National Assembly dominated by Pastef, the dissolution possible since 2 December 2026, the debt, the parties and the issues. Archè, a Nova Civic creation."),
@@ -28,7 +28,7 @@ SN = {
         "next": [
             {"d": ("Décembre 2026", "December 2026"), "h": ("Dissoudre ou non l'Assemblée", "Whether to dissolve the Assembly"), "p": ("Le président doit d'abord recueillir l'avis du Premier ministre et du président de l'Assemblée. Il n'a annoncé aucune décision ; Sonko réclame la dissolution.", "The president must first consult the Prime Minister and the Speaker. He has announced no decision; Sonko is calling for dissolution."), "hot": True},
             {"d": ("60 à 90 jours après une dissolution", "60 to 90 days after a dissolution"), "h": ("Législatives anticipées", "Snap parliamentary election"), "p": ("En cas de décret en décembre, le scrutin aurait lieu entre fin janvier et mars 2027.", "If a decree is signed in December, the vote would take place between late January and March 2027.")},
-            {"d": ("Fin 2026", "Late 2026"), "h": ("Budget 2027", "2027 budget"), "p": ("Le président n'exclut pas de l'adopter lui aussi par décret si l'Assemblée le rejette.", "The president does not rule out adopting it by decree as well if the Assembly rejects it.")},
+            {"d": ("Décembre 2026", "December 2026"), "h": ("Budget 2027", "2027 budget"), "p": ("Les députés ont rejeté la première partie du projet le 18 novembre (128 voix contre 18). Le président n'exclut pas de l'adopter par décret, comme le budget rectificatif.", "MPs rejected the first part of the bill on 18 November (128 votes to 18). The president does not rule out adopting it by decree, like the amended budget.")},
         ],
         "next_src": [("France 24, 27 novembre 2026", "https://www.france24.com/fr/afrique/20261127-s%C3%A9n%C3%A9gal-ousmane-sonko-conflit-rival-bassirou-diomaye-faye-dissolution-assembl%C3%A9e-%C3%A9lections-l%C3%A9gislatives-anticip%C3%A9es"),
                      ("Seneweb", "http://seneweb.com/fr/news/Politique/dissolution-bassirou-diomaye-faye-entretient-le-suspense_n_999005041.html")],
@@ -41,7 +41,7 @@ SN = {
             {"d": ("26 mai 2026", "26 May 2026"), "h": ("Sonko élu président de l'Assemblée", "Sonko elected Speaker"), "p": ("Quatre jours après son renvoi de la Primature.", "Four days after his dismissal as Prime Minister.")},
             {"d": ("22 mai 2026", "22 May 2026"), "h": ("Limogeage d'Ousmane Sonko", "Ousmane Sonko dismissed"), "p": ("Le président met fin à ses fonctions et dissout le gouvernement, après des mois de divergences publiques.", "The president ends his term and dissolves the government, after months of public disagreements.")},
         ],
-        "src": [("Foreign Policy, 2 décembre 2026", "https://foreignpolicy.com/2026/12/02/senegal-political-deadlock-imf-negotiations-debt-faye-sonko/"), ("Seneweb", "http://seneweb.com/fr/news/Politique/dissolution-bassirou-diomaye-faye-entretient-le-suspense_n_999005041.html"),
+        "src": [('Le Jecos, novembre 2026', 'https://www.lejecos.com/Senegal-L-Assemblee-nationale-rejette-partiellement-le-projet-de-loi-de-finances-2027_a31875.html'), ("Foreign Policy, 2 décembre 2026", "https://foreignpolicy.com/2026/12/02/senegal-political-deadlock-imf-negotiations-debt-faye-sonko/"), ("Seneweb", "http://seneweb.com/fr/news/Politique/dissolution-bassirou-diomaye-faye-entretient-le-suspense_n_999005041.html"),
                 ("Yahoo / AFP, juin 2026", "https://fr.news.yahoo.com/s%C3%A9n%C3%A9gal-pr%C3%A9sident-faye-nomme-gouvernement-212618922.html"),
                 ("France 24, 23 mai 2026", "https://www.france24.com/fr/afrique/20260523-s%C3%A9n%C3%A9gal-le-premier-ministre-ousmane-sonko-quitte-ses-fonctions"),
                 ("allAfrica, 26 mai 2026", "https://fr.allafrica.com/stories/202605260520.html")],

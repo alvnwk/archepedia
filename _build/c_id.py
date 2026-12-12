@@ -1,4 +1,4 @@
-"""Archè · Indonésie. Vérifié le 8 décembre 2026."""
+"""Archè · Indonésie. Vérifié le 12 décembre 2026."""
 from common import ISSUES_I, secs
 from c_bn import SEA
 
@@ -6,17 +6,17 @@ D8 = ("8 décembre 2026", "8 December 2026")
 
 ID = {
     "name": ("Indonésie", "Indonesia"),
-    "date": D8,
+    "date": ('12 décembre 2026', '12 December 2026'),
     "region": SEA,
-    "desc": ("La vie politique indonésienne en clair : le président Prabowo Subianto, la démission du vice-président Gibran, l'élection de son successeur par le MPR le 11 décembre 2026, les partis, le Parlement et les enjeux. Archè, une création Nova Civic.",
-             "Indonesian politics explained: President Prabowo Subianto, Vice-President Gibran's resignation, the MPR's election of his successor on 11 December 2026, the parties, parliament and the issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique indonésienne en clair : le président Prabowo Subianto, la démission du vice-président Gibran, son successeur Andi Amran Sulaiman, élu par le MPR le 11 décembre 2026, les partis, le Parlement et les enjeux. Archè, une création Nova Civic.",
+             "Indonesian politics explained: President Prabowo Subianto, Vice-President Gibran's resignation, his successor Andi Amran Sulaiman, elected by the MPR on 11 December 2026, the parties, parliament and the issues. Archè, a Nova Civic creation."),
     "flag": ["#ce1126", "#ffffff"],
-    "lead": ("L'Indonésie, plus grand pays musulman du monde, est une république présidentielle. Prabowo Subianto, ancien général, est président depuis octobre 2024. Son vice-président Gibran Rakabuming Raka, fils de l'ancien président Joko Widodo, a démissionné en novembre 2026 après une décision de la Cour suprême sur ses diplômes. L'Assemblée consultative du peuple (MPR) doit élire son successeur le 11 décembre, dans un climat tendu après des mois de manifestations.",
-             "Indonesia, the world's largest Muslim-majority country, is a presidential republic. Prabowo Subianto, a former general, has been president since October 2024. His vice-president Gibran Rakabuming Raka, son of former president Joko Widodo, resigned in November 2026 after a Supreme Court ruling on his academic credentials. The People's Consultative Assembly (MPR) is due to elect his successor on 11 December, in a tense climate after months of protests."),
+    "lead": ("L'Indonésie, plus grand pays musulman du monde, est une république présidentielle. Prabowo Subianto, ancien général, est président depuis octobre 2024. Son vice-président Gibran Rakabuming Raka, fils de l'ancien président Joko Widodo, a démissionné en novembre 2026 après une décision de la Cour suprême sur ses diplômes. Le 11 décembre, l'Assemblée consultative du peuple (MPR) a désigné pour lui succéder le ministre de l'Agriculture Andi Amran Sulaiman, dans un climat tendu après des mois de manifestations.",
+             "Indonesia, the world's largest Muslim-majority country, is a presidential republic. Prabowo Subianto, a former general, has been president since October 2024. His vice-president Gibran Rakabuming Raka, son of former president Joko Widodo, resigned in November 2026 after a Supreme Court ruling on his academic credentials. On 11 December, the People's Consultative Assembly (MPR) chose agriculture minister Andi Amran Sulaiman to succeed him, in a tense climate after months of protests."),
     "facts": [
         (("Régime", "System"), ("République présidentielle", "Presidential republic"), ("Constitution de 1945, révisée de 1999 à 2002", "1945 constitution, amended 1999 to 2002")),
         (("Président", "President"), ("Prabowo Subianto (Gerindra)", "Prabowo Subianto (Gerindra)"), ("Depuis le 20 octobre 2024", "Since 20 October 2024")),
-        (("Vice-présidence", "Vice presidency"), ("Vacante", "Vacant"), ("Depuis la démission de Gibran, le 12 novembre 2026", "Since Gibran's resignation on 12 November 2026")),
+        (("Vice-président", "Vice President"), ("Andi Amran Sulaiman", "Andi Amran Sulaiman"), ("Élu par le MPR le 11 décembre 2026", "Elected by the MPR on 11 December 2026")),
         (("Parlement", "Parliament"), ("DPR (580) et DPD (152)", "DPR (580) and DPD (152)"), ("Ensemble, ils forment le MPR", "Together they form the MPR")),
         (("Prochaines élections", "Next elections"), ("2029", "2029"), ("Présidentielle et législatives le même jour", "Presidential and legislative on the same day")),
         (("Îles", "Islands"), ("Plus de 17 000", "Over 17,000"), ("38 provinces", "38 provinces")),
@@ -26,15 +26,15 @@ ID = {
     "sections": secs("parlement"),
     "agenda": {
         "next": [
-            {"d": ("11 décembre 2026", "11 December 2026"), "h": ("Élection du vice-président par le MPR", "MPR elects the vice-president"), "p": ("Le président a proposé deux noms : le ministre de l'Agriculture Andi Amran Sulaiman et le ministre des Affaires étrangères Sugiono.", "The president has put forward two names: agriculture minister Andi Amran Sulaiman and foreign minister Sugiono."), "hot": True},
             {"d": ("2029", "2029"), "h": ("Élections générales", "General election"), "p": ("Présidentielle et législatives.", "Presidential and legislative.")},
         ],
         "next_src": [("Jakarta Post, décembre 2026", "https://www.thejakartapost.com/"), ("Antara", "https://en.antaranews.com/")],
         "news": [
+            {"d": ("11 décembre 2026", "11 December 2026"), "h": ("Andi Amran Sulaiman vice-président", "Andi Amran Sulaiman becomes vice-president"), "p": ("Après le retrait de Sugiono, le MPR désigne par consensus le ministre de l'Agriculture, qui prête serment le jour même pour la fin du mandat, jusqu'en 2029.", "After Sugiono stepped aside, the MPR chooses the agriculture minister by consensus; he is sworn in the same day for the rest of the term, until 2029."), "hot": True},
             {"d": ("30 novembre 2026", "30 November 2026"), "h": ("Accusations contre l'ancien chef de la police", "Accusations against the former police chief"), "p": ("Le président Prabowo accuse le général Listyo Sigit Prabowo d'avoir préparé une trahison liée aux manifestations. Ces accusations n'ont pas été prouvées devant un tribunal.", "President Prabowo accuses General Listyo Sigit Prabowo of plotting treason linked to the protests. These accusations have not been proven in court."), "hot": True},
             {"d": ("12 novembre 2026", "12 November 2026"), "h": ("Démission du vice-président Gibran", "Vice-President Gibran resigns"), "p": ("Elle fait suite à une décision de la Cour suprême sur la validité de ses diplômes.", "It follows a Supreme Court ruling on the validity of his academic credentials.")},
         ],
-        "src": [("Tempo, novembre 2026", "https://en.tempo.co/"), ("Jakarta Post", "https://www.thejakartapost.com/")],
+        "src": [('Kompas', 'https://nasional.kompas.com/read/2026/12/11/16244101/breaking-news-amran-sulaiman-resmi-dilantik-jadi-wapres-ucapkan-sumpah-janji'), ('Antara, 11 décembre 2026', 'https://www.antaranews.com/berita/5914899/terpilih-sebagai-wapres-amran-sulaiman-dilantik-mpr-sore-ini'), ("Tempo, novembre 2026", "https://en.tempo.co/"), ("Jakarta Post", "https://www.thejakartapost.com/")],
     },
     "regime": {
         "intro": ("Une démocratie depuis la chute de Suharto en 1998, avec un président élu au suffrage direct.", "A democracy since Suharto's fall in 1998, with a directly elected president."),
@@ -48,11 +48,14 @@ ID = {
         "src": [("Wikipédia, politique de l'Indonésie", "https://en.wikipedia.org/wiki/Politics_of_Indonesia")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
+        "intro": ("Les principales fonctions au 12 décembre 2026.", "The main offices on 12 December 2026."),
         "people": [
             {"role": ("Président de la République", "President"), "name": "Prabowo Subianto", "photo": "Prabowo Subianto",
              "text": ("Ancien général des forces spéciales sous Suharto, battu en 2014 et 2019, puis ministre de la Défense de Joko Widodo.", "A former special forces general under Suharto, defeated in 2014 and 2019, then Joko Widodo's defence minister."),
              "facts": [(("En fonction depuis", "In office since"), ("20 octobre 2024", "20 October 2024"))]},
+            {"role": ("Vice-président", "Vice President"), "name": "Andi Amran Sulaiman", "photo": "Andi Amran Sulaiman",
+             "text": ("Ministre de l'Agriculture sous Joko Widodo puis sous Prabowo, originaire de Sulawesi du Sud.", "Agriculture minister under Joko Widodo and then Prabowo, from South Sulawesi."),
+             "facts": [(("En fonction depuis", "In office since"), ("11 décembre 2026", "11 December 2026"))]},
             {"role": ("Ancien vice-président", "Former Vice-President"), "name": "Gibran Rakabuming Raka", "photo": "Gibran Rakabuming Raka",
              "text": ("Fils de Joko Widodo ; sa candidature en 2024 avait été rendue possible par une décision contestée de la Cour constitutionnelle.", "Son of Joko Widodo; his 2024 candidacy was made possible by a disputed Constitutional Court ruling."),
              "facts": [(("Démission", "Resigned"), ("12 novembre 2026", "12 November 2026"))]},
@@ -103,7 +106,7 @@ ID = {
         ("2004", ("Première présidentielle au suffrage direct.", "First direct presidential election.")),
         ("2014", ("Joko Widodo président.", "Joko Widodo becomes president.")),
         ("2024", ("Prabowo Subianto élu.", "Prabowo Subianto elected.")),
-        ("2026", ("Démission du vice-président Gibran.", "Vice-President Gibran resigns.")),
+        ("2026", ("Démission du vice-président Gibran ; Andi Amran Sulaiman lui succède.", "Vice-President Gibran resigns; Andi Amran Sulaiman succeeds him.")),
     ],
     "lexicon": [
         (("MPR", "MPR"), ("Assemblée consultative du peuple.", "People's Consultative Assembly.")),
