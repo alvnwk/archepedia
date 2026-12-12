@@ -291,8 +291,7 @@ GROUPS = [
     (("Moyen-Orient", "Middle East"), ["saudi-arabia", "iran", "iraq", "israel", "jordan", "lebanon", "palestine", "qatar", "syria", "uae"]),
     (("Organisations internationales", "International organisations"), ["un", "eu", "nato", "coe", "osce", "icc", "icj", "g7", "g20", "imf", "wb", "wto", "oecd"]),
     (("Organisations régionales", "Regional organisations"), ["african-union", "asean", "arab-league", "mercosur", "ecowas", "aes"]),
-    (("Institutions de l'UE", "EU institutions"), ["euco", "council", "commission", "ep"]),
-    (("Organes de l'ONU", "UN organs"), ["unga", "unsc", "unsg", "ecosoc", "icj"]),
+    (("Institutions et organes internes", "Internal institutions and organs"), ["euco", "council", "commission", "ep", "unga", "unsc", "unsg", "ecosoc", "icj"]),
 ]
 # Accueil : « Actualités récentes et à venir ». Chaque entrée renvoie à un fait déjà daté et sourcé
 # dans une fiche (repéré par son titre anglais) : la date, le titre et le texte sont repris de la fiche.
@@ -305,7 +304,10 @@ HOME_NEWS = {
              ("un", "New Secretary-General and new Council members"), ("usa", "The 120th Congress is sworn in"),
              ("germany", "Federal presidential election"), ("estonia", "General election"), ("mexico", "Midterm elections")],
 }
-GROUP_LEAD = {"Europe": ["france", "germany", "uk", "italy"], "International organisations": ["un", "eu", "nato", "coe"], "EU institutions": ["euco", "council", "commission", "ep"], "UN organs": ["unga", "unsc", "unsg", "ecosoc"]}
+GROUP_LEAD = {"Europe": ["france", "germany", "uk", "italy"], "International organisations": ["un", "eu", "nato", "coe"], "Internal institutions and organs": ["euco", "council", "commission", "ep", "unga", "unsc", "unsg", "ecosoc", "icj"]}
+# Petit tag sur les boutons de la rubrique « Institutions et organes internes » : à quelle organisation appartient la fiche.
+INNER_TAG = {**{k: ("eu", ("UE", "EU")) for k in ["euco", "council", "commission", "ep"]},
+             **{k: ("un", ("ONU", "UN")) for k in ["unga", "unsc", "unsg", "ecosoc", "icj"]}}
 # Fiches à surveiller : bandeau rouge sous le bandeau de vérification (pays en guerre, en crise
 # ou dont la situation peut changer très vite). « d » = date de vérification de l'avertissement.
 # Retirer l'entrée quand la situation se stabilise.

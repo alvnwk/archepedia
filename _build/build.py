@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "57"
+V = "58"
 
 
 def norm(t):
@@ -874,8 +874,13 @@ def home_page(lang):
         n = C.CMP[k]["name"] if k in C.CMP else C.COUNTRIES[k]["name"]
         extra = C.SEARCH_ALIASES.get(k, "")
         return norm(" ".join([n[0], n[1], extra]))
-    def tile(k):
-        return f'<a class="country on" href="{r.url(k)}" data-q="{e(bothnames(k))}"><b>{e(dname(k))}</b><span>{'<i class="warn" title="' + e(r.t(("Situation de crise ou en évolution rapide", "Crisis or fast-moving situation"))) + '">⚠️</i> ' if k in C.ALERTS else ''}{r.t(("Lire la fiche", "Read the profile"))}</span></a>'
+    def otag(k, g):
+        if g[1] != "Internal institutions and organs" or k not in C.INNER_TAG:
+            return ""
+        c, t = C.INNER_TAG[k]
+        return f' <em class="otag otag-{c}">{e(r.t(t))}</em>'
+    def tile(k, g=("", "")):
+        return f'<a class="country on" href="{r.url(k)}" data-q="{e(bothnames(k))}"><b>{e(dname(k))}{otag(k, g)}</b><span>{'<i class="warn" title="' + e(r.t(("Situation de crise ou en évolution rapide", "Crisis or fast-moving situation"))) + '">⚠️</i> ' if k in C.ALERTS else ''}{r.t(("Lire la fiche", "Read the profile"))}</span></a>'
     groups = []
     for gname, keys in C.GROUPS:
         ks = sorted(keys, key=lambda k: dname(k).replace("É", "E").replace("Î", "I"))
@@ -883,7 +888,7 @@ def home_page(lang):
         ks = lead + [k for k in ks if k not in lead]
         more = r.t(("Voir les %n autres", "Show the %n others"))
         less = r.t(("Réduire la liste", "Show fewer"))
-        groups.append(f'<div class="grp"><h3 class="sub">{e(r.t(gname))} <span style="font-weight:400;color:var(--mute)">· {len(ks)}</span></h3><div class="countries">{"".join(tile(k) for k in ks)}</div>'
+        groups.append(f'<div class="grp"><h3 class="sub">{e(r.t(gname))} <span style="font-weight:400;color:var(--mute)">· {len(ks)}</span></h3><div class="countries">{"".join(tile(k, gname) for k in ks)}</div>'
                       f'<button type="button" class="more" hidden data-more="{e(more)}" data-less="{e(less)}"></button></div>')
     facts = "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}<small>{e(r.t(s))}</small></dd></div>" for k, v, s in C.HOME["facts"])
     feats = cards(r, C.HOME["features"])
@@ -1172,10 +1177,10 @@ def updates_page(lang):
         iso = max(isos, key=lambda x: datetime.fromisoformat(x))
         return (iso,) + _upd_fmt(r, iso)
 
-    def tile(name, href, paths, note="", anchor=""):
+    def tile(name, href, paths, note="", anchor="", tag=""):
         iso, d, h = stamp(paths)
         n = f'<i class="un">{e(note)}</i>' if note else ""
-        return (f'<details class="upd"{f' id="{anchor}"' if anchor else ""} data-p="{" ".join(paths)}"><summary><span class="un-w"><b>{e(name)}</b>{n}</span>'
+        return (f'<details class="upd"{f' id="{anchor}"' if anchor else ""} data-p="{" ".join(paths)}"><summary><span class="un-w"><b>{e(name)}{tag}</b>{n}</span>'
                 f'<time datetime="{e(iso)}"><span class="ud">{e(d)}</span><span class="uh">{e(h)}</span></time><i class="chev" aria-hidden="true"></i></summary>'
                 f'<div class="upd-b"><p class="upd-open"><a href="{href}">{r.t(("Ouvrir la page", "Open the page"))} →</a></p><div class="upd-d"></div></div></details>')
 
@@ -1187,9 +1192,13 @@ def updates_page(lang):
     for gname, keys in C.GROUPS:
         items = []
         for k in keys:
-            items.append((dname(k), tile(dname(k), r.url(k), [fr.url(k), en.url(k)], anchor=k)))
+            tg = ""
+            if gname[1] == "Internal institutions and organs" and k in C.INNER_TAG:
+                c, t = C.INNER_TAG[k]
+                tg = f' <em class="otag otag-{c}">{e(r.t(t))}</em>'
+            items.append((dname(k), tile(dname(k), r.url(k), [fr.url(k), en.url(k)], anchor=k, tag=tg)))
             if k in C.ABOUT:
-                items.append((dname(k) + " 2", tile(dname(k), about_url(r, k), [about_url(fr, k), about_url(en, k)], about_note, k + "-about")))
+                items.append((dname(k) + " 2", tile(dname(k), about_url(r, k), [about_url(fr, k), about_url(en, k)], about_note, k + "-about", tag=tg)))
         items.sort(key=lambda x: norm(x[0]))
         groups.append(f'<div class="grp"><h3 class="sub">{e(r.t(gname))} <span style="font-weight:400;color:var(--mute)">· {len(items)}</span></h3>'
                       f'<div class="updl">{"".join(t for _, t in items)}</div></div>')
