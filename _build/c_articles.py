@@ -12,7 +12,7 @@ Champs d'un article :
   photo    {"src", "w", "h", "alt", "credit", "lic", "page"} (licence libre uniquement)
   sections liste de sections : {"id", "t": (FR, EN), "blocks": [...], "src": [(libellé, adresse)]}
            blocs : ("p", texte), ("steps", [(date, titre, texte)]), ("list", [texte]), ("box", titre, texte),
-           ("hero",) pour la photo, ("cands", [candidat]), ("mini", [(nom, (FR, EN))])
+           ("hero",) pour la photo, ("cands", [candidat]), ("mini", [(nom, (FR, EN), lien facultatif ((FR, EN), adresse))])
   candidat {"name", "party", "photo" (fichier Commons ou None), "was", "status", "prog": [texte], "links": [(libellé, adresse)], "src": [(libellé, adresse)]}
 """
 
@@ -318,19 +318,32 @@ CANDIDATES = [
 
 # Autres candidatures déclarées (ordre alphabétique) : (nom, (précision FR, EN))
 OTHERS = [
-    ("Nathalie Arthaud", ("Lutte ouvrière, porte-parole du parti, candidate en 2012, 2017 et 2022", "Lutte Ouvrière, party spokeswoman, candidate in 2012, 2017 and 2022")),
-    ("François Asselineau", ("Union populaire républicaine, qu'il préside depuis 2007", "Popular Republican Union, which he has led since 2007")),
-    ("Delphine Batho", ("Génération écologie, députée des Deux-Sèvres, ancienne ministre de l'Écologie", "Ecology Generation, member of parliament for Deux-Sèvres, former ecology minister")),
-    ("Olivier Becht", ("député, ancien ministre du Commerce extérieur", "member of parliament, former foreign trade minister")),
-    ("Xavier Bertrand", ("président de la région Hauts-de-France depuis 2016, ancien ministre", "president of the Hauts-de-France region since 2016, former minister")),
-    ("Nicolas Dupont-Aignan", ("Debout la France, ancien député de l'Essonne", "Debout la France, former member of parliament for Essonne")),
-    ("Jean-Michel Fauvergue", ("ancien député, ancien chef du RAID", "former member of parliament, former head of the RAID police unit")),
-    ("Anasse Kazib", ("Révolution permanente, syndicaliste cheminot", "Révolution Permanente, railway trade unionist")),
-    ("Selma Labib", ("porte-parole du Nouveau Parti anticapitaliste", "spokeswoman for the New Anticapitalist Party")),
-    ("Francis Lalanne", ("chanteur, sans parti", "singer, no party")),
-    ("Florian Philippot", ("Les Patriotes, ancien député européen", "The Patriots, former member of the European Parliament")),
-    ("Natacha Polony", ("journaliste et essayiste, sans parti", "journalist and essayist, no party")),
-    ("Teddy Riner", ("judoka, champion olympique, sans parti", "judoka, Olympic champion, no party")),
+    ("Nathalie Arthaud", ("Lutte ouvrière, porte-parole du parti, candidate en 2012, 2017 et 2022", "Lutte Ouvrière, party spokeswoman, candidate in 2012, 2017 and 2022"),
+     (("Le site de Lutte ouvrière", "Lutte Ouvrière's website"), "https://www.lutte-ouvriere.org/")),
+    ("François Asselineau", ("Union populaire républicaine, qu'il préside depuis 2007", "Popular Republican Union, which he has led since 2007"),
+     (("Le site de l'UPR", "The UPR's website"), "https://www.upr.fr/")),
+    ("Delphine Batho", ("Génération écologie, députée des Deux-Sèvres, ancienne ministre de l'Écologie", "Ecology Generation, member of parliament for Deux-Sèvres, former ecology minister"),
+     (("Le site de Génération écologie", "Ecology Generation's website"), "https://www.generationecologie.fr/")),
+    ("Olivier Becht", ("député, ancien ministre du Commerce extérieur ; candidature recensée par les encyclopédies, peu couverte par la presse", "member of parliament, former foreign trade minister; candidacy listed by encyclopedias, little press coverage"),
+     (("Sa fiche Wikipédia", "His Wikipedia page"), "https://en.wikipedia.org/wiki/Olivier_Becht")),
+    ("Xavier Bertrand", ("président de la région Hauts-de-France depuis 2016, ancien ministre, candidat indépendant", "president of the Hauts-de-France region since 2016, former minister, running as an independent"),
+     (("Sa candidature (LCP)", "His candidacy (LCP)"), "https://lcp.fr/actualites/2027-figure-de-la-droite-xavier-bertrand-confirme-qu-il-sera-candidat-a-l-election")),
+    ("Nicolas Dupont-Aignan", ("Debout la France, ancien député de l'Essonne", "Debout la France, former member of parliament for Essonne"),
+     (("Le site de Debout la France", "Debout la France's website"), "https://www.debout-la-france.fr/")),
+    ("Jean-Michel Fauvergue", ("ancien député, ancien chef du RAID ; candidature recensée par les encyclopédies, peu couverte par la presse", "former member of parliament, former head of the RAID police unit; candidacy listed by encyclopedias, little press coverage"),
+     (("Sa fiche Wikipédia", "His Wikipedia page"), "https://en.wikipedia.org/wiki/Jean-Michel_Fauvergue")),
+    ("Anasse Kazib", ("Révolution permanente, syndicaliste cheminot", "Révolution Permanente, railway trade unionist"),
+     (("Le site de Révolution permanente", "Révolution Permanente's website"), "https://www.revolutionpermanente.fr/")),
+    ("Selma Labib", ("porte-parole du NPA-Révolutionnaires, conductrice de bus", "spokeswoman for NPA-Révolutionnaires, bus driver"),
+     (("Le site du NPA-Révolutionnaires", "NPA-Révolutionnaires' website"), "https://npa-revolutionnaires.org/")),
+    ("Francis Lalanne", ("chanteur, sans parti", "singer, no party"),
+     (("Sa candidature (La Libre)", "His candidacy (La Libre)"), "https://www.lalibre.be/international/europe/2026/08/19/francis-lalanne-officiellement-candidat-a-la-presidentielle-2027-IYHINYS4IJG43AHUFIS2XZVX54/")),
+    ("Florian Philippot", ("Les Patriotes, ancien député européen", "The Patriots, former member of the European Parliament"),
+     (("Le parti, sur Wikipédia", "The party, on Wikipedia"), "https://en.wikipedia.org/wiki/The_Patriots_(France)")),
+    ("Natacha Polony", ("journaliste et essayiste, sans parti", "journalist and essayist, no party"),
+     (("Sa candidature (LCP)", "Her candidacy (LCP)"), "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808")),
+    ("Teddy Riner", ("judoka, champion olympique, sans parti", "judoka, Olympic champion, no party"),
+     (("Sa candidature (LCP)", "His candidacy (LCP)"), "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920")),
 ]
 
 # Retraits et ralliements

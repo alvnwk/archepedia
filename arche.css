@@ -816,3 +816,4 @@ a.ar-tag:hover{border-color:var(--goldf);color:var(--gold)}
 @media (max-width:760px){.ar-intro{grid-template-columns:minmax(0,1fr)}.ar-srcl{columns:1}}
 @media (max-width:560px){.cand2{flex-direction:column}.cand2 figure{flex:none;aspect-ratio:4/3}.cand2 img{max-height:none}}
 @media print{.ar-jump{display:none}.cand2{break-inside:avoid}}
+.ar-mini a{font-size:13px;font-weight:600;color:var(--gold);margin-top:4px;text-decoration:none}.ar-mini a:hover{text-decoration:underline}
