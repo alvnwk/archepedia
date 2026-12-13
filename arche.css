@@ -790,10 +790,10 @@ a.ar-tag:hover{border-color:var(--goldf);color:var(--gold)}
 .ar-jump{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 18px}
 .ar-jump a{font-size:13.5px;text-decoration:none;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--card)}
 .ar-jump a:hover{color:var(--ink);border-color:var(--goldf)}
-.ar-cands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:0 0 22px}
+.ar-cands{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin:0 0 22px}
 .cand2{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;scroll-margin-top:140px}
-.cand2 figure{margin:0;flex:0 0 170px;background:#e9e6df;overflow:hidden}
-.cand2 img{width:100%;height:100%;max-height:420px;object-fit:cover;object-position:50% 18%;display:block}
+.cand2 figure{margin:0;flex:0 0 240px;background:#e9e6df;overflow:hidden}
+.cand2 img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
 .cand2 .ar-ini{display:grid;place-items:center;background:radial-gradient(90% 120% at 85% 0%,#2a3b5e 0%,#192940 50%,#101e35 100%)}
 .cand2 .ar-ini span{font-size:40px;font-weight:600;color:#e6e1d6;letter-spacing:.04em}
 .cand2 .b{padding:18px 20px 18px;display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
@@ -810,7 +810,9 @@ a.ar-tag:hover{border-color:var(--goldf);color:var(--gold)}
 .ar-mini li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
 .ar-mini b{font-size:15.5px}.ar-mini span{font-size:13.5px;color:var(--soft);line-height:1.45}
 .ar-srcl{columns:2;column-gap:32px;margin:0 0 18px;padding-left:18px;font-size:14.5px}.ar-srcl li{margin-bottom:6px;break-inside:avoid}
-@media (max-width:1000px){.ar-cands{grid-template-columns:minmax(0,1fr)}}
+.cand2 .b{padding:22px 26px}
+.cand2 .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;margin-top:4px}
+@media (max-width:900px){.cand2 .cols{grid-template-columns:minmax(0,1fr);gap:4px}.cand2 figure{flex-basis:180px}}
 @media (max-width:760px){.ar-intro{grid-template-columns:minmax(0,1fr)}.ar-srcl{columns:1}}
 @media (max-width:560px){.cand2{flex-direction:column}.cand2 figure{flex:none;aspect-ratio:4/3}.cand2 img{max-height:none}}
 @media print{.ar-jump{display:none}.cand2{break-inside:avoid}}

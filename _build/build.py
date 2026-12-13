@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "60"
+V = "61"
 
 
 def norm(t):
@@ -1940,8 +1940,8 @@ def _art_blocks(r, a, blocks):
                 cid = _slugify(c["name"])
                 cards.append(f'<article class="cand2" id="{cid}">{fig}<div class="b"><span class="k">{e(r.t(c["party"]))}</span><h3>{e(c["name"])}</h3>'
                              f'<p class="st">{e(r.t(c["status"]))}</p>'
-                             f'<p class="ar-lab">{r.t(("Son parcours", "Background"))}</p><p>{e(r.t(c["was"]))}</p>'
-                             f'<p class="ar-lab">{r.t(("Premières propositions", "First proposals"))}</p><ul>{prog}</ul>'
+                             f'<div class="cols"><div><p class="ar-lab">{r.t(("Son parcours", "Background"))}</p><p>{e(r.t(c["was"]))}</p></div>'
+                             f'<div><p class="ar-lab">{r.t(("Premières propositions", "First proposals"))}</p><ul>{prog}</ul></div></div>'
                              f'<div class="ar-btns">{links}</div>'
                              f'<p class="ar-csrc">Sources : {src}</p>{cr}</div></article>')
             names = "".join(f'<a href="#{_slugify(c["name"])}">{e(c["name"])}</a>' for c in b[1])
