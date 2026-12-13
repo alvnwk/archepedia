@@ -1814,8 +1814,11 @@ def _art_url(r, a):
     return r.url("articles") + a["slug"][r.i] + "/"
 
 
+AR_TAGS = dict(AR.TAGS)
+
+
 def _art_tag_id(t):
-    return _slugify(t[0])
+    return t
 
 
 def _art_flag(k):
@@ -1848,23 +1851,23 @@ def articles_index_page(lang):
     desc = r.t(("Des articles courts et sourcés pour comprendre l'actualité politique : élections, institutions, crises. Classés par pays et par mot-clé.",
                 "Short, sourced articles to understand political news: elections, institutions, crises. Sorted by country and keyword."))
     arts = AR.ARTICLES
-    tags = []
     for a in arts:
-        for t in a["tags"]:
-            if _art_tag_id(t) not in [_art_tag_id(x) for x in tags]:
-                tags.append(t)
+        bad = [t for t in a["tags"] if t not in AR_TAGS]
+        if bad:
+            raise SystemExit(f"Article {a['id']} : mots-clés inconnus {bad}")
+    count = {t: sum(t in a["tags"] for a in arts) for t, _ in AR.TAGS}
     keys = sorted({a["country"] for a in arts}, key=lambda k: norm(_kname(r, k)))
     cards = []
     for a in arts:
         tg = " ".join(_art_tag_id(t) for t in a["tags"])
-        q = norm(" ".join([a["title"][0], a["title"][1], a["summary"][0], a["summary"][1], _kname(R("fr"), a["country"]), _kname(R("en"), a["country"])] + [t[0] + " " + t[1] for t in a["tags"]]))
-        chips = "".join(f'<span class="ar-tag">{e(r.t(t))}</span>' for t in a["tags"])
+        q = norm(" ".join([a["title"][0], a["title"][1], a["summary"][0], a["summary"][1], _kname(R("fr"), a["country"]), _kname(R("en"), a["country"])] + [AR_TAGS[t][0] + " " + AR_TAGS[t][1] for t in a["tags"]]))
+        chips = "".join(f'<span class="ar-tag">{e(r.t(AR_TAGS[t]))}</span>' for t in a["tags"])
         cards.append(f'<article class="ar-card" data-k="{a["country"]}" data-tags="{tg}" data-q="{e(q)}">'
                      f'<a class="ar-link" href="{_art_url(r, a)}">{_art_img(r, a, "ar-img", "(max-width: 700px) 100vw, 380px")}'
                      f'<div class="ar-body"><p class="ar-meta"><span class="ar-ctry">{_art_flag(a["country"])}{e(_kname(r, a["country"]))}</span><time datetime="{iso_of(a["date"][0]) or ""}">{e(r.t(a["date"]))}</time></p>'
                      f'<h2>{e(r.t(a["title"]))}</h2><p class="ar-sum">{e(r.t(a["summary"]))}</p><p class="ar-tags">{chips}</p></div></a></article>')
     pills = f'<button type="button" class="pill" data-tag-btn="all" aria-pressed="true">{r.t(("Tout", "All"))}</button>' + "".join(
-        f'<button type="button" class="pill" data-tag-btn="{_art_tag_id(t)}" aria-pressed="false">{e(r.t(t))}</button>' for t in tags)
+        f'<button type="button" class="pill{" ar-zero" if not count[t] else ""}" data-tag-btn="{t}" aria-pressed="false">{e(r.t(lab))} <span class="ar-n">{count[t]}</span></button>' for t, lab in AR.TAGS)
     opts = f'<option value="all">{r.t(("Tous les pays", "All countries"))}</option>' + "".join(f'<option value="{k}">{e(_kname(r, k))}</option>' for k in keys)
     ld = [crumbs_ld([("Archè", home), (r.t(("Articles", "Articles")), path)]),
           {"@type": "CollectionPage", "name": title, "url": SITE + path, "inLanguage": lang, "publisher": PUBLISHER}]
@@ -1884,7 +1887,7 @@ def articles_index_page(lang):
   </div>
   <div class="cx-th" role="group" aria-label="{r.t(("Mots-clés", "Keywords"))}">{pills}</div>
   <p class="cx-count"><b id="ar-n">{len(arts)}</b> {r.t(("articles affichés", "articles shown")) if len(arts) > 1 else r.t(("article affiché", "article shown"))}</p>
-  <p class="cx-empty ar-empty" hidden>{r.t(("Aucun article ne correspond. Essayez un autre mot-clé ou un autre pays.", "No article matches. Try another keyword or country."))}</p>
+  <p class="cx-empty ar-empty" hidden>{r.t(("Pas encore d'article pour ce choix. Essayez un autre mot-clé ou un autre pays.", "No article for this choice yet. Try another keyword or country."))}</p>
   <div class="ar-grid">{"".join(cards)}</div>
 </div></section>
 <section class="s"><div class="wrap"><p class="src">{r.t(("Articles rédigés par Archè à partir des fiches et des sources officielles citées en bas de chaque article. Archè ne soutient aucun parti et ne publie pas de sondages.", "Articles written by Archè from the profiles and the official sources listed at the end of each article. Archè supports no party and publishes no polls."))}</p></div></section>
@@ -1920,13 +1923,13 @@ def article_page(a, lang):
     if ph.get("src"):
         fig = (f'<figure class="ar-hero">{_art_img(r, a, "ar-hero-img", "(max-width: 900px) 100vw, 820px")}'
                f'<figcaption>{e(r.t(ph["alt"]))}. {ui(r, "photo")}{" : " if lang == "fr" else ": "}<a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph["credit"])}</a>, {e(ph["lic"])}, via Wikimedia Commons.</figcaption></figure>')
-    tags = "".join(f'<a class="ar-tag" href="{idx}?tag={_art_tag_id(t)}">{e(r.t(t))}</a>' for t in a["tags"])
+    tags = "".join(f'<a class="ar-tag" href="{idx}?tag={t}">{e(r.t(AR_TAGS[t]))}</a>' for t in a["tags"])
     links = "".join(f'<a class="btn" href="{r.url(k)}">{e(r.t(lab))}</a>' for k, lab in a.get("links", []))
     srcs = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(r.t(lab))}</a></li>' for lab, u in a.get("sources", []))
     ld = [crumbs_ld([("Archè", home), ("Articles", idx), (r.t(a["title"]), path)]),
           {"@type": "Article", "headline": r.t(a["title"]), "description": desc, "inLanguage": lang, "dateModified": iso_of(a["date"][0]),
            "url": SITE + path, "publisher": PUBLISHER, **({"image": ph["src"]} if ph.get("src") else {}),
-           "keywords": ", ".join(r.t(t) for t in a["tags"])}]
+           "keywords": ", ".join(r.t(AR_TAGS[t]) for t in a["tags"])}]
     o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, r.t(("Article", "Article")))]
     o.append(f"""<div class="band" id="top">
   <div class="wrap ar-wrap">

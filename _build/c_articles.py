@@ -8,12 +8,36 @@ Champs d'un article :
   id       identifiant interne ; slug : (adresse FR, adresse EN)
   date     date de vérification (FR, EN)
   country  clé de fiche (« france », « germany »…), affichée avec son drapeau
-  tags     mots-clés courants de recherche [(FR, EN), …]
+  tags     identifiants de mots-clés pris dans TAGS
   photo    {"src", "w", "h", "alt", "credit", "lic", "page"} (licence libre uniquement)
   body     liste de blocs : ("p", texte), ("h", titre), ("steps", [(date, titre, texte)]), ("list", [texte]), ("box", titre, texte)
 """
 
 DATE = ("13 décembre 2026", "13 December 2026")
+
+# Mots-clés communs à tous les pays (identifiant, (FR, EN)). Un article en cite plusieurs par leur identifiant.
+TAGS = [
+    ("elections", ("Élections", "Elections")),
+    ("presidentielles", ("Présidentielles", "Presidential elections")),
+    ("legislatives", ("Législatives", "Legislative elections")),
+    ("europeennes", ("Européennes", "European elections")),
+    ("municipales", ("Municipales", "Local elections")),
+    ("referendum", ("Référendum", "Referendum")),
+    ("vote", ("Comment voter", "How to vote")),
+    ("parlement", ("Parlement", "Parliament")),
+    ("constitution", ("Constitution", "Constitution")),
+    ("motion-de-censure", ("Motion de censure", "No-confidence motion")),
+    ("destitution", ("Destitution", "Impeachment")),
+    ("partis", ("Partis politiques", "Political parties")),
+    ("budget", ("Budget", "Budget")),
+    ("mandat-d-arret", ("Mandat d'arrêt", "Arrest warrant")),
+    ("guerre", ("Guerre et conflits", "War and conflict")),
+    ("coup-d-etat", ("Coup d'État", "Coup")),
+    ("diplomatie", ("Diplomatie", "Diplomacy")),
+    ("union-europeenne", ("Union européenne", "European Union")),
+    ("onu", ("ONU", "United Nations")),
+    ("droits-humains", ("Droits humains", "Human rights")),
+]
 
 ARTICLES = [
     {
@@ -21,8 +45,7 @@ ARTICLES = [
         "slug": ("presidentielle-2027", "french-presidential-election-2027"),
         "date": ("13 décembre 2026", "13 December 2026"),
         "country": "france",
-        "tags": [("Élections françaises", "French elections"), ("Présidentielle", "Presidential election"), ("2027", "2027"),
-                 ("Calendrier", "Calendar"), ("Comment voter", "How to vote")],
+        "tags": ["elections", "presidentielles", "vote", "constitution", "parlement"],
         "title": ("Présidentielle 2027 : le calendrier et les règles, étape par étape",
                   "France's 2027 presidential election: the timetable and the rules, step by step"),
         "summary": ("Premier tour prévu le 18 avril, second le 2 mai : parrainages, inscription sur les listes, mode de scrutin et ce qui se passe après l'élection.",

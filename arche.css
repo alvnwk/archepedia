@@ -780,3 +780,6 @@ a.ar-tag:hover{border-color:var(--goldf);color:var(--gold)}
 .ar-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
 .ar-src ul{margin:8px 0 0;padding-left:18px;font-size:14.5px}.ar-src li{margin-bottom:6px}
 @media (max-width:700px){.ar-grid{grid-template-columns:1fr}.ar-text{font-size:16.5px}}
+.pill .ar-n{font-size:11.5px;color:var(--mute);margin-left:2px}
+.pill[aria-pressed=true] .ar-n{color:#c9cfd9}
+.pill.ar-zero{color:var(--mute)}
