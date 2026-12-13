@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "59"
+V = "60"
 
 
 def norm(t):
@@ -1206,6 +1206,7 @@ def updates_page(lang):
     gen = [(r.t(("Accueil", "Home")), home, ["/fr/", "/"], "", "home"),
            (r.t(("Calendrier politique", "Political calendar")), r.url("calendar"), [fr.url("calendar"), en.url("calendar")], "", "calendar"),
            (r.t(("Comparer les pays", "Compare countries")), r.url("compare"), [fr.url("compare"), en.url("compare")], "", "compare")]
+    gen += [(r.t(x["title"]), _art_url(r, x), [_art_url(fr, x), _art_url(en, x)], "", "article-" + x["id"]) for x in AR.ARTICLES]
     gen.sort(key=lambda x: norm(x[0]))
     groups.insert(0, f'<div class="grp"><h3 class="sub">{r.t(("Pages générales", "General pages"))} <span style="font-weight:400;color:var(--mute)">· {len(gen)}</span></h3>'
                      f'<div class="updl">{"".join(tile(*g) for g in gen)}</div></div>')
@@ -1899,6 +1900,55 @@ def articles_index_page(lang):
     return path, "".join(o)
 
 
+def _art_blocks(r, a, blocks):
+    """Blocs d'une section d'article : texte, frise, liste, encadré, photo, candidats, listes courtes."""
+    out, lang = [], r.lang
+    for b in blocks:
+        k = b[0]
+        if k == "p":
+            out.append(f'<p class="ar-p">{e(r.t(b[1]))}</p>')
+        elif k == "h3":
+            out.append(f'<h3 class="sub">{e(r.t(b[1]))}</h3>')
+        elif k == "box":
+            out.append(f'<aside class="ar-box"><p class="eyebrow">{e(r.t(b[1]))}</p><p>{e(r.t(b[2]))}</p></aside>')
+        elif k == "list":
+            out.append('<ul class="ar-ul">' + "".join(f"<li>{e(r.t(x))}</li>" for x in b[1]) + "</ul>")
+        elif k == "steps":
+            out.append('<ol class="ar-steps">' + "".join(f'<li><span class="ar-d">{e(r.t(d))}</span><h3>{e(r.t(h))}</h3><p>{e(r.t(p))}</p></li>' for d, h, p in b[1]) + "</ol>")
+        elif k == "hero":
+            ph = a.get("photo") or {}
+            if ph.get("src"):
+                out.append(f'<figure class="ar-hero">{_art_img(r, a, "ar-hero-img", "(max-width: 900px) 100vw, 560px")}'
+                           f'<figcaption>{e(r.t(ph["alt"]))}. {ui(r, "photo")}{" : " if lang == "fr" else ": "}<a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph["credit"])}</a>, {e(ph["lic"])}, via Wikimedia Commons.</figcaption></figure>')
+        elif k == "links":
+            out.append('<div class="ar-btns">' + "".join(f'<a class="btn" href="{r.url(kk)}">{e(r.t(lab))}</a>' for kk, lab in a.get("links", [])) + "</div>")
+        elif k == "mini":
+            out.append('<ul class="ar-mini">' + "".join(f"<li><b>{e(n)}</b><span>{e(r.t(t))}</span></li>" for n, t in b[1]) + "</ul>")
+        elif k == "cands":
+            cards = []
+            for c in b[1]:
+                ph = AR.CAND_PHOTOS.get(c.get("photo") or "")
+                if ph:
+                    fig = (f'<figure><img src="{e(ph["thumb"])}" alt="{e(c["name"])}" width="{ph["w"]}" height="{ph["h"]}" loading="lazy" decoding="async"></figure>')
+                    cr = f'<small class="cr">{ui(r, "photo")}{" : " if lang == "fr" else ": "}<a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph["artist"])}</a>, {e(ph["lic"])}</small>'
+                else:
+                    ini = "".join(w[0] for w in c["name"].replace("-", " ").split() if w[0].isupper())[:2]
+                    fig, cr = f'<figure class="ar-ini" aria-hidden="true"><span>{e(ini)}</span></figure>', ""
+                prog = "".join(f"<li>{e(r.t(x))}</li>" for x in c["prog"])
+                links = "".join(f'<a class="btn" href="{e(u)}" target="_blank" rel="noopener">{e(r.t(t))} ↗</a>' for t, u in c["links"])
+                src = ", ".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(r.t(t))}</a>' for t, u in c.get("src", []))
+                cid = _slugify(c["name"])
+                cards.append(f'<article class="cand2" id="{cid}">{fig}<div class="b"><span class="k">{e(r.t(c["party"]))}</span><h3>{e(c["name"])}</h3>'
+                             f'<p class="st">{e(r.t(c["status"]))}</p>'
+                             f'<p class="ar-lab">{r.t(("Son parcours", "Background"))}</p><p>{e(r.t(c["was"]))}</p>'
+                             f'<p class="ar-lab">{r.t(("Premières propositions", "First proposals"))}</p><ul>{prog}</ul>'
+                             f'<div class="ar-btns">{links}</div>'
+                             f'<p class="ar-csrc">Sources : {src}</p>{cr}</div></article>')
+            names = "".join(f'<a href="#{_slugify(c["name"])}">{e(c["name"])}</a>' for c in b[1])
+            out.append(f'<p class="ar-jump">{names}</p><div class="ar-cands">{"".join(cards)}</div>')
+    return "".join(out)
+
+
 def article_page(a, lang):
     r = R(lang)
     ro = R("en" if lang == "fr" else "fr")
@@ -1907,50 +1957,54 @@ def article_page(a, lang):
     title = r.t(a["title"]) + " · Archè"
     desc = r.t(a["summary"])
     idx = r.url("articles")
-    body = []
-    for b in a["body"]:
-        if b[0] == "p":
-            body.append(f'<p>{e(r.t(b[1]))}</p>')
-        elif b[0] == "h":
-            body.append(f'<h2>{e(r.t(b[1]))}</h2>')
-        elif b[0] == "box":
-            body.append(f'<aside class="ar-box"><p class="eyebrow">{e(r.t(b[1]))}</p><p>{e(r.t(b[2]))}</p></aside>')
-        elif b[0] == "list":
-            body.append("<ul>" + "".join(f"<li>{e(r.t(x))}</li>" for x in b[1]) + "</ul>")
-        elif b[0] == "steps":
-            body.append('<ol class="ar-steps">' + "".join(f'<li><span class="ar-d">{e(r.t(d))}</span><h3>{e(r.t(h))}</h3><p>{e(r.t(p))}</p></li>' for d, h, p in b[1]) + "</ol>")
     ph = a.get("photo") or {}
-    fig = ""
-    if ph.get("src"):
-        fig = (f'<figure class="ar-hero">{_art_img(r, a, "ar-hero-img", "(max-width: 900px) 100vw, 820px")}'
-               f'<figcaption>{e(r.t(ph["alt"]))}. {ui(r, "photo")}{" : " if lang == "fr" else ": "}<a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph["credit"])}</a>, {e(ph["lic"])}, via Wikimedia Commons.</figcaption></figure>')
     tags = "".join(f'<a class="ar-tag" href="{idx}?tag={t}">{e(r.t(AR_TAGS[t]))}</a>' for t in a["tags"])
-    links = "".join(f'<a class="btn" href="{r.url(k)}">{e(r.t(lab))}</a>' for k, lab in a.get("links", []))
-    srcs = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(r.t(lab))}</a></li>' for lab, u in a.get("sources", []))
+    consult = r.t(("Consultés le ", "Accessed on ")) + r.t(a["date"]) + "."
+    secs, allsrc = [], []
+    for s in a["sections"]:
+        src = s.get("src", [])
+        allsrc += [x for x in src if x not in allsrc]
+        for blk in s["blocks"]:
+            if blk[0] == "cands":
+                for c in blk[1]:
+                    allsrc += [x for x in c.get("src", []) if x not in allsrc]
+        sl = (f'<p class="src">Sources : ' + ", ".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(r.t(t))}</a>' for t, u in src) + f". {consult}</p>") if src else ""
+        inner = _art_blocks(r, a, s["blocks"])
+        if s["id"] == "en-bref":
+            inner = f'<div class="ar-intro">{inner}</div>'
+        secs.append(f'<section class="s" id="{s["id"]}"><div class="wrap">\n  <h2 class="t">{e(r.t(s["t"]))}</h2>\n  {inner}\n  {sl}\n</div></section>\n')
+    srcs = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(r.t(lab))}</a></li>' for lab, u in allsrc)
+    secs.append(f"""<section class="s" id="sources"><div class="wrap">
+  <h2 class="t">Sources</h2>
+  <ul class="ar-srcl">{srcs}</ul>
+  <p class="ar-p">{r.t(("Article neutre rédigé par Archè : aucun parti soutenu, aucun sondage publié. Les candidats sont présentés avec les mêmes rubriques et par ordre alphabétique.", "Neutral article written by Archè: no party backed, no polls published. Candidates are presented under the same headings and in alphabetical order."))}</p>
+  <p><a href="{idx}">← {r.t(("Tous les articles", "All articles"))}</a></p>
+  <p class="src">{consult}</p>
+</div></section>
+""")
+    toc = "".join(f'<a href="#{s["id"]}">{e(r.t(s["t"]))}</a>' for s in a["sections"]) + '<a href="#sources">Sources</a>'
     ld = [crumbs_ld([("Archè", home), ("Articles", idx), (r.t(a["title"]), path)]),
           {"@type": "Article", "headline": r.t(a["title"]), "description": desc, "inLanguage": lang, "dateModified": iso_of(a["date"][0]),
            "url": SITE + path, "publisher": PUBLISHER, **({"image": ph["src"]} if ph.get("src") else {}),
            "keywords": ", ".join(r.t(AR_TAGS[t]) for t in a["tags"])}]
     o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, r.t(("Article", "Article")))]
     o.append(f"""<div class="band" id="top">
-  <div class="wrap ar-wrap">
+  <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / <a href="{idx}">Articles</a></p>
     <p class="ar-meta"><a class="ar-ctry" href="{r.url(a["country"])}">{_art_flag(a["country"])}{e(_kname(r, a["country"]))}</a><span>{r.t(("Vérifié le ", "Checked on "))}<time datetime="{iso_of(a["date"][0]) or ""}">{e(r.t(a["date"]))}</time></span></p>
     <h1 class="t ar-h1">{e(r.t(a["title"]))}</h1>
     <p class="lead">{e(desc)}</p>
     <p class="ar-tags">{tags}</p>
+    <div class="tools">{upd_btn(r, "article-" + a["id"])}<button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
   </div>
 </div>
+
+<nav class="secnav" aria-label="Sections">
+  <div class="wrap">{toc}</div>
+</nav>
+
 <main>
-<section class="s"><div class="wrap ar-wrap">
-{fig}
-<div class="ar-text">{"".join(body)}</div>
-<div class="ar-more"><p class="eyebrow">{r.t(("Pour aller plus loin", "Find out more"))}</p><div class="ar-btns">{links}</div></div>
-<div class="ar-src"><p class="eyebrow">Sources</p><ul>{srcs}</ul></div>
-<p class="src">{r.t(("Article neutre rédigé par Archè : aucun parti soutenu, aucun sondage publié. Une erreur ? Écrivez à ", "Neutral article written by Archè: no party backed, no polls published. Spotted an error? Write to "))}<a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a>.</p>
-<p><a href="{idx}">← {r.t(("Tous les articles", "All articles"))}</a></p>
-</div></section>
-</main>
+{"".join(secs)}</main>
 """)
     o.append(footer(r))
     o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
