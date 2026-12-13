@@ -57,7 +57,7 @@
   /* Votes */
   const VOTES = (window.VOTES || []).map(v => ({ ...v, set: { p: new Set(v.v.p), c: new Set(v.v.c), a: new Set(v.v.a), n: new Set(v.v.n) }, since: true }));
   let deps = null;
-  const depsP = fetch(base + "circo/_deps.json").then(r => r.json()).then(d => (deps = d)).catch(() => null);
+  const depsP = fetch(base + "circo/deps.json").then(r => r.json()).then(d => (deps = d)).catch(() => null);
 
   /* Barre de filtres */
   const state = { an: { mode: "group", vote: null }, se: { mode: "group" }, dep: "" };

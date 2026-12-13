@@ -578,7 +578,7 @@ def country_page(slug, d, lang):
         o.append("</main>\n\n")
         o.append(footer(r, f'<a href="./">{e(name)}</a>'))
         o.append(f'<script src="/arche.js?v={V}"></script>\n')
-        o.append('<script src="/france/elus.js?v=3"></script>\n<script src="/france/votes.js?v=2"></script>\n<script src="/france/france.js?v=2"></script>\n')
+        o.append('<script src="/france/elus.js?v=3"></script>\n<script src="/france/votes.js?v=2"></script>\n<script src="/france/france.js?v=3"></script>\n')
         sf = fdir / f"script.{lang}.html"
         if sf.exists():
             o.append(sf.read_text(encoding="utf-8"))
@@ -698,7 +698,7 @@ def country_page(slug, d, lang):
     o.append(footer(r, f'<a href="./">{e(name)}</a>'))
     o.append(f'<script src="/arche.js?v={V}"></script>\n')
     if d.get("interactive"):
-        o.append('<script src="/france/elus.js?v=3"></script>\n<script src="/france/votes.js?v=2"></script>\n<script src="/france/france.js?v=2"></script>\n')
+        o.append('<script src="/france/elus.js?v=3"></script>\n<script src="/france/votes.js?v=2"></script>\n<script src="/france/france.js?v=3"></script>\n')
     o.append("</body>\n</html>\n")
     return path, "".join(o)
 
