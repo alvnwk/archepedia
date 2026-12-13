@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "58"
+V = "59"
 
 
 def norm(t):
@@ -1803,6 +1803,157 @@ def understand_page(lang):
 
 
 # ---------------------------------------------------------------------------
+# Articles (/fr/articles/, /articles/) : une page d'index en « cases » (photo, titre, pays,
+# mots-clés), filtrable par mot-clé, par pays et par recherche ; chaque case mène à un article.
+# ---------------------------------------------------------------------------
+import c_articles as AR
+C.SLUGS.setdefault("articles", ("articles", "articles"))
+
+
+def _art_url(r, a):
+    return r.url("articles") + a["slug"][r.i] + "/"
+
+
+def _art_tag_id(t):
+    return _slugify(t[0])
+
+
+def _art_flag(k):
+    iso = "fr" if k == "france" else FLAG_ISO.get(k)
+    return f'<img class="ar-flag" src="/img/flags/{iso}.svg" alt="" width="20" height="15">' if iso else ""
+
+
+def _art_img(r, a, cls, sizes):
+    ph = a.get("photo") or {}
+    if not ph.get("src"):
+        return f'<div class="{cls} ar-noimg" aria-hidden="true">{_art_flag(a["country"])}</div>'
+    return f'<img class="{cls}" src="{e(ph["src"])}" alt="{e(r.t(ph["alt"]))}" width="{ph["w"]}" height="{ph["h"]}" loading="lazy" decoding="async" sizes="{sizes}">'
+
+
+ART_JS = ("(function(){var q=document.getElementById('arq'),sel=document.getElementById('arp'),tb=[].slice.call(document.querySelectorAll('[data-tag-btn]')),"
+          "cs=[].slice.call(document.querySelectorAll('.ar-card')),n=document.getElementById('ar-n'),em=document.querySelector('.ar-empty'),cur='all';"
+          "function nz(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase()}"
+          "function u(){var v=nz(q.value.trim()),p=sel.value,c=0;cs.forEach(function(x){var ok=(!v||x.dataset.q.indexOf(v)>-1)&&(p==='all'||x.dataset.k===p)&&(cur==='all'||(' '+x.dataset.tags+' ').indexOf(' '+cur+' ')>-1);x.hidden=!ok;if(ok)c++});"
+          "n.textContent=c;em.hidden=c>0;var l=new URL(location.href);if(cur==='all')l.searchParams.delete('tag');else l.searchParams.set('tag',cur);history.replaceState(null,'',l.pathname+l.search)}"
+          "function pick(t){cur=t;tb.forEach(function(o){o.setAttribute('aria-pressed',o.dataset.tagBtn===t?'true':'false')});u()}"
+          "q.addEventListener('input',u);sel.addEventListener('change',u);tb.forEach(function(b){b.addEventListener('click',function(){pick(b.dataset.tagBtn)})});"
+          "var t0=new URLSearchParams(location.search).get('tag');if(t0&&tb.some(function(b){return b.dataset.tagBtn===t0}))pick(t0);else u()})()")
+
+
+def articles_index_page(lang):
+    r = R(lang)
+    path, alt = r.url("articles"), r.other("articles")
+    home = "/fr/" if lang == "fr" else "/"
+    title = r.t(("Articles : l'actualité politique expliquée · Archè", "Articles: political news explained · Archè"))
+    desc = r.t(("Des articles courts et sourcés pour comprendre l'actualité politique : élections, institutions, crises. Classés par pays et par mot-clé.",
+                "Short, sourced articles to understand political news: elections, institutions, crises. Sorted by country and keyword."))
+    arts = AR.ARTICLES
+    tags = []
+    for a in arts:
+        for t in a["tags"]:
+            if _art_tag_id(t) not in [_art_tag_id(x) for x in tags]:
+                tags.append(t)
+    keys = sorted({a["country"] for a in arts}, key=lambda k: norm(_kname(r, k)))
+    cards = []
+    for a in arts:
+        tg = " ".join(_art_tag_id(t) for t in a["tags"])
+        q = norm(" ".join([a["title"][0], a["title"][1], a["summary"][0], a["summary"][1], _kname(R("fr"), a["country"]), _kname(R("en"), a["country"])] + [t[0] + " " + t[1] for t in a["tags"]]))
+        chips = "".join(f'<span class="ar-tag">{e(r.t(t))}</span>' for t in a["tags"])
+        cards.append(f'<article class="ar-card" data-k="{a["country"]}" data-tags="{tg}" data-q="{e(q)}">'
+                     f'<a class="ar-link" href="{_art_url(r, a)}">{_art_img(r, a, "ar-img", "(max-width: 700px) 100vw, 380px")}'
+                     f'<div class="ar-body"><p class="ar-meta"><span class="ar-ctry">{_art_flag(a["country"])}{e(_kname(r, a["country"]))}</span><time datetime="{iso_of(a["date"][0]) or ""}">{e(r.t(a["date"]))}</time></p>'
+                     f'<h2>{e(r.t(a["title"]))}</h2><p class="ar-sum">{e(r.t(a["summary"]))}</p><p class="ar-tags">{chips}</p></div></a></article>')
+    pills = f'<button type="button" class="pill" data-tag-btn="all" aria-pressed="true">{r.t(("Tout", "All"))}</button>' + "".join(
+        f'<button type="button" class="pill" data-tag-btn="{_art_tag_id(t)}" aria-pressed="false">{e(r.t(t))}</button>' for t in tags)
+    opts = f'<option value="all">{r.t(("Tous les pays", "All countries"))}</option>' + "".join(f'<option value="{k}">{e(_kname(r, k))}</option>' for k in keys)
+    ld = [crumbs_ld([("Archè", home), (r.t(("Articles", "Articles")), path)]),
+          {"@type": "CollectionPage", "name": title, "url": SITE + path, "inLanguage": lang, "publisher": PUBLISHER}]
+    o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, r.t(("Articles", "Articles")))]
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap">
+    <p class="crumb"><a href="{home}">Archè</a> / Articles</p>
+    <h1 class="t">Articles</h1>
+    <p class="lead">{r.t(("L'actualité politique expliquée en quelques minutes : chaque article est court, neutre et sourcé, et renvoie aux fiches pour aller plus loin.", "Political news explained in a few minutes: each article is short, neutral and sourced, and links to the profiles to find out more."))}</p>
+  </div>
+</div>
+<main>
+<section class="s cx-top"><div class="wrap">
+  <div class="cx-ctl">
+    <label class="vh" for="arq">{r.t(("Rechercher un article", "Search for an article"))}</label><input type="search" id="arq" autocomplete="off" placeholder="{r.t(("Rechercher : élection, présidentielle, vote…", "Search: election, president, voting…"))}">
+    <label class="vh" for="arp">{r.t(("Pays", "Country"))}</label><select id="arp">{opts}</select>
+  </div>
+  <div class="cx-th" role="group" aria-label="{r.t(("Mots-clés", "Keywords"))}">{pills}</div>
+  <p class="cx-count"><b id="ar-n">{len(arts)}</b> {r.t(("articles affichés", "articles shown")) if len(arts) > 1 else r.t(("article affiché", "article shown"))}</p>
+  <p class="cx-empty ar-empty" hidden>{r.t(("Aucun article ne correspond. Essayez un autre mot-clé ou un autre pays.", "No article matches. Try another keyword or country."))}</p>
+  <div class="ar-grid">{"".join(cards)}</div>
+</div></section>
+<section class="s"><div class="wrap"><p class="src">{r.t(("Articles rédigés par Archè à partir des fiches et des sources officielles citées en bas de chaque article. Archè ne soutient aucun parti et ne publie pas de sondages.", "Articles written by Archè from the profiles and the official sources listed at the end of each article. Archè supports no party and publishes no polls."))}</p></div></section>
+</main>
+""")
+    o.append(footer(r))
+    o.append(f'<script src="/arche.js?v={V}"></script>\n<script>{ART_JS}</script>\n</body>\n</html>\n')
+    return path, "".join(o)
+
+
+def article_page(a, lang):
+    r = R(lang)
+    ro = R("en" if lang == "fr" else "fr")
+    path, alt = _art_url(r, a), _art_url(ro, a)
+    home = "/fr/" if lang == "fr" else "/"
+    title = r.t(a["title"]) + " · Archè"
+    desc = r.t(a["summary"])
+    idx = r.url("articles")
+    body = []
+    for b in a["body"]:
+        if b[0] == "p":
+            body.append(f'<p>{e(r.t(b[1]))}</p>')
+        elif b[0] == "h":
+            body.append(f'<h2>{e(r.t(b[1]))}</h2>')
+        elif b[0] == "box":
+            body.append(f'<aside class="ar-box"><p class="eyebrow">{e(r.t(b[1]))}</p><p>{e(r.t(b[2]))}</p></aside>')
+        elif b[0] == "list":
+            body.append("<ul>" + "".join(f"<li>{e(r.t(x))}</li>" for x in b[1]) + "</ul>")
+        elif b[0] == "steps":
+            body.append('<ol class="ar-steps">' + "".join(f'<li><span class="ar-d">{e(r.t(d))}</span><h3>{e(r.t(h))}</h3><p>{e(r.t(p))}</p></li>' for d, h, p in b[1]) + "</ol>")
+    ph = a.get("photo") or {}
+    fig = ""
+    if ph.get("src"):
+        fig = (f'<figure class="ar-hero">{_art_img(r, a, "ar-hero-img", "(max-width: 900px) 100vw, 820px")}'
+               f'<figcaption>{e(r.t(ph["alt"]))}. {ui(r, "photo")}{" : " if lang == "fr" else ": "}<a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph["credit"])}</a>, {e(ph["lic"])}, via Wikimedia Commons.</figcaption></figure>')
+    tags = "".join(f'<a class="ar-tag" href="{idx}?tag={_art_tag_id(t)}">{e(r.t(t))}</a>' for t in a["tags"])
+    links = "".join(f'<a class="btn" href="{r.url(k)}">{e(r.t(lab))}</a>' for k, lab in a.get("links", []))
+    srcs = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(r.t(lab))}</a></li>' for lab, u in a.get("sources", []))
+    ld = [crumbs_ld([("Archè", home), ("Articles", idx), (r.t(a["title"]), path)]),
+          {"@type": "Article", "headline": r.t(a["title"]), "description": desc, "inLanguage": lang, "dateModified": iso_of(a["date"][0]),
+           "url": SITE + path, "publisher": PUBLISHER, **({"image": ph["src"]} if ph.get("src") else {}),
+           "keywords": ", ".join(r.t(t) for t in a["tags"])}]
+    o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, r.t(("Article", "Article")))]
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap ar-wrap">
+    <p class="crumb"><a href="{home}">Archè</a> / <a href="{idx}">Articles</a></p>
+    <p class="ar-meta"><a class="ar-ctry" href="{r.url(a["country"])}">{_art_flag(a["country"])}{e(_kname(r, a["country"]))}</a><span>{r.t(("Vérifié le ", "Checked on "))}<time datetime="{iso_of(a["date"][0]) or ""}">{e(r.t(a["date"]))}</time></span></p>
+    <h1 class="t ar-h1">{e(r.t(a["title"]))}</h1>
+    <p class="lead">{e(desc)}</p>
+    <p class="ar-tags">{tags}</p>
+  </div>
+</div>
+<main>
+<section class="s"><div class="wrap ar-wrap">
+{fig}
+<div class="ar-text">{"".join(body)}</div>
+<div class="ar-more"><p class="eyebrow">{r.t(("Pour aller plus loin", "Find out more"))}</p><div class="ar-btns">{links}</div></div>
+<div class="ar-src"><p class="eyebrow">Sources</p><ul>{srcs}</ul></div>
+<p class="src">{r.t(("Article neutre rédigé par Archè : aucun parti soutenu, aucun sondage publié. Une erreur ? Écrivez à ", "Neutral article written by Archè: no party backed, no polls published. Spotted an error? Write to "))}<a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a>.</p>
+<p><a href="{idx}">← {r.t(("Tous les articles", "All articles"))}</a></p>
+</div></section>
+</main>
+""")
+    o.append(footer(r))
+    o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
+    return path, "".join(o)
+
+
+# ---------------------------------------------------------------------------
 # Index de recherche de l'accueil (search-fr.json, search-en.json), chargé à la première frappe :
 # pays et organisations, dirigeants, partis et notions de « Comprendre ».
 # Format : [libellé, précision, adresse, type (0 fiche, 1 personne, 2 parti, 3 notion), texte de recherche en plus]
@@ -2855,6 +3006,9 @@ def main():
         write(*legal_page(lang))
         write(*method_page(lang))
         write(*understand_page(lang))
+        write(*articles_index_page(lang))
+        for art in AR.ARTICLES:
+            write(*article_page(art, lang))
         write(*warrants_page(lang))
         write(*leaders_page(lang))
         for pg in elections_pages(lang):
