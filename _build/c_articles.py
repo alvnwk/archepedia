@@ -44,7 +44,88 @@ TAGS = [
 
 
 # Photos des candidats (Wikimedia Commons, licence libre) : nom du fichier -> vignette, licence et auteur.
-CAND_PHOTOS = {}
+CAND_PHOTOS = {
+ "Marine Le Pen 2025 (cropped).jpg": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Marine_Le_Pen_2025_%28cropped%29.jpg/500px-Marine_Le_Pen_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 666,
+  "lic": "CC0",
+  "artist": "Vox España, 2025",
+  "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_(cropped).jpg"
+ },
+ "Edouard Philippe 3x4 crop.jpg": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Edouard_Philippe_3x4_crop.jpg/500px-Edouard_Philippe_3x4_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 667,
+  "lic": "CC0",
+  "artist": "Wasasaq8, 2024",
+  "page": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg"
+ },
+ "Gabriel Attal in 2026 (2).jpg": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gabriel_Attal_in_2026_%282%29.jpg/500px-Gabriel_Attal_in_2026_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 666,
+  "lic": "CC BY 4.0",
+  "artist": "Stenbocki maja, 2026",
+  "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_in_2026_(2).jpg"
+ },
+ "David Lisnard en 2026 (cropped).jpg": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/David_Lisnard_en_2026_%28cropped%29.jpg/500px-David_Lisnard_en_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 667,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Grégor Sauvagère, 2026",
+  "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026_(cropped).jpg"
+ },
+ "Bruno Retailleau in December 2025.jpg": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Bruno_Retailleau_in_December_2025.jpg/500px-Bruno_Retailleau_in_December_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 665,
+  "lic": "CC BY 4.0",
+  "artist": "Thomas Bresson, 2025",
+  "page": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_in_December_2025.jpg"
+ },
+ "1720448398743 20240708 GLUCKSMANN Raphael FR 006.jpg": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg/500px-1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 643,
+  "lic": "© Union européenne, Parlement européen",
+  "artist": "Parlement européen, 2024",
+  "page": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg"
+ },
+ "Jean Luc Mélenchon en mai 2026- 55261894422 (cropped).jpg": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg/500px-Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 667,
+  "lic": "CC BY 4.0",
+  "artist": "jlm2017.fr, 2026",
+  "page": "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_(cropped).jpg"
+ },
+ "Éric Zemmour, BFM TV, mai 2022 (52121678246).jpg": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%C3%89ric_Zemmour%2C_BFM_TV%2C_mai_2022_%2852121678246%29.jpg/500px-%C3%89ric_Zemmour%2C_BFM_TV%2C_mai_2022_%2852121678246%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 661,
+  "lic": "CC BY-SA 2.0",
+  "artist": "Anh De France, 2022",
+  "page": "https://commons.wikimedia.org/wiki/File:%C3%89ric_Zemmour,_BFM_TV,_mai_2022_(52121678246).jpg"
+ },
+ "Fabien Roussel 2022 (cropped).jpg": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Fabien_Roussel_2022_%28cropped%29.jpg/500px-Fabien_Roussel_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 667,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Zouhaïr Nakara, 2021",
+  "page": "https://commons.wikimedia.org/wiki/File:Fabien_Roussel_2022_(cropped).jpg"
+ },
+ "Launch Republique Solidaire 2010-06-19 n04.jpg": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Launch_Republique_Solidaire_2010-06-19_n04.jpg/500px-Launch_Republique_Solidaire_2010-06-19_n04.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 750,
+  "lic": "CC BY 2.5",
+  "artist": "Marie-Lan Nguyen, 2010",
+  "page": "https://commons.wikimedia.org/wiki/File:Launch_Republique_Solidaire_2010-06-19_n04.jpg"
+ }
+}
 
 _LCP_PHIL = "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa"
 _PS_PHIL = "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et"
