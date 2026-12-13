@@ -5,12 +5,12 @@
 (function () {
   const EN = (document.documentElement.lang || "fr").startsWith("en");
   const T = EN ? {
-    seats: "seats", party: "Party", open: "Open their official page ↗", click: "Click to open their official page ↗",
+    seats: "seats", party: "Party", open: "Open their official page", click: "Click to open their official page",
     seatsOf: n => `${n} seat${n > 1 ? "s" : ""}`, vote: "Vote", born: "Born in", age: "age",
     F: "Women", M: "Men", unk: "Not given", ages: ["Under 40", "40 to 49", "50 to 59", "60 to 69", "70 and over"],
     v: { p: "For", c: "Against", a: "Abstained", n: "Did not vote", x: "Absent or not voting", z: "Not yet in office" }
   } : {
-    seats: "sièges", party: "Parti", open: "Ouvrir sa fiche officielle ↗", click: "Cliquer pour ouvrir sa fiche officielle ↗",
+    seats: "sièges", party: "Parti", open: "Ouvrir sa fiche officielle", click: "Cliquer pour ouvrir sa fiche officielle",
     seatsOf: n => `${n} siège${n > 1 ? "s" : ""}`, vote: "Vote", born: "Né(e) en", age: "ans",
     F: "Femmes", M: "Hommes", unk: "Non renseigné", ages: ["Moins de 40 ans", "40 à 49 ans", "50 à 59 ans", "60 à 69 ans", "70 ans et plus"],
     v: { p: "Pour", c: "Contre", a: "Abstention", n: "Non-votant", x: "Absent ou n'a pas pris part au vote", z: "Pas encore élu à cette date" }

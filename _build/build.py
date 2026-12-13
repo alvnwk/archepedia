@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "61"
+V = "62"
 
 
 def norm(t):
@@ -1103,7 +1103,7 @@ def calendar_page(lang):
     <p class="crumb"><a href="{home}">Archè</a> / {r.t(('Calendrier', 'Calendar'))}</p>
     <h1 class="t">{r.t(('Calendrier politique', 'Political calendar'))}</h1>
     <p class="lead">{r.t((f"{len(items)} échéances à venir, dont {n_el} élections ou référendums, réunies à partir des fiches de chaque pays et organisation. Chaque date renvoie à la fiche, où elle est sourcée.", f"{len(items)} upcoming dates, including {n_el} elections or referendums, gathered from each country and organisation profile. Each date links to the profile, where it is sourced."))}</p>
-    <div class="tools"><a class="btn" href="{r.url('elections')}">{r.t(("Seulement les élections nationales, avec compte à rebours →", "National elections only, with countdown →"))}</a><button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
+    <div class="tools"><a class="btn" href="{r.url('elections')}">{r.t(("Seulement les élections nationales, avec compte à rebours", "National elections only, with countdown"))}</a><button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
     <p class="print-note">{ui(r, 'print_note', u=path, d=r.t(C.HOME_NEWS['updated']))}</p>
   </div>
 </div>
@@ -1183,7 +1183,7 @@ def updates_page(lang):
         n = f'<i class="un">{e(note)}</i>' if note else ""
         return (f'<details class="upd"{f' id="{anchor}"' if anchor else ""} data-p="{" ".join(paths)}"><summary><span class="un-w"><b>{e(name)}{tag}</b>{n}</span>'
                 f'<time datetime="{e(iso)}"><span class="ud">{e(d)}</span><span class="uh">{e(h)}</span></time><i class="chev" aria-hidden="true"></i></summary>'
-                f'<div class="upd-b"><p class="upd-open"><a href="{href}">{r.t(("Ouvrir la page", "Open the page"))} →</a></p><div class="upd-d"></div></div></details>')
+                f'<div class="upd-b"><p class="upd-open"><a href="{href}">{r.t(("Ouvrir la page", "Open the page"))}</a></p><div class="upd-d"></div></div></details>')
 
     def dname(k):
         return r.t(C.CMP[k]["name"]) if k in C.CMP else r.t(C.COUNTRIES[k]["name"])
@@ -1935,7 +1935,7 @@ def _art_blocks(r, a, blocks):
                     ini = "".join(w[0] for w in c["name"].replace("-", " ").split() if w[0].isupper())[:2]
                     fig, cr = f'<figure class="ar-ini" aria-hidden="true"><span>{e(ini)}</span></figure>', ""
                 prog = "".join(f"<li>{e(r.t(x))}</li>" for x in c["prog"])
-                links = "".join(f'<a class="btn" href="{e(u)}" target="_blank" rel="noopener">{e(r.t(t))} ↗</a>' for t, u in c["links"])
+                links = "".join(f'<a class="btn" href="{e(u)}" target="_blank" rel="noopener">{e(r.t(t))}</a>' for t, u in c["links"])
                 src = ", ".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(r.t(t))}</a>' for t, u in c.get("src", []))
                 cid = _slugify(c["name"])
                 cards.append(f'<article class="cand2" id="{cid}">{fig}<div class="b"><span class="k">{e(r.t(c["party"]))}</span><h3>{e(c["name"])}</h3>'
@@ -1978,7 +1978,7 @@ def article_page(a, lang):
   <h2 class="t">Sources</h2>
   <ul class="ar-srcl">{srcs}</ul>
   <p class="ar-p">{r.t(("Article neutre rédigé par Archè : aucun parti soutenu, aucun sondage publié. Les candidats sont présentés avec les mêmes rubriques et par ordre alphabétique.", "Neutral article written by Archè: no party backed, no polls published. Candidates are presented under the same headings and in alphabetical order."))}</p>
-  <p><a href="{idx}">← {r.t(("Tous les articles", "All articles"))}</a></p>
+  <p><a href="{idx}">{r.t(("Tous les articles", "All articles"))}</a></p>
   <p class="src">{consult}</p>
 </div></section>
 """)
