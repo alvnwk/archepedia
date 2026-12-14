@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "65"
+V = "66"
 
 
 def norm(t):
@@ -1262,6 +1262,36 @@ FLAG_ISO = {"france": "fr", "germany": "de", "uk": "gb", "spain": "es", "italy":
 MAP_MICRO = {"andorra": (1.52, 42.51), "monaco": (7.42, 43.74), "san-marino": (12.46, 43.94), "liechtenstein": (9.55, 47.14), "vatican": (12.45, 41.90), "malta": (14.40, 35.92), "singapore": (103.82, 1.35)}
 
 
+# Zooms régionaux des cartes du monde, en plus de « Monde » et « Europe » : régions où les pays sont trop petits
+# pour être survolés à l'échelle du monde. (identifiant, (FR, EN), (longitude min, longitude max, latitude min, latitude max))
+MAP_ZOOMS = [
+    ("balkans", ("Balkans", "Balkans"), (13, 30.5, 39, 47)),
+    ("mideast", ("Moyen-Orient et Caucase", "Middle East and Caucasus"), (34, 56, 23, 43)),
+    ("wafrica", ("Afrique de l'Ouest", "West Africa"), (-18, 16, 3, 25)),
+    ("seasia", ("Asie du Sud-Est", "Southeast Asia"), (92, 128, -9, 24)),
+]
+
+
+def _zoom_box(point, bb, ratio):
+    """Cadre (viewBox) couvrant la zone, élargi aux proportions de la carte."""
+    lo0, lo1, la0, la1 = bb
+    pts = [point(lo, la) for lo in (lo0, (lo0 + lo1) / 2, lo1) for la in (la0, (la0 + la1) / 2, la1)]
+    x0, x1 = min(x for x, _ in pts), max(x for x, _ in pts)
+    y0, y1 = min(y for _, y in pts), max(y for _, y in pts)
+    w, h = x1 - x0, y1 - y0
+    if w / h < ratio:
+        x0 -= (h * ratio - w) / 2; w = h * ratio
+    else:
+        y0 -= (w / ratio - h) / 2; h = w / ratio
+    return f"{x0:.1f} {y0:.1f} {w:.1f} {h:.1f}"
+
+
+def map_views(r):
+    """Boutons de vue des cartes du monde : Monde, Europe, puis les zooms régionaux."""
+    b = [("world", r.t(("Monde", "World"))), ("europe", "Europe")] + [(k, r.t(n)) for k, n, _ in MAP_ZOOMS]
+    return '<span class="wmap-v">' + "".join(f'<button type="button" class="pill" data-view="{k}" aria-pressed="{"true" if k == "world" else "false"}">{e(n)}</button>' for k, n in b) + "</span>"
+
+
 def map_svg():
     from mapgen import point
     M = json.loads((HERE / "worldmap.json").read_text(encoding="utf-8"))
@@ -1282,7 +1312,8 @@ def map_svg():
     x0, y1 = point(-25, 34); x1, _ = point(46, 34); _, y0 = point(10, 71.5)
     x0 = point(-25, 71.5)[0]
     eu = f"{x0:.0f} {y0:.0f} {x1 - x0:.0f} {y1 - y0:.0f}"
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {M["w"]:.0f} {M["h"]}" data-world="0 0 {M["w"]:.0f} {M["h"]}" data-europe="{eu}">'
+    zooms = "".join(f' data-{k}="{_zoom_box(point, bb, M["w"] / M["h"])}"' for k, _, bb in MAP_ZOOMS)
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {M["w"]:.0f} {M["h"]}" data-world="0 0 {M["w"]:.0f} {M["h"]}" data-europe="{eu}"{zooms}>'
            f'<g class="land">{"".join(paths)}</g><g class="micro">{dots}</g></svg>')
     (ROOT / "map.svg").write_text(svg + "\n", encoding="utf-8")
     print("écrit map.svg", round(len(svg) / 1024), "Ko")
@@ -1355,7 +1386,7 @@ MAP_JS = ("(function(){var b=document.querySelector('.wmap'),box=b.querySelector
           "s.addEventListener('mousemove',function(ev){var k=ev.target.dataset&&ev.target.dataset.k;if(k)show(ev,k);else hide()});s.addEventListener('mouseleave',hide);"
           "s.addEventListener('click',function(ev){var k=ev.target.dataset&&ev.target.dataset.k;if(k&&D[k])location.href=D[k][1]});"
           "[].forEach.call(b.querySelectorAll('[data-view]'),function(v){v.addEventListener('click',function(){s.setAttribute('viewBox',s.dataset[v.dataset.view]);"
-          "b.classList.toggle('eu',v.dataset.view==='europe');[].forEach.call(b.querySelectorAll('[data-view]'),function(o){o.setAttribute('aria-pressed',o===v?'true':'false')})})})})})()")
+          "b.classList.toggle('eu',v.dataset.view!=='world');b.classList.toggle('zm',v.dataset.view!=='world'&&v.dataset.view!=='europe');var w=+s.dataset[v.dataset.view].split(' ')[2];[].forEach.call(s.querySelectorAll('.micro circle'),function(c){c.setAttribute('r',(2.2*Math.sqrt(w/1000)).toFixed(2))});[].forEach.call(b.querySelectorAll('[data-view]'),function(o){o.setAttribute('aria-pressed',o===v?'true':'false')})})})})})()")
 
 
 def map_block(r):
@@ -1365,7 +1396,7 @@ def map_block(r):
     data = json.dumps({k: [nm(k), r.url(k)] for k in sorted(keys)}, ensure_ascii=False).replace("</", "<\\/")
     return f"""<div class="wmap" data-label="{e(r.t(('Carte du monde des pays couverts par Archè', 'World map of the countries covered by Archè')))}" data-read="{e(r.t(('Lire la fiche', 'Read the profile')))}">
     <div class="wmap-bar"><span class="wmap-lg"><i></i>{r.t(('Pays couverts : cliquez pour ouvrir la fiche', 'Countries covered: click to open the profile'))}</span>
-      <span class="wmap-v"><button type="button" class="pill" data-view="world" aria-pressed="true">{r.t(('Monde', 'World'))}</button><button type="button" class="pill" data-view="europe" aria-pressed="false">Europe</button></span></div>
+      {map_views(r)}</div>
     <div class="wmap-c" data-src="/map.svg?v={V}"></div>
     <div class="wmap-tip" hidden></div>
     <p class="src">{r.t(("Fond de carte : Natural Earth (domaine public), frontières internationalement reconnues par l'ONU. Le Sahara occidental, territoire au statut non réglé, est représenté à part. Les micro-États sont figurés par un point.", "Base map: Natural Earth (public domain), borders as recognised by the UN. Western Sahara, a territory whose status is unresolved, is shown separately. Microstates are shown as dots."))}</p>
@@ -1392,7 +1423,7 @@ MAPS_JS = ("(function(){var bs=[].slice.call(document.querySelectorAll('.tm'));i
            "s.addEventListener('mousemove',function(ev){var k=ev.target.dataset&&ev.target.dataset.k;if(k)show(ev,k);else hide()});s.addEventListener('mouseleave',hide);"
            "s.addEventListener('click',function(ev){var k=ev.target.dataset&&ev.target.dataset.k;if(k&&D[k])location.href=D[k][1]});"
            "[].forEach.call(b.querySelectorAll('[data-view]'),function(v){v.addEventListener('click',function(){s.setAttribute('viewBox',s.dataset[v.dataset.view]);"
-           "b.classList.toggle('eu',v.dataset.view==='europe');[].forEach.call(b.querySelectorAll('[data-view]'),function(o){o.setAttribute('aria-pressed',o===v?'true':'false')})})})})})})()")
+           "b.classList.toggle('eu',v.dataset.view!=='world');b.classList.toggle('zm',v.dataset.view!=='world'&&v.dataset.view!=='europe');var w=+s.dataset[v.dataset.view].split(' ')[2];[].forEach.call(s.querySelectorAll('.micro circle'),function(c){c.setAttribute('r',(2.2*Math.sqrt(w/1000)).toFixed(2))});[].forEach.call(b.querySelectorAll('[data-view]'),function(o){o.setAttribute('aria-pressed',o===v?'true':'false')})})})})})})()")
 
 
 def _map_keys():
@@ -1609,7 +1640,7 @@ def maps_page(lang):
   <p class="intro">{e(r.t(intro))}</p>
   <div class="wmap tm" data-src="/map.svg?v={V}" data-label="{e(lab + ' : ' + r.t(title_))}" data-col='{e(json.dumps(col))}'>
     <div class="wmap-bar"><span class="wmap-lg">{r.t(('Gris clair : pays sans fiche', 'Light grey: no profile yet'))}</span>
-      <span class="wmap-v"><button type="button" class="pill" data-view="world" aria-pressed="true">{r.t(('Monde', 'World'))}</button><button type="button" class="pill" data-view="europe" aria-pressed="false">Europe</button></span></div>
+      {map_views(r)}</div>
     <div class="wmap-c"></div>
     <div class="wmap-tip" hidden></div>
     <script type="application/json">{data}</script>
@@ -2197,7 +2228,7 @@ def warrants_page(lang):
   <p class="intro">{r.t(("Parmi les pays couverts par Archè, ceux qui sont tenus d'arrêter une personne visée si elle entre sur leur territoire.", "Among the countries covered by Archè, those bound to arrest a wanted person who enters their territory."))}</p>
   <div class="wmap tm" data-src="/map.svg?v={V}" data-label="{e(r.t(("Carte : États tenus d'exécuter les mandats de la CPI", "Map: states bound to enforce ICC warrants")))}" data-col='{e(json.dumps(col))}'>
     <div class="wmap-bar"><span class="wmap-lg">{r.t(("Gris clair : pays sans fiche", "Light grey: no profile yet"))}</span>
-      <span class="wmap-v"><button type="button" class="pill" data-view="world" aria-pressed="true">{r.t(("Monde", "World"))}</button><button type="button" class="pill" data-view="europe" aria-pressed="false">Europe</button></span></div>
+      {map_views(r)}</div>
     <div class="wmap-c"></div>
     <div class="wmap-tip" hidden></div>
     <script type="application/json">{data}</script>
