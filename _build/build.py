@@ -1207,9 +1207,9 @@ def updates_page(lang):
         groups.append(f'<div class="grp"><h3 class="sub">{e(r.t(gname))} <span style="font-weight:400;color:var(--mute)">· {len(items)}</span></h3>'
                       f'<div class="updl">{"".join(t for _, t in items)}</div></div>')
     gen = [(r.t(("Accueil", "Home")), home, ["/fr/", "/"], "", "home"),
-           (r.t(("Calendrier politique", "Political calendar")), r.url("calendar"), [fr.url("calendar"), en.url("calendar")], "", "calendar"),
+           (r.t(("Calendrier politique", "Political calendar")), r.url("calendar"), [fr.url("calendar"), en.url("calendar")], "", "calendar", "", C.DATE),
            (r.t(("Comparer les pays", "Compare countries")), r.url("compare"), [fr.url("compare"), en.url("compare")], "", "compare", "", C.DATE)]
-    gen.append((r.t(("Articles", "Articles")), r.url("articles"), [fr.url("articles"), en.url("articles")], "", "articles"))
+    gen.append((r.t(("Articles", "Articles")), r.url("articles"), [fr.url("articles"), en.url("articles")], "", "articles", "", AR.DATE))
     gen.sort(key=lambda x: norm(x[0]))
     groups.insert(0, f'<div class="grp"><h3 class="sub">{r.t(("Pages générales", "General pages"))} <span style="font-weight:400;color:var(--mute)">· {len(gen)}</span></h3>'
                      f'<div class="updl">{"".join(tile(*g) for g in gen)}</div></div>')
