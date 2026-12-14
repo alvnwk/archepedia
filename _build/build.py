@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "64"
+V = "65"
 
 
 def norm(t):
@@ -1178,9 +1178,11 @@ def updates_page(lang):
         iso = max(isos, key=lambda x: datetime.fromisoformat(x))
         return (iso,) + _upd_fmt(r, iso)
 
-    def tile(name, href, paths, note="", anchor="", tag=""):
+    def tile(name, href, paths, note="", anchor="", tag="", vd=None):
         iso, d, h = stamp(paths)
         n = f'<i class="un">{e(note)}</i>' if note else ""
+        if vd:
+            n += f'<i class="uv">{e(r.t(("Vérifiée le ", "Checked on ")) + r.t(vd))}</i>'
         return (f'<details class="upd"{f' id="{anchor}"' if anchor else ""} data-p="{" ".join(paths)}"><summary><span class="un-w"><b>{e(name)}{tag}</b>{n}</span>'
                 f'<time datetime="{e(iso)}"><span class="ud">{e(d)}</span><span class="uh">{e(h)}</span></time><i class="chev" aria-hidden="true"></i></summary>'
                 f'<div class="upd-b"><p class="upd-open"><a href="{href}">{r.t(("Ouvrir la page", "Open the page"))}</a></p><div class="upd-d"></div></div></details>')
@@ -1197,20 +1199,21 @@ def updates_page(lang):
             if gname[1] == "Internal institutions and organs" and k in C.INNER_TAG:
                 c, t = C.INNER_TAG[k]
                 tg = f' <em class="otag otag-{c}">{e(r.t(t))}</em>'
-            items.append((dname(k), tile(dname(k), r.url(k), [fr.url(k), en.url(k)], anchor=k, tag=tg)))
+            vd = C.FRANCE.get("date", C.DATE) if k == "france" else C.COUNTRIES.get(k, {}).get("date", C.DATE)
+            items.append((dname(k), tile(dname(k), r.url(k), [fr.url(k), en.url(k)], anchor=k, tag=tg, vd=vd)))
             if k in C.ABOUT:
-                items.append((dname(k) + " 2", tile(dname(k), about_url(r, k), [about_url(fr, k), about_url(en, k)], about_note, k + "-about", tag=tg)))
+                items.append((dname(k) + " 2", tile(dname(k), about_url(r, k), [about_url(fr, k), about_url(en, k)], about_note, k + "-about", tag=tg, vd=C.ABOUT[k].get("date", C.DATE))))
         items.sort(key=lambda x: norm(x[0]))
         groups.append(f'<div class="grp"><h3 class="sub">{e(r.t(gname))} <span style="font-weight:400;color:var(--mute)">· {len(items)}</span></h3>'
                       f'<div class="updl">{"".join(t for _, t in items)}</div></div>')
     gen = [(r.t(("Accueil", "Home")), home, ["/fr/", "/"], "", "home"),
            (r.t(("Calendrier politique", "Political calendar")), r.url("calendar"), [fr.url("calendar"), en.url("calendar")], "", "calendar"),
-           (r.t(("Comparer les pays", "Compare countries")), r.url("compare"), [fr.url("compare"), en.url("compare")], "", "compare")]
+           (r.t(("Comparer les pays", "Compare countries")), r.url("compare"), [fr.url("compare"), en.url("compare")], "", "compare", "", C.DATE)]
     gen.append((r.t(("Articles", "Articles")), r.url("articles"), [fr.url("articles"), en.url("articles")], "", "articles"))
     gen.sort(key=lambda x: norm(x[0]))
     groups.insert(0, f'<div class="grp"><h3 class="sub">{r.t(("Pages générales", "General pages"))} <span style="font-weight:400;color:var(--mute)">· {len(gen)}</span></h3>'
                      f'<div class="updl">{"".join(tile(*g) for g in gen)}</div></div>')
-    arts = sorted([(r.t(x["title"]), _art_url(r, x), [_art_url(fr, x), _art_url(en, x)], "", "article-" + x["id"]) for x in AR.ARTICLES], key=lambda x: norm(x[0]))
+    arts = sorted([(r.t(x["title"]), _art_url(r, x), [_art_url(fr, x), _art_url(en, x)], "", "article-" + x["id"], "", x.get("date")) for x in AR.ARTICLES], key=lambda x: norm(x[0]))
     if arts:
         groups.append(f'<div class="grp"><h3 class="sub">{r.t(("Articles", "Articles"))} <span style="font-weight:400;color:var(--mute)">· {len(arts)}</span></h3>'
                       f'<div class="updl">{"".join(tile(*g) for g in arts)}</div></div>')
