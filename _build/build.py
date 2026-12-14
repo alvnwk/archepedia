@@ -1930,7 +1930,7 @@ def _art_blocks(r, a, blocks):
         elif k == "links":
             out.append('<div class="ar-btns">' + "".join(f'<a class="btn" href="{r.url(kk)}">{e(r.t(lab))}</a>' for kk, lab in a.get("links", [])) + "</div>")
         elif k == "mini":
-            out.append('<ul class="ar-mini">' + "".join(f"<li><b>{e(x[0])}</b><span>{e(r.t(x[1]))}</span>"
+            out.append('<ul class="ar-mini">' + "".join(f"<li><b>{e(r.t(x[0]) if isinstance(x[0], tuple) else x[0])}</b><span>{e(r.t(x[1]))}</span>"
                                                        + (f'<a href="{e(x[2][1])}" target="_blank" rel="noopener">{e(r.t(x[2][0]))}</a>' if len(x) > 2 else "")
                                                        + "</li>" for x in b[1]) + "</ul>")
         elif k == "cands":

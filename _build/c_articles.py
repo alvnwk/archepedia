@@ -16,7 +16,7 @@ Champs d'un article :
   candidat {"name", "party", "photo" (fichier Commons ou None), "was", "status", "prog": [texte], "links": [(libellé, adresse)], "src": [(libellé, adresse)]}
 """
 
-DATE = ("13 décembre 2026", "13 December 2026")
+DATE = ("14 décembre 2026", "14 December 2026")
 
 # Mots-clés communs à tous les pays (identifiant, (FR, EN)). Un article en cite plusieurs par leur identifiant.
 TAGS = [
@@ -365,7 +365,127 @@ _ELY = {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palais_
 _WIKI = (("Wikipédia (anglais) : élection présidentielle française de 2027", "Wikipedia: 2027 French presidential election"), "https://en.wikipedia.org/wiki/2027_French_presidential_election")
 _TLE = (("Toute l'Europe : les candidats déjà déclarés", "Toute l'Europe: candidates already declared"), "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/")
 
+_EUROPA = {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Bruxelles_-_Europa_building_%2823559441005%29.jpg/960px-Bruxelles_-_Europa_building_%2823559441005%29.jpg",
+           "w": 960, "h": 640, "alt": ("Le bâtiment Europa à Bruxelles, où se réunissent les chefs d'État et de gouvernement de l'Union", "The Europa building in Brussels, where the EU heads of state and government meet"),
+           "credit": "Fred Romero", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_-_Europa_building_(23559441005).jpg"}
+
+_COM_MFF = (("Commission européenne : budget 2028-2034", "European Commission: 2028-2034 budget"), "https://commission.europa.eu/strategy-and-policy/eu-budget/long-term-eu-budget/eu-budget-2028-2034_en")
+_EP_MFF = (("Parlement européen, service de recherche : le budget à long terme", "European Parliament Research Service: the long-term budget"), "https://research.europarl.europa.eu/home/topics/budgetary-affairs/BUDGET/mff-2028-2034.html")
+_TFUE = (("Traité sur le fonctionnement de l'UE, articles 311 et 312 (EUR-Lex)", "Treaty on the Functioning of the EU, Articles 311 and 312 (EUR-Lex)"), "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E312")
+
+ARTICLE_MFF = {
+    "id": "budget-ue-2028-2034",
+    "slug": ("budget-ue-2028-2034", "eu-budget-2028-2034"),
+    "date": ("14 décembre 2026", "14 December 2026"),
+    "country": "eu",
+    "tags": ["budget", "union-europeenne", "parlement"],
+    "title": ("Budget européen 2028-2034 : ce qui se négocie et pourquoi c'est bloqué",
+              "The EU's 2028-2034 budget: what is being negotiated and why it is stuck"),
+    "summary": ("Près de 2 000 milliards d'euros proposés par la Commission, un compromis plus bas sur la table, l'unanimité des 27 et l'accord du Parlement : le sommet décisif est reporté à janvier 2027.",
+                "Nearly €2 trillion proposed by the Commission, a lower compromise on the table, unanimity among the 27 and Parliament's consent: the decisive summit is postponed to January 2027."),
+    "photo": _EUROPA,
+    "sections": [
+        {"id": "en-bref", "t": ("En bref", "In brief"), "blocks": [
+            ("hero",),
+            ("box", ("L'essentiel", "Key points"),
+             ("Tous les sept ans, les 27 pays de l'Union fixent ensemble combien l'UE pourra dépenser et pour quoi : agriculture, aide aux régions, recherche, défense, action extérieure. Le prochain cadre couvre 2028 à 2034. La Commission a proposé en juillet 2025 un budget d'environ 2 000 milliards d'euros ; le compromis présenté en novembre 2026 par António Costa, président du Conseil européen, est plus bas. Le sommet qui devait trancher en décembre est reporté à la seconde moitié de janvier 2027.",
+              "Every seven years, the EU's 27 countries decide together how much the Union may spend and on what: farming, help for regions, research, defence, external action. The next framework covers 2028 to 2034. In July 2025 the Commission proposed a budget of about €2 trillion; the compromise put forward in November 2026 by António Costa, President of the European Council, is lower. The summit that was due to decide in December has been postponed to the second half of January 2027.")),
+            ("p", ("Archè présente les propositions et les positions telles que les rapportent les institutions et la presse, sans prendre parti. Les montants sont en euros courants sauf mention contraire.",
+                   "Archè sets out the proposals and positions as reported by the institutions and the press, without taking sides. Amounts are in current euros unless stated otherwise.")),
+        ]},
+        {"id": "comprendre", "t": ("Ce qu'est le « cadre financier pluriannuel »", "What the multiannual financial framework is"), "blocks": [
+            ("p", ("Le cadre financier pluriannuel (CFP) fixe, pour sept ans, des plafonds de dépenses par grande politique. Chaque budget annuel de l'Union doit ensuite tenir sous ces plafonds. Le budget européen représente environ 1 % du revenu national brut de l'Union : il est bien plus petit que les budgets nationaux, mais il finance l'essentiel de la politique agricole commune, les fonds pour les régions les moins riches et de grands programmes comme Erasmus+ ou la recherche.",
+                   "The multiannual financial framework (MFF) sets spending ceilings for each major policy area over seven years. Each annual EU budget must then stay under those ceilings. The EU budget amounts to about 1% of the Union's gross national income: far smaller than national budgets, but it pays for most of the common agricultural policy, the funds for less wealthy regions and large programmes such as Erasmus+ and research.")),
+            ("p", ("Le cadre actuel couvre 2021 à 2027. Il s'y ajoute le plan de relance NextGenerationEU, financé par un emprunt commun pendant la pandémie. Ce prêt doit être remboursé à partir de 2028 et jusqu'en 2058 : c'est l'une des raisons pour lesquelles le prochain budget coûte plus cher à périmètre égal.",
+                   "The current framework covers 2021 to 2027. On top of it came the NextGenerationEU recovery plan, financed by joint borrowing during the pandemic. That debt must be repaid from 2028 until 2058: one reason why the next budget costs more for the same policies.")),
+            ("h3", ("D'où vient l'argent", "Where the money comes from")),
+            ("p", ("Les recettes de l'Union, appelées « ressources propres », viennent surtout des contributions des États, calculées sur leur richesse, d'une part de la TVA, des droits de douane et d'une contribution sur les emballages plastiques non recyclés. Certains pays contributeurs nets bénéficient de « rabais » sur ce qu'ils versent.",
+                   "The Union's revenue, called “own resources”, comes mainly from national contributions based on each country's wealth, a share of VAT, customs duties and a levy on non-recycled plastic packaging. Some net contributor countries receive “rebates” on what they pay.")),
+        ], "src": [_EP_MFF, (("Wikipédia (anglais) : cadre financier pluriannuel", "Wikipedia: Multiannual Financial Framework"), "https://en.wikipedia.org/wiki/Multiannual_Financial_Framework")]},
+        {"id": "proposition", "t": ("La proposition de la Commission (juillet 2025)", "The Commission's proposal (July 2025)"), "blocks": [
+            ("list", [
+                ("Un total d'environ 1 984 milliards d'euros, soit 1,26 % du revenu national brut de l'Union, dont 168 milliards pour rembourser l'emprunt de NextGenerationEU.",
+                 "A total of about €1,984 billion, or 1.26% of the Union's gross national income, including €168 billion to repay NextGenerationEU borrowing."),
+                ("Des « plans de partenariat nationaux et régionaux » : un plan par pays, plus un plan de coopération entre régions frontalières, qui regroupent l'agriculture et la cohésion et remplacent près de 540 programmes. Avec la coopération territoriale et un instrument de l'UE, l'ensemble pèse environ 865 milliards.",
+                 "“National and regional partnership plans”: one plan per country, plus one for cross-border cooperation, bringing farming and cohesion together and replacing nearly 540 programmes. With territorial cooperation and an EU facility, the whole package is worth about €865 billion."),
+                ("Un Fonds européen pour la compétitivité de 409 milliards, dont 131 milliards pour la défense et l'espace, à côté du programme de recherche Horizon Europe (175 milliards).",
+                 "A €409 billion European Competitiveness Fund, including €131 billion for defence and space, alongside the Horizon Europe research programme (€175 billion)."),
+                ("Cinq nouvelles ressources propres : une part des recettes du marché du carbone (30 %) et du mécanisme d'ajustement carbone aux frontières (75 %), 2 euros par kilo de déchets électroniques non collectés, une ressource tirée des droits d'accise sur le tabac et une contribution des entreprises dont le chiffre d'affaires dépasse 100 millions d'euros. La Commission en attend en moyenne 44 milliards par an.",
+                 "Five new own resources: a share of revenue from the carbon market (30%) and from the carbon border adjustment mechanism (75%), €2 per kilo of uncollected electronic waste, a resource drawn from tobacco excise duties and a contribution from companies with turnover above €100 million. The Commission expects them to bring in €44 billion a year on average."),
+            ]),
+            ("p", ("Le regroupement des fonds agricoles et régionaux dans des plans nationaux a été critiqué, notamment par le Comité européen des régions, qui craint un affaiblissement du rôle des régions et du contrôle parlementaire.",
+                   "Merging farm and regional funds into national plans has drawn criticism, notably from the European Committee of the Regions, which fears a weaker role for regions and for parliamentary scrutiny.")),
+        ], "src": [_COM_MFF, (("Bruegel : cinq propositions de nouvelles ressources", "Bruegel: five proposals for new resources"), "https://www.bruegel.org/analysis/financing-eu-budget-assessment-five-proposals-new-resources"),
+                   (("EY : le paquet « ressources propres »", "EY: the own resources package"), "https://www.ey.com/en_gl/technical/tax-alerts/eu-commission-releases-new-own-resources-package-as-part-of-its-multiannual-financial-framework-including-lump-sum-contributions-by-large-companies")]},
+        {"id": "negociation", "t": ("Où en est la négociation", "Where the negotiation stands"), "blocks": [
+            ("steps", [
+                (("16 juillet 2025", "16 July 2025"), ("La Commission fait sa proposition", "The Commission makes its proposal"),
+                 ("Environ 2 000 milliards d'euros sur sept ans et cinq nouvelles ressources propres.", "About €2 trillion over seven years and five new own resources.")),
+                (("1er semestre 2026", "First half of 2026"), ("Première « boîte de négociation »", "First “negotiating box”"),
+                 ("La présidence chypriote du Conseil met des chiffres sur la table ; les pays dits « frugaux » les jugent trop favorables aux dépenses de cohésion.",
+                  "The Cypriot Council presidency puts figures on the table; the so-called “frugal” countries find them too favourable to cohesion spending.")),
+                (("28 avril 2026", "28 April 2026"), ("Le Parlement européen fixe sa position", "The European Parliament sets its position"),
+                 ("Dans un rapport intermédiaire, il demande un budget de 1,27 % du revenu national brut, hors remboursement de la dette de relance.",
+                  "In an interim report it calls for a budget of 1.27% of gross national income, excluding repayment of the recovery debt.")),
+                (("2nd semestre 2026", "Second half of 2026"), ("La présidence irlandaise propose des coupes", "The Irish presidency proposes cuts"),
+                 ("Environ 159 milliards de moins que la Commission : trop pour certains, trop peu pour d'autres.", "About €159 billion less than the Commission: too much for some, too little for others.")),
+                (("21 novembre 2026", "21 November 2026"), ("Le compromis d'António Costa", "António Costa's compromise"),
+                 ("Le président du Conseil européen propose 1 582 milliards d'euros (prix de 2025), en préservant pour l'essentiel l'agriculture et la cohésion, avec une taxe sur les services numériques parmi les nouvelles ressources.",
+                  "The President of the European Council proposes €1,582 billion (2025 prices), largely sparing farming and cohesion, with a digital services levy among the new resources.")),
+                (("10 décembre 2026", "10 December 2026"), ("Le sommet est reporté", "The summit is postponed"),
+                 ("Le gouvernement espagnol sortant fait savoir qu'il ne peut pas s'engager ; António Costa repousse à janvier la discussion prévue les 17 et 18 décembre, ainsi que la décision sur un prêt de 45 milliards d'euros à l'Ukraine.",
+                  "Spain's outgoing government says it cannot commit; António Costa moves the discussion planned for 17 and 18 December to January, along with the decision on a €45 billion loan to Ukraine.")),
+            ]),
+        ], "src": [(("Agence Europe : la boîte de négociation chypriote", "Agence Europe: the Cypriot negotiating box"), "https://agenceurope.eu/en/bulletin/article/13886/1/mff-2028-2034-cyprus-presidency-unveils-negotiating-box-with-figures-clearly-leaning-in-favour-of-friends-of-cohesion"),
+                   (("Agence Europe : la boîte de négociation irlandaise", "Agence Europe: the Irish negotiating box"), "https://agenceurope.eu/en/bulletin/article/13959/1/2028-2034-mff-irish-negotiating-box-draws-criticism-from-all-sides-ahead-of-european-council"),
+                   (("Agence Europe : les critiques du compromis Costa", "Agence Europe: criticism of the Costa compromise"), "https://agenceurope.eu/en/bulletin/article/13987/2/mff-2028-2034-germany-france-european-parliament-antonio-costas-compromise-proposal-draws-a-range-of-criticism"),
+                   (("Al Jazeera, 10 décembre 2026", "Al Jazeera, 10 December 2026"), "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate"),
+                   (("EUobserver, 10 décembre 2026", "EUobserver, 10 December 2026"), "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate/")]},
+        {"id": "positions", "t": ("Qui veut quoi", "Who wants what"), "blocks": [
+            ("p", ("Les positions ci-dessous sont celles rapportées publiquement par les intéressés ou par la presse spécialisée. Elles évoluent au fil des négociations.",
+                   "The positions below are those publicly stated by the parties or reported by the specialist press. They shift as negotiations go on.")),
+            ("mini", [
+                (("Les pays dits « frugaux »", "The so-called “frugal” countries"), ("Contributeurs nets, dont l'Allemagne et les Pays-Bas : ils veulent un budget plus petit. Le chancelier Friedrich Merz a jugé le montant proposé inacceptable comme base de négociation ; ils tiennent aussi à leurs rabais.",
+                                                                                        "Net contributors, including Germany and the Netherlands: they want a smaller budget. Chancellor Friedrich Merz called the proposed amount an unacceptable basis for negotiation; they also want to keep their rebates.")),
+                (("Les « amis de la cohésion »", "The “friends of cohesion”"), ("Surtout des pays d'Europe centrale et du Sud, bénéficiaires des fonds régionaux : ils veulent préserver la politique de cohésion et l'agriculture.",
+                                                 "Mostly central and southern European countries that benefit from regional funds: they want to protect cohesion policy and farming.")),
+                ("France", ("Elle demande la suppression des rabais, ce qui irrite les pays qui en bénéficient, et défend la politique agricole.",
+                            "It wants rebates abolished, which irritates the countries that benefit from them, and defends farm policy.")),
+                (("Irlande", "Ireland"), ("Elle s'oppose en particulier à la taxe sur les services numériques, qui toucherait de grandes entreprises installées sur son sol.",
+                             "It particularly opposes the digital services levy, which would hit large companies based there.")),
+                (("Parlement européen", "European Parliament"), ("Il a jugé le compromis Costa « inacceptable » : selon le corapporteur Siegfried Mureșan, il ne représente que 0,97 % du revenu national brut hors remboursement de la dette. Il soutient en revanche les nouvelles ressources propres.",
+                                        "It called the Costa compromise “unacceptable”: according to co-rapporteur Siegfried Mureșan, it amounts to only 0.97% of gross national income excluding debt repayment. It does support the new own resources.")),
+                (("États-Unis", "United States"), ("Des élus du Congrès ont demandé le 9 décembre 2026 le retrait de la taxe numérique, estimée à environ 6 milliards d'euros par an.",
+                                "Members of Congress asked on 9 December 2026 for the digital levy, estimated at about €6 billion a year, to be dropped.")),
+            ]),
+        ], "src": [(("Agence Europe : réserves des frugaux", "Agence Europe: the frugal countries' objections"), "https://agenceurope.eu/en/bulletin/article/13957/2/mff-2028-2034-frugal-countries-outcry-against-irish-negotiating-box-raises-doubts-about-agreement-by-end-2026"),
+                   (("Agence Europe : le Parlement et les ressources propres", "Agence Europe: Parliament and own resources"), "https://agenceurope.eu/en/bulletin/article/13990/28/mff-2028-2034-meps-welcome-package-of-new-own-resources-proposed-by-antonio-costa"),
+                   (("EU Insider : le compromis Costa critiqué", "EU Insider: the Costa compromise criticised"), "https://www.euinsider.eu/news/costa-budget-box-backlash-frugals-parliament-veto-2026"),
+                   (("Wisevoter, 11 décembre 2026", "Wisevoter, 11 December 2026"), "https://wisevoter.com/world/2026/12/11/us-lawmakers-urge-eu-drop-digital-services-tax")]},
+        {"id": "regles", "t": ("Les règles du jeu", "The rules of the game"), "blocks": [
+            ("list", [
+                ("Le cadre est adopté par le Conseil de l'UE à l'unanimité, après l'approbation du Parlement européen à la majorité de ses membres (article 312 du traité). Un seul pays peut donc bloquer l'accord, et le Parlement peut le rejeter.",
+                 "The framework is adopted by the Council of the EU unanimously, after approval by a majority of the members of the European Parliament (Article 312 of the Treaty). A single country can therefore block the deal, and Parliament can reject it."),
+                ("Les nouvelles ressources propres passent par une autre décision, elle aussi unanime, qui doit ensuite être approuvée par chaque État selon ses règles constitutionnelles, souvent par un vote de son parlement (article 311).",
+                 "New own resources require a separate decision, also unanimous, which each country must then approve under its own constitutional rules, often by a vote of its parliament (Article 311)."),
+                ("En pratique, le marchandage se fait entre chefs d'État et de gouvernement au Conseil européen, souvent lors de sommets prolongés.",
+                 "In practice, the bargaining takes place between heads of state and government in the European Council, often at drawn-out summits."),
+                ("Si rien n'est adopté à temps, les plafonds de la dernière année du cadre actuel (2027) sont prolongés jusqu'à ce qu'un accord soit trouvé.",
+                 "If nothing is adopted in time, the ceilings for the last year of the current framework (2027) are extended until a deal is reached."),
+            ]),
+        ], "src": [_TFUE]},
+        {"id": "apres", "t": ("Et après ?", "What comes next?"), "blocks": [
+            ("p", ("Les dirigeants doivent se retrouver dans la seconde moitié de janvier 2027 ; la date exacte n'est pas encore annoncée. Un accord politique entre les 27 ne suffira pas : il faudra ensuite l'approbation du Parlement européen, l'adoption des règlements de chaque programme et la ratification des nouvelles ressources par les États, pour que tout soit en place au 1er janvier 2028.",
+                   "Leaders are due to meet in the second half of January 2027; the exact date has not yet been announced. A political deal among the 27 will not be enough: it will then need the European Parliament's approval, the adoption of each programme's regulation and the ratification of the new resources by member states, so that everything is in place on 1 January 2028.")),
+            ("links",),
+        ], "src": [_COM_MFF]},
+    ],
+    "links": [("eu", ("La fiche Union européenne", "The European Union profile")), ("euco", ("La fiche Conseil européen", "The European Council profile")),
+              ("ep", ("La fiche Parlement européen", "The European Parliament profile")), ("calendar", ("Le calendrier politique", "The political calendar"))],
+}
+
 ARTICLES = [
+    ARTICLE_MFF,
     {
         "id": "presidentielle-2027",
         "slug": ("presidentielle-2027", "french-presidential-election-2027"),
