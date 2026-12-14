@@ -1136,10 +1136,10 @@ def calendar_page(lang):
 # Mêmes groupes que l'accueil, chaque groupe par ordre alphabétique.
 # ---------------------------------------------------------------------------
 C.SLUGS.setdefault("updates", ("modifications", "updates"))
-_JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
-_MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
-_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
-_MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+_UJOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
+_UMOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+_UDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+_UMONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
 # Le script de la page est dans updates.js (dates, menus déroulants et diffs).
 
@@ -1155,8 +1155,8 @@ def _upd_fmt(r, iso):
     from zoneinfo import ZoneInfo
     d = datetime.fromisoformat(iso).astimezone(ZoneInfo("Europe/Paris"))
     if r.lang == "fr":
-        return f"{_JOURS[d.weekday()].capitalize()} {d.day}{'er' if d.day == 1 else ''} {_MOIS[d.month - 1]} {d.year}", f"{d.hour:02d} h {d.minute:02d}"
-    return f"{_DAYS[d.weekday()]} {d.day} {_MONTHS_EN[d.month - 1]} {d.year}", f"{d.hour:02d}:{d.minute:02d}"
+        return f"{_UJOURS[d.weekday()].capitalize()} {d.day}{'er' if d.day == 1 else ''} {_UMOIS[d.month - 1]} {d.year}", f"{d.hour:02d} h {d.minute:02d}"
+    return f"{_UDAYS[d.weekday()]} {d.day} {_UMONTHS_EN[d.month - 1]} {d.year}", f"{d.hour:02d}:{d.minute:02d}"
 
 
 def updates_page(lang):
@@ -1206,10 +1206,14 @@ def updates_page(lang):
     gen = [(r.t(("Accueil", "Home")), home, ["/fr/", "/"], "", "home"),
            (r.t(("Calendrier politique", "Political calendar")), r.url("calendar"), [fr.url("calendar"), en.url("calendar")], "", "calendar"),
            (r.t(("Comparer les pays", "Compare countries")), r.url("compare"), [fr.url("compare"), en.url("compare")], "", "compare")]
-    gen += [(r.t(x["title"]), _art_url(r, x), [_art_url(fr, x), _art_url(en, x)], "", "article-" + x["id"]) for x in AR.ARTICLES]
+    gen.append((r.t(("Articles", "Articles")), r.url("articles"), [fr.url("articles"), en.url("articles")], "", "articles"))
     gen.sort(key=lambda x: norm(x[0]))
     groups.insert(0, f'<div class="grp"><h3 class="sub">{r.t(("Pages générales", "General pages"))} <span style="font-weight:400;color:var(--mute)">· {len(gen)}</span></h3>'
                      f'<div class="updl">{"".join(tile(*g) for g in gen)}</div></div>')
+    arts = sorted([(r.t(x["title"]), _art_url(r, x), [_art_url(fr, x), _art_url(en, x)], "", "article-" + x["id"]) for x in AR.ARTICLES], key=lambda x: norm(x[0]))
+    if arts:
+        groups.append(f'<div class="grp"><h3 class="sub">{r.t(("Articles", "Articles"))} <span style="font-weight:400;color:var(--mute)">· {len(arts)}</span></h3>'
+                      f'<div class="updl">{"".join(tile(*g) for g in arts)}</div></div>')
     last = ""
     if P:
         from datetime import datetime
