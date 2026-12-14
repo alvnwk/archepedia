@@ -22,8 +22,8 @@ FRANCE_EN = {
                  ("partis", "Parties"), ("elections", "Elections"), ("enjeux", "Issues"), ("histoire", "History"), ("lexique", "Glossary"), ("sources", "Sources")],
     "agenda": {
         "next": [
-            {"d": "Week of 14 December 2026", "h": "Vote on the new censure motions", "p": "After the two uses of Article 49.3 on 11 December, on the revenue parts of the social security and state budgets, the left has tabled new censure motions, to be debated early in the week. If they fail, those parts of the bills are deemed adopted; if one wins an absolute majority of deputies, the government falls.", "hot": True},
-            {"d": "By 19 December 2026", "h": "Target date for adopting the 2027 budgets", "p": "The government plans several more uses of 49.3 on the state and social security budgets, each of which can trigger a censure motion.", "hot": True},
+            {"d": "Week of 14 December 2026", "h": "New censure motions on spending", "p": "The uses of 49.3 on 14 December on the spending parts of the budgets are expected to trigger new censure motions from the left. If they fail, the bills are deemed adopted at that reading in the Assembly; if one wins an absolute majority of deputies, the government falls.", "hot": True},
+            {"d": "By 19 December 2026", "h": "Target date for adopting the 2027 budgets", "p": "The government is aiming for final adoption of both budgets at the end of the week, after final exchanges with the Senate and, if needed, further uses of 49.3.", "hot": True},
             {"d": "Early 2027", "h": "Endorsements", "p": "Presidential candidates must gather 500 signatures from elected officials, published by the Constitutional Council."},
             {"d": "March 2027", "h": "Official list of candidates", "p": "Set by the Constitutional Council a few weeks before the first round."},
             {"d": "18 April 2027", "h": "Presidential election, first round", "p": "Emmanuel Macron cannot run again.", "hot": True},
@@ -34,6 +34,7 @@ FRANCE_EN = {
         ],
         "next_src": ["2027 dates: planned, to be confirmed by decree", ("franceinfo", "https://www.franceinfo.fr/")],
         "news": [
+            {"d": "14 December 2026", "h": "A fourth 49.3, on spending", "p": "The four censure motions tabled by the left against the 11 December uses of 49.3 are rejected, without the RN's votes: the revenue parts of the social security and state budgets are deemed adopted. Sébastien Lecornu immediately triggers a fourth 49.3, on the spending part of the social security budget; according to LCP, another follows on the spending part of the state budget."},
             {"d": "11 December 2026", "h": "A third 49.3, on the state budget", "p": "In the afternoon, Sébastien Lecornu stakes the government's survival for a third time, this time on the “revenue” part of the 2027 state budget. The left tables two new censure motions: one from the Socialists, the other from La France insoumise with the Greens and the Communists."},
             {"d": "11 December 2026", "h": "Censure motions rejected, a second 49.3", "p": "Both censure motions are rejected: the one from La France insoumise, the Greens and the Communists wins 125 votes, the Socialists' 172, far short of the 288 required. The RN did not vote for them. The first part of the social security budget is deemed adopted, and Sébastien Lecornu immediately triggers a second 49.3, on the revenue part."},
             {"d": "8 December 2026", "h": "Sébastien Lecornu triggers Article 49.3", "p": "The Prime Minister stakes the government's survival on the first part of the social security budget. The left tables a censure motion; the RN suggests it will not back it."},
@@ -141,7 +142,7 @@ FRANCE_EN = {
         "list": [
             ("An Assembly without a majority", "Since the June 2024 dissolution, the Assembly has been split into three big blocs, none close to the 289 seats of a majority."),
             ("Four Prime Ministers in a year", "Attal resigned, Barnier was brought down by a censure motion (December 2024), Bayrou lost a confidence vote (September 2025), Lecornu was appointed, resigned and reappointed."),
-            ("Public finances", "The 2026 budget was adopted with 49.3 early in the year; no censure motion succeeded. For 2027, the government is seeking €54 billion in savings; it is passing the social security budget with 49.3 (both censure motions on 11 December were rejected) and, since 11 December, the state budget too."),
+            ("Public finances", "The 2026 budget was adopted with 49.3 early in the year; no censure motion succeeded. For 2027, the government is seeking €54 billion in savings; it is passing the social security and state budgets with 49.3: the revenue parts were deemed adopted on 14 December, when all censure motions failed, and the spending parts followed with new uses of 49.3."),
             ("Pensions", "To avoid censure by the Socialists, Sébastien Lecornu proposed in October 2025 to suspend the 2023 pension reform; the suspension was adopted with the 2026 social security budget."),
             ("New Caledonia", "The Bougival agreement (July 2025), supplemented in January 2026, provides for a new status for the archipelago."),
             ("Cost of living and young people", "A school and student movement in autumn 2026, and protests against the cost of living since 17 October."),
