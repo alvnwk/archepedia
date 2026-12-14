@@ -1615,7 +1615,7 @@ def maps_page(lang):
     <script type="application/json">{data}</script>
   </div>
   <ul class="clean tm-lg">{lg}</ul>
-  <p class="src">{e(r.t(srcs))}</p>
+  <div class="sugg-row"><p class="src">{e(r.t(srcs))}</p><button type="button" class="sugg-btn share-btn" data-share="{mid}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg><span>{r.t(("Partager", "Share"))}</span></button></div>
 </div></section>
 """)
     o.append(f"""<section class="s"><div class="wrap">
