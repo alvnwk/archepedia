@@ -56,7 +56,7 @@ US = {
         "src": [("Constitution des États-Unis (National Archives)", "https://www.archives.gov/founding-docs/constitution-transcript"), ("Congress.gov", "https://www.congress.gov/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 5 décembre 2026, puis le cabinet.", "The highest offices on 5 December 2026, then the Cabinet."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le cabinet.", "The highest offices on 14 December 2026, then the Cabinet."),
         "people": [
             {"role": ("Président des États-Unis", "President of the United States"), "name": "Donald Trump", "photo": "Donald Trump",
              "text": ("Homme d'affaires, 45e président de 2017 à 2021, réélu en novembre 2024 face à Kamala Harris (312 grands électeurs). Deuxième président à exercer deux mandats non consécutifs, après Grover Cleveland.", "Businessman, 45th president from 2017 to 2021, re-elected in November 2024 against Kamala Harris (312 electoral votes). The second president to serve two non-consecutive terms, after Grover Cleveland."),

@@ -2,11 +2,12 @@
 from common import ISSUES_I, SECTIONS
 
 D7 = ("7 décembre 2026", "7 December 2026")
+D14 = ("14 décembre 2026", "14 December 2026")
 ME = ("Moyen-Orient", "Middle East")
 
 LB = {
     "name": ("Liban", "Lebanon"),
-    "date": D7,
+    "date": D14,
     "region": ME,
     "desc": ("La vie politique libanaise en clair : le président Joseph Aoun, le Premier ministre Nawaf Salam, le Parlement prolongé jusqu'en 2028, le désarmement du Hezbollah, la guerre de 2026 avec Israël, les partis et les enjeux. Archè, une création Nova Civic.",
              "Lebanese politics explained: President Joseph Aoun, Prime Minister Nawaf Salam, the parliament extended until 2028, the disarmament of Hezbollah, the 2026 war with Israel, the parties and the issues. Archè, a Nova Civic creation."),
@@ -57,7 +58,7 @@ LB = {
         "src": [("Carnegie Middle East Center", "https://carnegieendowment.org/middle-east/diwan/2026/03/lebanons-parliament-extends-its-term-under-fire"), ("Wikipédia, gouvernement Salam", "https://en.wikipedia.org/wiki/Cabinet_of_Nawaf_Salam")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Président de la République", "President"), "name": "Joseph Aoun", "photo": "Joseph Aoun",
              "text": ("Ancien commandant en chef de l'armée, élu après plus de deux ans de vacance. Il veut que l'État ait le monopole des armes.", "A former army commander, elected after more than two years of vacancy. He wants the state to hold a monopoly on weapons."),

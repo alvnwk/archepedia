@@ -1,12 +1,13 @@
 """Archè · Organisation des Nations unies / United Nations. Vérifié le 6 décembre 2026."""
 from common import D6, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 ORG = ("Organisations internationales", "International organisations")
 AF, AP, EE, LA, WE = "#2f9e44", "#e8590c", "#1971c2", "#f2b705", "#6741d9"
 
 UN = {
     "name": ("Organisation des Nations unies", "United Nations"),
-    "date": D6,
+    "date": D14,
     "region": ORG,
     "own_titles": True,
     "desc": ("L'ONU en clair : l'Assemblée générale, le Conseil de sécurité et son droit de veto, le Secrétaire général, la succession d'António Guterres en 2026, les groupes régionaux et les grands dossiers. Archè, une création Nova Civic.",
@@ -62,7 +63,7 @@ UN = {
         "src": [("Charte des Nations unies", "https://www.un.org/fr/about-us/un-charter/full-text"), ("Organes principaux", "https://www.un.org/fr/about-us/main-bodies")],
     },
     "gov": {
-        "intro": ("Les principaux responsables au 6 décembre 2026, et la course à la succession d'António Guterres.", "The main office-holders on 6 December 2026, and the race to succeed António Guterres."),
+        "intro": ("Les principaux responsables au 14 décembre 2026, et la course à la succession d'António Guterres.", "The main office-holders on 14 December 2026, and the race to succeed António Guterres."),
         "people": [
             {"role": ("Secrétaire général", "Secretary-General"), "name": "António Guterres", "photo": "António Guterres",
              "text": ("Ancien Premier ministre socialiste du Portugal (1995-2002) et Haut-Commissaire pour les réfugiés (2005-2015). Il achève son second mandat.", "Former Socialist Prime Minister of Portugal (1995-2002) and High Commissioner for Refugees (2005-2015). He is finishing his second term."),

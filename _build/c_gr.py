@@ -1,9 +1,10 @@
 """Archè · Grèce / Greece. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 GR = {
     "name": ("Grèce", "Greece"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique grecque en clair : république parlementaire, gouvernement Mitsotakis, Parlement hellénique, prime au vainqueur, recomposition de la gauche, élections de 2027. Archè, une création Nova Civic.",
              "Greek politics explained: a parliamentary republic, the Mitsotakis government, the Hellenic Parliament, the winner's bonus, a reshaped left, the 2027 election. Archè, a Nova Civic creation."),
     "flag": ["#0d5eaf", "#f3efe6", "#0d5eaf"],
@@ -48,7 +49,7 @@ GR = {
         "src": [("Constitution grecque (Parlement hellénique)", "https://www.hellenicparliament.gr/en/Vouli-ton-Ellinon/To-Politevma/"), ("Gouvernement grec", "https://www.primeminister.gr/en")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Konstantinos Tasoulas", "photo": "Konstantinos Tasoulas",
              "text": ("Ancien président du Parlement (2019-2025), membre de Nouvelle Démocratie, élu président de la République par le Parlement en février 2025.", "Former Speaker of Parliament (2019-2025), a New Democracy member, elected President by Parliament in February 2025."),

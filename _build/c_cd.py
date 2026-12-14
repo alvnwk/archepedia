@@ -3,10 +3,11 @@ from common import ISSUES_I, SECTIONS
 from c_cg import CAF
 
 D7 = ("7 décembre 2026", "7 December 2026")
+D14 = ("14 décembre 2026", "14 December 2026")
 
 CD = {
     "name": ("République démocratique du Congo", "Democratic Republic of the Congo"),
-    "date": D7,
+    "date": D14,
     "region": CAF,
     "desc": ("La vie politique de la RDC en clair : le président Félix Tshisekedi, la Première ministre Judith Suminwa, le Parlement, le projet de référendum constitutionnel, la guerre dans l'est avec le FRN de Joseph Kabila et l'ex-M23, les accords de Washington et de Doha, les partis et les enjeux. Archè, une création Nova Civic.",
              "DRC politics explained: President Félix Tshisekedi, Prime Minister Judith Suminwa, the parliament, the planned constitutional referendum, the war in the east with Joseph Kabila's FRN and the former M23, the Washington and Doha agreements, the parties and the issues. Archè, a Nova Civic creation."),
@@ -55,7 +56,7 @@ CD = {
         "src": [("Constitution de la RDC (Constitute Project)", "https://www.constituteproject.org/constitution/Democratic_Republic_of_the_Congo_2011"), ("allAfrica, 14 novembre 2025", "https://fr.allafrica.com/stories/202511140170.html")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Président de la République", "President"), "name": "Félix Tshisekedi", "photo": "Félix Tshisekedi",
              "text": ("Fils de l'opposant historique Étienne Tshisekedi, chef de l'UDPS. Il dit vouloir adapter la Constitution, ses opposants l'accusent de préparer un troisième mandat.", "Son of the long-time opposition leader Étienne Tshisekedi, he heads the UDPS. He says he wants to adapt the constitution; his opponents accuse him of preparing a third term."),

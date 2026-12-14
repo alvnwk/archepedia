@@ -1,9 +1,10 @@
 """Archè · Slovaquie / Slovakia. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 SK = {
     "name": ("Slovaquie", "Slovakia"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique slovaque en clair : république parlementaire, quatrième gouvernement de Robert Fico, président Peter Pellegrini, Conseil national, élections de 2027, partis et enjeux. Archè, une création Nova Civic.",
              "Slovak politics explained: parliamentary republic, Robert Fico's fourth government, President Peter Pellegrini, the National Council, the 2027 election, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#f3efe6", "#0b4ea2", "#ee1c25"],
@@ -28,11 +29,12 @@ SK = {
         ],
         "next_src": [("Office statistique, élections", "https://volby.statistics.sk/")],
         "news": [
+            {"d": ("27 septembre 2026", "27 September 2026"), "h": ("Une majorité menacée", "A majority under threat"), "p": ("La coalition ne tient qu'à 78 sièges sur 150 et la querelle entre Andrej Danko et Tomáš Taraba au sein du SNS fragilise sa majorité. Robert Fico se dit prêt à des élections anticipées dès janvier 2027 ; aucune date n'est fixée à ce jour.", "The coalition rests on just 78 of 150 seats, and the quarrel between Andrej Danko and Tomáš Taraba within the SNS weakens its majority. Robert Fico says he is ready for a snap election as early as January 2027; no date has been set so far.")},
             {"d": ("Septembre 2026", "September 2026"), "h": ("Départ de Tomáš Taraba", "Tomáš Taraba leaves"), "p": ("Le vice-Premier ministre chargé de l'Environnement quitte le gouvernement.", "The deputy prime minister for the environment leaves the government.")},
             {"d": ("Septembre 2025", "September 2025"), "h": ("Révision constitutionnelle", "Constitutional amendment"), "p": ("Le Parlement inscrit la primauté du droit national sur les questions « d'identité » et la reconnaissance de deux sexes seulement.", "Parliament enshrines the primacy of national law on “identity” issues and the recognition of only two sexes.")},
             {"d": ("15 mai 2024", "15 May 2024"), "h": ("Attentat contre Robert Fico", "Attack on Robert Fico"), "p": ("Le Premier ministre est grièvement blessé par balles à Handlová.", "The prime minister is seriously wounded by gunfire in Handlová.")},
         ],
-        "src": [("Gouvernement slovaque", "https://www.vlada.gov.sk/")],
+        "src": [("The Star (Reuters), 28 septembre 2026", "https://www.thestar.com.my/news/world/2026/09/28/slovak-pm-fico-ready-for-snap-election-in-january"), ("Ievropeiska pravda, 1er octobre 2026", "https://www.eurointegration.com.ua/eng/news/2026/10/1/7246677/"), ("Gouvernement slovaque", "https://www.vlada.gov.sk/")],
     },
     "regime": {
         "intro": ("La Constitution de 1992 a précédé la séparation pacifique d'avec la République tchèque.", "The 1992 Constitution preceded the peaceful split from the Czech Republic."),
@@ -48,7 +50,7 @@ SK = {
         "src": [("Constitution slovaque", "https://www.prezident.sk/en/page/constitution-of-the-slovak-republic/"), ("Conseil national", "https://www.nrsr.sk/web/?lang=en")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Peter Pellegrini", "photo": "Peter Pellegrini",
              "text": ("Ancien Premier ministre (2018-2020) et fondateur de Hlas, élu président en 2024 face à Ivan Korčok.", "Former prime minister (2018-2020) and founder of Hlas, elected president in 2024 against Ivan Korčok."),

@@ -1,19 +1,20 @@
 """Archè · Belgique / Belgium. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 BE = {
     "name": ("Belgique", "Belgium"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique belge en clair : État fédéral, monarchie parlementaire, gouvernement De Wever (coalition Arizona), Chambre et Sénat, régions et communautés, partis flamands et francophones. Archè, une création Nova Civic.",
              "Belgian politics explained: a federal state and parliamentary monarchy, the De Wever government (Arizona coalition), Chamber and Senate, regions and communities, Flemish and French-speaking parties. Archè, a Nova Civic creation."),
     "flag": ["#1a1a1a", "#fdda24", "#ef3340"],
-    "lead": ("Une monarchie parlementaire devenue en 1993 un État fédéral, où presque tout se négocie entre Flamands et francophones. Il n'existe plus de grands partis nationaux : chaque communauté a les siens. Depuis février 2025, le nationaliste flamand Bart De Wever dirige une coalition de cinq partis surnommée « Arizona ».",
-             "A parliamentary monarchy that became a federal state in 1993, where almost everything is negotiated between Flemings and French speakers. There are no longer any large national parties: each community has its own. Since February 2025, Flemish nationalist Bart De Wever has led a five-party coalition nicknamed “Arizona”."),
+    "lead": ("Une monarchie parlementaire devenue en 1993 un État fédéral, où presque tout se négocie entre Flamands et francophones. Il n'existe plus de grands partis nationaux : chaque communauté a les siens. Depuis février 2025, le nationaliste flamand Bart De Wever dirige une coalition de cinq partis surnommée « Arizona » ; faute d'accord sur le budget, son gouvernement a démissionné le 12 décembre 2026 et expédie les affaires courantes.",
+             "A parliamentary monarchy that became a federal state in 1993, where almost everything is negotiated between Flemings and French speakers. There are no longer any large national parties: each community has its own. Since February 2025, Flemish nationalist Bart De Wever has led a five-party coalition nicknamed “Arizona”; unable to agree a budget, his government resigned on 12 December 2026 and now acts as caretaker."),
     "facts": [
         (("Régime", "System"), ("Monarchie parlementaire fédérale", "Federal parliamentary monarchy"), ("3 régions, 3 communautés", "3 regions, 3 communities")),
         (("Constitution", "Constitution"), ("7 février 1831", "7 February 1831"), ("État fédéral depuis 1993", "Federal state since 1993")),
         (("Chef de l'État", "Head of state"), ("Le roi Philippe", "King Philippe"), ("Depuis le 21 juillet 2013", "Since 21 July 2013")),
-        (("Premier ministre", "Prime Minister"), ("Bart De Wever (N-VA)", "Bart De Wever (N-VA)"), ("Depuis le 3 février 2025", "Since 3 February 2025")),
+        (("Premier ministre", "Prime Minister"), ("Bart De Wever (N-VA)", "Bart De Wever (N-VA)"), ("Démissionnaire depuis le 12 décembre 2026, en affaires courantes", "Resigned on 12 December 2026, caretaker")),
         (("Parlement", "Parliament"), ("150 députés, 60 sénateurs", "150 MPs, 60 senators"), ("Chambre et Sénat", "Chamber and Senate")),
         (("Prochaines élections", "Next election"), ("Fédérales, régionales et européennes en 2029", "Federal, regional and European in 2029"), ("Le même jour", "On the same day")),
         (("Langues officielles", "Official languages"), ("Néerlandais, français, allemand", "Dutch, French, German"), ("Bruxelles est bilingue", "Brussels is bilingual")),
@@ -22,17 +23,19 @@ BE = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Budget et réforme des pensions", "Budget and pension reform"), "p": ("Le gouvernement poursuit un plan d'économies contesté par les syndicats.", "The government is pursuing a savings plan opposed by the unions.")},
+            {"d": ("À préciser", "To be confirmed"), "h": ("Après la démission du gouvernement", "After the government's resignation"), "p": ("Le gouvernement expédie les affaires courantes avec des budgets provisoires (douzièmes provisoires). Il faudra une nouvelle majorité ou des élections anticipées : rien n'est fixé à ce jour.", "The government handles day-to-day business on provisional monthly budgets. A new majority or an early election will be needed: nothing has been set so far.")},
             {"d": ("Juin 2029", "June 2029"), "h": ("Élections fédérales, régionales et européennes", "Federal, regional and European elections"), "p": ("Les Belges renouvellent le même jour la Chambre, les parlements régionaux et leurs eurodéputés.", "Belgians renew the Chamber, the regional parliaments and their MEPs on the same day."), "hot": True},
             {"d": ("Octobre 2030", "October 2030"), "h": ("Élections communales et provinciales", "Municipal and provincial elections"), "p": ("Tous les six ans.", "Every six years.")},
         ],
         "next_src": [("SPF Intérieur, élections", "https://elections.fgov.be/")],
         "news": [
+            {"d": ("12 décembre 2026", "12 December 2026"), "h": ("Le gouvernement De Wever démissionne", "The De Wever government resigns"), "p": ("Faute d'accord sur le budget, Bart De Wever remet la démission de son gouvernement ; le roi l'accepte et lui demande d'expédier les affaires courantes. Le désaccord porte sur les 10 milliards d'euros d'économies à trouver d'ici 2029.", "Without a budget deal, Bart De Wever tenders his government's resignation; the king accepts it and asks him to stay on as caretaker. The dispute is over the 10 billion euros of savings to be found by 2029.")},
+            {"d": ("2 novembre 2026", "2 November 2026"), "h": ("Première démission refusée", "First resignation refused"), "p": ("Après l'échec des négociations budgétaires, le Premier ministre présente une première fois sa démission ; le roi la refuse le 6 novembre et lui demande de reprendre les discussions.", "After budget talks fail, the prime minister offers his resignation for the first time; the king refuses it on 6 November and asks him to resume talks.")},
             {"d": ("23 novembre 2026", "23 November 2026"), "h": ("Grève contre l'austérité", "Strike against austerity"), "p": ("Une grève nationale perturbe fortement les transports.", "A national strike causes major transport disruption.")},
             {"d": ("9 octobre 2026", "9 October 2026"), "h": ("Manifestation syndicale à Bruxelles", "Union demonstration in Brussels"), "p": ("Les syndicats chrétien et socialiste protestent contre les projets budgétaires du gouvernement.", "The Christian and socialist unions protest against the government's budget plans.")},
             {"d": ("13 février 2026", "13 February 2026"), "h": ("Bruxelles a enfin un gouvernement", "Brussels finally has a government"), "p": ("Accord pour le gouvernement de la Région de Bruxelles-Capitale, après un record de 20 mois de négociations.", "Agreement on a government for the Brussels-Capital Region, after a record 20 months of negotiations.")},
         ],
-        "src": [("Wikipédia, gouvernement De Wever", "https://en.wikipedia.org/wiki/De_Wever_government")],
+        "src": [("ABC News (AP), 12 décembre 2026", "https://abcnews.com/Business/wireStory/belgiums-prime-minister-resigns-after-failing-break-budget-138870266"), ("Euronews, 2 novembre 2026", "https://fr.euronews.com/2026/11/02/belgique-le-premier-ministre-bart-de-wever-remet-sa-demission-au-roi-philippe"), ("Wikipédia, gouvernement De Wever", "https://en.wikipedia.org/wiki/De_Wever_government")],
     },
     "regime": {
         "intro": ("Six réformes de l'État (1970-2014) ont transformé un pays unitaire en fédération à plusieurs étages.", "Six state reforms (1970-2014) turned a unitary country into a multi-level federation."),
@@ -51,12 +54,12 @@ BE = {
         "src": [("Constitution belge", "https://www.senate.be/doc/const_fr.html"), ("Belgium.be", "https://www.belgium.be/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement fédéral.", "The highest offices on 6 December 2026, then the federal government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement fédéral.", "The highest offices on 14 December 2026, then the federal government."),
         "people": [
             {"role": ("Roi des Belges", "King of the Belgians"), "name": "Philippe", "photo": "Philippe of Belgium",
              "text": ("Septième roi des Belges, il a succédé à son père Albert II, qui a abdiqué en 2013.", "Seventh King of the Belgians, he succeeded his father Albert II, who abdicated in 2013."),
              "facts": [(("Roi depuis", "King since"), ("21 juillet 2013", "21 July 2013")), (("Né en", "Born"), ("1960, à Bruxelles", "1960, in Brussels"))]},
-            {"role": ("Premier ministre", "Prime Minister"), "name": "Bart De Wever", "photo": "Bart De Wever",
+            {"role": ("Premier ministre démissionnaire", "Caretaker Prime Minister"), "name": "Bart De Wever", "photo": "Bart De Wever",
              "text": ("Président de la N-VA depuis 2004 et bourgmestre d'Anvers de 2013 à 2025. Premier nationaliste flamand à diriger le gouvernement fédéral.", "Leader of the N-VA since 2004 and mayor of Antwerp from 2013 to 2025. The first Flemish nationalist to lead the federal government."),
              "facts": [(("En fonction depuis", "In office since"), ("3 février 2025", "3 February 2025")), (("Parti", "Party"), ("N-VA, nationaliste flamand", "N-VA, Flemish nationalist")), (("Né en", "Born"), ("1970, à Mortsel", "1970, in Mortsel"))]},
             {"role": ("Président de la Chambre", "Speaker of the Chamber"), "name": "Peter De Roover", "photo": "Peter De Roover",

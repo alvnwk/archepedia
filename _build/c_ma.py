@@ -1,10 +1,11 @@
 """Archè · Maroc. Vérifié le 6 décembre 2026."""
 from common import D6, ISSUES_I, SECTIONS
 from c_dz import NAF
+D14 = ("14 décembre 2026", "14 December 2026")
 
 MA = {
     "name": ("Maroc", "Morocco"),
-    "date": D6,
+    "date": D14,
     "region": NAF,
     "desc": ("La vie politique marocaine en clair : le roi Mohammed VI, la Première ministre Fatima Ezzahra El Mansouri, le Parlement, les législatives de septembre 2026, les partis, le Sahara occidental et les grands enjeux. Archè, une création Nova Civic.",
              "Moroccan politics explained: King Mohammed VI, Prime Minister Fatima Ezzahra El Mansouri, Parliament, the September 2026 election, the parties, Western Sahara and the big issues. Archè, a Nova Civic creation."),
@@ -51,7 +52,7 @@ MA = {
         "src": [("Constitution du Maroc (Secrétariat général du gouvernement)", "https://www.sgg.gov.ma/")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 6 décembre 2026.", "The main offices on 6 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Roi", "King"), "name": "Mohammed VI", "photo": "Mohammed VI of Morocco",
              "text": ("Il a succédé à son père Hassan II en 1999.", "He succeeded his father Hassan II in 1999."),

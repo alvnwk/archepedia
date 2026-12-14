@@ -5,6 +5,7 @@ Chaque page : lead, chiffres clés, puis des sections (texte suivi, frise, carte
 des idées reçues et les sources. Tous les textes sont en (français, anglais).
 """
 from common import D6
+D14 = ("14 décembre 2026", "14 December 2026")
 
 TREATIES = ("Traités de l'UE (EUR-Lex)", "https://eur-lex.europa.eu/collection/eu-law/treaties/treaties-force.html")
 CVCE = ("CVCE.eu, Université du Luxembourg", "https://www.cvce.eu/")
@@ -19,7 +20,7 @@ ABOUT = {}
 
 # ------------------------------------------------------------------------------------------------
 ABOUT["euco"] = {
-    "date": D6,
+    "date": D14,
     "lead": ("Né d'une simple habitude de se réunir, le Conseil européen est devenu le lieu où se tranchent les crises de l'Union. Comment des sommets informels se sont imposés au sommet de l'Europe.",
              "Born from a simple habit of meeting, the European Council has become the place where the Union's crises are settled. How informal summits rose to the top of Europe."),
     "facts": [
@@ -103,7 +104,7 @@ ABOUT["euco"] = {
 
 # ------------------------------------------------------------------------------------------------
 ABOUT["council"] = {
-    "date": D6,
+    "date": D14,
     "lead": ("Créé pour que les États gardent la main face à une autorité européenne indépendante, le Conseil est l'endroit où les gouvernements négocient chaque loi de l'Union. Son histoire est celle d'un long passage de l'unanimité au vote à la majorité.",
              "Created so that states would keep control over an independent European authority, the Council is where governments negotiate every EU law. Its history is a long shift from unanimity to majority voting."),
     "facts": [
@@ -186,7 +187,7 @@ ABOUT["council"] = {
 
 # ------------------------------------------------------------------------------------------------
 ABOUT["commission"] = {
-    "date": D6,
+    "date": D14,
     "lead": ("Héritière de la Haute Autorité imaginée par Jean Monnet, la Commission est le moteur de l'intégration européenne : elle propose, exécute et contrôle. Son poids réel a varié selon les présidents et les crises.",
              "Heir to the High Authority imagined by Jean Monnet, the Commission is the engine of European integration: it proposes, implements and polices. Its real weight has varied with presidents and crises."),
     "facts": [
@@ -270,7 +271,7 @@ ABOUT["commission"] = {
 
 # ------------------------------------------------------------------------------------------------
 ABOUT["ep"] = {
-    "date": D6,
+    "date": D14,
     "lead": ("D'une assemblée consultative de délégués nationaux à un colégislateur élu par 360 millions d'électeurs : l'histoire du Parlement européen est celle d'une conquête de pouvoirs, traité après traité.",
              "From a consultative assembly of national delegates to a co-legislator elected by 360 million voters: the European Parliament's history is one of winning powers, treaty after treaty."),
     "facts": [
@@ -354,7 +355,7 @@ ABOUT["ep"] = {
 
 # ------------------------------------------------------------------------------------------------
 ABOUT["un"] = {
-    "date": D6,
+    "date": D14,
     "lead": ("Née des ruines de la Seconde Guerre mondiale pour « préserver les générations futures du fléau de la guerre », l'ONU n'est pas un gouvernement mondial. Son pouvoir dépend de ses membres, et d'abord des cinq puissances qui disposent du veto.",
              "Born from the ruins of the Second World War to “save succeeding generations from the scourge of war”, the UN is not a world government. Its power depends on its members, above all the five powers that hold a veto."),
     "facts": [

@@ -1,11 +1,12 @@
 """Archè · Chine. Vérifié le 6 décembre 2026."""
 from common import D6, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 ASIA = ("Asie", "Asia")
 
 CN = {
     "name": ("Chine", "China"),
-    "date": D6,
+    "date": D14,
     "region": ASIA,
     "desc": ("La vie politique chinoise en clair : le Parti communiste, Xi Jinping, le Comité permanent du Bureau politique, l'Assemblée nationale populaire, les huit partis autorisés, le 21e Congrès de 2027 et les grands enjeux. Archè, une création Nova Civic.",
              "Chinese politics explained: the Communist Party, Xi Jinping, the Politburo Standing Committee, the National People's Congress, the eight permitted parties, the 21st Congress in 2027 and the big issues. Archè, a Nova Civic creation."),
@@ -57,7 +58,7 @@ CN = {
         "src": [("Constitution de la République populaire de Chine (Assemblée nationale populaire)", "http://www.npc.gov.cn/englishnpc/constitution2019/201911/1f65146fb6104dd3a2793875d19b5b29.shtml")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis les principaux membres du gouvernement.", "The highest offices on 6 December 2026, then the main members of the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis les principaux membres du gouvernement.", "The highest offices on 14 December 2026, then the main members of the government."),
         "people": [
             {"role": ("Secrétaire général du Parti et président de la République", "General Secretary of the Party and President of the Republic"), "name": "Xi Jinping", "photo": "Xi Jinping",
              "text": ("Dirigeant le plus puissant depuis Mao selon de nombreux observateurs, il a lancé une vaste campagne anticorruption et renforcé le contrôle du Parti.", "Seen by many observers as the most powerful leader since Mao, he launched a vast anti-corruption campaign and tightened Party control."),

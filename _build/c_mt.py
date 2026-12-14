@@ -1,9 +1,10 @@
 """Archè · Malte / Malta. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 MT = {
     "name": ("Malte", "Malta"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique maltaise en clair : république parlementaire, Premier ministre Robert Abela, bipartisme travaillistes-nationalistes, Chambre des représentants, élections du 30 mai 2026, partis et enjeux. Archè, une création Nova Civic.",
              "Maltese politics explained: parliamentary republic, Prime Minister Robert Abela, the Labour-Nationalist two-party system, the House of Representatives, the 30 May 2026 election, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#f3efe6", "#f3efe6", "#cf142b"],
@@ -48,7 +49,7 @@ MT = {
         "src": [("Constitution de Malte", "https://legislation.mt/eli/const/eng"), ("Parlement de Malte", "https://parlament.mt/en/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Présidente de la République", "President of the Republic"), "name": "Myriam Spiteri Debono", "photo": "Myriam Spiteri Debono",
              "text": ("Ancienne présidente de la Chambre, élue présidente à l'unanimité en 2024.", "Former Speaker of the House, elected president unanimously in 2024."),

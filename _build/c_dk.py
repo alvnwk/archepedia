@@ -1,9 +1,10 @@
 """Archè · Danemark / Denmark. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 DK = {
     "name": ("Danemark", "Denmark"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique danoise en clair : monarchie parlementaire, élections du 24 mars 2026, troisième gouvernement de Mette Frederiksen, Folketing, Groenland et îles Féroé, partis et enjeux. Archè, une création Nova Civic.",
              "Danish politics explained: parliamentary monarchy, the 24 March 2026 election, Mette Frederiksen's third government, the Folketing, Greenland and the Faroe Islands, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#c8102e", "#f3efe6", "#c8102e"],
@@ -48,7 +49,7 @@ DK = {
         "src": [("Loi fondamentale du Danemark", "https://www.thedanishparliament.dk/en/democracy/the-constitutional-act-of-denmark"), ("Gouvernement danois", "https://www.stm.dk/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Roi de Danemark", "King of Denmark"), "name": "Frederik X", "photo": "Frederik X",
              "text": ("Il a succédé à sa mère, la reine Margrethe II, qui a abdiqué le 14 janvier 2024 après 52 ans de règne.", "He succeeded his mother, Queen Margrethe II, who abdicated on 14 January 2024 after 52 years on the throne."),

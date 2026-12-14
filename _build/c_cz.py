@@ -1,9 +1,10 @@
 """Archè · Tchéquie / Czechia. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 CZ = {
     "name": ("Tchéquie", "Czechia"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique tchèque en clair : république parlementaire, président Petr Pavel, troisième gouvernement d'Andrej Babiš, Chambre des députés et Sénat, élections de 2025, partis et enjeux. Archè, une création Nova Civic.",
              "Czech politics explained: parliamentary republic, President Petr Pavel, Andrej Babiš's third government, the Chamber of Deputies and the Senate, the 2025 election, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#f3efe6", "#d7141a", "#11457e"],
@@ -48,7 +49,7 @@ CZ = {
         "src": [("Constitution tchèque", "https://www.psp.cz/en/docs/laws/constitution.html"), ("Chambre des députés", "https://www.psp.cz/en/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Petr Pavel", "photo": "Petr Pavel",
              "text": ("Ancien chef d'état-major et président du comité militaire de l'OTAN, élu en 2023 face à Andrej Babiš.", "Former chief of the general staff and chair of the NATO Military Committee, elected in 2023 against Andrej Babiš."),

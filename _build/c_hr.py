@@ -1,9 +1,10 @@
 """Archè · Croatie / Croatia. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 HR = {
     "name": ("Croatie", "Croatia"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique croate en clair : république parlementaire, Premier ministre Andrej Plenković, président Zoran Milanović, Sabor, coalition HDZ-Mouvement patriotique, partis et enjeux. Archè, une création Nova Civic.",
              "Croatian politics explained: parliamentary republic, Prime Minister Andrej Plenković, President Zoran Milanović, the Sabor, the HDZ-Homeland Movement coalition, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#ff0000", "#f3efe6", "#171796"],
@@ -48,7 +49,7 @@ HR = {
         "src": [("Constitution de la Croatie", "https://www.sabor.hr/en/constitution-republic-croatia-consolidated-text"), ("Sabor", "https://www.sabor.hr/en")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Zoran Milanović", "photo": "Zoran Milanović",
              "text": ("Ancien Premier ministre social-démocrate (2011-2016), président depuis 2020, réélu en 2025 avec près de 75 % au second tour.", "Former Social Democratic prime minister (2011-2016), president since 2020, re-elected in 2025 with nearly 75% in the run-off."),

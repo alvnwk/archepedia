@@ -1,9 +1,10 @@
 """Archè · Hongrie / Hungary. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 HU = {
     "name": ("Hongrie", "Hungary"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique hongroise en clair : république parlementaire, fin de l'ère Orbán, gouvernement de Péter Magyar et du parti Tisza, Assemblée nationale, élections du 12 avril 2026, partis et enjeux. Archè, une création Nova Civic.",
              "Hungarian politics explained: parliamentary republic, the end of the Orbán era, Péter Magyar's Tisza government, the National Assembly, the 12 April 2026 election, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#ce2939", "#f3efe6", "#477050"],
@@ -48,7 +49,7 @@ HU = {
         "src": [("Loi fondamentale de la Hongrie", "https://www.parlament.hu/"), ("Assemblée nationale", "https://www.parlament.hu/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "András Baka", "photo": "András Baka",
              "text": ("Juriste, ancien juge à la Cour européenne des droits de l'homme et président de la Cour suprême de 2009 à 2011.", "Jurist, former judge at the European Court of Human Rights and president of the Supreme Court from 2009 to 2011."),

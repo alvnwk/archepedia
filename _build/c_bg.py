@@ -1,9 +1,10 @@
 """Archè · Bulgarie / Bulgaria. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 BG = {
     "name": ("Bulgarie", "Bulgaria"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique bulgare en clair : république parlementaire, fin de cinq ans de crise, gouvernement de Rumen Radev, présidente Iliana Iotova, Assemblée nationale, élections de 2026, partis et enjeux. Archè, une création Nova Civic.",
              "Bulgarian politics explained: parliamentary republic, the end of a five-year crisis, Rumen Radev's government, President Iliana Iotova, the National Assembly, the 2026 elections, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#f3efe6", "#00966e", "#d62612"],
@@ -48,7 +49,7 @@ BG = {
         "src": [("Constitution bulgare", "https://www.parliament.bg/en/const"), ("Assemblée nationale", "https://www.parliament.bg/en")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Présidente de la République", "President of the Republic"), "name": "Iliana Iotova", "photo": "Iliana Iotova",
              "text": ("Ancienne journaliste et eurodéputée socialiste, vice-présidente de 2017 à 2026 ; elle a succédé à Rumen Radev puis a été élue en novembre.", "Former journalist and socialist MEP, vice-president from 2017 to 2026; she succeeded Rumen Radev and was then elected in November."),

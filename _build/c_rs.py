@@ -1,9 +1,10 @@
 """Archè · Serbie / Serbia. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 RS = {
     "name": ("Serbie", "Serbia"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique serbe en clair : république parlementaire en transition, victoire de la Liste étudiante aux législatives du 25 octobre 2026, président par intérim Aleksandar Čupić, présidentielle du 27 décembre, partis et enjeux. Archè, une création Nova Civic.",
              "Serbian politics explained: a parliamentary republic in transition, the Student List's win in the 25 October 2026 election, acting President Aleksandar Čupić, the 27 December presidential election, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#c6363c", "#0c4076", "#f3efe6"],
@@ -49,7 +50,7 @@ RS = {
         "src": [("Constitution de la Serbie", "https://www.paragraf.rs/propisi/constitution-of-the-republic-of-serbia.html"), ("Assemblée nationale", "https://www.parlament.gov.rs/national-assembly")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, en pleine transition.", "The highest offices on 6 December 2026, in the middle of a transition."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, en pleine transition.", "The highest offices on 14 December 2026, in the middle of a transition."),
         "people": [
             {"role": ("Président de l'Assemblée, président par intérim", "Speaker of the Assembly, acting president"), "name": "Aleksandar Čupić", "photo": "Aleksandar Čupić",
              "text": ("Professeur à l'université de Belgrade, tête de liste du mouvement étudiant.", "A professor at the University of Belgrade who headed the student movement's list."),

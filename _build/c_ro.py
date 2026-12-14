@@ -1,9 +1,10 @@
 """Archè · Roumanie / Romania. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 RO = {
     "name": ("Roumanie", "Romania"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique roumaine en clair : république semi-présidentielle, président Nicușor Dan, crise politique de 2026, gouvernement de Luca Niculescu, Chambre des députés et Sénat, partis et enjeux. Archè, une création Nova Civic.",
              "Romanian politics explained: semi-presidential republic, President Nicușor Dan, the 2026 political crisis, Luca Niculescu's government, the Chamber of Deputies and the Senate, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#002b7f", "#fcd116", "#ce1126"],
@@ -48,7 +49,7 @@ RO = {
         "src": [("Constitution de la Roumanie", "https://www.presidency.ro/en/the-constitution-of-romania"), ("Gouvernement roumain", "https://gov.ro/en")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la Roumanie", "President of Romania"), "name": "Nicușor Dan", "photo": "Nicușor Dan",
              "text": ("Mathématicien, militant anticorruption puis maire de Bucarest (2020-2025), élu président comme indépendant pro-européen.", "Mathematician, anti-corruption activist then mayor of Bucharest (2020-2025), elected president as a pro-European independent."),

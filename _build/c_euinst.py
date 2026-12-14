@@ -5,6 +5,7 @@ au même format que les pays. Leurs échéances figurent déjà dans la fiche Un
 elles ne sont pas reprises dans le calendrier (no_cal), pour ne pas les compter deux fois.
 """
 from common import D6
+D14 = ("14 décembre 2026", "14 December 2026")
 
 EUI = ("Institutions de l'UE", "EU institutions")
 FLAG = ["#003399", "#ffcc00", "#003399"]
@@ -45,7 +46,7 @@ LEADERS = [
 # ------------------------------------------------------------------------------------------------
 EUCO = {
     "name": ("Conseil européen", "European Council"),
-    "date": D6,
+    "date": D14,
     "region": EUI,
     "own_titles": True,
     "no_cal": True,
@@ -68,19 +69,20 @@ EUCO = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Le sommet de fin d'année", "The year-end summit"), "p": ("Comme chaque mois de décembre, les dirigeants se retrouvent à Bruxelles ; la date et l'ordre du jour sont fixés par le président.", "As every December, the leaders meet in Brussels; the date and agenda are set by the President.")},
+            {"d": ("Seconde moitié de janvier 2027", "Second half of January 2027"), "h": ("Sommet sur le budget 2028-2034", "Summit on the 2028-2034 budget"), "p": ("Reporté de décembre : les dirigeants doivent s'accorder à l'unanimité sur le cadre financier pluriannuel et sur le prêt à l'Ukraine. La date exacte reste à annoncer.", "Moved from December: leaders must agree unanimously on the multiannual financial framework and the loan to Ukraine. The exact date is yet to be announced.")},
             {"d": ("31 mai 2027", "31 May 2027"), "h": ("Fin du premier mandat d'António Costa", "End of António Costa's first term"), "p": ("Le président est élu pour deux ans et demi, renouvelable une fois, à la majorité qualifiée des dirigeants.", "The President is elected for two and a half years, renewable once, by a qualified majority of the leaders."), "hot": True},
             {"d": ("2027", "2027"), "h": ("Le budget 2028-2034", "The 2028-2034 budget"), "p": ("Le cadre financier pluriannuel se négocie au sommet et exige l'unanimité des 27, puis l'accord du Parlement européen.", "The multiannual financial framework is negotiated at summit level and requires unanimity of the 27, then the European Parliament's consent.")},
             {"d": ("2029", "2029"), "h": ("Proposer le président de la Commission", "Proposing the Commission President"), "p": ("Après les élections européennes de juin 2029, il propose un candidat « en tenant compte » du résultat ; le Parlement l'élit ou le rejette.", "After the June 2029 European elections, it proposes a candidate “taking into account” the result; Parliament elects or rejects them.")},
         ],
         "next_src": [("Conseil européen, réunions", "https://www.consilium.europa.eu/fr/european-council/")],
         "news": [
+            {"d": ("10 décembre 2026", "10 December 2026"), "h": ("Le sommet sur le budget reporté à janvier", "Budget summit postponed to January"), "p": ("Le gouvernement espagnol sortant de Pedro Sánchez ayant écrit qu'il ne pouvait pas s'engager, António Costa reporte à la seconde moitié de janvier 2027 les négociations sur le budget 2028-2034, prévues au sommet des 17 et 18 décembre. La décision sur un prêt de 45 milliards d'euros à l'Ukraine est reportée aussi.", "After Pedro Sánchez's outgoing Spanish government wrote that it could not commit, António Costa postpones to the second half of January 2027 the talks on the 2028-2034 budget planned for the 17-18 December summit. The decision on a 45-billion-euro loan to Ukraine is also postponed.")},
             {"d": ("18-19 décembre 2025", "18-19 December 2025"), "h": ("Un prêt de 90 milliards d'euros pour l'Ukraine", "A €90 billion loan for Ukraine"), "p": ("Faute d'accord sur l'utilisation des avoirs russes gelés, les dirigeants financent les besoins ukrainiens de 2026-2027 par un emprunt commun. La Hongrie, la Slovaquie et la Tchéquie n'y participent pas.", "Without agreement on using frozen Russian assets, leaders fund Ukraine's 2026-2027 needs through joint borrowing. Hungary, Slovakia and Czechia do not take part.")},
             {"d": ("6 mars 2025", "6 March 2025"), "h": ("Sommet extraordinaire sur la défense", "Extraordinary defence summit"), "p": ("Les dirigeants soutiennent le plan « ReArm Europe » de la Commission. Le texte sur l'Ukraine n'est approuvé que par 26 d'entre eux, sans la Hongrie.", "Leaders back the Commission's “ReArm Europe” plan. The text on Ukraine is endorsed by only 26 of them, without Hungary.")},
             {"d": ("3 février 2025", "3 February 2025"), "h": ("Première « retraite » informelle", "First informal “retreat”"), "p": ("António Costa inaugure un format sans conclusions écrites, consacré à la défense, avec le Premier ministre britannique et le secrétaire général de l'OTAN.", "António Costa launches a format with no written conclusions, devoted to defence, with the British Prime Minister and NATO's Secretary General.")},
             {"d": ("1er décembre 2024", "1 December 2024"), "h": ("António Costa prend ses fonctions", "António Costa takes office"), "p": ("L'ancien Premier ministre portugais succède à Charles Michel, élu par les dirigeants le 27 juin 2024.", "The former Portuguese Prime Minister succeeds Charles Michel, elected by the leaders on 27 June 2024.")},
         ],
-        "src": [("Conseil européen, conclusions", "https://www.consilium.europa.eu/fr/european-council/conclusions/")],
+        "src": [("Al Jazeera, 10 décembre 2026", "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate"), ("EUobserver", "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate/"), ("Conseil européen, conclusions", "https://www.consilium.europa.eu/fr/european-council/conclusions/")],
     },
     "regime": {
         "intro": ("Il donne à l'Union « les impulsions nécessaires à son développement » et en définit les orientations (article 15 du traité sur l'UE), mais il n'exerce aucune fonction législative.",
@@ -100,7 +102,7 @@ EUCO = {
         "src": [TREATIES, ("Conseil européen, rôle", "https://www.consilium.europa.eu/fr/european-council/role/")],
     },
     "gov": {
-        "intro": ("Le président, puis les 27 dirigeants qui siègent au 6 décembre 2026.", "The President, then the 27 leaders sitting on 6 December 2026."),
+        "intro": ("Le président, puis les 27 dirigeants qui siègent au 14 décembre 2026.", "The President, then the 27 leaders sitting on 14 December 2026."),
         "people": [
             {"role": ("Président du Conseil européen", "President of the European Council"), "name": "António Costa", "photo": "António Costa",
              "text": ("Socialiste, Premier ministre du Portugal de 2015 à 2024. Élu par les dirigeants le 27 juin 2024, il préside aussi le sommet de la zone euro.", "Socialist, Prime Minister of Portugal from 2015 to 2024. Elected by the leaders on 27 June 2024, he also chairs the Euro Summit."),
@@ -168,7 +170,7 @@ PRES = [
 
 CONSEIL = {
     "name": ("Conseil de l'Union européenne", "Council of the European Union"),
-    "date": D6,
+    "date": D14,
     "region": EUI,
     "own_titles": True,
     "no_cal": True,
@@ -453,7 +455,7 @@ SEATS = [(("Allemagne", "Germany"), "96"), ("France", "81"), (("Italie", "Italy"
 
 PARLEMENT = {
     "name": ("Parlement européen", "European Parliament"),
-    "date": D6,
+    "date": D14,
     "region": EUI,
     "own_titles": True,
     "no_cal": True,

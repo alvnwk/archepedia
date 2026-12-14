@@ -1,10 +1,11 @@
 """Archè · Mexique. Vérifié le 6 décembre 2026."""
 from common import D6, ISSUES_I, SECTIONS
 from c_ca import NAM
+D14 = ("14 décembre 2026", "14 December 2026")
 
 MX = {
     "name": ("Mexique", "Mexico"),
-    "date": D6,
+    "date": D14,
     "region": NAM,
     "desc": ("La vie politique mexicaine en clair : la présidente Claudia Sheinbaum, Morena, le Congrès de l'Union, les partis, les élections de 2027, la sécurité et les relations avec les États-Unis. Archè, une création Nova Civic.",
              "Mexican politics explained: President Claudia Sheinbaum, Morena, the Congress of the Union, the parties, the 2027 elections, security and relations with the United States. Archè, a Nova Civic creation."),
@@ -51,7 +52,7 @@ MX = {
         "src": [("Présidence de la République", "https://www.gob.mx/presidencia")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 6 décembre 2026.", "The main offices on 6 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Présidente", "President"), "name": "Claudia Sheinbaum", "photo": "Claudia Sheinbaum",
              "text": ("Scientifique de l'environnement, ancienne cheffe du gouvernement de Mexico, elle a succédé à Andrés Manuel López Obrador, fondateur de Morena.", "An environmental scientist and former head of government of Mexico City, she succeeded Andrés Manuel López Obrador, the founder of Morena."),

@@ -1,9 +1,10 @@
 """Archè · Slovénie / Slovenia. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 SI = {
     "name": ("Slovénie", "Slovenia"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique slovène en clair : république parlementaire, quatrième gouvernement de Janez Janša, présidente Nataša Pirc Musar, Assemblée nationale et Conseil national, élections de mars 2026, partis et enjeux. Archè, une création Nova Civic.",
              "Slovenian politics explained: parliamentary republic, Janez Janša's fourth government, President Nataša Pirc Musar, the National Assembly and the National Council, the March 2026 election, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#f3efe6", "#005da4", "#ed1c24"],
@@ -48,7 +49,7 @@ SI = {
         "src": [("Constitution de la Slovénie", "https://www.us-rs.si/en/about-the-court/legal-basis/constitution/"), ("Assemblée nationale", "https://www.dz-rs.si/wps/portal/en/Home")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Présidente de la République", "President of the Republic"), "name": "Nataša Pirc Musar", "photo": "Nataša Pirc Musar",
              "text": ("Avocate, ancienne commissaire à l'information, élue en 2022 comme indépendante : première femme présidente.", "Lawyer, former information commissioner, elected in 2022 as an independent: the first woman president."),

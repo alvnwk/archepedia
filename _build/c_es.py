@@ -54,7 +54,7 @@ ES = {
         "src": [("Constitution espagnole (BOE)", "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"), ("Congreso de los Diputados", "https://www.congreso.es/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 5 décembre 2026, entre l'élection et l'investiture.", "The highest offices on 5 December 2026, between the election and the investiture."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, entre l'élection et l'investiture.", "The highest offices on 14 December 2026, between the election and the investiture."),
         "people": [
             {"role": ("Chef de l'État", "Head of State"), "name": "Felipe VI", "photo": "Felipe VI",
              "text": ("Roi depuis l'abdication de son père Juan Carlos Ier en 2014. C'est lui qui proposera le prochain candidat à l'investiture.", "King since his father Juan Carlos I abdicated in 2014. He will propose the next candidate for investiture."),

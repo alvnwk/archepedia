@@ -1,9 +1,10 @@
 """Archè · Islande / Iceland. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 IS = {
     "name": ("Islande", "Iceland"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique islandaise en clair : république parlementaire, présidente Halla Tómasdóttir, Première ministre Kristrún Frostadóttir, Althing, élections de 2024, référendum européen de 2026, partis et enjeux. Archè, une création Nova Civic.",
              "Icelandic politics explained: parliamentary republic, President Halla Tómasdóttir, Prime Minister Kristrún Frostadóttir, the Althing, the 2024 election, the 2026 EU referendum, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#02529c", "#f3efe6", "#dc1e35"],
@@ -48,7 +49,7 @@ IS = {
         "src": [("Constitution de l'Islande", "https://www.government.is/library/01-Ministries/Prime-Ministrers-Office/constitution_of_iceland.pdf"), ("Althing", "https://www.althingi.is/english/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Présidente de la République", "President of the Republic"), "name": "Halla Tómasdóttir", "photo": "Halla Tómasdóttir",
              "text": ("Femme d'affaires, déjà candidate en 2016, élue en juin 2024 avec 34 % des voix.", "A businesswoman who also ran in 2016, elected in June 2024 with 34% of the vote."),

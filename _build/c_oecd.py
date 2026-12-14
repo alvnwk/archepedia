@@ -2,10 +2,11 @@
 from common import D6, ISSUES_I
 from c_un import ORG
 from c_g7 import S
+D14 = ("14 décembre 2026", "14 December 2026")
 
 OECD = {
     "name": ("OCDE", "OECD"),
-    "date": D6,
+    "date": D14,
     "region": ORG,
     "own_titles": True,
     "desc": ("L'OCDE en clair : 38 pays membres, Mathias Cormann, les études économiques, PISA, l'impôt minimum mondial et les huit pays candidats à l'adhésion. Archè, une création Nova Civic.",
@@ -50,7 +51,7 @@ OECD = {
         "src": [("OCDE, à propos", "https://www.oecd.org/fr/about/"), ("Wikipédia, OCDE", "https://en.wikipedia.org/wiki/OECD")],
     },
     "gov": {
-        "intro": ("La direction de l'organisation au 6 décembre 2026.", "The organisation's leadership on 6 December 2026."),
+        "intro": ("La direction de l'organisation au 14 décembre 2026.", "The organisation's leadership on 14 December 2026."),
         "people": [
             {"role": ("Secrétaire général de l'OCDE", "OECD Secretary-General"), "name": "Mathias Cormann", "photo": "Mathias Cormann",
              "text": ("Ancien ministre australien des Finances (2013-2020), né en Belgique. Premier Australien à diriger l'OCDE, élu en 2021 face à la Suédoise Cecilia Malmström.", "Former Australian finance minister (2013-2020), born in Belgium. The first Australian to lead the OECD, elected in 2021 against Sweden's Cecilia Malmström."),

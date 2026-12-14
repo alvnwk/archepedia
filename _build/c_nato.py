@@ -1,10 +1,11 @@
 """Archè · OTAN / NATO. Vérifié le 6 décembre 2026."""
 from common import D6, ISSUES_I
 from c_un import ORG
+D14 = ("14 décembre 2026", "14 December 2026")
 
 NATO = {
     "name": ("OTAN", "NATO"),
-    "date": D6,
+    "date": D14,
     "region": ORG,
     "own_titles": True,
     "desc": ("L'OTAN en clair : l'article 5, le Conseil de l'Atlantique Nord, Mark Rutte, les 32 Alliés et leurs vagues d'adhésion, l'objectif de 5 % du PIB et les tensions de 2025-2026. Archè, une création Nova Civic.",
@@ -56,7 +57,7 @@ NATO = {
         "src": [("Traité de l'Atlantique Nord", "https://www.nato.int/cps/fr/natohq/official_texts_17120.htm"), ("OTAN, prise de décision", "https://www.nato.int/cps/fr/natohq/topics_49178.htm")],
     },
     "gov": {
-        "intro": ("Les principaux responsables civils et militaires au 6 décembre 2026.", "The main civilian and military leaders on 6 December 2026."),
+        "intro": ("Les principaux responsables civils et militaires au 14 décembre 2026.", "The main civilian and military leaders on 14 December 2026."),
         "people": [
             {"role": ("Secrétaire général de l'OTAN", "NATO Secretary General"), "name": "Mark Rutte", "photo": "Mark Rutte",
              "text": ("Ancien Premier ministre libéral des Pays-Bas (2010-2024). Il préside le Conseil de l'Atlantique Nord et parle au nom de l'Alliance, sans commander de troupes.", "Former Liberal Prime Minister of the Netherlands (2010-2024). He chairs the North Atlantic Council and speaks for the Alliance, without commanding troops."),

@@ -59,7 +59,7 @@ DE = {
         "src": [("Loi fondamentale (texte officiel en anglais)", "https://www.gesetze-im-internet.de/englisch_gg/"), ("Bundestag", "https://www.bundestag.de/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 5 décembre 2026, puis le gouvernement fédéral.", "The highest offices on 5 December 2026, then the federal government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement fédéral.", "The highest offices on 14 December 2026, then the federal government."),
         "people": [
             {"role": ("Président fédéral", "Federal President"), "name": "Frank-Walter Steinmeier", "photo": "Frank-Walter Steinmeier",
              "text": ("Ancien ministre des Affaires étrangères (SPD), élu en 2017 et réélu en 2022. Il ne peut pas briguer de troisième mandat : son successeur sera élu le 30 janvier 2027.", "Former Foreign Minister (SPD), elected in 2017 and re-elected in 2022. He cannot seek a third term: his successor will be elected on 30 January 2027."),

@@ -1,9 +1,10 @@
 """Archè · Monténégro / Montenegro. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 ME = {
     "name": ("Monténégro", "Montenegro"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique monténégrine en clair : république parlementaire, président Jakov Milatović, Premier ministre Milojko Spajić, Parlement de 81 sièges, élections de 2023, partis et adhésion à l'UE. Archè, une création Nova Civic.",
              "Montenegrin politics explained: parliamentary republic, President Jakov Milatović, Prime Minister Milojko Spajić, the 81-seat parliament, the 2023 election, parties and EU membership. Archè, a Nova Civic creation."),
     "flag": ["#c40308", "#d3ae3b", "#c40308"],
@@ -48,7 +49,7 @@ ME = {
         "src": [("Constitution du Monténégro", "https://www.skupstina.me/"), ("Parlement du Monténégro", "https://www.skupstina.me/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Jakov Milatović", "photo": "Jakov Milatović",
              "text": ("Économiste, ancien ministre, il a battu Milo Đukanović en 2023 avec 60 % des voix au second tour.", "An economist and former minister, he defeated Milo Đukanović in 2023 with 60% in the run-off."),

@@ -2,10 +2,11 @@
 from common import D6, ISSUES_I
 from c_un import ORG
 from c_g7 import S
+D14 = ("14 décembre 2026", "14 December 2026")
 
 G20 = {
     "name": ("G20", "G20"),
-    "date": D6,
+    "date": D14,
     "region": ORG,
     "own_titles": True,
     "desc": ("Le G20 en clair : 19 pays, l'UE et l'Union africaine, le sommet de Miami de décembre 2026 sans l'Afrique du Sud, la présidence britannique de 2027 et les grands dossiers. Archè, une création Nova Civic.",
@@ -52,7 +53,7 @@ G20 = {
         "src": [("Wikipédia, G20", "https://en.wikipedia.org/wiki/G20")],
     },
     "gov": {
-        "intro": ("La présidence en exercice et la suivante au 6 décembre 2026.", "The current and next presidencies on 6 December 2026."),
+        "intro": ("La présidence en exercice et la suivante au 14 décembre 2026.", "The current and next presidencies on 14 December 2026."),
         "people": [
             {"role": ("Président des États-Unis, présidence 2026", "President of the United States, 2026 presidency"), "name": "Donald Trump", "photo": "Donald Trump",
              "text": ("Il accueille le sommet dans son propre golf de Doral, en Floride, et en a exclu l'Afrique du Sud.", "He is hosting the summit at his own Doral golf resort in Florida, and has excluded South Africa."),

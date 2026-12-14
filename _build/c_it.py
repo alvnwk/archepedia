@@ -53,7 +53,7 @@ IT = {
         "src": [("Constitution italienne (Senato)", "https://www.senato.it/istituzione/la-costituzione"), ("Quirinale", "https://www.quirinale.it/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 5 décembre 2026, puis le gouvernement.", "The highest offices on 5 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Sergio Mattarella", "photo": "Sergio Mattarella",
              "text": ("Ancien juge constitutionnel et ministre démocrate-chrétien. Élu en 2015, réélu en 2022 à la demande des partis faute d'accord sur un successeur.", "Former constitutional judge and Christian Democrat minister. Elected in 2015, re-elected in 2022 at the parties' request when they could not agree on a successor."),

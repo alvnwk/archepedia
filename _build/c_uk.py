@@ -52,7 +52,7 @@ UK = {
         "src": [("UK Parliament", "https://www.parliament.uk/"), ("The Royal Family", "https://www.royal.uk/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 5 décembre 2026, puis le cabinet.", "The highest offices on 5 December 2026, then the cabinet."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le cabinet.", "The highest offices on 14 December 2026, then the cabinet."),
         "people": [
             {"role": ("Chef de l'État", "Head of State"), "name": "Charles III", "photo": "Charles III",
              "text": ("Roi depuis la mort d'Élisabeth II, couronné le 6 mai 2023. Il est aussi chef de l'État de 14 autres royaumes du Commonwealth.", "King since the death of Elizabeth II, crowned on 6 May 2023. He is also head of state of 14 other Commonwealth realms."),

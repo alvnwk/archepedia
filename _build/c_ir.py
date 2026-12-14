@@ -2,11 +2,12 @@
 from common import ISSUES_I, SECTIONS
 
 D7 = ("7 décembre 2026", "7 December 2026")
+D14 = ("14 décembre 2026", "14 December 2026")
 ME = ("Moyen-Orient", "Middle East")
 
 IR = {
     "name": ("Iran", "Iran"),
-    "date": D7,
+    "date": D14,
     "region": ME,
     "desc": ("La vie politique iranienne en clair : le Guide suprême Mojtaba Khamenei, le président Massoud Pezeshkian, le Parlement, la guerre avec les États-Unis et Israël depuis février 2026, le détroit d'Ormuz, les factions et les enjeux. Archè, une création Nova Civic.",
              "Iranian politics explained: Supreme Leader Mojtaba Khamenei, President Masoud Pezeshkian, the parliament, the war with the United States and Israel since February 2026, the Strait of Hormuz, the factions and the issues. Archè, a Nova Civic creation."),
@@ -57,7 +58,7 @@ IR = {
         "src": [("Iran Primer (USIP)", "https://iranprimer.usip.org/"), ("Britannica, Guide suprême", "https://www.britannica.com/topic/supreme-leader-of-Iran")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Guide suprême", "Supreme Leader"), "name": "Mojtaba Khamenei", "photo": "Mojtaba Khamenei",
              "text": ("Religieux, fils d'Ali Khamenei, longtemps influent dans l'entourage de son père sans fonction officielle. Il n'est pas apparu en public depuis sa désignation.", "A cleric and son of Ali Khamenei, long influential in his father's circle without holding office. He has not appeared in public since his appointment."),

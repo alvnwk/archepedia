@@ -2,11 +2,12 @@
 from common import ISSUES_I, SECTIONS
 
 D7 = ("7 décembre 2026", "7 December 2026")
+D14 = ("14 décembre 2026", "14 December 2026")
 CAF = ("Afrique centrale", "Central Africa")
 
 CG = {
     "name": ("République du Congo", "Republic of the Congo"),
-    "date": D7,
+    "date": D14,
     "region": CAF,
     "desc": ("La vie politique de la République du Congo (Congo-Brazzaville) en clair : le président Denis Sassou Nguesso, réélu en mars 2026, le gouvernement Makosso, le Parlement dominé par le PCT, les législatives de 2027, les partis et les enjeux. Archè, une création Nova Civic.",
              "Politics in the Republic of the Congo (Congo-Brazzaville) explained: President Denis Sassou Nguesso, re-elected in March 2026, the Makosso government, the parliament dominated by the PCT, the 2027 parliamentary election, the parties and the issues. Archè, a Nova Civic creation."),
@@ -53,7 +54,7 @@ CG = {
         "src": [("Primature", "https://www.primature.gouv.cg/"), ("Africa Center, élections 2026", "https://africacenter.org/fr/spotlight/fr-elections-2026/repcongo/")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Président de la République", "President"), "name": "Denis Sassou Nguesso", "photo": "Denis Sassou Nguesso",
              "text": ("Officier, ancien chef du parti unique PCT ; il a cumulé plus de quarante ans à la tête de l'État.", "An army officer and former leader of the single party PCT; he has spent more than forty years as head of state in total."),

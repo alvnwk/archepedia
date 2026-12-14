@@ -1,9 +1,10 @@
 """Archè · Liechtenstein. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 LI = {
     "name": ("Liechtenstein", "Liechtenstein"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique du Liechtenstein en clair : monarchie constitutionnelle où le prince garde de vrais pouvoirs, prince Hans-Adam II et régent Alois, Première ministre Brigitte Haas, Landtag de 25 sièges, élections de 2025. Archè, une création Nova Civic.",
              "Liechtenstein politics explained: a constitutional monarchy where the prince keeps real powers, Prince Hans-Adam II and Regent Alois, Prime Minister Brigitte Haas, the 25-seat Landtag, the 2025 election. Archè, a Nova Civic creation."),
     "flag": ["#002b7f", "#002b7f", "#ce1126"],
@@ -48,7 +49,7 @@ LI = {
         "src": [("Constitution du Liechtenstein", "https://www.gesetze.li/"), ("Landtag", "https://www.landtag.li/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Prince régnant", "Reigning Prince"), "name": "Hans-Adam II", "photo": "Hans-Adam II",
              "text": ("Prince depuis 1989, il a confié l'exercice du pouvoir à son fils en 2004.", "Prince since 1989, he handed the exercise of power to his son in 2004."),

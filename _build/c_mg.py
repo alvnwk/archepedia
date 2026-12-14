@@ -2,11 +2,12 @@
 from common import ISSUES_I, SECTIONS
 
 D7 = ("7 décembre 2026", "7 December 2026")
+D14 = ("14 décembre 2026", "14 December 2026")
 OI = ("Afrique australe et océan Indien", "Southern Africa and Indian Ocean")
 
 MG = {
     "name": ("Madagascar", "Madagascar"),
-    "date": D7,
+    "date": D14,
     "region": OI,
     "desc": ("La vie politique malgache en clair : la transition militaire du colonel Michaël Randrianirina depuis octobre 2025, le gouvernement, l'Assemblée nationale, le référendum et la présidentielle attendus en 2027, les partis et les enjeux. Archè, une création Nova Civic.",
              "Malagasy politics explained: Colonel Michael Randrianirina's military-led transition since October 2025, the government, the National Assembly, the referendum and presidential election expected in 2027, the parties and the issues. Archè, a Nova Civic creation."),
@@ -57,7 +58,7 @@ MG = {
         "src": [("Haute Cour constitutionnelle", "https://www.hcc.gov.mg/"), ("Wikipédia, Conseil de la présidence pour la refondation", "https://en.wikipedia.org/wiki/Council_of_the_Presidency_for_the_Re-Foundation_of_the_Republic_of_Madagascar")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Président de la Refondation", "President of the Refoundation"), "name": ("Colonel Michaël Randrianirina", "Colonel Michael Randrianirina"), "photo": "Colonel Michaël Randrianirina",
              "text": ("Officier, il commandait le CAPSAT, une unité d'élite de l'armée, quand celle-ci a rejoint les manifestants en octobre 2025. Il dit vouloir faire de la lutte contre la corruption la condition de la Refondation.", "An officer, he commanded CAPSAT, an elite army unit, when it joined the protesters in October 2025. He says he wants to make the fight against corruption the precondition of the Refoundation."),

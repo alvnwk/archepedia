@@ -2,10 +2,11 @@
 from common import D6, ISSUES_I
 from c_un import ORG
 from c_g7 import S
+D14 = ("14 décembre 2026", "14 December 2026")
 
 IMF = {
     "name": ("Fonds monétaire international", "International Monetary Fund"),
-    "date": D6,
+    "date": D14,
     "region": ORG,
     "own_titles": True,
     "desc": ("Le FMI en clair : 191 pays membres, des voix proportionnelles aux quotes-parts, le droit de veto de fait des États-Unis, Kristalina Georgieva, les prêts et leurs conditions. Archè, une création Nova Civic.",
@@ -50,7 +51,7 @@ IMF = {
         "src": [("FMI, gouvernance", "https://www.imf.org/fr/About/Factsheets/Sheets/2022/How-the-IMF-makes-decisions"), ("Wikipédia, FMI", "https://en.wikipedia.org/wiki/International_Monetary_Fund")],
     },
     "gov": {
-        "intro": ("La direction du Fonds au 6 décembre 2026.", "The Fund's leadership on 6 December 2026."),
+        "intro": ("La direction du Fonds au 14 décembre 2026.", "The Fund's leadership on 14 December 2026."),
         "people": [
             {"role": ("Directrice générale du FMI", "IMF Managing Director"), "name": "Kristalina Georgieva", "photo": "Kristalina Georgieva",
              "text": ("Économiste bulgare, ancienne commissaire européenne et directrice générale de la Banque mondiale. Reconduite pour un second mandat de cinq ans en 2024.", "Bulgarian economist, former European Commissioner and World Bank CEO. Reappointed for a second five-year term in 2024."),

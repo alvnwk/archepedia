@@ -2,11 +2,12 @@
 from common import ISSUES_I, SECTIONS
 
 D7 = ("7 décembre 2026", "7 December 2026")
+D14 = ("14 décembre 2026", "14 December 2026")
 OC = ("Océanie", "Oceania")
 
 AU = {
     "name": ("Australie", "Australia"),
-    "date": D7,
+    "date": D14,
     "region": OC,
     "desc": ("La vie politique australienne en clair : le gouvernement travailliste d'Anthony Albanese, l'opposition libérale d'Angus Taylor, la percée de One Nation, le Parlement fédéral, le vote obligatoire et préférentiel, les partis et les enjeux. Archè, une création Nova Civic.",
              "Australian politics explained: Anthony Albanese's Labor government, Angus Taylor's Liberal opposition, the rise of One Nation, the federal parliament, compulsory and preferential voting, the parties and the issues. Archè, a Nova Civic creation."),
@@ -53,7 +54,7 @@ AU = {
         "src": [("Parlement d'Australie", "https://www.aph.gov.au/"), ("Parliamentary Library, élection de 2025", "https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/FlagPost/2025/August/2025_Australian_Federal_Election")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Premier ministre", "Prime Minister"), "name": "Anthony Albanese", "photo": "Anthony Albanese",
              "text": ("Député de Sydney depuis 1996, chef du Parti travailliste depuis 2019. Premier chef de gouvernement réélu pour un second mandat consécutif depuis 2004.", "MP for a Sydney seat since 1996, Labor leader since 2019. The first prime minister to win a second consecutive term since 2004."),

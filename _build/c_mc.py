@@ -1,9 +1,10 @@
 """Archè · Monaco. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 MC = {
     "name": ("Monaco", "Monaco"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique monégasque en clair : monarchie constitutionnelle, prince Albert II, ministre d'État Christophe Mirmand, Conseil national de 24 élus, élections de 2023 et 2028. Archè, une création Nova Civic.",
              "Monegasque politics explained: constitutional monarchy, Prince Albert II, Minister of State Christophe Mirmand, the 24-member National Council, the 2023 and 2028 elections. Archè, a Nova Civic creation."),
     "flag": ["#ce1126", "#ce1126", "#f3efe6"],
@@ -48,7 +49,7 @@ MC = {
         "src": [("Constitution de Monaco", "https://www.legimonaco.mc/"), ("Conseil national", "https://www.conseil-national.mc/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026.", "The highest offices on 6 December 2026."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026.", "The highest offices on 14 December 2026."),
         "people": [
             {"role": ("Prince souverain", "Sovereign Prince"), "name": "Albert II", "photo": "Albert II",
              "text": ("Fils de Rainier III et de Grace Kelly, il règne depuis 2005 et s'engage pour l'environnement et les océans.", "Son of Rainier III and Grace Kelly, he has reigned since 2005 and campaigns on the environment and the oceans."),

@@ -1,9 +1,10 @@
 """Archè · Pologne / Poland. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 PL = {
     "name": ("Pologne", "Poland"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique polonaise en clair : république parlementaire, cohabitation entre le président Karol Nawrocki et le gouvernement de Donald Tusk, Diète et Sénat, scissions de 2026, élections de 2027. Archè, une création Nova Civic.",
              "Polish politics explained: a parliamentary republic, cohabitation between President Karol Nawrocki and Donald Tusk's government, the Sejm and Senate, the 2026 splits, the 2027 election. Archè, a Nova Civic creation."),
     "flag": ["#f3efe6", "#dc143c"],
@@ -49,7 +50,7 @@ PL = {
         "src": [("Constitution de la République de Pologne", "https://www.sejm.gov.pl/prawo/konst/angielski/kon1.htm"), ("Président de la République", "https://www.prezydent.pl/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Karol Nawrocki", "photo": "Karol Nawrocki",
              "text": ("Historien, ancien directeur de l'Institut de la mémoire nationale. Candidat soutenu par le PiS, il a battu Rafał Trzaskowski au second tour de 2025 avec 50,89 % des voix.", "Historian, former head of the Institute of National Remembrance. Backed by PiS, he defeated Rafał Trzaskowski in the 2025 runoff with 50.89% of the vote."),

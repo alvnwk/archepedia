@@ -1,9 +1,10 @@
 """Archè · Macédoine du Nord / North Macedonia. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 MK = {
     "name": ("Macédoine du Nord", "North Macedonia"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique nord-macédonienne en clair : république parlementaire, présidente Gordana Siljanovska-Davkova, Premier ministre Hristijan Mickoski, Assemblée de 120 sièges, élections de 2024, partis, différends avec la Bulgarie et la Grèce. Archè, une création Nova Civic.",
              "North Macedonian politics explained: parliamentary republic, President Gordana Siljanovska-Davkova, Prime Minister Hristijan Mickoski, the 120-seat Assembly, the 2024 elections, parties, disputes with Bulgaria and Greece. Archè, a Nova Civic creation."),
     "flag": ["#d20000", "#ffe600", "#d20000"],
@@ -48,7 +49,7 @@ MK = {
         "src": [("Constitution de Macédoine du Nord", "https://www.sobranie.mk/"), ("Assemblée de Macédoine du Nord", "https://www.sobranie.mk/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Présidente de la République", "President of the Republic"), "name": "Gordana Siljanovska-Davkova", "photo": "Gordana Siljanovska-Davkova",
              "text": ("Professeure de droit constitutionnel, première femme présidente du pays, élue avec 65 % au second tour.", "A constitutional law professor and the country's first woman president, elected with 65% in the run-off."),

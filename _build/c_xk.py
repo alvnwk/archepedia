@@ -1,9 +1,10 @@
 """Archè · Kosovo. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 XK = {
     "name": ("Kosovo", "Kosovo"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique du Kosovo en clair : république parlementaire, présidente Justina Shiroka Pula, Premier ministre Albin Kurti, Assemblée de 120 sièges, élections anticipées du 7 juin 2026, partis, minorités et relations avec la Serbie. Archè, une création Nova Civic.",
              "Kosovo politics explained: parliamentary republic, President Justina Shiroka Pula, Prime Minister Albin Kurti, the 120-seat Assembly, the 7 June 2026 snap election, parties, minorities and relations with Serbia. Archè, a Nova Civic creation."),
     "flag": ["#244aa5", "#d0a650", "#f3efe6"],
@@ -49,7 +50,7 @@ XK = {
         "src": [("Constitution du Kosovo", "https://www.kuvendikosoves.org/"), ("Assemblée du Kosovo", "https://www.kuvendikosoves.org/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Présidente de la République", "President of the Republic"), "name": "Justina Shiroka Pula", "photo": "Justina Shiroka Pula",
              "text": ("Économiste et universitaire, élue par l'Assemblée après des mois de blocage.", "An economist and academic, elected by the Assembly after months of deadlock."),

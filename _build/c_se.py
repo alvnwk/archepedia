@@ -1,9 +1,10 @@
 """Archè · Suède / Sweden. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 SE = {
     "name": ("Suède", "Sweden"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique suédoise en clair : monarchie parlementaire, élections du 13 septembre 2026, nouveau gouvernement minoritaire d'Ulf Kristersson avec le Centre, Riksdag, partis et enjeux. Archè, une création Nova Civic.",
              "Swedish politics explained: parliamentary monarchy, the 13 September 2026 election, Ulf Kristersson's new minority government with the Centre Party, the Riksdag, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#006aa7", "#fecc02"],
@@ -48,7 +49,7 @@ SE = {
         "src": [("Riksdag, la Constitution", "https://www.riksdagen.se/en/how-the-riksdag-works/democracy/the-constitution/"), ("Gouvernement suédois", "https://www.government.se/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Roi de Suède", "King of Sweden"), "name": "Carl XVI Gustaf", "photo": "Carl XVI Gustaf",
              "text": ("Monté sur le trône à 27 ans, il est le plus long règne de l'histoire suédoise. Sa fille aînée, la princesse Victoria, est l'héritière.", "He took the throne aged 27 and is the longest-reigning monarch in Swedish history. His eldest daughter, Crown Princess Victoria, is the heir."),

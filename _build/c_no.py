@@ -1,9 +1,10 @@
 """Archè · Norvège / Norway. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 NO = {
     "name": ("Norvège", "Norway"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique norvégienne en clair : monarchie parlementaire, roi Harald V, gouvernement travailliste de Jonas Gahr Støre, Storting, élections de 2025, partis, pétrole et relations avec l'UE. Archè, une création Nova Civic.",
              "Norwegian politics explained: parliamentary monarchy, King Harald V, Jonas Gahr Støre's Labour government, the Storting, the 2025 election, parties, oil and relations with the EU. Archè, a Nova Civic creation."),
     "flag": ["#ba0c2f", "#f3efe6", "#00205b"],
@@ -48,7 +49,7 @@ NO = {
         "src": [("Constitution de la Norvège", "https://www.stortinget.no/en/In-English/About-the-Storting/The-Constitution/"), ("Storting", "https://www.stortinget.no/en/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Roi de Norvège", "King of Norway"), "name": "Harald V", "photo": "Harald V",
              "text": ("Roi depuis 1991, doyen des monarques d'Europe ; le prince héritier Haakon assure de plus en plus de fonctions.", "King since 1991, Europe's oldest reigning monarch; Crown Prince Haakon takes on more and more duties."),

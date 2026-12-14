@@ -55,7 +55,7 @@ RU = {
         "src": [("Constitution de la Fédération de Russie", "http://www.constitution.ru/en/10003000-01.htm"), ("Kremlin", "http://en.kremlin.ru/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 5 décembre 2026, puis les principaux ministres.", "The highest offices on 5 December 2026, then the main ministers."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis les principaux ministres.", "The highest offices on 14 December 2026, then the main ministers."),
         "people": [
             {"role": ("Président de la Fédération de Russie", "President of the Russian Federation"), "name": "Vladimir Putin", "photo": "Vladimir Putin",
              "text": ("Ancien officier du KGB et directeur du FSB. Président depuis 2000, Premier ministre de 2008 à 2012, réélu en 2012, 2018 et 2024 (87,28 % des voix selon les résultats officiels).", "Former KGB officer and FSB director. President since 2000, Prime Minister from 2008 to 2012, re-elected in 2012, 2018 and 2024 (87.28% according to official results)."),

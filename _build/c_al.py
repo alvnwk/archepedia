@@ -1,9 +1,10 @@
 """Archè · Albanie / Albania. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 AL = {
     "name": ("Albanie", "Albania"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique albanaise en clair : république parlementaire, président Bajram Begaj, Premier ministre Edi Rama et son quatrième gouvernement, Parlement de 140 sièges, élections de 2025, partis et adhésion à l'UE. Archè, une création Nova Civic.",
              "Albanian politics explained: parliamentary republic, President Bajram Begaj, Prime Minister Edi Rama and his fourth government, the 140-seat parliament, the 2025 election, parties and EU membership. Archè, a Nova Civic creation."),
     "flag": ["#e41e20", "#e41e20", "#1a1a1a"],
@@ -48,7 +49,7 @@ AL = {
         "src": [("Constitution de l'Albanie", "https://www.parlament.al/"), ("Parlement de l'Albanie", "https://www.parlament.al/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Bajram Begaj", "photo": "Bajram Begaj",
              "text": ("Général et médecin militaire, ancien chef d'état-major, élu par le Parlement en 2022.", "A general and military doctor, former chief of the general staff, elected by parliament in 2022."),

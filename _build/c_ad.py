@@ -1,9 +1,10 @@
 """Archè · Andorre / Andorra. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 AD = {
     "name": ("Andorre", "Andorra"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique andorrane en clair : une coprincipauté parlementaire avec deux coprinces, le président français et l'évêque d'Urgell, chef du gouvernement Xavier Espot, Conseil général de 28 membres, élections de 2023 et 2027. Archè, une création Nova Civic.",
              "Andorran politics explained: a parliamentary co-principality with two co-princes, the French president and the Bishop of Urgell, Head of Government Xavier Espot, the 28-member General Council, the 2023 and 2027 elections. Archè, a Nova Civic creation."),
     "flag": ["#10069f", "#fedf00", "#d50032"],
@@ -48,7 +49,7 @@ AD = {
         "src": [("Constitution d'Andorre", "https://www.consellgeneral.ad/"), ("Gouvernement d'Andorre", "https://www.govern.ad/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Chef du gouvernement", "Head of Government"), "name": "Xavier Espot Zamora", "photo": "Xavier Espot Zamora",
              "text": ("Ancien juge et ministre de la Justice, président des Démocrates pour Andorre.", "A former judge and justice minister, leader of Democrats for Andorra."),

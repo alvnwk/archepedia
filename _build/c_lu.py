@@ -1,9 +1,10 @@
 """Archè · Luxembourg. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 LU = {
     "name": ("Luxembourg", "Luxembourg"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique luxembourgeoise en clair : monarchie constitutionnelle, grand-duc Guillaume, gouvernement Frieden-Bettel, Chambre des députés, Conseil d'État, partis et enjeux. Archè, une création Nova Civic.",
              "Luxembourg politics explained: constitutional monarchy, Grand Duke Guillaume, the Frieden-Bettel government, the Chamber of Deputies, the Council of State, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#ed2939", "#f3efe6", "#00a1de"],
@@ -48,7 +49,7 @@ LU = {
         "src": [("Constitution du Luxembourg", "https://legilux.public.lu/eli/etat/leg/constitution/1868/10/17/n1/jo"), ("Chambre des députés", "https://www.chd.lu/fr")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Grand-duc de Luxembourg", "Grand Duke of Luxembourg"), "name": "Guillaume", "photo": "Guillaume V",
              "text": ("Fils aîné du grand-duc Henri, lieutenant-représentant à partir de 2024, puis grand-duc après l'abdication de son père.", "Eldest son of Grand Duke Henri, lieutenant-representative from 2024, then Grand Duke after his father's abdication."),

@@ -1,9 +1,10 @@
 """Archè · Vatican / Vatican City. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 VA = {
     "name": ("Vatican", "Vatican City"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique du Vatican en clair : une monarchie absolue élective, le pape Léon XIV, le Saint-Siège, la Commission pontificale, le collège des cardinaux et le conclave. Archè, une création Nova Civic.",
              "Vatican politics explained: an elective absolute monarchy, Pope Leo XIV, the Holy See, the Pontifical Commission, the College of Cardinals and the conclave. Archè, a Nova Civic creation."),
     "flag": ["#ffe000", "#f3efe6", "#f3efe6"],
@@ -48,7 +49,7 @@ VA = {
         "src": [("Saint-Siège", "https://www.vatican.va/"), ("État de la Cité du Vatican", "https://www.vaticanstate.va/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026.", "The highest offices on 6 December 2026."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026.", "The highest offices on 14 December 2026."),
         "people": [
             {"role": ("Pape, souverain de l'État", "Pope, sovereign of the State"), "name": ("Léon XIV", "Leo XIV"), "photo": "Pope Leo XIV",
              "text": ("Robert Francis Prevost, augustin né à Chicago, longtemps missionnaire au Pérou, puis préfet du dicastère pour les évêques.", "Robert Francis Prevost, an Augustinian born in Chicago, long a missionary in Peru, then prefect of the Dicastery for Bishops."),

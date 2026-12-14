@@ -1,9 +1,10 @@
 """Archè · Moldavie / Moldova. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 MD = {
     "name": ("Moldavie", "Moldova"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique moldave en clair : république parlementaire, présidente Maia Sandu, Premier ministre Vasile Tofan, majorité du PAS, Parlement de 101 sièges, élections de 2025, Transnistrie et adhésion à l'UE. Archè, une création Nova Civic.",
              "Moldovan politics explained: parliamentary republic, President Maia Sandu, Prime Minister Vasile Tofan, the PAS majority, the 101-seat parliament, the 2025 election, Transnistria and EU membership. Archè, a Nova Civic creation."),
     "flag": ["#0046ae", "#ffd200", "#cc092f"],
@@ -48,7 +49,7 @@ MD = {
         "src": [("Constitution de la Moldavie", "https://www.presedinte.md/eng/constitution"), ("Parlement de Moldavie", "https://www.parlament.md/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Présidente de la République", "President of the Republic"), "name": "Maia Sandu", "photo": "Maia Sandu",
              "text": ("Ancienne économiste de la Banque mondiale, fondatrice du PAS, élue en 2020 et réélue en 2024.", "A former World Bank economist and founder of PAS, elected in 2020 and re-elected in 2024."),

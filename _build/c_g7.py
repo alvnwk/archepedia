@@ -1,6 +1,7 @@
 """Archè · G7. Vérifié le 6 décembre 2026."""
 from common import D6, ISSUES_I
 from c_un import ORG
+D14 = ("14 décembre 2026", "14 December 2026")
 
 S = lambda *k: [x for x in [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Le fonctionnement", "How it works")), ("gouvernent", ("Qui dirige", "Who leads")),
                 ("parlement", k[0] if k else None), ("partis", k[1] if len(k) > 1 else None), ("elections", k[2] if len(k) > 2 else None),
@@ -8,7 +9,7 @@ S = lambda *k: [x for x in [("agenda", ("Dates et actualités", "Dates and news"
 
 G7 = {
     "name": ("G7", "G7"),
-    "date": D6,
+    "date": D14,
     "region": ORG,
     "own_titles": True,
     "desc": ("Le G7 en clair : sept démocraties industrialisées et l'UE, une présidence tournante, le sommet d'Évian de 2026, la présidence américaine de 2027 et les grands dossiers. Archè, une création Nova Civic.",
@@ -56,7 +57,7 @@ G7 = {
         "src": [("Wikipédia, G7", "https://en.wikipedia.org/wiki/G7")],
     },
     "gov": {
-        "intro": ("Les dirigeants qui siègent au G7 au 6 décembre 2026.", "The leaders sitting in the G7 on 6 December 2026."),
+        "intro": ("Les dirigeants qui siègent au G7 au 14 décembre 2026.", "The leaders sitting in the G7 on 14 December 2026."),
         "people": [
             {"role": ("Président de la République, présidence 2026", "President of France, 2026 presidency"), "name": "Emmanuel Macron", "photo": "_macron",
              "text": ("Il a accueilli le sommet d'Évian en juin, son dernier en tant que président en exercice du G7 : son mandat s'achève en 2027.", "He hosted the Évian summit in June, his last as G7 president: his term ends in 2027."),

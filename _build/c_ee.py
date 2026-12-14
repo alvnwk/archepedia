@@ -1,9 +1,10 @@
 """Archè · Estonie / Estonia. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 EE = {
     "name": ("Estonie", "Estonia"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique estonienne en clair : république parlementaire, présidente Ülle Madise, gouvernement minoritaire de Kristen Michal, Riigikogu, élections de mars 2027, vote en ligne, partis et enjeux. Archè, une création Nova Civic.",
              "Estonian politics explained: parliamentary republic, President Ülle Madise, Kristen Michal's minority government, the Riigikogu, the March 2027 election, online voting, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#0072ce", "#1a1a1a", "#f3efe6"],
@@ -48,7 +49,7 @@ EE = {
         "src": [("Constitution de l'Estonie", "https://www.riigiteataja.ee/en/eli/530102013003/consolide"), ("Riigikogu", "https://www.riigikogu.ee/en/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Présidente de la République", "President of the Republic"), "name": "Ülle Madise", "photo": "Ülle Madise",
              "text": ("Juriste, chancelière de justice de 2015 à 2026, élue par le Riigikogu en septembre 2026.", "Jurist, Chancellor of Justice from 2015 to 2026, elected by the Riigikogu in September 2026."),

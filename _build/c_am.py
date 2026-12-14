@@ -1,9 +1,10 @@
 """Archè · Arménie / Armenia. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 AM = {
     "name": ("Arménie", "Armenia"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique arménienne en clair : république parlementaire, Premier ministre Nikol Pachinian, président Vahagn Khatchatourian, Assemblée nationale, législatives du 7 juin 2026, paix avec l'Azerbaïdjan et éloignement de la Russie. Archè, une création Nova Civic.",
              "Armenian politics explained: parliamentary republic, Prime Minister Nikol Pashinyan, President Vahagn Khachaturyan, the National Assembly, the 7 June 2026 election, peace with Azerbaijan and the shift away from Russia. Archè, a Nova Civic creation."),
     "flag": ["#d90012", "#0033a0", "#f2a800"],
@@ -48,7 +49,7 @@ AM = {
         "src": [("Constitution de l'Arménie", "https://www.president.am/en/constitution-2015/"), ("Assemblée nationale", "http://www.parliament.am/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Premier ministre", "Prime Minister"), "name": "Nikol Pachinian", "photo": "Nikol Pashinyan",
              "text": ("Ancien journaliste et opposant, il a mené la révolution de 2018 et gagné les élections de 2018, 2021 et 2026.", "A former journalist and opposition figure, he led the 2018 revolution and won the 2018, 2021 and 2026 elections."),

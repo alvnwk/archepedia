@@ -1,10 +1,11 @@
 """Archè · Cour pénale internationale / International Criminal Court. Vérifié le 6 décembre 2026."""
 from common import D6, ISSUES_I
 from c_un import ORG, AF, AP, EE, LA, WE
+D14 = ("14 décembre 2026", "14 December 2026")
 
 ICC = {
     "name": ("Cour pénale internationale", "International Criminal Court"),
-    "date": D6,
+    "date": D14,
     "region": ORG,
     "own_titles": True,
     "desc": ("La CPI en clair : qui elle peut juger, ses 125 États parties, la révocation du procureur Karim Khan en 2026, les retraits annoncés, les sanctions américaines et les grandes affaires. Archè, une création Nova Civic.",
@@ -55,7 +56,7 @@ ICC = {
         "src": [("Statut de Rome", "https://www.icc-cpi.int/sites/default/files/Publications/Rome-Statute-fra.pdf"), ("CPI, la Cour", "https://www.icc-cpi.int/fr/about/the-court")],
     },
     "gov": {
-        "intro": ("Les responsables de la Cour au 6 décembre 2026. Le poste de procureur est vacant.", "The Court's leaders on 6 December 2026. The post of Prosecutor is vacant."),
+        "intro": ("Les responsables de la Cour au 14 décembre 2026. Le poste de procureur est vacant.", "The Court's leaders on 14 December 2026. The post of Prosecutor is vacant."),
         "people": [
             {"role": ("Présidente de la Cour", "President of the Court"), "name": "Tomoko Akane", "photo": "Tomoko Akane",
              "text": ("Ancienne procureure et diplomate japonaise, juge depuis 2018. Elle défend publiquement l'indépendance de la Cour face aux sanctions et aux pressions.", "Former Japanese prosecutor and diplomat, a judge since 2018. She publicly defends the Court's independence against sanctions and pressure."),

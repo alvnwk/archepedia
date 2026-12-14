@@ -1,10 +1,11 @@
 """Archè · Japon. Vérifié le 6 décembre 2026."""
 from common import D6, ISSUES_I, SECTIONS
 from c_cn import ASIA
+D14 = ("14 décembre 2026", "14 December 2026")
 
 JP = {
     "name": ("Japon", "Japan"),
-    "date": D6,
+    "date": D14,
     "region": ASIA,
     "desc": ("La vie politique japonaise en clair : l'empereur, la Première ministre Sanae Takaichi, la Diète, le raz-de-marée du PLD en février 2026, les partis et les grands enjeux. Archè, une création Nova Civic.",
              "Japanese politics explained: the emperor, Prime Minister Sanae Takaichi, the Diet, the LDP landslide of February 2026, the parties and the big issues. Archè, a Nova Civic creation."),
@@ -51,7 +52,7 @@ JP = {
         "src": [("Constitution du Japon (Cabinet du Premier ministre)", "https://japan.kantei.go.jp/constitution_and_government_of_japan/constitution_e.html")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 6 décembre 2026.", "The main offices on 6 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Première ministre", "Prime Minister"), "name": "Sanae Takaichi", "photo": "Sanae Takaichi",
              "text": ("Présidente du PLD depuis octobre 2025, issue de l'aile conservatrice du parti, elle a dissous la Chambre basse au bout de trois mois et remporté une victoire historique.", "LDP president since October 2025, from the party's conservative wing, she dissolved the lower house after three months and won a historic victory."),

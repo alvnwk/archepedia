@@ -2,11 +2,12 @@
 from common import ISSUES_I, SECTIONS
 
 D7 = ("7 décembre 2026", "7 December 2026")
+D14 = ("14 décembre 2026", "14 December 2026")
 SEA = ("Asie du Sud-Est", "Southeast Asia")
 
 BN = {
     "name": ("Brunei", "Brunei"),
-    "date": D7,
+    "date": D14,
     "region": SEA,
     "desc": ("La vie politique du Brunei en clair : le sultan Hassanal Bolkiah, monarque absolu depuis 1967, le remaniement de juin 2026, le Conseil législatif nommé, l'idéologie de la « monarchie islamique malaise », la succession et les enjeux. Archè, une création Nova Civic.",
              "Brunei's politics explained: Sultan Hassanal Bolkiah, absolute monarch since 1967, the June 2026 reshuffle, the appointed Legislative Council, the ideology of \"Malay Islamic Monarchy\", the succession and the issues. Archè, a Nova Civic creation."),
@@ -52,7 +53,7 @@ BN = {
         "src": [("Wikipédia, Conseil législatif", "https://en.wikipedia.org/wiki/Legislative_Council_of_Brunei"), ("Wikipédia, Conseil des ministres", "https://en.wikipedia.org/wiki/Council_of_Cabinet_Ministers")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Sultan et Premier ministre", "Sultan and Prime Minister"), "name": "Hassanal Bolkiah", "photo": "Hassanal Bolkiah",
              "text": ("29e sultan, né en 1946. Il a conduit le pays à l'indépendance en 1984 et règne depuis près de soixante ans.", "The 29th sultan, born in 1946. He led the country to independence in 1984 and has reigned for almost sixty years."),

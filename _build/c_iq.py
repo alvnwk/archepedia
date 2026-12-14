@@ -2,11 +2,12 @@
 from common import ISSUES_I, SECTIONS
 
 D7 = ("7 décembre 2026", "7 December 2026")
+D14 = ("14 décembre 2026", "14 December 2026")
 ME = ("Moyen-Orient", "Middle East")
 
 IQ = {
     "name": ("Irak", "Iraq"),
-    "date": D7,
+    "date": D14,
     "region": ME,
     "desc": ("La vie politique irakienne en clair : le Premier ministre Ali al-Zaidi, le président Nizar Amedi, le Parlement élu en novembre 2025, le partage confessionnel du pouvoir, les factions armées, les partis et les enjeux. Archè, une création Nova Civic.",
              "Iraqi politics explained: Prime Minister Ali al-Zaidi, President Nizar Amedi, the parliament elected in November 2025, the sectarian sharing of power, the armed factions, the parties and the issues. Archè, a Nova Civic creation."),
@@ -59,7 +60,7 @@ IQ = {
         "src": [("Constitution de l'Irak (Constitute Project)", "https://www.constituteproject.org/constitution/Iraq_2005"), ("House of Commons Library", "https://commonslibrary.parliament.uk/research-briefings/cbp-10829/")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Premier ministre", "Prime Minister"), "name": "Ali al-Zaidi", "photo": "Ali al-Zaidi",
              "text": ("Plus jeune Premier ministre de l'histoire du pays, il a émergé comme candidat de compromis du Cadre de coordination chiite. Il promet de lutter contre la corruption et de diversifier l'économie.", "The country's youngest prime minister, he emerged as the compromise candidate of the Shia Coordination Framework. He promises to fight corruption and diversify the economy."),

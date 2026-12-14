@@ -1,11 +1,12 @@
 """Archè · Algérie. Vérifié le 6 décembre 2026."""
 from common import D6, ISSUES_I, SECTIONS
+D14 = ("14 décembre 2026", "14 December 2026")
 
 NAF = ("Afrique du Nord", "North Africa")
 
 DZ = {
     "name": ("Algérie", "Algeria"),
-    "date": D6,
+    "date": D14,
     "region": NAF,
     "desc": ("La vie politique algérienne en clair : le président Abdelmadjid Tebboune, le Premier ministre, le Parlement, les législatives de juillet 2026, les partis et les grands enjeux. Archè, une création Nova Civic.",
              "Algerian politics explained: President Abdelmadjid Tebboune, the Prime Minister, Parliament, the July 2026 election, the parties and the big issues. Archè, a Nova Civic creation."),
@@ -51,7 +52,7 @@ DZ = {
         "src": [("Présidence de la République", "https://www.el-mouradia.dz/")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 6 décembre 2026.", "The main offices on 6 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Abdelmadjid Tebboune", "photo": "Abdelmadjid Tebboune",
              "text": ("Ancien Premier ministre (2017), élu en 2019 après le mouvement de contestation du Hirak, réélu en septembre 2024.", "A former Prime Minister (2017), elected in 2019 after the Hirak protest movement, re-elected in September 2024."),

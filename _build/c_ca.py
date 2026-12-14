@@ -1,11 +1,12 @@
 """Archè · Canada. Vérifié le 6 décembre 2026."""
 from common import D6, ISSUES_I, SECTIONS
+D14 = ("14 décembre 2026", "14 December 2026")
 
 NAM = ("Amérique du Nord", "North America")
 
 CA = {
     "name": ("Canada", "Canada"),
-    "date": D6,
+    "date": D14,
     "region": NAM,
     "desc": ("La vie politique canadienne en clair : le roi et la gouverneure générale, le Premier ministre Mark Carney, la Chambre des communes et le Sénat, les partis, le Québec, l'Alberta et les grands enjeux. Archè, une création Nova Civic.",
              "Canadian politics explained: the King and the Governor General, Prime Minister Mark Carney, the House of Commons and the Senate, the parties, Quebec, Alberta and the big issues. Archè, a Nova Civic creation."),
@@ -53,7 +54,7 @@ CA = {
         "src": [("Parlement du Canada", "https://www.parl.ca/"), ("Gouvernement du Canada", "https://www.canada.ca/")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 6 décembre 2026.", "The main offices on 6 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Premier ministre", "Prime Minister"), "name": "Mark Carney", "photo": "Mark Carney",
              "text": ("Ancien gouverneur de la Banque du Canada puis de la Banque d'Angleterre, il a succédé à Justin Trudeau à la tête du Parti libéral.", "A former Governor of the Bank of Canada and then of the Bank of England, he succeeded Justin Trudeau as Liberal leader."),

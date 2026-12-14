@@ -1,10 +1,11 @@
 """Archè · OSCE. Vérifié le 6 décembre 2026."""
 from common import D6, ISSUES_I
 from c_un import ORG
+D14 = ("14 décembre 2026", "14 December 2026")
 
 OSCE = {
     "name": ("OSCE", "OSCE"),
-    "date": D6,
+    "date": D14,
     "region": ORG,
     "own_titles": True,
     "desc": ("L'OSCE en clair : 57 États de Vancouver à Vladivostok, la présidence suisse de 2026, l'observation des élections, le consensus et le blocage russe. Archè, une création Nova Civic.",
@@ -54,7 +55,7 @@ OSCE = {
         "src": [("OSCE, qui nous sommes", "https://www.osce.org/who-we-are"), ("Acte final d'Helsinki", "https://www.osce.org/helsinki-final-act")],
     },
     "gov": {
-        "intro": ("Les principaux responsables au 6 décembre 2026.", "The main office-holders on 6 December 2026."),
+        "intro": ("Les principaux responsables au 14 décembre 2026.", "The main office-holders on 14 December 2026."),
         "people": [
             {"role": ("Président en exercice de l'OSCE", "OSCE Chairperson-in-Office"), "name": "Ignazio Cassis", "photo": "Ignazio Cassis",
              "text": ("Conseiller fédéral libéral-radical, chef de la diplomatie suisse depuis 2017. La Suisse avait déjà présidé l'OSCE en 2014, pendant la crise de Crimée.", "Liberal Radical Federal Councillor, Switzerland's foreign minister since 2017. Switzerland previously chaired the OSCE in 2014, during the Crimea crisis."),

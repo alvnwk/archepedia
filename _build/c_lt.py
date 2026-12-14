@@ -1,9 +1,10 @@
 """Archè · Lituanie / Lithuania. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 LT = {
     "name": ("Lituanie", "Lithuania"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique lituanienne en clair : république semi-présidentielle, président Gitanas Nausėda, gouvernement de Mindaugas Sinkevičius, Seimas, trois Premiers ministres en deux ans, partis et enjeux. Archè, une création Nova Civic.",
              "Lithuanian politics explained: semi-presidential republic, President Gitanas Nausėda, Mindaugas Sinkevičius's government, the Seimas, three prime ministers in two years, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#fdb913", "#006a44", "#c1272d"],
@@ -48,7 +49,7 @@ LT = {
         "src": [("Constitution de la Lituanie", "https://www.lrs.lt/home/Konstitucija/Constitution.htm"), ("Seimas", "https://www.lrs.lt/sip/portal.show?p_k=2")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Gitanas Nausėda", "photo": "Gitanas Nausėda",
              "text": ("Économiste, ancien banquier, élu en 2019 sans parti et réélu en 2024 avec 74 % au second tour.", "Economist and former banker, elected in 2019 without a party and re-elected in 2024 with 74% in the run-off."),

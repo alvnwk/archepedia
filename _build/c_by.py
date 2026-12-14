@@ -1,9 +1,10 @@
 """Archè · Biélorussie / Belarus. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 BY = {
     "name": ("Biélorussie", "Belarus"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique biélorusse en clair : un régime autoritaire présidentiel, Alexandre Loukachenko au pouvoir depuis 1994, Premier ministre Alexandre Tourtchine, Assemblée nationale, élections non reconnues, opposition en exil. Archè, une création Nova Civic.",
              "Belarusian politics explained: an authoritarian presidential regime, Alexander Lukashenko in power since 1994, Prime Minister Alexander Turchin, the National Assembly, unrecognised elections, the opposition in exile. Archè, a Nova Civic creation."),
     "flag": ["#c8313e", "#c8313e", "#4aa657"],
@@ -48,7 +49,7 @@ BY = {
         "src": [("Constitution de la Biélorussie", "https://president.gov.by/en/gosudarstvo/constitution"), ("OSCE/BIDDH", "https://www.osce.org/odihr/elections/belarus")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président", "President"), "name": "Alexandre Loukachenko", "photo": "Alexander Lukashenko",
              "text": ("Ancien directeur de sovkhoze, élu en 1994 lors de la seule présidentielle jugée libre du pays, il n'a jamais quitté le pouvoir depuis.", "A former state farm director, elected in 1994 in the country's only presidential election judged free, he has never left power since."),

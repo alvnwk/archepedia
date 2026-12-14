@@ -2,10 +2,11 @@
 from common import D6, ISSUES_I
 from c_un import ORG
 from c_g7 import S
+D14 = ("14 décembre 2026", "14 December 2026")
 
 WTO = {
     "name": ("Organisation mondiale du commerce", "World Trade Organization"),
-    "date": D6,
+    "date": D14,
     "region": ORG,
     "own_titles": True,
     "desc": ("L'OMC en clair : 166 membres, des règles communes pour le commerce, le consensus, l'organe d'appel paralysé depuis 2019, Ngozi Okonjo-Iweala et la conférence de Yaoundé de 2026. Archè, une création Nova Civic.",
@@ -52,7 +53,7 @@ WTO = {
         "src": [("OMC, qui nous sommes", "https://www.wto.org/french/thewto_f/thewto_f.htm"), ("Wikipédia, OMC", "https://en.wikipedia.org/wiki/World_Trade_Organization")],
     },
     "gov": {
-        "intro": ("La direction de l'organisation au 6 décembre 2026.", "The organisation's leadership on 6 December 2026."),
+        "intro": ("La direction de l'organisation au 14 décembre 2026.", "The organisation's leadership on 14 December 2026."),
         "people": [
             {"role": ("Directrice générale de l'OMC", "WTO Director-General"), "name": "Ngozi Okonjo-Iweala", "photo": "Ngozi Okonjo-Iweala",
              "text": ("Économiste nigériane et américaine, deux fois ministre des Finances du Nigeria et ancienne numéro deux de la Banque mondiale. Première femme et première Africaine à diriger l'OMC, reconduite sans concurrent en 2024.", "Nigerian-American economist, twice Nigeria's finance minister and former World Bank number two. The first woman and first African to lead the WTO, reappointed unopposed in 2024."),

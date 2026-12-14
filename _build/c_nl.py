@@ -1,5 +1,6 @@
 """Archè · Pays-Bas / Netherlands. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS
+D14 = ("14 décembre 2026", "14 December 2026")
 
 NL = {
     "name": ("Pays-Bas", "Netherlands"),
@@ -19,7 +20,7 @@ NL = {
         (("Dans le monde", "In the world"), ("Membre fondateur de l'UE", "Founding member of the EU"), ("Membre de l'OTAN, siège de la CPI", "NATO member, seat of the ICC")),
     ],
     "sections": SECTIONS,
-    "date": D6,
+    "date": D14,
     "agenda": {
         "next": [
             {"d": ("Décembre 2026", "December 2026"), "h": ("Budget 2027 au Sénat", "2027 budget in the Senate"), "p": ("Sans majorité dans aucune des deux chambres, le gouvernement doit négocier chaque texte budgétaire avec l'opposition.", "With no majority in either chamber, the government must negotiate every budget bill with the opposition.")},
@@ -54,7 +55,7 @@ NL = {
         "src": [("Constitution néerlandaise", "https://www.government.nl/topics/constitution"), ("Gouvernement néerlandais", "https://www.government.nl/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Roi des Pays-Bas", "King of the Netherlands"), "name": "Willem-Alexander", "photo": "Willem-Alexander",
              "text": ("Fils de la reine Beatrix, il lui a succédé après son abdication en 2013.", "Son of Queen Beatrix, he succeeded her when she abdicated in 2013."),

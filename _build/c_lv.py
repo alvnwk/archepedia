@@ -1,9 +1,10 @@
 """Archè · Lettonie / Latvia. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 LV = {
     "name": ("Lettonie", "Latvia"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique lettone en clair : république parlementaire, président Edgars Rinkēvičs, victoire de la Liste unie, deuxième gouvernement d'Andris Kulbergs, Saeima, élections du 3 octobre 2026, partis et enjeux. Archè, une création Nova Civic.",
              "Latvian politics explained: parliamentary republic, President Edgars Rinkēvičs, the United List's victory, Andris Kulbergs's second government, the Saeima, the 3 October 2026 election, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#9e3039", "#f3efe6", "#9e3039"],
@@ -48,7 +49,7 @@ LV = {
         "src": [("Satversme", "https://www.saeima.lv/en/legislative-process/constitution"), ("Saeima", "https://www.saeima.lv/en")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Edgars Rinkēvičs", "photo": "Edgars Rinkēvičs",
              "text": ("Ministre des Affaires étrangères pendant douze ans, élu par la Saeima en 2023 ; premier chef d'État ouvertement homosexuel de l'UE.", "Foreign minister for twelve years, elected by the Saeima in 2023; the EU's first openly gay head of state."),

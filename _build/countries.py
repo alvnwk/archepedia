@@ -1,4 +1,4 @@
-"""Archè : contenu commun (pays publiés, comparaison, accueil). Vérifié le 5 décembre 2026."""
+"""Archè : contenu commun (pays publiés, comparaison, accueil). Vérifié le 14 décembre 2026."""
 from c_de import DE
 from c_uk import UK
 from c_es import ES
@@ -146,7 +146,7 @@ from c_mn import MN as C_MN
 from c_euinst import EUCO, CONSEIL, COMMISSION, PARLEMENT
 from c_about import ABOUT
 
-DATE = ("5 décembre 2026", "5 December 2026")
+DATE = ("14 décembre 2026", "14 December 2026")
 
 SLUGS = {
     "germany": ("allemagne", "germany"),

@@ -1,9 +1,10 @@
 """Archè · Ukraine. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 UA = {
     "name": ("Ukraine", "Ukraine"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique ukrainienne en clair : république semi-présidentielle en guerre, président Volodymyr Zelensky, Premier ministre Serhiy Koretsky, Verkhovna Rada, loi martiale, partis et enjeux. Archè, une création Nova Civic.",
              "Ukrainian politics explained: a semi-presidential republic at war, President Volodymyr Zelenskyy, Prime Minister Serhii Koretskyi, the Verkhovna Rada, martial law, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#0057b7", "#0057b7", "#ffd700"],
@@ -48,7 +49,7 @@ UA = {
         "src": [("Constitution de l'Ukraine", "https://www.rada.gov.ua/en"), ("Président de l'Ukraine", "https://www.president.gov.ua/en")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de l'Ukraine", "President of Ukraine"), "name": "Volodymyr Zelensky", "photo": "Volodymyr Zelenskyy",
              "text": ("Ancien acteur et producteur, élu en 2019 avec 73 % des voix au second tour, il dirige le pays en guerre depuis 2022.", "A former actor and producer, elected in 2019 with 73% in the run-off, he has led the country at war since 2022."),

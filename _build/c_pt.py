@@ -1,9 +1,10 @@
 """Archè · Portugal. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 PT = {
     "name": ("Portugal", "Portugal"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique portugaise en clair : république semi-présidentielle, président António José Seguro, gouvernement minoritaire de Luís Montenegro, Assemblée de la République, montée de Chega. Archè, une création Nova Civic.",
              "Portuguese politics explained: a semi-presidential republic, President António José Seguro, Luís Montenegro's minority government, the Assembly of the Republic, the rise of Chega. Archè, a Nova Civic creation."),
     "flag": ["#046a38", "#da291c"],
@@ -48,7 +49,7 @@ PT = {
         "src": [("Constitution portugaise", "https://www.parlamento.pt/Legislacao/Paginas/ConstituicaoRepublicaPortuguesa.aspx"), ("Presidência da República", "https://www.presidencia.pt/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "António José Seguro", "photo": "António José Seguro",
              "text": ("Ancien secrétaire général du Parti socialiste (2011-2014), professeur d'université. Élu en février 2026 au second tour face à André Ventura.", "Former Secretary-General of the Socialist Party (2011-2014), university lecturer. Elected in February 2026 in the runoff against André Ventura."),

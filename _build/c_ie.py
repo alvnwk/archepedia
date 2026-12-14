@@ -1,9 +1,10 @@
 """Archè · Irlande / Ireland. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 IE = {
     "name": ("Irlande", "Ireland"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique irlandaise en clair : république parlementaire, présidente Catherine Connolly, Taoiseach Micheál Martin, rotation avec Simon Harris, Dáil et Seanad, vote unique transférable, partis et enjeux. Archè, une création Nova Civic.",
              "Irish politics explained: parliamentary republic, President Catherine Connolly, Taoiseach Micheál Martin, the rotation with Simon Harris, the Dáil and Seanad, the single transferable vote, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#169b62", "#f3efe6", "#ff883e"],
@@ -48,7 +49,7 @@ IE = {
         "src": [("Constitution de l'Irlande", "https://www.irishstatutebook.ie/eli/cons/en/html"), ("Oireachtas", "https://www.oireachtas.ie/en/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Présidente de l'Irlande", "President of Ireland"), "name": "Catherine Connolly", "photo": "Catherine Connolly",
              "text": ("Ancienne députée indépendante de Galway, élue en octobre 2025 pour succéder à Michael D. Higgins.", "A former independent TD for Galway, elected in October 2025 to succeed Michael D. Higgins."),

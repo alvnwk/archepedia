@@ -1,9 +1,10 @@
 """Archè · Azerbaïdjan / Azerbaijan. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 AZ = {
     "name": ("Azerbaïdjan", "Azerbaijan"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique azerbaïdjanaise en clair : un régime présidentiel autoritaire, Ilham Aliyev au pouvoir depuis 2003, Assemblée nationale (Milli Majlis), élections de 2024, Haut-Karabagh et paix avec l'Arménie. Archè, une création Nova Civic.",
              "Azerbaijani politics explained: an authoritarian presidential regime, Ilham Aliyev in power since 2003, the National Assembly (Milli Majlis), the 2024 elections, Nagorno-Karabakh and peace with Armenia. Archè, a Nova Civic creation."),
     "flag": ["#00b5e2", "#ef3340", "#509e2f"],
@@ -48,7 +49,7 @@ AZ = {
         "src": [("Constitution de l'Azerbaïdjan", "https://president.az/en/pages/view/azerbaijan/constitution"), ("Milli Majlis", "https://www.meclis.gov.az/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Ilham Aliyev", "photo": "Ilham Aliyev",
              "text": ("Fils de Heydar Aliyev, il lui a succédé en 2003 et a été réélu à chaque scrutin.", "Son of Heydar Aliyev, he succeeded him in 2003 and has been re-elected at every vote."),

@@ -3,11 +3,12 @@ from common import ISSUES_I, SECTIONS
 SECS = [x for x in SECTIONS if x[0] != "parlement"]
 
 D7 = ("7 décembre 2026", "7 December 2026")
+D14 = ("14 décembre 2026", "14 December 2026")
 WAF = ("Afrique de l'Ouest", "West Africa")
 
 BF = {
     "name": ("Burkina Faso", "Burkina Faso"),
-    "date": D7,
+    "date": D14,
     "region": WAF,
     "desc": ("La vie politique burkinabè en clair : le régime militaire du capitaine Ibrahim Traoré depuis 2022, la « Charte de la Révolution », la dissolution des partis, l'Assemblée législative du peuple, la guerre contre les groupes jihadistes et l'Alliance des États du Sahel. Archè, une création Nova Civic.",
              "Burkina Faso's politics explained: Captain Ibrahim Traoré's military regime since 2022, the \"Charter of the Revolution\", the dissolution of parties, the People's Legislative Assembly, the war against jihadist groups and the Alliance of Sahel States. Archè, a Nova Civic creation."),
@@ -51,7 +52,7 @@ BF = {
         "src": [("Burkina 24", "https://burkina24.com/?p=436328"), ("Présidence du Faso", "https://www.presidencedufaso.bf/")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 7 décembre 2026.", "The main offices on 7 December 2026."),
+        "intro": ("Les principales fonctions au 14 décembre 2026.", "The main offices on 14 December 2026."),
         "people": [
             {"role": ("Président du Faso", "President of Faso"), "name": ("Capitaine Ibrahim Traoré", "Captain Ibrahim Traoré"), "photo": "Capitaine Ibrahim Traoré",
              "text": ("Officier d'artillerie né en 1988, il a pris le pouvoir à 34 ans. Il se réclame de Thomas Sankara et a rompu avec la France au profit de la Russie.", "An artillery officer born in 1988, he took power at 34. He claims the legacy of Thomas Sankara and has broken with France in favour of Russia."),

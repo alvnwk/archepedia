@@ -1,9 +1,10 @@
 """Archè · Géorgie / Georgia. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 GE = {
     "name": ("Géorgie", "Georgia"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique géorgienne en clair : république parlementaire, président Mikheïl Kavelachvili, Premier ministre Irakli Kobakhidze, Rêve géorgien, élections contestées de 2024, boycott de l'opposition, candidature à l'UE gelée. Archè, une création Nova Civic.",
              "Georgian politics explained: parliamentary republic, President Mikheil Kavelashvili, Prime Minister Irakli Kobakhidze, Georgian Dream, the disputed 2024 election, the opposition boycott, the frozen EU bid. Archè, a Nova Civic creation."),
     "flag": ["#f3efe6", "#ff0000", "#f3efe6"],
@@ -48,7 +49,7 @@ GE = {
         "src": [("Constitution de la Géorgie", "https://matsne.gov.ge/en/document/view/30346"), ("Parlement de Géorgie", "https://parliament.ge/en")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président", "President"), "name": "Mikheïl Kavelachvili", "photo": "Mikheil Kavelashvili",
              "text": ("Ancien footballeur professionnel, candidat unique élu par le collège électoral en décembre 2024, élection contestée par l'opposition.", "A former professional footballer, the sole candidate elected by the electoral college in December 2024, an election disputed by the opposition."),

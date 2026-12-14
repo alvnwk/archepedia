@@ -1,9 +1,10 @@
 """Archè · Saint-Marin / San Marino. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 SM = {
     "name": ("Saint-Marin", "San Marino"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique saint-marinaise en clair : la plus ancienne république du monde, deux capitaines-régents qui changent tous les six mois, Grand Conseil général de 60 membres, élections de 2024, partis et enjeux. Archè, une création Nova Civic.",
              "San Marino politics explained: the world's oldest republic, two Captains Regent who change every six months, the 60-member Great and General Council, the 2024 election, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#f3efe6", "#5eb6e4", "#5eb6e4"],
@@ -48,7 +49,7 @@ SM = {
         "src": [("Grand Conseil général", "https://www.consigliograndeegenerale.sm/"), ("Gouvernement de Saint-Marin", "https://www.gov.sm/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Capitaine-régent", "Captain Regent"), "name": "Gerardo Giovagnoli",
              "text": ("Élu pour le semestre d'octobre 2026 à avril 2027.", "Elected for the semester from October 2026 to April 2027."),

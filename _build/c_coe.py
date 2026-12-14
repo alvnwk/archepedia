@@ -1,10 +1,11 @@
 """Archè · Conseil de l'Europe / Council of Europe. Vérifié le 6 décembre 2026."""
 from common import D6, ISSUES_I
 from c_un import ORG
+D14 = ("14 décembre 2026", "14 December 2026")
 
 COE = {
     "name": ("Conseil de l'Europe", "Council of Europe"),
-    "date": D6,
+    "date": D14,
     "region": ORG,
     "own_titles": True,
     "desc": ("Le Conseil de l'Europe en clair : la Convention européenne des droits de l'homme, la Cour de Strasbourg, l'Assemblée parlementaire et ses groupes, Alain Berset et les débats de 2026. À ne pas confondre avec l'Union européenne. Archè, une création Nova Civic.",
@@ -55,7 +56,7 @@ COE = {
         "src": [("Conseil de l'Europe, structure", "https://www.coe.int/fr/web/about-us/structure"), ("Convention européenne des droits de l'homme", "https://www.echr.coe.int/fr/european-convention-on-human-rights")],
     },
     "gov": {
-        "intro": ("Les responsables des principales institutions au 6 décembre 2026.", "The heads of the main institutions on 6 December 2026."),
+        "intro": ("Les responsables des principales institutions au 14 décembre 2026.", "The heads of the main institutions on 14 December 2026."),
         "people": [
             {"role": ("Secrétaire général du Conseil de l'Europe", "Secretary General of the Council of Europe"), "name": "Alain Berset", "photo": "Alain Berset",
              "text": ("Socialiste suisse, ancien conseiller fédéral (2012-2023) et deux fois président de la Confédération. Élu par l'Assemblée parlementaire le 25 juin 2024.", "Swiss Social Democrat, former Federal Councillor (2012-2023) and twice President of the Confederation. Elected by the Parliamentary Assembly on 25 June 2024."),

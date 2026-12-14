@@ -2,10 +2,11 @@
 from common import D6, ISSUES_I
 from c_un import ORG
 from c_g7 import S
+D14 = ("14 décembre 2026", "14 December 2026")
 
 WB = {
     "name": ("Banque mondiale", "World Bank"),
-    "date": D6,
+    "date": D14,
     "region": ORG,
     "own_titles": True,
     "desc": ("La Banque mondiale en clair : cinq institutions, 189 pays membres, Ajay Banga, les prêts aux pays en développement, l'Association internationale de développement et les débats sur le climat. Archè, une création Nova Civic.",
@@ -50,7 +51,7 @@ WB = {
         "src": [("Banque mondiale, organisation", "https://www.banquemondiale.org/fr/about/leadership"), ("Wikipédia, Banque mondiale", "https://en.wikipedia.org/wiki/World_Bank")],
     },
     "gov": {
-        "intro": ("La direction du Groupe au 6 décembre 2026.", "The Group's leadership on 6 December 2026."),
+        "intro": ("La direction du Groupe au 14 décembre 2026.", "The Group's leadership on 14 December 2026."),
         "people": [
             {"role": ("Président du Groupe de la Banque mondiale", "President of the World Bank Group"), "name": "Ajay Banga", "photo": "Ajay Banga",
              "text": ("Ancien patron de Mastercard, né en Inde et naturalisé américain. Proposé par Joe Biden, seul candidat, il a lancé une réforme pour prêter davantage et plus vite.", "Former Mastercard chief executive, born in India and a naturalised American. Nominated by Joe Biden as the only candidate, he launched a reform to lend more and faster."),

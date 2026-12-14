@@ -1,9 +1,10 @@
 """Archè · Finlande / Finland. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 FI = {
     "name": ("Finlande", "Finland"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique finlandaise en clair : république parlementaire, président Alexander Stubb, gouvernement de Petteri Orpo, Eduskunta, élections d'avril 2027, partis et enjeux. Archè, une création Nova Civic.",
              "Finnish politics explained: parliamentary republic, President Alexander Stubb, Petteri Orpo's government, the Eduskunta, the April 2027 election, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#f3efe6", "#002f6c", "#f3efe6"],
@@ -48,7 +49,7 @@ FI = {
         "src": [("Constitution de la Finlande", "https://www.finlex.fi/en/laki/kaannokset/1999/en19990731.pdf"), ("Eduskunta", "https://www.eduskunta.fi/EN/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Alexander Stubb", "photo": "Alexander Stubb",
              "text": ("Ancien Premier ministre (2014-2015), issu du Parti de la coalition nationale, élu en février 2024.", "Former prime minister (2014-2015), from the National Coalition Party, elected in February 2024."),

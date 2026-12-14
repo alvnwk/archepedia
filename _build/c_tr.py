@@ -1,9 +1,10 @@
 """Archè · Turquie / Türkiye. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 TR = {
     "name": ("Turquie", "Türkiye"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique turque en clair : régime présidentiel, président Recep Tayyip Erdoğan, Grande Assemblée nationale de 600 sièges, scission du CHP et nouveau parti d'Özgür Özel, élections de 2023 et 2028, partis et enjeux. Archè, une création Nova Civic.",
              "Turkish politics explained: presidential system, President Recep Tayyip Erdoğan, the 600-seat Grand National Assembly, the CHP split and Özgür Özel's new party, the 2023 and 2028 elections, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#e30a17", "#e30a17", "#f3efe6"],
@@ -49,7 +50,7 @@ TR = {
         "src": [("Constitution de la Turquie", "https://www.anayasa.gov.tr/en/legislation/turkish-constitution/"), ("Grande Assemblée nationale", "https://www.tbmm.gov.tr/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président de la République", "President of the Republic"), "name": "Recep Tayyip Erdoğan", "photo": "Recep Tayyip Erdoğan",
              "text": ("Ancien maire d'Istanbul, fondateur de l'AKP, Premier ministre de 2003 à 2014, président depuis.", "Former mayor of Istanbul and founder of the AKP, prime minister from 2003 to 2014, president since."),

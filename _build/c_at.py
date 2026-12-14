@@ -1,9 +1,10 @@
 """Archè · Autriche / Austria. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
+D14 = ("14 décembre 2026", "14 December 2026")
 
 AT = {
     "name": ("Autriche", "Austria"),
-    "date": D6,
+    "date": D14,
     "desc": ("La vie politique autrichienne en clair : république fédérale, président Alexander Van der Bellen, gouvernement Stocker (ÖVP, SPÖ, NEOS), Conseil national dominé en sièges par le FPÖ, partis et enjeux. Archè, une création Nova Civic.",
              "Austrian politics explained: a federal republic, President Alexander Van der Bellen, the Stocker government (ÖVP, SPÖ, NEOS), a National Council where the FPÖ is the largest party, parties and issues. Archè, a Nova Civic creation."),
     "flag": ["#c8102e", "#f3efe6", "#c8102e"],
@@ -48,7 +49,7 @@ AT = {
         "src": [("Parlement autrichien", "https://www.parlament.gv.at/en/"), ("Président fédéral", "https://www.bundespraesident.at/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 6 décembre 2026, puis le gouvernement.", "The highest offices on 6 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
         "people": [
             {"role": ("Président fédéral", "Federal President"), "name": "Alexander Van der Bellen", "photo": "Alexander Van der Bellen",
              "text": ("Économiste, ancien porte-parole des Verts. Élu en 2016 face au candidat du FPÖ, réélu dès le premier tour en 2022.", "Economist, former Green Party leader. Elected in 2016 against the FPÖ candidate, re-elected in the first round in 2022."),
