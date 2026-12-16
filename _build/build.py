@@ -1911,10 +1911,11 @@ def frise_section(r, k):
             ext = last[-1][1:n] if last and len(last[-1]) >= n else ""
             cand = base + ext if ext and base + ext not in ini.values() else f"{base}{n}"
         ini[q] = cand
+    nums, cnt = {}, 0
     for ln, lab, rows, segs, ntr in all_segs:
         if not segs:
             continue
-        sh = []
+        sh, lastnum, alt_prev = [], -9.0, 0
         for x, s_, e_, ti in segs:
             col = color(x["pa"])
             used[x["pa"]] = col
@@ -1923,10 +1924,23 @@ def frise_section(r, k):
             tip = f'{nm} · {paname(x["pa"])} · {yr(x["s"])}–{yr(x["e"]) or r.t(("auj.", "now"))}'
             left = (s_ - t0) / span * 100
             w = min(max((e_ - s_) / span * 100, .25), 100 - left)
-            sh.append(f'<li class="fz-seg" style="left:{left:.3f}%;width:{w:.3f}%;top:{ti * 34}px;background:{col};color:{fg}" title="{e(tip)}"><span>{e(ini[x["p"]])}</span></li>')
+            txt = ini[x["p"]]
+            if w / 100 * 760 < len(txt) * 7.5 + 6:
+                # trop étroit pour les initiales : petit numéro sous le bloc, repris après le nom
+                cnt += 1
+                nums.setdefault((ln, x["p"]), []).append(cnt)
+                mid = left + w / 2
+                alt = 1 if mid - lastnum < 1.6 and not alt_prev else 0
+                alt_prev, lastnum = alt, mid
+                sh.append(f'<li class="fz-seg" style="left:{left:.3f}%;width:{w:.3f}%;top:{ti * 34}px;background:{col}" title="{e(tip)}"></li>')
+                sh.append(f'<li class="fz-num" style="left:{mid:.3f}%;top:{ntr * 34 + alt * 12}px" aria-hidden="true">{cnt}</li>')
+                continue
+            alt_prev = 0
+            sh.append(f'<li class="fz-seg" style="left:{left:.3f}%;width:{w:.3f}%;top:{ti * 34}px;background:{col};color:{fg}" title="{e(tip)}"><span>{e(txt)}</span></li>')
+        has_num = any('class="fz-num"' in x for x in sh)
         segs = sh
         tracks = [0] * ntr
-        h = 34 * len(tracks)
+        h = 34 * len(tracks) + (26 if has_num else 0)
         html_l.append(f'<div class="fz-lane"><p class="fz-lab">{e(lab)}</p><ul class="clean fz-bar" style="height:{h}px">{"".join(segs)}</ul></div>')
         li = "".join(f'<li><b>{e(pname(x["p"]))}</b> <span>{yr(x["s"])}–{yr(x["e"]) or r.t(("aujourd’hui", "today"))} · {e(paname(x["pa"]))}</span></li>' for x in rows if (x["e"] or FZ_TODAY) >= f"{int(t0)}")
         lists.append(f'<div><h4>{e(lab)}</h4><ol class="fz-list">{li}</ol></div>')
@@ -1941,7 +1955,7 @@ def frise_section(r, k):
     for ln, lab, rows, segs, ntr in all_segs:
         seen = list(dict.fromkeys(x["p"] for x, *_ in sorted(segs, key=lambda t: (t[1], t[0]["s"]))))
         if seen:
-            key += f'<div class="fz-kg"><h4>{e(lab)}</h4><ul class="clean fz-key">' + "".join(f'<li><b>{e(ini[q])}</b> : {e(pname(q))}</li>' for q in seen) + "</ul></div>"
+            key += f'<div class="fz-kg"><h4>{e(lab)}</h4><ul class="clean fz-key">' + "".join(f'<li><b>{e(ini[q])}</b> : {e(pname(q))}{"".join(f" <sup class=fz-n>{n}</sup>" for n in nums.get((ln, q), []))}</li>' for q in seen) + "</ul></div>"
     since = int(t0)
     intro = r.t((f"Qui a dirigé le pays depuis {since}{'' if since == 1945 else ' (création de la fonction ou premières données disponibles)'} : chaque barre est un mandat, marquée des initiales du dirigeant et colorée selon son parti. Les noms complets sont sous la frise.",
                  f"Who has led the country since {since}{'' if since == 1945 else ' (creation of the office or earliest data available)'}: each bar is a term, marked with the leader's initials and coloured by their party. Full names are listed below the timeline."))
