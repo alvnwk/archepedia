@@ -22,7 +22,7 @@ MM = {
         (("Capitale", "Capital"), ("Naypyidaw", "Naypyidaw"), ("Plus grande ville : Rangoun ; environ 55 millions d'habitants", "Largest city: Yangon; about 55 million people")),
         (("Dans le monde", "In the world"), ("ASEAN depuis 1997", "ASEAN since 1997"), ("Ses dirigeants sont tenus à l'écart des sommets depuis 2021", "Its leaders have been kept out of summits since 2021")),
     ],
-    "sections": secs("parlement"),
+    "sections": secs(),
     "agenda": {
         "next": [
             {"d": ("Non fixée", "Not set"), "h": ("Sortie de la guerre civile", "An end to the civil war"), "p": ("Aucun processus de paix global n'est engagé : l'armée, les groupes armés ethniques et les forces de la résistance se combattent dans une grande partie du pays.", "No comprehensive peace process is under way: the army, ethnic armed groups and resistance forces are fighting across much of the country.")},
@@ -87,6 +87,9 @@ MM = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2020_Myanmar_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Chambre des représentants (Pyithu Hluttaw)', 'House of Representatives (Pyithu Hluttaw)'), 'meta': ('Élue entre décembre 2025 et janvier 2026', 'Elected between December 2025 and January 2026'), 'rows': 11, 'groups': [['USDP', ("Parti de la solidarité et du développement de l'Union", 'Union Solidarity and Development Party'), 231, '#2e7d32'], ['Autres', ('Autres partis et indépendant', 'Other parties and an independent'), 32, '#f2c14e'], ['Armée', ("Militaires nommés par l'armée", 'Military appointees'), 110, '#5d6b3a'], ['Vac.', ('Sièges non pourvus', 'Unfilled seats'), 67, '#d5d0c6']], 'note': ("Le quart des sièges revient à des militaires nommés. Le vote n'a pas pu avoir lieu dans les circonscriptions touchées par la guerre. La chambre haute (Amyotha Hluttaw) n'est pas représentée ici.", 'A quarter of the seats go to military appointees. Voting could not take place in constituencies affected by the war. The upper house (Amyotha Hluttaw) is not shown here.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Pyithu_Hluttaw')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

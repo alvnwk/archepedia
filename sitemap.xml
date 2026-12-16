@@ -1212,6 +1212,13 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/kirghizistan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/kirghizistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/kyrgyzstan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/kyrgyzstan/"/>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/kosovo/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/kosovo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/kosovo/"/>
@@ -1490,6 +1497,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/nato/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/nato/"/>
     <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/ouzbekistan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/ouzbekistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/uzbekistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/uzbekistan/"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/pakistan/</loc>
@@ -1800,6 +1814,13 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/prochaines-elections/kirghizistan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/prochaines-elections/kirghizistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/upcoming-elections/kyrgyzstan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/upcoming-elections/kyrgyzstan/"/>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/prochaines-elections/lettonie/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/prochaines-elections/lettonie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/upcoming-elections/latvia/"/>
@@ -2017,6 +2038,13 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/prochaines-elections/tadjikistan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/prochaines-elections/tadjikistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/upcoming-elections/tajikistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/upcoming-elections/tajikistan/"/>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/prochaines-elections/taiwan/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/prochaines-elections/taiwan/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/upcoming-elections/taiwan/"/>
@@ -2029,6 +2057,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/upcoming-elections/czechia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/upcoming-elections/czechia/"/>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/prochaines-elections/turkmenistan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/prochaines-elections/turkmenistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/upcoming-elections/turkmenistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/upcoming-elections/turkmenistan/"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/prochaines-elections/turquie/</loc>
@@ -2192,6 +2227,13 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/tadjikistan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/tadjikistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/tajikistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/tajikistan/"/>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/taiwan/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/taiwan/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/taiwan/"/>
@@ -2225,6 +2267,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/tunisia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/tunisia/"/>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/turkmenistan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/turkmenistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/turkmenistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/turkmenistan/"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/turquie/</loc>
@@ -2540,6 +2589,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/kuwait/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/kuwait/"/>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/kyrgyzstan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/kirghizistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/kyrgyzstan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/kyrgyzstan/"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/latvia/</loc>
@@ -2997,6 +3053,13 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/tajikistan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/tadjikistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/tajikistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/tajikistan/"/>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/thailand/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/thailande/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/thailand/"/>
@@ -3023,6 +3086,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/turkey/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/turkey/"/>
     <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/turkmenistan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/turkmenistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/turkmenistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/turkmenistan/"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/ukraine/</loc>
@@ -3326,6 +3396,13 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/upcoming-elections/kyrgyzstan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/prochaines-elections/kirghizistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/upcoming-elections/kyrgyzstan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/upcoming-elections/kyrgyzstan/"/>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/upcoming-elections/latvia/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/prochaines-elections/lettonie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/upcoming-elections/latvia/"/>
@@ -3536,11 +3613,25 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/upcoming-elections/tajikistan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/prochaines-elections/tadjikistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/upcoming-elections/tajikistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/upcoming-elections/tajikistan/"/>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/upcoming-elections/turkey/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/prochaines-elections/turquie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/upcoming-elections/turkey/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/upcoming-elections/turkey/"/>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/upcoming-elections/turkmenistan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/prochaines-elections/turkmenistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/upcoming-elections/turkmenistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/upcoming-elections/turkmenistan/"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/upcoming-elections/united-arab-emirates/</loc>
@@ -3569,6 +3660,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/uruguay/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/uruguay/"/>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/uzbekistan/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/ouzbekistan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/uzbekistan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/uzbekistan/"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/vatican/</loc>

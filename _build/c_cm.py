@@ -22,7 +22,7 @@ CM = {
         (("Prochaines élections", "Next elections"), ("7 février 2027", "7 February 2027"), ("Législatives et municipales", "Parliamentary and local")),
         (("Capitale", "Capital"), ("Yaoundé", "Yaoundé"), ("Plus grande ville : Douala ; environ 29 millions d'habitants", "Largest city: Douala; about 29 million people")),
     ],
-    "sections": secs("parlement"),
+    "sections": secs(),
     "agenda": {
         "next": [
             {"d": ("20 décembre 2026", "20 December 2026"), "h": ("Fin du mandat prorogé des députés", "End of the deputies' extended term"), "p": ("Le mandat de l'Assemblée élue en 2020 a été prolongé jusqu'à cette date.", "The term of the Assembly elected in 2020 was extended until this date.")},
@@ -89,6 +89,9 @@ CM = {
              "src": [("Le Bled Parle", "https://www.lebledparle.com/cameroun-election-legislative-le-rdpc-recule-de-5-deputes/")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Assemblée nationale', 'National Assembly'), 'meta': ('Élue le 9 février 2020', 'Elected on 9 February 2020'), 'rows': 7, 'groups': [['SDF', ('Front social démocrate', 'Social Democratic Front'), 5, '#2e7d32'], ['PCRN', ('Parti camerounais pour la réconciliation nationale', 'Cameroon Party for National Reconciliation'), 5, '#7b4ea3'], ['UDC', ('Union démocratique du Cameroun', 'Cameroon Democratic Union'), 4, '#f2c14e'], ['Autres', ('Autres partis (FSNC, MDR, UMS)', 'Other parties (FSNC, MDR, UMS)'), 7, '#8d6e63'], ['UNDP', ('Union nationale pour la démocratie et le progrès', 'National Union for Democracy and Progress'), 7, '#1e88e5'], ['RDPC', ('Rassemblement démocratique du peuple camerounais', "Cameroon People's Democratic Movement"), 152, '#0b7a3e']], 'note': ("Mandat prolongé jusqu'aux élections du 7 février 2027. Le Sénat n'est pas représenté ici.", 'Term extended until the election of 7 February 2027. The Senate is not shown here.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/National_Assembly_(Cameroon)')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

@@ -22,7 +22,7 @@ OM = {
         (("Partis politiques", "Political parties"), ("Aucun", "None"), ("Candidats indépendants", "Independent candidates")),
         (("Capitale", "Capital"), ("Mascate", "Muscat"), ("Environ 5 millions d'habitants, dont 40 % d'étrangers", "About 5 million people, 40% of them foreigners")),
     ],
-    "sections": secs("parlement", "partis"),
+    "sections": secs("partis"),
     "agenda": {
         "next": [
             {"d": ("Octobre 2027", "October 2027"), "h": ("Élections au Conseil de la Choura", "Shura Council election"), "p": ("Onzième mandat ; vote électronique, avec de nouvelles règles sur la place des femmes.", "Eleventh term; electronic voting, with new rules on women's representation.")},
@@ -65,6 +65,9 @@ OM = {
              "p": ("90 sièges ; aucune femme élue.", "90 seats; no women elected."), "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2023_Omani_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Conseil de la Choura', 'Consultative Assembly (Majlis al-Shura)'), 'meta': ('Élu le 29 octobre 2023', 'Elected on 29 October 2023'), 'rows': 5, 'groups': [['Ind.', ('Membres élus, sans parti', 'Elected members, non-partisan'), 90, '#8a6d3b']], 'note': ("Les partis politiques ne sont pas autorisés. Le Conseil d'État, nommé par le sultan, n'est pas représenté ici.", 'Political parties are not allowed. The State Council, appointed by the sultan, is not shown here.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/2023_Omani_general_election')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

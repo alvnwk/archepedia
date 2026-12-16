@@ -7,7 +7,7 @@ from c_dz import NAF
 
 D16 = ("16 décembre 2026", "16 December 2026")
 GOV_I = ("Les principales fonctions au 16 décembre 2026.", "The main offices on 16 December 2026.")
-S = secs("parlement", "lexique")
+S = secs("lexique")
 
 GY = {
     "name": ("Guyana", "Guyana"),
@@ -76,6 +76,9 @@ GY = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2025_Guyanese_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Assemblée nationale', 'National Assembly'), 'meta': ('Élue le 1er septembre 2025', 'Elected on 1 September 2025'), 'rows': 5, 'groups': [['PPP/C', ('Parti progressiste du peuple/Civique', "People's Progressive Party/Civic"), 36, '#d71920'], ['FGM', ('Forward Guyana Movement', 'Forward Guyana Movement'), 1, '#7b4ea3'], ['APNU', ("Partenariat pour l'unité nationale", 'A Partnership for National Unity'), 12, '#2e7d32'], ['WIN', ('We Invest in Nationhood', 'We Invest in Nationhood'), 16, '#1e5bc6']], 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/2025_Guyanese_general_election')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
@@ -160,6 +163,9 @@ SR = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2025_Surinamese_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Assemblée nationale', 'National Assembly'), 'meta': ('Élue le 25 mai 2025', 'Elected on 25 May 2025'), 'rows': 5, 'groups': [['NDP', ('Parti national démocratique', 'National Democratic Party'), 18, '#2e7d32'], ['ABOP', ('ABOP', 'ABOP'), 6, '#f39200'], ['NPS', ('Parti national du Suriname', 'National Party of Suriname'), 6, '#1b5e20'], ['Autres', ('PL, BEP, A20', 'PL, BEP, A20'), 4, '#8d6e63'], ['VHP', ('Parti progressiste de la réforme', 'Progressive Reform Party'), 17, '#ef6c00']], 'note': ("Le NDP gouverne avec l'ABOP, le NPS et les petits partis ; le VHP est dans l'opposition.", 'The NDP governs with ABOP, the NPS and the small parties; the VHP is in opposition.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/National_Assembly_(Suriname)')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
@@ -247,6 +253,9 @@ GL = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2025_Greenlandic_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Inatsisartut', 'Inatsisartut'), 'meta': ('Élu le 11 mars 2025', 'Elected on 11 March 2025'), 'rows': 4, 'groups': [['IA', ('Inuit Ataqatigiit', 'Inuit Ataqatigiit'), 7, '#c8102e'], ['S', ('Siumut', 'Siumut'), 4, '#e57373'], ['D', ('Demokraatit', 'Democrats'), 10, '#1e88e5'], ['A', ('Atassut', 'Atassut'), 2, '#0d47a1'], ['N', ('Naleraq', 'Naleraq'), 8, '#f39200']], 'note': ("Les Démocrates gouvernent avec IA, Siumut et Atassut ; Naleraq est dans l'opposition.", 'The Democrats govern with IA, Siumut and Atassut; Naleraq is in opposition.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/2025_Greenlandic_general_election')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
@@ -326,6 +335,9 @@ PG = {
         ],
         "src": [("Wikipédia, élections de 2022", "https://en.wikipedia.org/wiki/2022_Papua_New_Guinean_general_election")],
     },
+    "parl": {"chambers": [
+        {'name': ('Parlement national', 'National Parliament'), 'meta': ('Élu en juillet 2022', 'Elected in July 2022'), 'rows': 6, 'groups': [['Pangu', ('Pangu Pati', 'Pangu Pati'), 42, '#e3a12a'], ['Maj.', ('Autres partis et indépendants de la majorité', 'Other majority parties and independents'), 60, '#f2d07a'], ['Opp.', ('Opposition', 'Opposition'), 13, '#4a6fa5'], ['Vac.', ('Sièges vacants', 'Vacant seats'), 3, '#d5d0c6']], 'note': ('Composition actuelle, après de nombreux ralliements : la majorité réunit une vingtaine de partis.', 'Current composition, after many defections: the majority brings together some twenty parties.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

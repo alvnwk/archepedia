@@ -5,7 +5,7 @@ from common import ISSUES_I, secs
 D16 = ("16 décembre 2026", "16 December 2026")
 CAM = ("Amérique centrale", "Central America")
 GOV_I = ("Les principales fonctions au 16 décembre 2026.", "The main offices on 16 December 2026.")
-S = secs("parlement", "lexique")
+S = secs("lexique")
 
 GT = {
     "name": ("Guatemala", "Guatemala"),
@@ -77,6 +77,9 @@ GT = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2023_Guatemalan_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Congrès de la République', 'Congress of the Republic'), 'meta': ('Élu le 25 juin 2023', 'Elected on 25 June 2023'), 'rows': 7, 'groups': [['Semilla', ('Élus de Semilla', 'Semilla members'), 24, '#00a6a6'], ['Winaq', ('Winaq-URNG', 'Winaq-URNG'), 1, '#8e24aa'], ['UNE', ("Union nationale de l'espérance", 'National Unity of Hope'), 27, '#2e7d32'], ['Autres', ('Autres partis (13)', 'Other parties (13)'), 24, '#a7a9ac'], ['Cabal', ('Cabal', 'Cabal'), 18, '#ff8f00'], ['Valor', ('Valor', 'Valor'), 11, '#5d4037'], ['Viva', ('Viva', 'Viva'), 9, '#e53935'], ['Todos', ('Todos', 'Todos'), 6, '#1e88e5'], ['Vamos', ('Vamos', 'Vamos'), 40, '#0d47a1']], 'note': ('Les députés de Semilla siègent comme indépendants depuis la suspension du parti par la justice.', "Semilla's members sit as independents since the courts suspended the party."), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Congress_of_Guatemala')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
@@ -162,6 +165,9 @@ BZ = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2025_Belizean_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Chambre des représentants', 'House of Representatives'), 'meta': ('Élu le 12 mars 2025', 'Elected on 12 March 2025'), 'rows': 4, 'groups': [['PUP', ('Parti uni du peuple', "People's United Party"), 26, '#1e5bc6'], ['UDP', ('Parti démocratique uni', 'United Democratic Party'), 5, '#c8102e']], 'note': ("Le Sénat, nommé, n'est pas représenté ici.", 'The appointed Senate is not shown here.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/2025_Belizean_general_election')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
@@ -247,6 +253,9 @@ HN = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2025_Honduran_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Congrès national', 'National Congress'), 'meta': ('Élu le 30 novembre 2025', 'Elected on 30 November 2025'), 'rows': 6, 'groups': [['Libre', ('Liberté et refondation', 'Liberty and Refoundation'), 35, '#c2185b'], ['PINU', ('PINU', 'PINU'), 2, '#f39200'], ['PL', ('Parti libéral', 'Liberal Party'), 41, '#e53935'], ['DC', ('Démocratie chrétienne', 'Christian Democrats'), 1, '#7cb342'], ['PN', ('Parti national', 'National Party'), 49, '#1e5bc6']], 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/National_Congress_of_Honduras')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
@@ -335,6 +344,9 @@ SV = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2024_Salvadoran_presidential_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Assemblée législative', 'Legislative Assembly'), 'meta': ('Élue le 4 février 2024', 'Elected on 4 February 2024'), 'rows': 5, 'groups': [['Vamos', ('Vamos', 'Vamos'), 1, '#7b4ea3'], ['ARENA', ('ARENA', 'ARENA'), 2, '#1e5bc6'], ['PDC', ('Parti démocrate-chrétien', 'Christian Democratic Party'), 1, '#2e7d32'], ['PCN', ('Parti de concertation nationale', 'National Coalition Party'), 2, '#0d47a1'], ['NI', ('Nuevas Ideas', 'Nuevas Ideas'), 54, '#00b4c5']], 'note': ('Le PCN et le PDC votent généralement avec Nuevas Ideas.', 'The PCN and PDC usually vote with Nuevas Ideas.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Legislative_Assembly_of_El_Salvador')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
@@ -424,6 +436,9 @@ NI = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2021_Nicaraguan_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Assemblée nationale', 'National Assembly'), 'meta': ('Élue le 7 novembre 2021', 'Elected on 7 November 2021'), 'rows': 5, 'groups': [['FSLN', ('Front sandiniste', 'Sandinista National Liberation Front'), 76, '#c8102e'], ['Autres', ('ALN, PLI, APRE', 'ALN, PLI, APRE'), 5, '#a7a9ac'], ['PLC', ('Parti libéral constitutionnaliste', 'Constitutionalist Liberal Party'), 9, '#e53935']], 'note': ("Élections sans les principaux candidats d'opposition, emprisonnés ou exclus avant le vote.", 'Elections without the main opposition candidates, who were jailed or excluded before the vote.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/National_Assembly_(Nicaragua)')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
@@ -502,6 +517,9 @@ CR = {
         ],
         "src": [("Wikipédia, élections de 2026", "https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election")],
     },
+    "parl": {"chambers": [
+        {'name': ('Assemblée législative', 'Legislative Assembly'), 'meta': ('Élue le 1er février 2026', 'Elected on 1 February 2026'), 'rows': 5, 'groups': [['FA', ('Front large', 'Broad Front'), 7, '#f9a825'], ['PLN', ('Parti de libération nationale', 'National Liberation Party'), 17, '#2e7d32'], ['CAC', ('CAC', 'CAC'), 1, '#7b4ea3'], ['PUSC', ('Parti unité sociale-chrétienne', 'Social Christian Unity Party'), 1, '#1e5bc6'], ['PPSO', ('Parti Peuple souverain', "Sovereign People's Party"), 31, '#4a148c']], 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Legislative_Assembly_of_Costa_Rica')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
@@ -586,6 +604,9 @@ PA = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2024_Panamanian_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Assemblée nationale', 'National Assembly'), 'meta': ('Élue le 5 mai 2024', 'Elected on 5 May 2024'), 'rows': 5, 'groups': [['Vamos', ('Coalition Vamos (indépendants)', 'Vamos coalition (independents)'), 16, '#00a6a6'], ['Ind.', ('Autres indépendants', 'Other independents'), 5, '#a7a9ac'], ['MOCA', ('MOCA', 'MOCA'), 3, '#7cb342'], ['PRD', ('Parti révolutionnaire démocratique', 'Democratic Revolutionary Party'), 12, '#2e7d32'], ['PAN', ('Parti panameñiste', 'Panameñista Party'), 8, '#f9a825'], ['Autres', ('Autres partis', 'Other parties'), 2, '#8d6e63'], ['CD', ('Changement démocratique', 'Democratic Change'), 8, '#8e24aa'], ['Alianza', ('Alianza', 'Alianza'), 2, '#3949ab'], ['RM', ('Réaliser des objectifs', 'Realizing Goals'), 15, '#1e5bc6']], 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/National_Assembly_(Panama)')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

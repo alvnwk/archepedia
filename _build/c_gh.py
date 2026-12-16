@@ -23,7 +23,7 @@ GH = {
         (("Capitale", "Capital"), ("Accra", "Accra"), ("Environ 35 millions d'habitants", "About 35 million people")),
         (("Économie", "Economy"), ("Or, cacao, pétrole", "Gold, cocoa, oil"), ("Sortie d'une grave crise de la dette (2022)", "Recovering from a severe debt crisis (2022)")),
     ],
-    "sections": secs("parlement"),
+    "sections": secs(),
     "agenda": {
         "next": [
             {"d": ("7 décembre 2028", "7 December 2028"), "h": ("Élections générales", "General election"), "p": ("Président et députés. John Mahama, qui a déjà fait deux mandats (dont un incomplet), ne peut pas se représenter.", "President and MPs. John Mahama, who has already served two terms (one of them partial), cannot run again.")},
@@ -79,6 +79,9 @@ GH = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2024_Ghanaian_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Parlement', 'Parliament'), 'meta': ('Élu le 7 décembre 2024', 'Elected on 7 December 2024'), 'rows': 9, 'groups': [['NDC', ('Congrès national démocratique', 'National Democratic Congress'), 185, '#1a7f3c'], ['Ind.', ('Indépendants', 'Independents'), 4, '#a7a9ac'], ['NPP', ('Nouveau parti patriotique', 'New Patriotic Party'), 87, '#1e5bc6']], 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Parliament_of_Ghana')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

@@ -23,7 +23,7 @@ SG = {
         (("Population", "Population"), ("Environ 6 millions d'habitants", "About 6 million people"), ("Dont près de 30 % d'étrangers", "Nearly 30% of them foreign nationals")),
         (("Économie", "Economy"), ("Finance, commerce, port", "Finance, trade, port"), ("L'un des PIB par habitant les plus élevés au monde", "One of the world's highest GDPs per head")),
     ],
-    "sections": secs("parlement"),
+    "sections": secs(),
     "agenda": {
         "next": [
             {"d": ("Au plus tard 2030", "By 2030"), "h": ("Élections législatives", "General election"), "p": ("Le Parlement est élu pour cinq ans au plus ; le Premier ministre choisit la date.", "Parliament is elected for at most five years; the prime minister picks the date.")},
@@ -86,6 +86,9 @@ SG = {
              "src": [("Département des élections", "https://www.eld.gov.sg/")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Parlement', 'Parliament'), 'meta': ('Élu le 3 mai 2025', 'Elected on 3 May 2025'), 'rows': 6, 'groups': [['WP', ('Parti des travailleurs', "Workers' Party"), 12, '#3a5fcd'], ['NMP', ('Députés nommés, sans parti', 'Nominated MPs, non-partisan'), 9, '#a7a9ac'], ['PAP', ("Parti d'action populaire", "People's Action Party"), 86, '#d7191c'], ['Vac.', ('Siège vacant', 'Vacant seat'), 1, '#d5d0c6']], 'note': ("Le Parti des travailleurs compte 10 élus et 2 députés « hors circonscription » (NCMP) attribués aux meilleurs perdants de l'opposition.", "The Workers' Party has 10 elected MPs and 2 Non-Constituency MPs (NCMPs) given to the best-placed opposition losers."), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Parliament_of_Singapore')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

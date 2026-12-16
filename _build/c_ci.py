@@ -23,7 +23,7 @@ CI = {
         (("Capitale", "Capital"), ("Yamoussoukro (Abidjan, capitale économique)", "Yamoussoukro (Abidjan, economic capital)"), ("Environ 32 millions d'habitants", "About 32 million people")),
         (("Économie", "Economy"), ("Premier producteur mondial de cacao", "World's largest cocoa producer"), ("Croissance d'environ 6 % par an", "Growth of about 6% a year")),
     ],
-    "sections": secs("parlement"),
+    "sections": secs(),
     "agenda": {
         "next": [
             {"d": ("Octobre 2030", "October 2030"), "h": ("Élection présidentielle", "Presidential election"), "p": ("La question de la succession d'Alassane Ouattara, né en 1942, domine la vie politique.", "The question of who will succeed Alassane Ouattara, born in 1942, dominates political life.")},
@@ -85,6 +85,9 @@ CI = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2025_Ivorian_presidential_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Assemblée nationale', 'National Assembly'), 'meta': ('Élue le 27 décembre 2025', 'Elected on 27 December 2025'), 'rows': 9, 'groups': [['FPI', ('Front populaire ivoirien', 'Ivorian Popular Front'), 1, '#1e3f99'], ['PDCI', ('PDCI-RDA', 'PDCI-RDA'), 32, '#0f7a3b'], ['Autres', ('Autres partis', 'Other parties'), 2, '#8d6e63'], ['Ind.', ('Indépendants', 'Independents'), 24, '#a7a9ac'], ['RHDP', ('Rassemblement des houphouëtistes', 'Rally of Houphouëtists'), 196, '#f28c28']], 'note': ("Le Sénat n'est pas représenté ici.", 'The Senate is not shown here.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/2025_Ivorian_parliamentary_election')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

@@ -22,7 +22,7 @@ MN = {
         (("Capitale", "Capital"), ("Oulan-Bator", "Ulaanbaatar"), ("Près de la moitié des 3,5 millions d'habitants", "Nearly half of the 3.5 million people")),
         (("Économie", "Economy"), ("Charbon, cuivre, élevage", "Coal, copper, herding"), ("Mine d'Oyu Tolgoi", "Oyu Tolgoi mine")),
     ],
-    "sections": secs("parlement"),
+    "sections": secs(),
     "agenda": {
         "next": [
             {"d": ("Début 2027", "Early 2027"), "h": ("Présidentielle anticipée", "Early presidential election"), "p": ("La Constitution prévoit une élection dans les quatre mois ; le scrutin est annoncé pour le 25 février 2027. Le président est élu pour un mandat unique de six ans.", "The constitution requires an election within four months; the vote is reported for 25 February 2027. The president serves a single six-year term.")},
@@ -83,6 +83,9 @@ MN = {
              "p": ("Il obtient plus des deux tiers des voix.", "He won more than two-thirds of the vote."), "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2021_Mongolian_presidential_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ("Grand Khoural d'État", 'State Great Khural'), 'meta': ('Élu le 28 juin 2024', 'Elected on 28 June 2024'), 'rows': 6, 'groups': [['MPP', ('Parti du peuple mongol', "Mongolian People's Party"), 68, '#d71920'], ['CWG', ('Volonté civile–Verts', 'Civil Will–Green Party'), 4, '#3aaa35'], ['HUN', ('Parti HUN', 'HUN Party'), 8, '#f39200'], ['NC', ('Coalition nationale', 'National Coalition'), 4, '#7b4ea3'], ['DP', ('Parti démocrate', 'Democratic Party'), 42, '#1d4f9c']], 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

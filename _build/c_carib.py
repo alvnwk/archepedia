@@ -5,7 +5,7 @@ from c_cu import CAR
 
 D16 = ("16 décembre 2026", "16 December 2026")
 GOV_I = ("Les principales fonctions au 16 décembre 2026.", "The main offices on 16 December 2026.")
-S = secs("parlement", "lexique")
+S = secs("lexique")
 WEST = ("Un système parlementaire hérité du Royaume-Uni.", "A parliamentary system inherited from the United Kingdom.")
 
 
@@ -84,6 +84,10 @@ DO = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2024_Dominican_Republic_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Chambre des députés', 'Chamber of Deputies'), 'meta': ('Élue le 19 mai 2024', 'Elected on 19 May 2024'), 'rows': 7, 'groups': [['FP', ('Force du peuple', "People's Force"), 28, '#2e7d32'], ['PLD', ('Parti de la libération dominicaine', 'Dominican Liberation Party'), 13, '#8e24aa'], ['Autres', ('Autres', 'Others'), 3, '#a7a9ac'], ['Alliés', ('Alliés du PRM', 'PRM allies'), 6, '#80aee0'], ['PRM', ('Parti révolutionnaire moderne', 'Modern Revolutionary Party'), 140, '#1e5bc6']], 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Chamber_of_Deputies_of_the_Dominican_Republic')]},
+        {'name': ('Sénat', 'Senate'), 'meta': ('Élu le 19 mai 2024', 'Elected on 19 May 2024'), 'rows': 4, 'groups': [['FP', ('Force du peuple', "People's Force"), 3, '#2e7d32'], ['Ind.', ('Indépendant', 'Independent'), 1, '#a7a9ac'], ['Alliés', ('Alliés du PRM', 'PRM allies'), 2, '#80aee0'], ['PRM', ('Parti révolutionnaire moderne', 'Modern Revolutionary Party'), 26, '#1e5bc6']], 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Senate_of_the_Dominican_Republic')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
@@ -168,6 +172,9 @@ JM = {
              "src": [("The Star (Reuters)", "https://www.thestar.com.my/news/world/2025/09/09/jamaica039s-opposition-doubles-seats-in-final-election-tally")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Chambre des représentants', 'House of Representatives'), 'meta': ('Élu le 3 septembre 2025', 'Elected on 3 September 2025'), 'rows': 5, 'groups': [['PNP', ('Parti national du peuple', "People's National Party"), 28, '#f39200'], ['JLP', ('Parti travailliste jamaïcain', 'Jamaica Labour Party'), 35, '#2e7d32']], 'note': ("Le Sénat, nommé, n'est pas représenté ici.", 'The appointed Senate is not shown here.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/2025_Jamaican_general_election')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
@@ -247,6 +254,9 @@ BS = {
              "src": [("Al Jazeera", "https://www.aljazeera.com/amp/news/2026/5/13/philip-davis-and-progressive-liberal-party-win-general-election-in-bahamas")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ("Chambre d'assemblée", 'House of Assembly'), 'meta': ('Élu le 12 mai 2026', 'Elected on 12 May 2026'), 'rows': 4, 'groups': [['PLP', ('Parti libéral progressiste', 'Progressive Liberal Party'), 33, '#f2c14e'], ['FNM', ('Mouvement national libre', 'Free National Movement'), 8, '#c8102e']], 'note': ("D'après les résultats provisoires. Le Sénat, nommé, n'est pas représenté ici.", 'Based on provisional results. The appointed Senate is not shown here.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/2026_Bahamian_general_election')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
@@ -330,6 +340,9 @@ TT = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Chambre des représentants', 'House of Representatives'), 'meta': ('Élu le 28 avril 2025', 'Elected on 28 April 2025'), 'rows': 4, 'groups': [['UNC', ('Congrès national uni', 'United National Congress'), 26, '#f2c14e'], ['TPP', ('Parti populaire de Tobago', "Tobago People's Party"), 2, '#7b4ea3'], ['PNM', ('Mouvement national du peuple', "People's National Movement"), 13, '#c8102e']], 'note': ("Le Sénat, nommé, n'est pas représenté ici.", 'The appointed Senate is not shown here.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
@@ -369,7 +382,7 @@ DM = {
         (("Élections", "Elections"), ("16 décembre 2026", "16 December 2026"), ("Législatives anticipées", "Snap general election")),
         (("Capitale", "Capital"), ("Roseau", "Roseau"), ("Environ 72 000 habitants", "About 72,000 people")),
     ],
-    "sections": S,
+    "sections": secs("parlement", "lexique"),
     "agenda": {
         "next": [{"d": ("16 décembre 2026", "16 December 2026"), "h": ("Élections législatives anticipées", "Snap general election"), "p": ("Vote annoncé le 18 novembre ; candidatures déposées le 30 novembre. Observateurs du Commonwealth et de l'OEA présents.", "Vote announced on 18 November; nominations filed on 30 November. Commonwealth and OAS observers present.")}],
         "next_src": [("Jamaica Gleaner, 18 novembre 2026", "https://jamaica-gleaner.com/article/world-news/20261118/pm-names-december-16-date-general-election-dominica"), ("Caribbean National Weekly", "https://www.caribbeannationalweekly.com/posts/dominica-pm-roosevelt-skerrit-calls-early-general-election-for-december-16")],
@@ -483,6 +496,9 @@ LC = {
              "src": [("ElectionGuide (IFES)", "https://electionguide.org/elections/id/5005")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ("Chambre d'assemblée", 'House of Assembly'), 'meta': ('Élu le 1er décembre 2025', 'Elected on 1 December 2025'), 'rows': 3, 'groups': [['SLP', ('Parti travailliste de Sainte-Lucie', 'Saint Lucia Labour Party'), 14, '#c8102e'], ['Ind.', ('Indépendants alliés au gouvernement', 'Independents allied with the government'), 2, '#a7a9ac'], ['UWP', ('Parti uni des travailleurs', 'United Workers Party'), 1, '#f2c14e']], 'note': ("Le Sénat, nommé, n'est pas représenté ici.", 'The appointed Senate is not shown here.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/2025_Saint_Lucian_general_election')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

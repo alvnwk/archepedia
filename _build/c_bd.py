@@ -23,7 +23,7 @@ BD = {
         (("Capitale", "Capital"), ("Dacca", "Dhaka"), ("Environ 175 millions d'habitants", "About 175 million people")),
         (("Économie", "Economy"), ("Textile et confection", "Textiles and garments"), ("Deuxième exportateur mondial de vêtements", "World's second-largest garment exporter")),
     ],
-    "sections": secs("parlement"),
+    "sections": secs(),
     "agenda": {
         "next": [
             {"d": ("16-31 décembre 2026", "16-31 December 2026"), "h": ("Retour annoncé de Sheikh Hasina", "Sheikh Hasina's announced return"), "p": ("L'ancienne Première ministre dit vouloir rentrer avant la fin de l'année ; le gouvernement lui refuse ses documents de voyage et les forces de sécurité sont en alerte.", "The former prime minister says she wants to return before the end of the year; the government refuses her travel documents and the security forces are on alert."), "hot": True},
@@ -83,6 +83,9 @@ BD = {
              "src": [("Dhaka Tribune", "https://www.dhakatribune.com/bangladesh/election/403276/bnp-sweeps-with-209-seats-jamaat-gets-68-ncp-6")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Jatiya Sangsad', 'Jatiya Sangsad'), 'meta': ('Élu le 12 février 2026', 'Elected on 12 February 2026'), 'rows': 9, 'groups': [['Jamaat', ('Jamaat-e-Islami', 'Jamaat-e-Islami'), 76, '#2e7d32'], ['NCP', ('Parti national citoyen', 'National Citizen Party'), 8, '#e07b00'], ['Opp.', ("Autres partis d'opposition", 'Other opposition parties'), 4, '#8d6e63'], ['Autres', ('Non alignés', 'Crossbench'), 4, '#a7a9ac'], ['Ind.', ('Indépendants soutenant le gouvernement', 'Independents backing the government'), 7, '#90a4c8'], ['Alliés', ('Alliés du BNP', 'BNP allies'), 3, '#5c7fc0'], ['BNP', ('Parti nationaliste du Bangladesh', 'Bangladesh Nationalist Party'), 246, '#1f4e9c'], ['Vac.', ('Sièges vacants', 'Vacant seats'), 2, '#d5d0c6']], 'note': ("Composition actuelle, sièges réservés aux femmes compris. La Ligue Awami, interdite d'activité, n'a pas pu se présenter.", 'Current composition, including seats reserved for women. The Awami League, barred from political activity, could not stand.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Jatiya_Sangsad')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

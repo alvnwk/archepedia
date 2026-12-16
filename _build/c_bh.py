@@ -22,7 +22,7 @@ BH = {
         (("Partis politiques", "Political parties"), ("Interdits", "Not allowed"), ("Des « sociétés politiques » encadrées ; Al-Wefaq dissous en 2016", "Regulated \"political societies\"; Al-Wefaq dissolved in 2016")),
         (("Capitale", "Capital"), ("Manama", "Manama"), ("Environ 1,6 million d'habitants, plus de la moitié d'étrangers", "About 1.6 million people, more than half of them foreigners")),
     ],
-    "sections": secs("parlement", "partis"),
+    "sections": secs("partis"),
     "agenda": {
         "next": [
             {"d": ("Fin 2027", "Late 2027"), "h": ("Élections législatives", "Parliamentary election"), "p": ("Repoussées d'un an par l'ordre royal n° 13 de 2026 ; les conseils municipaux sont prolongés d'autant.", "Postponed by a year by Royal Order No. 13 of 2026; municipal councils are extended by the same period.")},
@@ -64,6 +64,9 @@ BH = {
              "p": ("Participation officielle de 73 % ; l'opposition dissoute appelait au boycott.", "Official turnout of 73%; the dissolved opposition called for a boycott."), "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2022_Bahraini_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Conseil des représentants', 'Council of Representatives'), 'meta': ('Élu les 12 et 19 novembre 2022', 'Elected on 12 and 19 November 2022'), 'rows': 4, 'groups': [['Ind.', ('Membres élus, sans parti', 'Elected members, non-partisan'), 40, '#ce1126']], 'note': ("Les grandes sociétés politiques d'opposition sont dissoutes depuis 2016-2017. Le Conseil consultatif, nommé par le roi, n'est pas représenté ici.", 'The main opposition political societies have been dissolved since 2016-2017. The Shura Council, appointed by the king, is not shown here.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/2022_Bahraini_general_election')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

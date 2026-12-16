@@ -23,7 +23,7 @@ TW = {
         (("Capitale", "Capital"), ("Taipei", "Taipei"), ("Environ 23 millions d'habitants", "About 23 million people")),
         (("Économie", "Economy"), ("Semi-conducteurs", "Semiconductors"), ("TSMC fabrique l'essentiel des puces les plus avancées", "TSMC makes most of the most advanced chips")),
     ],
-    "sections": secs("parlement"),
+    "sections": secs(),
     "agenda": {
         "next": [
             {"d": ("Janvier 2028", "January 2028"), "h": ("Présidentielle et législatives", "Presidential and parliamentary elections"), "p": ("Lai Ching-te peut briguer un second et dernier mandat ; le KMT et le TPP doivent dire s'ils s'allient.", "Lai Ching-te can seek a second and final term; the KMT and the TPP have to decide whether to join forces.")},
@@ -85,6 +85,9 @@ TW = {
              "src": [("Commission électorale centrale", "https://www.cec.gov.tw/english")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Yuan législatif', 'Legislative Yuan'), 'meta': ('Élu le 13 janvier 2024', 'Elected on 13 January 2024'), 'rows': 6, 'groups': [['DPP', ('Parti démocrate progressiste', 'Democratic Progressive Party'), 51, '#1b9431'], ['TPP', ('Parti du peuple taïwanais', "Taiwan People's Party"), 8, '#28c8c8'], ['Ind.', ('Indépendant (groupe KMT)', 'Independent (KMT caucus)'), 1, '#8fa8d8'], ['KMT', ('Kuomintang', 'Kuomintang'), 53, '#000095']], 'note': ('Le KMT et le TPP, alliés, disposent ensemble de la majorité.', 'The allied KMT and TPP hold a majority together.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Legislative_Yuan')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

@@ -23,7 +23,7 @@ UY = {
         (("Capitale", "Capital"), ("Montevideo", "Montevideo"), ("Environ 3,5 millions d'habitants", "About 3.5 million people")),
         (("Économie", "Economy"), ("Viande, soja, cellulose", "Beef, soy, pulp"), ("Électricité presque entièrement renouvelable", "Electricity almost entirely renewable")),
     ],
-    "sections": secs("parlement"),
+    "sections": secs(),
     "agenda": {
         "next": [
             {"d": ("Mai 2030", "May 2030"), "h": ("Élections départementales", "Departmental elections"), "p": ("Intendants et assemblées des 19 départements.", "Governors and assemblies of the 19 departments.")},
@@ -82,6 +82,10 @@ UY = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Chambre des représentants', 'Chamber of Representatives'), 'meta': ('Élue le 27 octobre 2024', 'Elected on 27 October 2024'), 'rows': 5, 'groups': [['FA', ('Front large', 'Broad Front'), 48, '#2a52be'], ['PI', ('Parti indépendant', 'Independent Party'), 1, '#7b4ea3'], ['PC', ('Parti Colorado', 'Colorado Party'), 17, '#c8102e'], ['PN', ('Parti national', 'National Party'), 29, '#5dade2'], ['CA', ('Cabildo Abierto', 'Cabildo Abierto'), 2, '#e3a12a'], ['IS', ('Identité souveraine', 'Sovereign Identity'), 2, '#555555']], 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Chamber_of_Representatives_of_Uruguay')]},
+        {'name': ('Sénat', 'Senate'), 'meta': ('Élu le 27 octobre 2024', 'Elected on 27 October 2024'), 'rows': 4, 'groups': [['FA', ('Front large', 'Broad Front'), 16, '#2a52be'], ['PC', ('Parti Colorado', 'Colorado Party'), 5, '#c8102e'], ['PN', ('Parti national', 'National Party'), 9, '#5dade2']], 'note': ('La vice-présidente de la République, Carolina Cosse, préside le Sénat et y vote.', 'The Vice-President, Carolina Cosse, presides over the Senate and votes in it.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Senate_of_Uruguay')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

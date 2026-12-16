@@ -22,7 +22,7 @@ KP = {
         (("Capitale", "Capital"), ("Pyongyang", "Pyongyang"), ("Environ 26 millions d'habitants dans le pays", "About 26 million people in the country")),
         (("Dans le monde", "In the world"), ("Sanctions de l'ONU", "UN sanctions"), ("Traité de défense avec la Russie depuis 2024", "Defence treaty with Russia since 2024")),
     ],
-    "sections": secs("parlement", "partis"),
+    "sections": secs("partis"),
     "agenda": {
         "next": [
             {"d": ("Fin décembre 2026", "Late December 2026"), "h": ("Plénum du Comité central", "Central Committee plenum"), "p": ("Le parti tient chaque année en fin d'année une réunion qui fixe les orientations de l'année suivante.", "The party holds a meeting at the end of every year that sets the next year's priorities.")},
@@ -68,6 +68,9 @@ KP = {
              "p": ("Un candidat par circonscription, présenté par le Front démocratique pour la réunification de la patrie.", "One candidate per district, put forward by the Democratic Front for the Reunification of the Fatherland."), "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2026_North_Korean_parliamentary_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Assemblée populaire suprême', "Supreme People's Assembly"), 'meta': ('Élue le 15 mars 2026', 'Elected on 15 March 2026'), 'rows': 11, 'groups': [['PTC', ('Parti du travail de Corée', "Workers' Party of Korea"), 671, '#c8102e'], ['Org.', ('Organisations sociales', 'Social organisations'), 10, '#e57373'], ['Alliés', ('Partis « amis » et organisations religieuses', '"Friendly" parties and religious organisations'), 6, '#f4a6a6']], 'note': ('Tous les candidats sont présentés par le Front démocratique pour la réunification de la patrie, dirigé par le Parti du travail ; une seule candidature par circonscription.', "All candidates are put forward by the Democratic Front for the Reunification of the Fatherland, led by the Workers' Party; one candidate per constituency."), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Supreme_People%27s_Assembly')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

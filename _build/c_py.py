@@ -23,7 +23,7 @@ PY = {
         (("Capitale", "Capital"), ("Asunción", "Asunción"), ("Environ 6,9 millions d'habitants dans le pays", "About 6.9 million people in the country")),
         (("Économie", "Economy"), ("Soja, viande, hydroélectricité", "Soy, beef, hydropower"), ("Barrages d'Itaipú (avec le Brésil) et de Yacyretá (avec l'Argentine)", "Itaipú (with Brazil) and Yacyretá (with Argentina) dams")),
     ],
-    "sections": secs("parlement"),
+    "sections": secs(),
     "agenda": {
         "next": [
             {"d": ("Avril 2028", "April 2028"), "h": ("Élections générales", "General election"), "p": ("Président, vice-président, Congrès et gouverneurs ; le président n'est pas rééligible.", "President, vice-president, Congress and governors; the president cannot be re-elected.")},
@@ -82,6 +82,10 @@ PY = {
              "src": [("Wikipédia", "https://en.wikipedia.org/wiki/2023_Paraguayan_general_election")]},
         ],
     },
+    "parl": {"chambers": [
+        {'name': ('Chambre des députés', 'Chamber of Deputies'), 'meta': ('Élue le 30 avril 2023', 'Elected on 30 April 2023'), 'rows': 5, 'groups': [['PLRA', ('Parti libéral radical authentique', 'Authentic Radical Liberal Party'), 22, '#1e5bc6'], ['PCN', ('Croisade nationale', 'National Crusade Party'), 4, '#f39200'], ['Autres', ('Autres partis', 'Other parties'), 6, '#8d6e63'], ['ANR', ('Parti Colorado (ANR)', 'Colorado Party (ANR)'), 48, '#c8102e']], 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Chamber_of_Deputies_of_Paraguay')]},
+        {'name': ('Sénat', 'Senate'), 'meta': ('Élu le 30 avril 2023', 'Elected on 30 April 2023'), 'rows': 4, 'groups': [['PLRA', ('Parti libéral radical authentique', 'Authentic Radical Liberal Party'), 7, '#1e5bc6'], ['PCN', ('Croisade nationale', 'National Crusade Party'), 2, '#f39200'], ['Autres', ('Autres partis', 'Other parties'), 6, '#8d6e63'], ['Ind.', ('Indépendants', 'Independents'), 6, '#a7a9ac'], ['ANR', ('Parti Colorado (ANR)', 'Colorado Party (ANR)'), 24, '#c8102e']], 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/Senate_of_Paraguay')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [
