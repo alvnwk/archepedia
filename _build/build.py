@@ -1311,7 +1311,7 @@ MAP_MICRO = {"andorra": (1.52, 42.51), "monaco": (7.42, 43.74), "san-marino": (1
 # pour être survolés à l'échelle du monde. (identifiant, (FR, EN), (longitude min, longitude max, latitude min, latitude max))
 MAP_ZOOMS = [
     ("balkans", ("Balkans", "Balkans"), (13, 30.5, 39, 47)),
-    ("caucasus", ("Caucase", "Caucasus"), (37.5, 52, 37.5, 44.5)),
+    ("caucasus", ("Caucase", "Caucasus"), (34.5, 55, 36, 46)),
     ("mideast", ("Moyen-Orient", "Middle East"), (32, 58, 20, 38)),
     ("wafrica", ("Afrique de l'Ouest", "West Africa"), (-18, 16, 3, 25)),
     ("seasia", ("Asie du Sud-Est", "Southeast Asia"), (92, 128, -9, 24)),
