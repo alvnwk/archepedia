@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "72"
+V = "73"
 
 
 def norm(t):
@@ -1917,6 +1917,10 @@ def frise_section(r, k):
             cand = base + ext if ext and base + ext not in ini.values() else f"{base}{n}"
         ini[q] = cand
     nums, cnt = {}, 0
+
+    def fzk(ln, q):
+        return f"fzk-{ln}-{q}"
+
     for ln, lab, rows, segs, ntr in all_segs:
         if not segs:
             continue
@@ -1937,11 +1941,11 @@ def frise_section(r, k):
                 mid = left + w / 2
                 alt = 1 if mid - lastnum < 1.6 and not alt_prev else 0
                 alt_prev, lastnum = alt, mid
-                sh.append(f'<li class="fz-seg" style="left:{left:.3f}%;width:{w:.3f}%;top:{ti * 34}px;background:{col}" title="{e(tip)}"></li>')
-                sh.append(f'<li class="fz-num" style="left:{mid:.3f}%;top:{ntr * 34 + alt * 12}px" aria-hidden="true">{cnt}</li>')
+                sh.append(f'<li class="fz-seg" style="left:{left:.3f}%;width:{w:.3f}%;top:{ti * 34}px;background:{col}" title="{e(tip)}"><a href="#{fzk(ln, x["p"])}" aria-label="{e(tip)}"></a></li>')
+                sh.append(f'<li class="fz-num" style="left:{mid:.3f}%;top:{ntr * 34 + alt * 12}px"><a href="#{fzk(ln, x["p"])}" tabindex="-1" aria-hidden="true">{cnt}</a></li>')
                 continue
             alt_prev = 0
-            sh.append(f'<li class="fz-seg" style="left:{left:.3f}%;width:{w:.3f}%;top:{ti * 34}px;background:{col};color:{fg}" title="{e(tip)}"><span>{e(txt)}</span></li>')
+            sh.append(f'<li class="fz-seg" style="left:{left:.3f}%;width:{w:.3f}%;top:{ti * 34}px;background:{col};color:{fg}" title="{e(tip)}"><a href="#{fzk(ln, x["p"])}" aria-label="{e(tip)}"><span>{e(txt)}</span></a></li>')
         has_num = any('class="fz-num"' in x for x in sh)
         segs = sh
         tracks = [0] * ntr
@@ -1960,14 +1964,15 @@ def frise_section(r, k):
     for ln, lab, rows, segs, ntr in all_segs:
         seen = list(dict.fromkeys(x["p"] for x, *_ in sorted(segs, key=lambda t: (t[1], t[0]["s"]))))
         if seen:
-            key += f'<div class="fz-kg"><h4>{e(lab)}</h4><ul class="clean fz-key">' + "".join(f'<li><b>{e(ini[q])}</b> : {e(pname(q))}{"".join(f" <sup class=fz-n>{n}</sup>" for n in nums.get((ln, q), []))}</li>' for q in seen) + "</ul></div>"
+            key += f'<div class="fz-kg"><h4>{e(lab)}</h4><ul class="clean fz-key">' + "".join(f'<li id="{fzk(ln, q)}"><b>{e(ini[q])}</b> : {e(pname(q))}{"".join(f" <sup class=fz-n>{n}</sup>" for n in nums.get((ln, q), []))}</li>' for q in seen) + "</ul></div>"
     since = int(t0)
-    intro = r.t((f"Qui a dirigé le pays depuis {since}{'' if since == 1945 else ' (création de la fonction ou premières données disponibles)'} : chaque barre est un mandat, marquée des initiales du dirigeant et colorée selon son parti. Les noms complets sont sous la frise.",
-                 f"Who has led the country since {since}{'' if since == 1945 else ' (creation of the office or earliest data available)'}: each bar is a term, marked with the leader's initials and coloured by their party. Full names are listed below the timeline."))
+    intro = r.t((f"Qui a dirigé le pays depuis {since}{'' if since == 1945 else ' (création de la fonction ou premières données disponibles)'} : chaque barre est un mandat, marquée des initiales du dirigeant et colorée selon son parti. Les noms complets sont sous la frise : cliquez sur un bloc pour y aller.",
+                 f"Who has led the country since {since}{'' if since == 1945 else ' (creation of the office or earliest data available)'}: each bar is a term, marked with the leader's initials and coloured by their party. Full names are listed below the timeline: click a bar to jump to them."))
     wd = f'https://www.wikidata.org/wiki/{c["q"]}'
     return f"""<section class="s" id="dirigeants"><div class="wrap">
   <h2 class="t">{r.t((f"Dirigeants depuis {since}", f"Leaders since {since}"))}</h2>
   <p class="intro">{intro}</p>
+  <p class="fz-hint" aria-hidden="true">{r.t(("Faites glisser la frise vers la gauche pour voir les années récentes. Touchez un bloc pour retrouver le nom.", "Swipe the timeline left to see recent years. Tap a bar to find the name."))}</p>
   <div class="fz"><div class="fz-in">{grid}{"".join(html_l)}<div class="fz-ax">{ticks}</div></div></div>
   <ul class="clean fz-leg">{leg}</ul>
   <div class="fz-keys">{key}</div>
