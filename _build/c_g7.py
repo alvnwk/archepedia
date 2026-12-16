@@ -63,7 +63,7 @@ G7 = {
              "text": ("Il a accueilli le sommet d'Évian en juin, son dernier en tant que président en exercice du G7 : son mandat s'achève en 2027.", "He hosted the Évian summit in June, his last as G7 president: his term ends in 2027."),
              "facts": [(("Présidence", "Presidency"), ("Jusqu'au 31 décembre 2026", "Until 31 December 2026"))]},
             {"role": ("Président des États-Unis, présidence 2027", "President of the United States, 2027 presidency"), "name": "Donald Trump", "photo": "Donald Trump",
-             "text": ("Il présidera le G7 en 2027, en plus du G20 qu'il accueille à Miami en décembre 2026.", "He will chair the G7 in 2027, on top of the G20 he hosts in Miami in December 2026."),
+             "text": ("Il présidera le G7 en 2027, après avoir accueilli le G20 à Miami en décembre 2026.", "He will chair the G7 in 2027, after hosting the G20 in Miami in December 2026."),
              "facts": [(("Présidence", "Presidency"), ("À partir du 1er janvier 2027", "From 1 January 2027"))]},
         ],
         "list_h": ("Les dirigeants du G7", "The G7 leaders"),

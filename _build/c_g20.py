@@ -2,11 +2,11 @@
 from common import D6, ISSUES_I
 from c_un import ORG
 from c_g7 import S
-D14 = ("14 décembre 2026", "14 December 2026")
+D16 = ("16 décembre 2026", "16 December 2026")
 
 G20 = {
     "name": ("G20", "G20"),
-    "date": D14,
+    "date": D16,
     "region": ORG,
     "own_titles": True,
     "desc": ("Le G20 en clair : 19 pays, l'UE et l'Union africaine, le sommet de Miami de décembre 2026 sans l'Afrique du Sud, la présidence britannique de 2027 et les grands dossiers. Archè, une création Nova Civic.",
@@ -17,7 +17,7 @@ G20 = {
     "facts": [
         (("Nature", "Nature"), ("Forum informel", "Informal forum"), ("Sans traité ni secrétariat permanent", "No treaty, no permanent secretariat")),
         (("Membres", "Members"), ("19 pays, l'UE et l'UA", "19 countries, the EU and the AU"), ("L'Union africaine est membre depuis 2023", "The African Union has been a member since 2023")),
-        (("Présidence 2026", "2026 presidency"), ("États-Unis", "United States"), ("Sommet de Miami, 14 et 15 décembre 2026", "Miami summit, 14 and 15 December 2026")),
+        (("Présidence 2026", "2026 presidency"), ("États-Unis", "United States"), ("Sommet de Miami, 14 et 15 décembre 2026 : déclaration de Doral", "Miami summit, 14 and 15 December 2026: Doral Declaration")),
         (("Présidence 2027", "2027 presidency"), ("Royaume-Uni", "United Kingdom"), ("Sommet de Manchester, 27 et 28 novembre 2027", "Manchester summit, 27 and 28 November 2027")),
         (("Décisions", "Decisions"), ("Par consensus", "By consensus"), ("Déclarations non contraignantes", "Non-binding statements")),
         (("Création", "Founded"), ("1999", "1999"), ("Sommets des dirigeants depuis 2008", "Leaders' summits since 2008")),
@@ -27,17 +27,17 @@ G20 = {
     "sections": S(("Les membres", "The members"), None, ("Sommets", "Summits")),
     "agenda": {
         "next": [
-            {"d": ("14-15 décembre 2026", "14-15 December 2026"), "h": ("Sommet de Miami", "Miami summit"), "p": ("Au Trump National Doral, propriété du président américain. L'Afrique du Sud n'est pas invitée ; la Pologne figure parmi les pays invités.", "At Trump National Doral, a property of the US President. South Africa is not invited; Poland is among the guest countries."), "hot": True},
             {"d": ("27-28 novembre 2027", "27-28 November 2027"), "h": ("Sommet de Manchester", "Manchester summit"), "p": ("Sous la présidence d'Andy Burnham, ancien maire du Grand Manchester.", "Under Andy Burnham, the former Mayor of Greater Manchester.")},
             {"d": ("2028", "2028"), "h": ("Présidence de la Corée du Sud", "South Korea's presidency"), "p": ("Séoul accueillera le sommet suivant.", "Seoul will host the following summit.")},
         ],
-        "next_src": [("Wikipédia, sommet de Miami", "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"), ("Wikipédia, liste des sommets", "https://en.wikipedia.org/wiki/List_of_G20_summits")],
+        "next_src": [("Wikipédia, liste des sommets", "https://en.wikipedia.org/wiki/List_of_G20_summits")],
         "news": [
+            {"d": ("14-15 décembre 2026", "14-15 December 2026"), "h": ("La déclaration de Doral adoptée", "Doral Declaration adopted"), "p": ("Le sommet de Miami s'achève sur une déclaration centrée sur la déréglementation, l'abondance énergétique, la souveraineté nationale et l'intelligence artificielle. Elle ne mentionne ni le climat ni l'Ukraine ; le Brésil ne l'a pas approuvée. L'Afrique du Sud n'était pas invitée. La présidence passe au Royaume-Uni.", "The Miami summit ends with a declaration focused on deregulation, energy abundance, national sovereignty and artificial intelligence. It mentions neither climate nor Ukraine; Brazil did not endorse it. South Africa was not invited. The presidency passes to the United Kingdom."), "hot": True},
             {"d": ("23 septembre 2026", "23 September 2026"), "h": ("Manchester choisie pour 2027", "Manchester chosen for 2027"), "p": ("Le gouvernement britannique confirme que la ville du Premier ministre accueillera les dirigeants.", "The British government confirms that the Prime Minister's home city will host the leaders.")},
             {"d": ("27 novembre 2025", "27 November 2025"), "h": ("L'Afrique du Sud écartée", "South Africa shut out"), "p": ("Donald Trump annonce qu'elle ne sera pas invitée en 2026, invoquant le sort des Afrikaners et un différend sur la passation de la présidence.", "Donald Trump says it will not be invited in 2026, citing the treatment of Afrikaners and a dispute over the handover of the presidency.")},
             {"d": ("Novembre 2025", "November 2025"), "h": ("Sommet de Johannesburg, sans les États-Unis", "Johannesburg summit, without the United States"), "p": ("Premier sommet du G20 en Afrique, boycotté par Washington.", "The first G20 summit in Africa, boycotted by Washington.")},
         ],
-        "src": [("Wikipédia, sommet de Miami", "https://en.wikipedia.org/wiki/2026_G20_Miami_summit")],
+        "src": [("E3G, 15 décembre 2026", "https://www.e3g.org/news/g20-summit-concludes-in-miami/"), ("ANI, 16 décembre 2026", "https://www.aninews.in/news/world/us/g20-leaders-adopt-doral-declaration-urge-deregulation-freer-trade-and-counter-terrorism-action20261216041309/"), ("TASS, déclaration sans l'Ukraine", "https://tass.com/world/2235863"), ("Wikipédia, sommet de Miami", "https://en.wikipedia.org/wiki/2026_G20_Miami_summit")],
     },
     "regime": {
         "intro": ("Comme le G7, le G20 n'est pas une organisation : c'est une suite de réunions préparées par la présidence de l'année.", "Like the G7, the G20 is not an organisation: it is a series of meetings prepared by that year's presidency."),
@@ -53,10 +53,10 @@ G20 = {
         "src": [("Wikipédia, G20", "https://en.wikipedia.org/wiki/G20")],
     },
     "gov": {
-        "intro": ("La présidence en exercice et la suivante au 14 décembre 2026.", "The current and next presidencies on 14 December 2026."),
+        "intro": ("La présidence 2026 et la suivante au 16 décembre 2026.", "The 2026 presidency and the next one on 16 December 2026."),
         "people": [
             {"role": ("Président des États-Unis, présidence 2026", "President of the United States, 2026 presidency"), "name": "Donald Trump", "photo": "Donald Trump",
-             "text": ("Il accueille le sommet dans son propre golf de Doral, en Floride, et en a exclu l'Afrique du Sud.", "He is hosting the summit at his own Doral golf resort in Florida, and has excluded South Africa."),
+             "text": ("Il a accueilli le sommet dans son propre golf de Doral, en Floride, sans l'Afrique du Sud, et l'a qualifié de « historiquement réussi ».", "He hosted the summit at his own Doral golf resort in Florida, without South Africa, and called it \"historically successful\"."),
              "facts": [(("Sommet", "Summit"), ("14 et 15 décembre 2026", "14 and 15 December 2026"))]},
             {"role": ("Premier ministre britannique, présidence 2027", "UK Prime Minister, 2027 presidency"), "name": "Andy Burnham", "photo": "Andy Burnham",
              "text": ("Premier ministre depuis juillet 2026. Il accueillera le sommet dans sa ville de Manchester.", "Prime Minister since July 2026. He will host the summit in his home city of Manchester."),
