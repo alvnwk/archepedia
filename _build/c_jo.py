@@ -80,7 +80,7 @@ JO = {
     "parties": {
         "intro": ("Des partis jeunes, souvent proches du pouvoir, face à une opposition islamiste organisée.", "Young parties, often close to the authorities, facing an organised Islamist opposition."),
         "list": [
-            (("Front d'action islamique", "Islamic Action Front"), "IAF", ("Islamiste, opposition", "Islamist, opposition"), ("Issu des Frères musulmans ; premier parti en 2024 et principale voix critique, notamment sur Gaza.", "Born of the Muslim Brotherhood; the largest party in 2024 and the main critical voice, especially on Gaza.")),
+            (("Parti Umma (ex-Front d'action islamique)", "Umma Party (formerly Islamic Action Front)"), "IAF", ("Islamiste, opposition", "Islamist, opposition"), ("Issu des Frères musulmans ; premier parti en 2024 sous le nom de Front d'action islamique, rebaptisé en 2026 ; principale voix critique, notamment sur Gaza.", "Born of the Muslim Brotherhood; the largest party in 2024 as the Islamic Action Front, renamed in 2026; the main critical voice, especially on Gaza.")),
             (("Parti de la Charte nationale (Mithaq)", "National Charter Party (Mithaq)"), "Mithaq", ("Centriste, loyaliste", "Centrist, loyalist"), ("Deuxième force, proche des institutions.", "The second force, close to the establishment.")),
             (("Eradah", "Eradah"), "Eradah", ("Centriste, loyaliste", "Centrist, loyalist"), ("Fondé en 2022, présent dans tout le pays.", "Founded in 2022, present across the country.")),
             (("Parti du progrès (Taqaddum)", "Progress Party (Taqaddum)"), "Taqaddum", ("Centre droit", "Centre-right"), ("Libéral sur l'économie.", "Economically liberal.")),

@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "67"
+V = "68"
 
 
 def norm(t):
@@ -291,6 +291,26 @@ def person(r, p, lead=False):
         {cr}</div>
     </article>
 """
+
+
+IDEO = json.loads((HERE / "ideologies.json").read_text(encoding="utf-8")) if (HERE / "ideologies.json").exists() else {}
+
+
+def ideo_html(r, slug, p):
+    """Idéologies principales d'un parti (infobox Wikipédia), en étiquettes."""
+    x = IDEO.get(f"{slug}|{p[0][1]}")
+    if not x:
+        return ""
+    tags = "".join(f"<li>{e(t)}</li>" for t in x[r.lang])
+
+    return f'<ul class="clean ideo" aria-label="{r.t(("Idéologies", "Ideologies"))}">{tags}</ul>'
+
+
+def ideo_note(r, slug, pa):
+    if not any(f"{slug}|{x[0][1]}" in IDEO for x in pa["list"]):
+        return ""
+    return ('<p class="src">' + r.t(("Idéologies : celles que retient l'encadré de l'article Wikipédia (en anglais) de chaque parti, avec l'intitulé de l'article français correspondant. Ce sont des repères, pas un jugement d'Archè.",
+                                     "Ideologies: those listed in the infobox of each party's English Wikipedia article. They are reference points, not a judgement by Archè.")) + "</p>")
 
 
 def cards(r, items, cls="grid3", card_cls="card"):
@@ -593,6 +613,13 @@ def country_page(slug, d, lang):
         sf = fdir / f"script.{lang}.html"
         if sf.exists():
             o.append(sf.read_text(encoding="utf-8"))
+        fr_parties = [k_.split("|", 1)[1] for k_ in IDEO if k_.startswith("france|")]
+        order = ["Parti communiste français", "La France insoumise", "Les Écologistes", "Parti socialiste", "Place publique", "Renaissance", "Mouvement démocrate",
+                 "Horizons", "Les Républicains", "Union des droites pour la République", "Rassemblement national", "Reconquête"]
+        if fr_parties:
+            I = json.dumps([IDEO.get(f"france|{n}", {}).get(lang, []) for n in order], ensure_ascii=False)
+            o.append("<script>(function(){var I=" + I + ";[].forEach.call(document.querySelectorAll('#parties .party'),function(c,i){var l=I[i];if(!l||!l.length)return;"
+                     "var u=document.createElement('ul');u.className='clean ideo';l.forEach(function(t){var li=document.createElement('li');li.textContent=t;u.appendChild(li)});c.appendChild(u)})})()</script>\n")
         o.append("</body>\n</html>\n")
         return path, "".join(o)
     # Regime
@@ -646,12 +673,12 @@ def country_page(slug, d, lang):
     # Parties
     pa = d.get("parties")
     if pa:
-      pc = "".join(f'<div class="card party"><span class="pos">{e(r.t(x[2]))}</span><h3>{e(r.t(x[0]))} <span style="font-weight:400;color:var(--mute)">{e(r.t(x[1]))}</span></h3><p>{e(r.t(x[3]))}</p></div>' for x in pa["list"])
+      pc = "".join(f'<div class="card party"><span class="pos">{e(r.t(x[2]))}</span><h3>{e(r.t(x[0]))} <span style="font-weight:400;color:var(--mute)">{e(r.t(x[1]))}</span></h3><p>{e(r.t(x[3]))}</p>{ideo_html(r, slug, x)}</div>' for x in pa["list"])
       o.append(f"""<section class="s" id="partis"><div class="wrap">
   <h2 class="t">{L('partis', 'parties')}</h2>
   <p class="intro">{e(r.t(pa['intro']))}</p>
   <div class="parties">{pc}</div>
-  {src(r, pa.get('src'))}
+  {src(r, pa.get('src'))}{ideo_note(r, slug, pa)}
 </div></section>
 """)
     # Elections
@@ -2958,7 +2985,7 @@ def election_country_page(lang, k, xs):
     # 4. Forces politiques
     pa = d.get("parties")
     if pa and pa.get("list"):
-        pc = "".join(f'<div class="card party"><span class="pos">{e(r.t(p_[2]))}</span><h3>{e(r.t(p_[0]))} <span style="font-weight:400;color:var(--mute)">{e(r.t(p_[1]))}</span></h3><p>{e(r.t(p_[3]))}</p></div>' for p_ in pa["list"])
+        pc = "".join(f'<div class="card party"><span class="pos">{e(r.t(p_[2]))}</span><h3>{e(r.t(p_[0]))} <span style="font-weight:400;color:var(--mute)">{e(r.t(p_[1]))}</span></h3><p>{e(r.t(p_[3]))}</p>{ideo_html(r, k, p_)}</div>' for p_ in pa["list"])
         o.append(f'<section class="s alt" id="forces"><div class="wrap">\n  <h2 class="t">{r.t(("Les forces politiques", "The political forces"))}</h2>\n  <p class="intro">{e(r.t(pa.get("intro", ("", ""))))}</p>\n  <div class="parties">{pc}</div>\n  {src(r, pa.get("src"))}\n</div></section>\n')
     # 5. Dernière élection
     if el.get("list"):

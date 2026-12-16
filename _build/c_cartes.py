@@ -72,7 +72,7 @@ ORIENT = {
     "thailand": ("d", "Anutin Charnvirakul, Bhumjaithai"),
     "new-zealand": ("cd", "Christopher Luxon, Parti national (affaires courantes)"),
     "kazakhstan": ("se", "Kassym-Jomart Tokaïev, soutenu par Adilet"),
-    "uzbekistan": ("se", "Shavkat Mirziyoïev, soutenu par le Parti libéral-démocrate"),
+    "uzbekistan": ("se", "Shavkat Mirziyoïev, soutenu par le Parti Nouvel Ouzbékistan"),
     "turkmenistan": ("se", "Serdar Berdimouhamedov, Parti démocratique (parti dominant)"),
     "kyrgyzstan": ("se", "Sadyr Japarov, sans étiquette"),
     "tajikistan": ("se", "Emomali Rahmon, Parti démocratique populaire (parti dominant)"),
@@ -192,7 +192,7 @@ ORIENT = {
     "papua-new-guinea": ("c", "James Marape, Pangu Pati"),
 }
 ORIENT_EN = {
-    "soutenu par le Parti libéral-démocrate": "backed by the Liberal Democratic Party", "Parti démocratique (parti dominant)": "Democratic Party (dominant party)", "Parti démocratique populaire (parti dominant)": "People's Democratic Party (dominant party)",
+    "soutenu par le Parti Nouvel Ouzbékistan": "backed by the New Uzbekistan Party", "Parti démocratique (parti dominant)": "Democratic Party (dominant party)", "Parti démocratique populaire (parti dominant)": "People's Democratic Party (dominant party)",
     "Parti uni du peuple": "People's United Party", "Parti national": "National Party", "Nouvelles idées (parti dominant)": "Nuevas Ideas (dominant party)", "Daniel Ortega et Rosario Murillo, Front sandiniste": "Daniel Ortega and Rosario Murillo, Sandinista Front", "Peuple souverain": "Sovereign People's Party", "Parti révolutionnaire moderne": "Modern Revolutionary Party", "Parti travailliste jamaïcain": "Jamaica Labour Party", "Parti libéral progressiste": "Progressive Liberal Party", "Congrès national uni": "United National Congress", "Parti travailliste de la Dominique": "Dominica Labour Party", "Parti travailliste de Sainte-Lucie": "Saint Lucia Labour Party", "Parti progressiste du peuple": "People's Progressive Party", "Parti national démocratique": "National Democratic Party",
     "pouvoir issu de l'armée (USDP)": "army-backed rule (USDP)", "gouvernement d'unité nationale (Est contrôlé par Haftar)": "Government of National Unity (east held by Haftar)",
     "Premier ministre de transition": "transitional prime minister", "RDPC (parti dominant)": "CPDM (dominant party)",

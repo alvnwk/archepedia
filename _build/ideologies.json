@@ -1,0 +1,6485 @@
+{
+"albania|Democratic Party": {
+"en": [
+"Conservatism",
+"Pro-Europeanism",
+"Anti-communism"
+],
+"fr": [
+"Conservatisme",
+"Européisme",
+"Anticommunisme"
+],
+"wp": "Democratic Party of Albania"
+},
+"albania|Social Democratic Party": {
+"en": [
+"Social democracy",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Européisme"
+],
+"wp": "Social Democratic Party of Albania"
+},
+"algeria|Democratic National Rally": {
+"en": [
+"Algerian nationalism",
+"Populism",
+"Liberal conservatism",
+"Economic liberalism"
+],
+"fr": [
+"Nationalisme algérien",
+"Populisme",
+"Conservatisme libéral",
+"Libéralisme économique"
+],
+"wp": "Democratic National Rally"
+},
+"algeria|Future Front": {
+"en": [
+"Algerian nationalism"
+],
+"fr": [
+"Nationalisme algérien"
+],
+"wp": "Future Front"
+},
+"algeria|Movement of Society for Peace": {
+"en": [
+"Islamism",
+"Islamic democracy",
+"Social conservatism",
+"Pan-Islamism"
+],
+"fr": [
+"Islamisme",
+"Démocratie islamique",
+"Conservatisme social",
+"Panislamisme"
+],
+"wp": "Movement of Society for Peace"
+},
+"algeria|National Construction Movement": {
+"en": [
+"Islamism",
+"Islamic democracy",
+"Populism",
+"Social conservatism"
+],
+"fr": [
+"Islamisme",
+"Démocratie islamique",
+"Populisme",
+"Conservatisme social"
+],
+"wp": "National Construction Movement"
+},
+"algeria|National Liberation Front": {
+"en": [
+"Algerian nationalism",
+"Arab nationalism",
+"Pan-Arabism",
+"Arab socialism"
+],
+"fr": [
+"Nationalisme algérien",
+"Nationalisme arabe",
+"Panarabisme",
+"Socialisme arabe"
+],
+"wp": "National Liberation Front (Algeria)"
+},
+"algeria|Socialist Forces Front": {
+"en": [
+"Social democracy",
+"Secularism",
+"Algerian nationalism",
+"Berberism"
+],
+"fr": [
+"Social-démocratie",
+"Sécularisme",
+"Nationalisme algérien",
+"Berbérisme"
+],
+"wp": "Socialist Forces Front"
+},
+"andorra|Andorra Endavant": {
+"en": [
+"Conservatism",
+"Populism",
+"Sovereigntism",
+"Euroscepticism"
+],
+"fr": [
+"Conservatisme",
+"Populisme",
+"Souverainisme",
+"Euroscepticisme"
+],
+"wp": "Andorra Forward"
+},
+"andorra|Committed Citizens": {
+"en": [
+"Social liberalism",
+"Localism",
+"Environmentalism"
+],
+"fr": [
+"Libéralisme social",
+"Localisme",
+"Environnementalisme"
+],
+"wp": "Committed Citizens"
+},
+"andorra|Concòrdia": {
+"en": [
+"Progressivism",
+"Environmentalism"
+],
+"fr": [
+"Progressisme",
+"Environnementalisme"
+],
+"wp": "Concord (political party)"
+},
+"andorra|Democrats for Andorra": {
+"en": [
+"Liberal conservatism",
+"Civic nationalism"
+],
+"fr": [
+"Conservatisme libéral",
+"Nationalisme civique"
+],
+"wp": "Democrats for Andorra"
+},
+"andorra|Social Democratic Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Social Democratic Party (Andorra)"
+},
+"argentina|La Libertad Avanza": {
+"en": [
+"Right-libertarianism",
+"Libertarian conservatism",
+"Ultraconservatism",
+"Right-wing populism"
+],
+"fr": [
+"Libertarianisme de droite",
+"Conservatisme libertarien",
+"Ultraconservatisme",
+"Populisme de droite"
+],
+"wp": "La Libertad Avanza"
+},
+"argentina|Radical Civic Union": {
+"en": [
+"Social liberalism",
+"Social democracy"
+],
+"fr": [
+"Libéralisme social",
+"Social-démocratie"
+],
+"wp": "Radical Civic Union"
+},
+"armenia|Armenia Alliance": {
+"en": [
+"Armenian nationalism",
+"Russophilia"
+],
+"fr": [
+"Nationalisme arménien",
+"Russophilie"
+],
+"wp": "Armenia Alliance"
+},
+"armenia|Armenian Revolutionary Federation": {
+"en": [
+"Armenian nationalism",
+"United Armenia"
+],
+"fr": [
+"Nationalisme arménien",
+"Arménie unie"
+],
+"wp": "Armenian Revolutionary Federation"
+},
+"armenia|Civil Contract": {
+"en": [
+"Liberalism",
+"Reformism",
+"Populism",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme",
+"Réformisme",
+"Populisme",
+"Européisme"
+],
+"wp": "Civil Contract (Armenia)"
+},
+"armenia|Strong Armenia": {
+"en": [
+"Conservatism"
+],
+"fr": [
+"Conservatisme"
+],
+"wp": "Strong Armenia"
+},
+"australia|Australian Greens": {
+"en": [
+"Green politics",
+"Progressivism",
+"Left-wing populism"
+],
+"fr": [
+"Écologisme",
+"Progressisme",
+"Populisme de gauche"
+],
+"wp": "Australian Greens"
+},
+"australia|Australian Labor Party": {
+"en": [
+"Social democracy",
+"Labourism"
+],
+"fr": [
+"Social-démocratie",
+"Travaillisme"
+],
+"wp": "Australian Labor Party"
+},
+"australia|Liberal Party": {
+"en": [
+"Liberal conservatism",
+"Conservatism",
+"Liberalism"
+],
+"fr": [
+"Conservatisme libéral",
+"Conservatisme",
+"Libéralisme"
+],
+"wp": "Liberal Party of Australia"
+},
+"australia|National Party": {
+"en": [
+"Agrarianism",
+"Conservatism"
+],
+"fr": [
+"Agrarisme",
+"Conservatisme"
+],
+"wp": "National Party of Australia"
+},
+"australia|One Nation": {
+"en": [
+"Hansonism",
+"Australian nationalism",
+"Right-wing populism"
+],
+"fr": [
+"Hansonisme",
+"Nationalisme australien",
+"Populisme de droite"
+],
+"wp": "One Nation"
+},
+"austria|Austrian People's Party": {
+"en": [
+"Christian democracy",
+"Liberal conservatism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme libéral"
+],
+"wp": "Austrian People's Party"
+},
+"austria|Freedom Party of Austria": {
+"en": [
+"Völkisch nationalism",
+"National conservatism",
+"Right-wing populism",
+"Euroscepticism"
+],
+"fr": [
+"Nationalisme völkisch",
+"Conservatisme national",
+"Populisme de droite",
+"Euroscepticisme"
+],
+"wp": "Freedom Party of Austria"
+},
+"austria|NEOS": {
+"en": [
+"Liberalism"
+],
+"fr": [
+"Libéralisme"
+],
+"wp": "NEOS (Austria)"
+},
+"austria|Social Democratic Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Social Democratic Party of Austria"
+},
+"austria|The Greens": {
+"en": [
+"Green politics",
+"Ecofeminism",
+"Progressivism"
+],
+"fr": [
+"Écologisme",
+"Écoféminisme",
+"Progressisme"
+],
+"wp": "The Greens (Austria)"
+},
+"azerbaijan|Azerbaijani Popular Front": {
+"en": [
+"Democracy",
+"Conservatism",
+"Anti-communism",
+"Anti-corruption"
+],
+"fr": [
+"Démocratie",
+"Conservatisme",
+"Anticommunisme",
+"Lutte contre la corruption"
+],
+"wp": "Azerbaijani Popular Front Party"
+},
+"azerbaijan|Musavat": {
+"en": [
+"Liberalism",
+"Civic nationalism"
+],
+"fr": [
+"Libéralisme",
+"Nationalisme civique"
+],
+"wp": "Musavat"
+},
+"azerbaijan|New Azerbaijan": {
+"en": [
+"Conservatism",
+"Statism",
+"Social market economy",
+"Azerbaijani nationalism"
+],
+"fr": [
+"Conservatisme",
+"Étatisme",
+"Économie sociale de marché",
+"Nationalisme azerbaïdjanais"
+],
+"wp": "New Azerbaijan Party"
+},
+"bahamas|Free National Movement": {
+"en": [
+"Conservatism"
+],
+"fr": [
+"Conservatisme"
+],
+"wp": "Free National Movement"
+},
+"bahamas|Progressive Liberal Party": {
+"en": [
+"Populism"
+],
+"fr": [
+"Populisme"
+],
+"wp": "Progressive Liberal Party"
+},
+"bangladesh|Awami League": {
+"en": [
+"Neoliberalism",
+"Economic liberalism",
+"Big tent",
+"Social democracy"
+],
+"fr": [
+"Néolibéralisme",
+"Libéralisme économique",
+"Attrape-tout",
+"Social-démocratie"
+],
+"wp": "Awami League"
+},
+"bangladesh|Bangladesh Nationalist Party": {
+"en": [
+"Conservatism",
+"Economic liberalism",
+"Neoliberalism",
+"Liberalism"
+],
+"fr": [
+"Conservatisme",
+"Libéralisme économique",
+"Néolibéralisme",
+"Libéralisme"
+],
+"wp": "Bangladesh Nationalist Party"
+},
+"bangladesh|National Citizen Party": {
+"en": [
+"Reformism",
+"Third Way",
+"Pluralism"
+],
+"fr": [
+"Réformisme",
+"Troisième voie",
+"Pluralisme"
+],
+"wp": "National Citizen Party"
+},
+"belarus|Belaya Rus": {
+"en": [
+"Big tent",
+"Left-conservatism",
+"Russophilia",
+"Pan-Slavism"
+],
+"fr": [
+"Attrape-tout",
+"Conservatisme de gauche",
+"Russophilie",
+"Panslavisme"
+],
+"wp": "Belaya Rus"
+},
+"belarus|Communist Party of Belarus": {
+"en": [
+"Communism",
+"Marxism–Leninism",
+"Left-conservatism",
+"Soviet patriotism"
+],
+"fr": [
+"Communisme",
+"Marxisme-léninisme",
+"Conservatisme de gauche",
+"Patriotisme soviétique"
+],
+"wp": "Communist Party of Belarus"
+},
+"belarus|Liberal Democratic Party": {
+"en": [
+"Right-wing populism",
+"Euroscepticism"
+],
+"fr": [
+"Populisme de droite",
+"Euroscepticisme"
+],
+"wp": "Liberal Democratic Party of Belarus"
+},
+"belarus|Republican Party of Labour and Justice": {
+"en": [
+"Democratic socialism",
+"Social democracy",
+"Euroscepticism"
+],
+"fr": [
+"Socialisme démocratique",
+"Social-démocratie",
+"Euroscepticisme"
+],
+"wp": "Republican Party of Labour and Justice"
+},
+"belgium|Christian Democratic and Flemish": {
+"en": [
+"Christian democracy",
+"Social conservatism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme social"
+],
+"wp": "Christian Democratic and Flemish"
+},
+"belgium|Les Engagés": {
+"en": [
+"Social liberalism"
+],
+"fr": [
+"Libéralisme social"
+],
+"wp": "Les Engagés"
+},
+"belgium|New Flemish Alliance": {
+"en": [
+"Flemish nationalism",
+"Liberal conservatism"
+],
+"fr": [
+"Nationalisme flamand",
+"Conservatisme libéral"
+],
+"wp": "New Flemish Alliance"
+},
+"belgium|Reformist Movement": {
+"en": [
+"Liberalism"
+],
+"fr": [
+"Libéralisme"
+],
+"wp": "Reformist Movement"
+},
+"belgium|Socialist Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Socialist Party (Belgium)"
+},
+"belgium|Vlaams Belang": {
+"en": [
+"Flemish Movement",
+"Right-wing populism",
+"Euroscepticism"
+],
+"fr": [
+"Mouvement flamand",
+"Populisme de droite",
+"Euroscepticisme"
+],
+"wp": "Vlaams Belang"
+},
+"belgium|Workers' Party of Belgium": {
+"en": [
+"Marxism",
+"Socialism",
+"Marxism–Leninism",
+"Marxism–Leninism–Maoism"
+],
+"fr": [
+"Marxisme",
+"Socialisme",
+"Marxisme-léninisme",
+"Marxisme-léninisme-maoïsme"
+],
+"wp": "Workers' Party of Belgium"
+},
+"belize|People's United Party": {
+"en": [
+"Christian democracy",
+"Social democracy",
+"Nationalism",
+"Republicanism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Social-démocratie",
+"Nationalisme",
+"Républicanisme"
+],
+"wp": "People's United Party"
+},
+"belize|United Democratic Party": {
+"en": [
+"Conservatism"
+],
+"fr": [
+"Conservatisme"
+],
+"wp": "United Democratic Party (Belize)"
+},
+"bolivia|Christian Democratic Party": {
+"en": [
+"Conservatism",
+"Decentralization",
+"Third Way"
+],
+"fr": [
+"Conservatisme",
+"Décentralisation",
+"Troisième voie"
+],
+"wp": "Christian Democratic Party (Bolivia)"
+},
+"bolivia|Libre (Free Alliance)": {
+"en": [
+"Conservative liberalism",
+"Neoliberalism"
+],
+"fr": [
+"Libéralisme conservateur",
+"Néolibéralisme"
+],
+"wp": "Libre (Bolivia)"
+},
+"bolivia|Movement for Socialism": {
+"en": [
+"Democratic socialism",
+"Left-wing populism",
+"Indigenism",
+"Left-wing nationalism"
+],
+"fr": [
+"Socialisme démocratique",
+"Populisme de gauche",
+"Indigénisme",
+"Nationalisme de gauche"
+],
+"wp": "Movimiento al Socialismo"
+},
+"bolivia|Unity": {
+"en": [
+"Populism",
+"Economic liberalism"
+],
+"fr": [
+"Populisme",
+"Libéralisme économique"
+],
+"wp": "Unity (Bolivia)"
+},
+"bosnia|Alliance of Independent Social Democrats": {
+"en": [
+"Social democracy",
+"Populism",
+"Left-conservatism",
+"Serbian nationalism"
+],
+"fr": [
+"Social-démocratie",
+"Populisme",
+"Conservatisme de gauche",
+"Nationalisme serbe"
+],
+"wp": "Alliance of Independent Social Democrats"
+},
+"bosnia|Croatian Democratic Union of BiH": {
+"en": [
+"Conservatism",
+"Christian democracy",
+"Croatian nationalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Conservatisme",
+"Démocratie chrétienne",
+"Nationalisme croate",
+"Européisme"
+],
+"wp": "Croatian Democratic Union of Bosnia and Herzegovina"
+},
+"bosnia|Party of Democratic Action": {
+"en": [
+"Bosniak nationalism",
+"Conservatism",
+"Pro-Europeanism",
+"Big tent"
+],
+"fr": [
+"Nationalisme bosniaque",
+"Conservatisme",
+"Européisme",
+"Attrape-tout"
+],
+"wp": "Party of Democratic Action"
+},
+"bosnia|People and Justice": {
+"en": [
+"Liberal conservatism",
+"Pro-Europeanism",
+"Atlanticism"
+],
+"fr": [
+"Conservatisme libéral",
+"Européisme",
+"Atlantisme"
+],
+"wp": "People and Justice"
+},
+"bosnia|Serb Democratic Party": {
+"en": [
+"Serbian nationalism",
+"Conservatism",
+"Euroscepticism"
+],
+"fr": [
+"Nationalisme serbe",
+"Conservatisme",
+"Euroscepticisme"
+],
+"wp": "Serb Democratic Party (Bosnia and Herzegovina)"
+},
+"bosnia|Social Democratic Party": {
+"en": [
+"Social democracy",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Européisme"
+],
+"wp": "Social Democratic Party of Bosnia and Herzegovina"
+},
+"brazil|Liberal Party": {
+"en": [
+"Bolsonarism",
+"National conservatism",
+"Conservatism",
+"Right-wing populism"
+],
+"fr": [
+"Bolsonarisme",
+"Conservatisme national",
+"Conservatisme",
+"Populisme de droite"
+],
+"wp": "Liberal Party (Brazil)"
+},
+"brazil|Workers' Party": {
+"en": [
+"Social democracy",
+"Social liberalism",
+"Progressivism",
+"Populism"
+],
+"fr": [
+"Social-démocratie",
+"Libéralisme social",
+"Progressisme",
+"Populisme"
+],
+"wp": "Workers' Party (Brazil)"
+},
+"brunei|Brunei People's Party": {
+"en": [
+"Left-wing nationalism",
+"Malay nationalism",
+"Anti-colonial nationalism"
+],
+"fr": [
+"Nationalisme de gauche",
+"Nationalisme malais",
+"Nationalisme anticolonial"
+],
+"wp": "Brunei People's Party"
+},
+"brunei|National Development Party": {
+"en": [
+"Ultra-royalism",
+"Melayu Islam Beraja",
+"Political Islam",
+"Ketuanan Melayu"
+],
+"fr": [
+"Ultraroyalisme",
+"Monarchie islamique malaise (MIB)",
+"Islam politique",
+"Suprématie malaise (Ketuanan Melayu)"
+],
+"wp": "National Development Party (Brunei)"
+},
+"bulgaria|GERB-SDS": {
+"en": [
+"Conservatism",
+"Populism",
+"Pro-Europeanism"
+],
+"fr": [
+"Conservatisme",
+"Populisme",
+"Européisme"
+],
+"wp": "GERB–SDS"
+},
+"bulgaria|Movement for Rights and Freedoms": {
+"en": [
+"Liberal conservatism",
+"Minority interests"
+],
+"fr": [
+"Conservatisme libéral",
+"Défense des minorités"
+],
+"wp": "Movement for Rights and Freedoms"
+},
+"bulgaria|Progressive Bulgaria": {
+"en": [
+"Left-wing populism",
+"Left-wing nationalism",
+"Social conservatism",
+"Social democracy"
+],
+"fr": [
+"Populisme de gauche",
+"Nationalisme de gauche",
+"Conservatisme social",
+"Social-démocratie"
+],
+"wp": "Progressive Bulgaria"
+},
+"bulgaria|Revival": {
+"en": [
+"Ultranationalism",
+"National conservatism",
+"Right-wing populism",
+"Euroscepticism"
+],
+"fr": [
+"Ultranationalisme",
+"Conservatisme national",
+"Populisme de droite",
+"Euroscepticisme"
+],
+"wp": "Revival (Bulgaria)"
+},
+"bulgaria|We Continue the Change - Democratic Bulgaria": {
+"en": [
+"Liberalism",
+"Anti-corruption",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme",
+"Lutte contre la corruption",
+"Européisme"
+],
+"wp": ":We Continue the Change – Democratic Bulgaria"
+},
+"burkina-faso|Congress for Democracy and Progress": {
+"en": [
+"Social democracy",
+"Social liberalism"
+],
+"fr": [
+"Social-démocratie",
+"Libéralisme social"
+],
+"wp": "Congress for Democracy and Progress"
+},
+"burkina-faso|People's Movement for Progress": {
+"en": [
+"Social democracy",
+"Progressivism"
+],
+"fr": [
+"Social-démocratie",
+"Progressisme"
+],
+"wp": "People's Movement for Progress"
+},
+"burkina-faso|Union for Progress and Change": {
+"en": [
+"Big tent",
+"Liberal democracy"
+],
+"fr": [
+"Attrape-tout",
+"Démocratie libérale"
+],
+"wp": "Union for Progress and Reform"
+},
+"cameroon|Cameroon National Salvation Front": {
+"en": [
+"Economic liberalism"
+],
+"fr": [
+"Libéralisme économique"
+],
+"wp": "Cameroon National Salvation Front"
+},
+"cameroon|Cameroon People's Democratic Movement": {
+"en": [
+"Nationalism",
+"Populism",
+"Social conservatism",
+"Economic liberalism"
+],
+"fr": [
+"Nationalisme",
+"Populisme",
+"Conservatisme social",
+"Libéralisme économique"
+],
+"wp": "Cameroon People's Democratic Movement"
+},
+"cameroon|Social Democratic Front": {
+"en": [
+"Social democracy",
+"Federalism"
+],
+"fr": [
+"Social-démocratie",
+"Fédéralisme"
+],
+"wp": "Social Democratic Front (Cameroon)"
+},
+"canada|Bloc Québécois": {
+"en": [
+"Quebec nationalism",
+"Social democracy",
+"Quebec sovereignty movement",
+"Regionalism"
+],
+"fr": [
+"Nationalisme québécois",
+"Social-démocratie",
+"Souverainisme québécois",
+"Régionalisme"
+],
+"wp": "Bloc Québécois"
+},
+"canada|Conservative Party of Canada": {
+"en": [
+"Conservatism",
+"Economic liberalism"
+],
+"fr": [
+"Conservatisme",
+"Libéralisme économique"
+],
+"wp": "Conservative Party of Canada"
+},
+"canada|Green Party of Canada": {
+"en": [
+"Green politics"
+],
+"fr": [
+"Écologisme"
+],
+"wp": "Green Party of Canada"
+},
+"canada|Liberal Party of Canada": {
+"en": [
+"Liberalism",
+"Social liberalism"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme social"
+],
+"wp": "Liberal Party of Canada"
+},
+"canada|New Democratic Party": {
+"en": [
+"Social democracy",
+"Democratic socialism"
+],
+"fr": [
+"Social-démocratie",
+"Socialisme démocratique"
+],
+"wp": "New Democratic Party"
+},
+"chile|Chile Vamos (UDI, RN, Evópoli)": {
+"en": [
+"Conservatism",
+"Liberal conservatism",
+"Economic liberalism"
+],
+"fr": [
+"Conservatisme",
+"Conservatisme libéral",
+"Libéralisme économique"
+],
+"wp": "Chile Vamos"
+},
+"chile|Communist Party": {
+"en": [
+"Communism",
+"Left-wing populism",
+"Marxism–Leninism"
+],
+"fr": [
+"Communisme",
+"Populisme de gauche",
+"Marxisme-léninisme"
+],
+"wp": "Communist Party of Chile"
+},
+"chile|Party of the People": {
+"en": [
+"Populism",
+"Big tent",
+"Anti-establishment",
+"E-democracy"
+],
+"fr": [
+"Populisme",
+"Attrape-tout",
+"Antisystème",
+"Démocratie électronique"
+],
+"wp": "Party of the People (Chile)"
+},
+"chile|Republican Party": {
+"en": [
+"National conservatism",
+"Economic liberalism",
+"Right-wing populism",
+"Pinochetism"
+],
+"fr": [
+"Conservatisme national",
+"Libéralisme économique",
+"Populisme de droite",
+"Pinochétisme"
+],
+"wp": "Republican Party of Chile"
+},
+"china|China Democratic League": {
+"en": [
+"Socialism with Chinese characteristics",
+"Big tent",
+"Centrism"
+],
+"fr": [
+"Socialisme aux caractéristiques chinoises",
+"Attrape-tout",
+"Centrisme"
+],
+"wp": "China Democratic League"
+},
+"china|Chinese Communist Party": {
+"en": [
+"Communism",
+"Marxism–Leninism"
+],
+"fr": [
+"Communisme",
+"Marxisme-léninisme"
+],
+"wp": "Chinese Communist Party"
+},
+"china|Jiusan Society": {
+"en": [
+"Socialism with Chinese characteristics"
+],
+"fr": [
+"Socialisme aux caractéristiques chinoises"
+],
+"wp": "Jiusan Society"
+},
+"china|Revolutionary Committee of the Kuomintang": {
+"en": [
+"Socialism with Chinese characteristics"
+],
+"fr": [
+"Socialisme aux caractéristiques chinoises"
+],
+"wp": "Revolutionary Committee of the Chinese Kuomintang"
+},
+"colombia|Conservative Party": {
+"en": [
+"Conservatism",
+"Christian democracy",
+"Neoliberalism"
+],
+"fr": [
+"Conservatisme",
+"Démocratie chrétienne",
+"Néolibéralisme"
+],
+"wp": "Colombian Conservative Party"
+},
+"colombia|Democratic Centre": {
+"en": [
+"Conservatism",
+"Economic liberalism",
+"Right-wing populism"
+],
+"fr": [
+"Conservatisme",
+"Libéralisme économique",
+"Populisme de droite"
+],
+"wp": "Democratic Centre (Colombia)"
+},
+"colombia|Historic Pact": {
+"en": [
+"Progressivism"
+],
+"fr": [
+"Progressisme"
+],
+"wp": "Historic Pact"
+},
+"colombia|Liberal Party": {
+"en": [
+"Liberalism",
+"Social liberalism",
+"Social democracy",
+"Classical liberalism"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme social",
+"Social-démocratie",
+"Libéralisme classique"
+],
+"wp": "Colombian Liberal Party"
+},
+"congo|Congolese Party of Labour": {
+"en": [
+"Social democracy",
+"Communism",
+"Marxism–Leninism"
+],
+"fr": [
+"Social-démocratie",
+"Communisme",
+"Marxisme-léninisme"
+],
+"wp": "Congolese Party of Labour"
+},
+"congo|Pan-African Union for Social Democracy": {
+"en": [
+"Social democracy",
+"Pan-Africanism"
+],
+"fr": [
+"Social-démocratie",
+"Panafricanisme"
+],
+"wp": "Pan-African Union for Social Democracy"
+},
+"congo|Union of Humanist Democrats": {
+"en": [
+"Liberalism",
+"Conservatism"
+],
+"fr": [
+"Libéralisme",
+"Conservatisme"
+],
+"wp": "Union of Humanist Democrats-Yuki"
+},
+"costa-rica|Broad Front": {
+"en": [
+"Democratic socialism",
+"Socialism of the 21st century",
+"Social democracy",
+"Progressivism"
+],
+"fr": [
+"Socialisme démocratique",
+"Socialisme du XXIe siècle",
+"Social-démocratie",
+"Progressisme"
+],
+"wp": "Broad Front (Costa Rica)"
+},
+"costa-rica|National Liberation Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "National Liberation Party (Costa Rica)"
+},
+"costa-rica|Sovereign People's Party": {
+"en": [
+"Right-wing populism",
+"Conservatism"
+],
+"fr": [
+"Populisme de droite",
+"Conservatisme"
+],
+"wp": "Sovereign People's Party (Costa Rica)"
+},
+"croatia|Croatian Democratic Union": {
+"en": [
+"Conservatism",
+"Christian democracy"
+],
+"fr": [
+"Conservatisme",
+"Démocratie chrétienne"
+],
+"wp": "Croatian Democratic Union"
+},
+"croatia|Homeland Movement": {
+"en": [
+"Croatian nationalism",
+"National conservatism",
+"Social conservatism",
+"Right-wing populism"
+],
+"fr": [
+"Nationalisme croate",
+"Conservatisme national",
+"Conservatisme social",
+"Populisme de droite"
+],
+"wp": "Homeland Movement (Croatia)"
+},
+"croatia|Independent Democratic Serb Party": {
+"en": [
+"Social democracy",
+"Social liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Libéralisme social",
+"Européisme"
+],
+"wp": "Independent Democratic Serb Party"
+},
+"croatia|Social Democratic Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Social Democratic Party of Croatia"
+},
+"croatia|The Bridge": {
+"en": [
+"National conservatism",
+"Right-wing populism",
+"Economic liberalism",
+"Social conservatism"
+],
+"fr": [
+"Conservatisme national",
+"Populisme de droite",
+"Libéralisme économique",
+"Conservatisme social"
+],
+"wp": "The Bridge (Croatia)"
+},
+"croatia|We Can!": {
+"en": [
+"Green politics",
+"Progressivism",
+"Eco-socialism",
+"Social democracy"
+],
+"fr": [
+"Écologisme",
+"Progressisme",
+"Écosocialisme",
+"Social-démocratie"
+],
+"wp": "We Can! (Croatia)"
+},
+"cyprus|ALMA - Citizens for Cyprus": {
+"en": [
+"Centrism",
+"Reformism",
+"Anti-corruption",
+"Pro-Europeanism"
+],
+"fr": [
+"Centrisme",
+"Réformisme",
+"Lutte contre la corruption",
+"Européisme"
+],
+"wp": ":ALMA – Citizens for Cyprus"
+},
+"cyprus|Democratic Party": {
+"en": [
+"Centrism",
+"Greek Cypriot nationalism"
+],
+"fr": [
+"Centrisme",
+"Nationalisme chypriote grec"
+],
+"wp": "Democratic Party (Cyprus)"
+},
+"cyprus|Democratic Rally": {
+"en": [
+"Christian democracy",
+"Liberal conservatism",
+"Pro-Europeanism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme libéral",
+"Européisme"
+],
+"wp": "Democratic Rally"
+},
+"cyprus|National Popular Front": {
+"en": [
+"Ultranationalism",
+"Euroscepticism",
+"Metaxism",
+"Neo-Nazism"
+],
+"fr": [
+"Ultranationalisme",
+"Euroscepticisme",
+"Métaxisme",
+"Néonazisme"
+],
+"wp": "ELAM (Cyprus)"
+},
+"cyprus|Progressive Party of Working People": {
+"en": [
+"Communism",
+"Marxism–Leninism",
+"Cypriotism",
+"Federalism"
+],
+"fr": [
+"Communisme",
+"Marxisme-léninisme",
+"Chypriotisme",
+"Fédéralisme"
+],
+"wp": "Progressive Party of Working People"
+},
+"czechia|Freedom and Direct Democracy": {
+"en": [
+"Nationalism",
+"Neo-fascism",
+"Right-wing populism",
+"Euroscepticism"
+],
+"fr": [
+"Nationalisme",
+"Néofascisme",
+"Populisme de droite",
+"Euroscepticisme"
+],
+"wp": "Freedom and Direct Democracy"
+},
+"czechia|Mayors and Independents": {
+"en": [
+"Localism",
+"Liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Localisme",
+"Libéralisme",
+"Européisme"
+],
+"wp": "Mayors and Independents"
+},
+"czechia|Motorists for Themselves": {
+"en": [
+"Right-wing populism",
+"National conservatism",
+"Anti-environmentalism",
+"Euroscepticism"
+],
+"fr": [
+"Populisme de droite",
+"Conservatisme national",
+"Anti-écologisme",
+"Euroscepticisme"
+],
+"wp": "Motorists for Themselves"
+},
+"czechia|Pirate Party": {
+"en": [
+"Pirate politics",
+"Liberalism",
+"Social liberalism",
+"Progressivism"
+],
+"fr": [
+"Mouvement pirate",
+"Libéralisme",
+"Libéralisme social",
+"Progressisme"
+],
+"wp": "Czech Pirate Party"
+},
+"denmark|Conservatives": {
+"en": [
+"Conservatism",
+"Liberal conservatism",
+"Social conservatism",
+"Green conservatism"
+],
+"fr": [
+"Conservatisme",
+"Conservatisme libéral",
+"Conservatisme social",
+"Conservatisme vert"
+],
+"wp": "Conservative People's Party (Denmark)"
+},
+"denmark|Danish People's Party": {
+"en": [
+"Danish nationalism",
+"National conservatism",
+"Right-wing populism"
+],
+"fr": [
+"Nationalisme danois",
+"Conservatisme national",
+"Populisme de droite"
+],
+"wp": "Danish People's Party"
+},
+"denmark|Green Left (SF)": {
+"en": [
+"Democratic socialism",
+"Green politics",
+"Popular socialism"
+],
+"fr": [
+"Socialisme démocratique",
+"Écologisme",
+"Socialisme populaire"
+],
+"wp": "Green Left (Denmark)"
+},
+"denmark|Liberal Alliance": {
+"en": [
+"Classical liberalism",
+"Right-libertarianism"
+],
+"fr": [
+"Libéralisme classique",
+"Libertarianisme de droite"
+],
+"wp": "Liberal Alliance (Denmark)"
+},
+"denmark|Moderates": {
+"en": [
+"Liberalism"
+],
+"fr": [
+"Libéralisme"
+],
+"wp": "Moderates (Denmark)"
+},
+"denmark|Social Democrats": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Social Democrats (Denmark)"
+},
+"denmark|Venstre": {
+"en": [
+"Conservative liberalism",
+"Agrarianism"
+],
+"fr": [
+"Libéralisme conservateur",
+"Agrarisme"
+],
+"wp": "Venstre (Denmark)"
+},
+"dominican-republic|Dominican Liberation Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Dominican Liberation Party"
+},
+"dominican-republic|Modern Revolutionary Party": {
+"en": [
+"Liberalism",
+"Progressivism"
+],
+"fr": [
+"Libéralisme",
+"Progressisme"
+],
+"wp": "Modern Revolutionary Party"
+},
+"dominican-republic|People's Force": {
+"en": [
+"Progressivism"
+],
+"fr": [
+"Progressisme"
+],
+"wp": "People's Force"
+},
+"dominica|Dominica Labour Party": {
+"en": [
+"Social democracy",
+"Labour movement"
+],
+"fr": [
+"Social-démocratie",
+"Mouvement ouvrier"
+],
+"wp": "Dominica Labour Party"
+},
+"drc|People's Party for Reconstruction and Democracy": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "People's Party for Reconstruction and Democracy"
+},
+"drc|Sacred Union of the Nation": {
+"en": [
+"Big tent",
+"Populism"
+],
+"fr": [
+"Attrape-tout",
+"Populisme"
+],
+"wp": "Sacred Union of the Nation"
+},
+"drc|Together for the Republic": {
+"en": [
+"Liberalism"
+],
+"fr": [
+"Libéralisme"
+],
+"wp": "Together for the Republic"
+},
+"drc|Union for Democracy and Social Progress": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Union for Democracy and Social Progress"
+},
+"ecuador|National Democratic Action": {
+"en": [
+"Conservatism",
+"Conservative liberalism"
+],
+"fr": [
+"Conservatisme",
+"Libéralisme conservateur"
+],
+"wp": "National Democratic Action (Ecuador)"
+},
+"ecuador|Pachakutik": {
+"en": [
+"Indigenism",
+"Populism",
+"Socialism",
+"Environmentalism"
+],
+"fr": [
+"Indigénisme",
+"Populisme",
+"Socialisme",
+"Environnementalisme"
+],
+"wp": "Pachakutik"
+},
+"ecuador|Social Christian Party": {
+"en": [
+"Christian humanism",
+"Christian democracy",
+"Social conservatism"
+],
+"fr": [
+"Humanisme chrétien",
+"Démocratie chrétienne",
+"Conservatisme social"
+],
+"wp": "Christian Social Party (Ecuador)"
+},
+"egypt|Egyptian Social Democratic Party": {
+"en": [
+"Social democracy",
+"Social liberalism",
+"Progressivism"
+],
+"fr": [
+"Social-démocratie",
+"Libéralisme social",
+"Progressisme"
+],
+"wp": "Egyptian Social Democratic Party"
+},
+"el-salvador|Farabundo Martí National Liberation Front": {
+"en": [
+"Democratic socialism",
+"Latin American liberation theology",
+"Left-wing populism",
+"Marxism–Leninism"
+],
+"fr": [
+"Socialisme démocratique",
+"Théologie de la libération",
+"Populisme de gauche",
+"Marxisme-léninisme"
+],
+"wp": "Farabundo Martí National Liberation Front"
+},
+"el-salvador|Nationalist Republican Alliance": {
+"en": [
+"Conservatism",
+"Nationalism",
+"Anti-communism",
+"Economic liberalism"
+],
+"fr": [
+"Conservatisme",
+"Nationalisme",
+"Anticommunisme",
+"Libéralisme économique"
+],
+"wp": "Nationalist Republican Alliance"
+},
+"el-salvador|Nuevas Ideas": {
+"en": [
+"Bukelism",
+"Populism",
+"Conservatism"
+],
+"fr": [
+"Bukélisme",
+"Populisme",
+"Conservatisme"
+],
+"wp": "Nuevas Ideas"
+},
+"estonia|Centre Party": {
+"en": [
+"Populism",
+"Conservatism"
+],
+"fr": [
+"Populisme",
+"Conservatisme"
+],
+"wp": "Estonian Centre Party"
+},
+"estonia|Conservative People's Party": {
+"en": [
+"Estonian nationalism",
+"National conservatism",
+"Right-wing populism"
+],
+"fr": [
+"Nationalisme estonien",
+"Conservatisme national",
+"Populisme de droite"
+],
+"wp": "Conservative People's Party of Estonia"
+},
+"estonia|Estonia 200": {
+"en": [
+"Liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme",
+"Européisme"
+],
+"wp": "Estonia 200"
+},
+"estonia|Isamaa": {
+"en": [
+"National conservatism",
+"Christian democracy",
+"Economic liberalism"
+],
+"fr": [
+"Conservatisme national",
+"Démocratie chrétienne",
+"Libéralisme économique"
+],
+"wp": "Isamaa"
+},
+"estonia|Reform Party": {
+"en": [
+"Liberalism",
+"Conservative liberalism"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme conservateur"
+],
+"wp": "Estonian Reform Party"
+},
+"estonia|Social Democratic Party": {
+"en": [
+"Social democracy",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Européisme"
+],
+"wp": "Social Democratic Party (Estonia)"
+},
+"ethiopia|Ethiopian Citizens for Social Justice": {
+"en": [
+"Economic liberalism",
+"Political unitarism"
+],
+"fr": [
+"Libéralisme économique",
+"Unitarisme"
+],
+"wp": "Ethiopian Citizens for Social Justice"
+},
+"ethiopia|National Movement of Amhara": {
+"en": [
+"Amhara nationalism",
+"Ethnic nationalism",
+"Liberalism"
+],
+"fr": [
+"Nationalisme amhara",
+"Nationalisme ethnique",
+"Libéralisme"
+],
+"wp": "National Movement of Amhara"
+},
+"ethiopia|Prosperity Party": {
+"en": [
+"Economic liberalism",
+"Civic nationalism",
+"Progressivism",
+"Populism"
+],
+"fr": [
+"Libéralisme économique",
+"Nationalisme civique",
+"Progressisme",
+"Populisme"
+],
+"wp": "Prosperity Party"
+},
+"ethiopia|Tigray People's Liberation Front": {
+"en": [
+"Tigrayan nationalism",
+"Marxism",
+"Socialism",
+"Left-wing nationalism"
+],
+"fr": [
+"Nationalisme tigréen",
+"Marxisme",
+"Socialisme",
+"Nationalisme de gauche"
+],
+"wp": "Tigray People's Liberation Front"
+},
+"finland|Centre Party": {
+"en": [
+"Agrarianism"
+],
+"fr": [
+"Agrarisme"
+],
+"wp": "Centre Party (Finland)"
+},
+"finland|Finns Party": {
+"en": [
+"National conservatism",
+"Right-wing populism",
+"Euroscepticism"
+],
+"fr": [
+"Conservatisme national",
+"Populisme de droite",
+"Euroscepticisme"
+],
+"wp": "Finns Party"
+},
+"finland|Green League": {
+"en": [
+"Green politics"
+],
+"fr": [
+"Écologisme"
+],
+"wp": "Green League"
+},
+"finland|Left Alliance": {
+"en": [
+"Democratic socialism",
+"Eco-socialism"
+],
+"fr": [
+"Socialisme démocratique",
+"Écosocialisme"
+],
+"wp": "Left Alliance (Finland)"
+},
+"finland|National Coalition Party": {
+"en": [
+"Liberal conservatism",
+"Pro-Europeanism"
+],
+"fr": [
+"Conservatisme libéral",
+"Européisme"
+],
+"wp": "National Coalition Party"
+},
+"finland|Social Democratic Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Social Democratic Party of Finland"
+},
+"finland|Swedish People's Party": {
+"en": [
+"Minority interests",
+"Liberalism"
+],
+"fr": [
+"Défense des minorités",
+"Libéralisme"
+],
+"wp": "Swedish People's Party of Finland"
+},
+"france|Horizons": {
+"en": [
+"Liberal conservatism",
+"Economic liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Conservatisme libéral",
+"Libéralisme économique",
+"Européisme"
+],
+"wp": "Horizons (France)"
+},
+"france|La France insoumise": {
+"en": [
+"Democratic socialism",
+"Eco-socialism",
+"Left-wing populism",
+"Soft Euroscepticism"
+],
+"fr": [
+"Socialisme démocratique",
+"Écosocialisme",
+"Populisme de gauche",
+"Euroscepticisme modéré"
+],
+"wp": "La France Insoumise"
+},
+"france|Les Républicains": {
+"en": [
+"Conservatism"
+],
+"fr": [
+"Conservatisme"
+],
+"wp": "The Republicans (France)"
+},
+"france|Les Écologistes": {
+"en": [
+"Green politics",
+"Alter-globalization"
+],
+"fr": [
+"Écologisme",
+"Altermondialisme"
+],
+"wp": "The Ecologists"
+},
+"france|Mouvement démocrate": {
+"en": [
+"Christian democracy"
+],
+"fr": [
+"Démocratie chrétienne"
+],
+"wp": "Democratic Movement (France)"
+},
+"france|Parti communiste français": {
+"en": [
+"Communism",
+"Soft Euroscepticism",
+"Marxism–Leninism",
+"Eurocommunism"
+],
+"fr": [
+"Communisme",
+"Euroscepticisme modéré",
+"Marxisme-léninisme",
+"Eurocommunisme"
+],
+"wp": "French Communist Party"
+},
+"france|Parti socialiste": {
+"en": [
+"Social democracy",
+"Progressivism",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Progressisme",
+"Européisme"
+],
+"wp": "Socialist Party (France)"
+},
+"france|Place publique": {
+"en": [
+"Social democracy",
+"European federalism"
+],
+"fr": [
+"Social-démocratie",
+"Fédéralisme européen"
+],
+"wp": "Place Publique"
+},
+"france|Rassemblement national": {
+"en": [
+"French nationalism",
+"National conservatism",
+"Right-wing populism"
+],
+"fr": [
+"Nationalisme français",
+"Conservatisme national",
+"Populisme de droite"
+],
+"wp": "National Rally"
+},
+"france|Reconquête": {
+"en": [
+"Ultraconservatism"
+],
+"fr": [
+"Ultraconservatisme"
+],
+"wp": "Reconquête"
+},
+"france|Renaissance": {
+"en": [
+"Liberalism"
+],
+"fr": [
+"Libéralisme"
+],
+"wp": "Renaissance (French political party)"
+},
+"france|Union des droites pour la République": {
+"en": [
+"Right-libertarianism",
+"Right-wing populism"
+],
+"fr": [
+"Libertarianisme de droite",
+"Populisme de droite"
+],
+"wp": "Union of the Right for the Republic"
+},
+"georgia|Coalition for Change": {
+"en": [
+"Liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme",
+"Européisme"
+],
+"wp": "Coalition for Change (Georgia)"
+},
+"georgia|For Georgia": {
+"en": [
+"Social democracy",
+"Technocracy",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Technocratie",
+"Européisme"
+],
+"wp": "For Georgia"
+},
+"georgia|Georgian Dream": {
+"en": [
+"Populism",
+"Conservatism",
+"Left-conservatism",
+"Social market economy"
+],
+"fr": [
+"Populisme",
+"Conservatisme",
+"Conservatisme de gauche",
+"Économie sociale de marché"
+],
+"wp": "Georgian Dream"
+},
+"georgia|Strong Georgia": {
+"en": [
+"Liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme",
+"Européisme"
+],
+"wp": "Strong Georgia"
+},
+"georgia|United National Movement": {
+"en": [
+"Liberal conservatism",
+"Civic nationalism",
+"Atlanticism",
+"Pro-Europeanism"
+],
+"fr": [
+"Conservatisme libéral",
+"Nationalisme civique",
+"Atlantisme",
+"Européisme"
+],
+"wp": "United National Movement"
+},
+"germany|Alternative for Germany": {
+"en": [
+"Right-wing populism",
+"National conservatism",
+"Euroscepticism"
+],
+"fr": [
+"Populisme de droite",
+"Conservatisme national",
+"Euroscepticisme"
+],
+"wp": "Alternative for Germany"
+},
+"germany|Christian Democratic Union": {
+"en": [
+"Conservatism",
+"Christian democracy"
+],
+"fr": [
+"Conservatisme",
+"Démocratie chrétienne"
+],
+"wp": "Christian Democratic Union of Germany"
+},
+"germany|Christian Social Union": {
+"en": [
+"Christian democracy",
+"Conservatism",
+"Regionalism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme",
+"Régionalisme"
+],
+"wp": "Christian Social Union in Bavaria"
+},
+"germany|Die Linke": {
+"en": [
+"Democratic socialism"
+],
+"fr": [
+"Socialisme démocratique"
+],
+"wp": "Die Linke"
+},
+"germany|Free Democratic Party": {
+"en": [
+"Liberalism",
+"Centre-right"
+],
+"fr": [
+"Libéralisme",
+"Centre droit"
+],
+"wp": "Free Democratic Party"
+},
+"germany|Sahra Wagenknecht Alliance": {
+"en": [
+"Left-conservatism",
+"Left-wing nationalism",
+"Left-wing populism",
+"Cultural conservatism"
+],
+"fr": [
+"Conservatisme de gauche",
+"Nationalisme de gauche",
+"Populisme de gauche",
+"Conservatisme culturel"
+],
+"wp": "Alliance for Social Justice and Economic Reason"
+},
+"germany|Social Democratic Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Social Democratic Party of Germany"
+},
+"germany|South Schleswig Voters' Association": {
+"en": [
+"Regionalism",
+"Minority interests",
+"Social liberalism"
+],
+"fr": [
+"Régionalisme",
+"Défense des minorités",
+"Libéralisme social"
+],
+"wp": "South Schleswig Voters' Association"
+},
+"germany|The Greens": {
+"en": [
+"Green politics",
+"Social liberalism"
+],
+"fr": [
+"Écologisme",
+"Libéralisme social"
+],
+"wp": "Alliance 90/The Greens"
+},
+"ghana|National Democratic Congress": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "National Democratic Congress (Ghana)"
+},
+"ghana|New Patriotic Party": {
+"en": [
+"Liberal conservatism",
+"Conservatism"
+],
+"fr": [
+"Conservatisme libéral",
+"Conservatisme"
+],
+"wp": "New Patriotic Party"
+},
+"greece|Communist Party of Greece": {
+"en": [
+"Communism",
+"Marxism–Leninism",
+"Anti-revisionism",
+"Euroscepticism"
+],
+"fr": [
+"Communisme",
+"Marxisme-léninisme",
+"Antirévisionnisme",
+"Euroscepticisme"
+],
+"wp": "Communist Party of Greece"
+},
+"greece|Greek Left Alliance": {
+"en": [
+"Social democracy",
+"Progressivism"
+],
+"fr": [
+"Social-démocratie",
+"Progressisme"
+],
+"wp": "Greek Left Alliance"
+},
+"greece|Greek Solution": {
+"en": [
+"Ultranationalism",
+"National conservatism",
+"Right-wing populism",
+"Euroscepticism"
+],
+"fr": [
+"Ultranationalisme",
+"Conservatisme national",
+"Populisme de droite",
+"Euroscepticisme"
+],
+"wp": "Greek Solution"
+},
+"greece|New Democracy": {
+"en": [
+"Liberal conservatism",
+"Christian democracy"
+],
+"fr": [
+"Conservatisme libéral",
+"Démocratie chrétienne"
+],
+"wp": "New Democracy (Greece)"
+},
+"greece|PASOK - Movement for Change": {
+"en": [
+"Social democracy",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Européisme"
+],
+"wp": "PASOK – Movement for Change"
+},
+"greece|Syriza": {
+"en": [
+"Social democracy",
+"Progressivism",
+"Pro-Europeanism",
+"Left-wing populism"
+],
+"fr": [
+"Social-démocratie",
+"Progressisme",
+"Européisme",
+"Populisme de gauche"
+],
+"wp": "Syriza"
+},
+"greenland|Demokraatit": {
+"en": [
+"Liberalism",
+"Social liberalism"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme social"
+],
+"wp": "Democrats (Greenland)"
+},
+"greenland|Inuit Ataqatigiit": {
+"en": [
+"Greenlandic independence",
+"Democratic socialism",
+"Environmentalism",
+"Left-wing nationalism"
+],
+"fr": [
+"Indépendantisme groenlandais",
+"Socialisme démocratique",
+"Environnementalisme",
+"Nationalisme de gauche"
+],
+"wp": "Inuit Ataqatigiit"
+},
+"greenland|Naleraq": {
+"en": [
+"Populism",
+"Greenlandic independence",
+"Nationalism"
+],
+"fr": [
+"Populisme",
+"Indépendantisme groenlandais",
+"Nationalisme"
+],
+"wp": "Naleraq"
+},
+"greenland|Siumut": {
+"en": [
+"Social democracy",
+"Greenlandic independence"
+],
+"fr": [
+"Social-démocratie",
+"Indépendantisme groenlandais"
+],
+"wp": "Siumut"
+},
+"guatemala|National Unity of Hope": {
+"en": [
+"Social conservatism",
+"Social democracy",
+"Christian left"
+],
+"fr": [
+"Conservatisme social",
+"Social-démocratie",
+"Gauche chrétienne"
+],
+"wp": "National Unity of Hope"
+},
+"guatemala|Semilla Movement": {
+"en": [
+"Social democracy",
+"Social liberalism",
+"Progressivism",
+"Anti-corruption"
+],
+"fr": [
+"Social-démocratie",
+"Libéralisme social",
+"Progressisme",
+"Lutte contre la corruption"
+],
+"wp": "Movimiento Semilla"
+},
+"guatemala|Vamos": {
+"en": [
+"Conservatism",
+"Social conservatism",
+"Neoliberalism",
+"Economic liberalism"
+],
+"fr": [
+"Conservatisme",
+"Conservatisme social",
+"Néolibéralisme",
+"Libéralisme économique"
+],
+"wp": "Vamos (Guatemala)"
+},
+"guyana|A Partnership for National Unity": {
+"en": [
+"Big tent"
+],
+"fr": [
+"Attrape-tout"
+],
+"wp": "A Partnership for National Unity"
+},
+"guyana|People's Progressive Party/Civic": {
+"en": [
+"Social democracy",
+"Democratic centralism",
+"Civic nationalism",
+"Multiculturalism"
+],
+"fr": [
+"Social-démocratie",
+"Centralisme démocratique",
+"Nationalisme civique",
+"Multiculturalisme"
+],
+"wp": "People's Progressive Party/Civic"
+},
+"guyana|We Invest in Nationhood": {
+"en": [
+"Grassroots politics",
+"Populism"
+],
+"fr": [
+"Démocratie de terrain",
+"Populisme"
+],
+"wp": "We Invest in Nationhood"
+},
+"haiti|Fanmi Lavalas": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Fanmi Lavalas"
+},
+"haiti|Haitian Tèt Kale Party": {
+"en": [
+"Liberalism",
+"Conservative liberalism"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme conservateur"
+],
+"wp": "Haitian Tèt Kale Party"
+},
+"haiti|Pitit Desalin": {
+"en": [
+"Social democracy",
+"Democratic socialism",
+"Left-wing nationalism",
+"Left-wing populism"
+],
+"fr": [
+"Social-démocratie",
+"Socialisme démocratique",
+"Nationalisme de gauche",
+"Populisme de gauche"
+],
+"wp": "Platfòm Pitit Desalin"
+},
+"honduras|Liberal Party": {
+"en": [
+"Conservatism"
+],
+"fr": [
+"Conservatisme"
+],
+"wp": "Liberal Party of Honduras"
+},
+"honduras|Liberty and Refoundation": {
+"en": [
+"Democratic socialism",
+"Progressivism",
+"Anti-capitalism",
+"Anti-imperialism"
+],
+"fr": [
+"Socialisme démocratique",
+"Progressisme",
+"Anticapitalisme",
+"Anti-impérialisme"
+],
+"wp": "Liberty and Refoundation"
+},
+"honduras|National Party": {
+"en": [
+"Conservatism",
+"Neoliberalism",
+"Right-wing populism",
+"Nationalism"
+],
+"fr": [
+"Conservatisme",
+"Néolibéralisme",
+"Populisme de droite",
+"Nationalisme"
+],
+"wp": "National Party of Honduras"
+},
+"hungary|Democratic Coalition": {
+"en": [
+"Social democracy",
+"Social liberalism",
+"Progressivism",
+"European federalism"
+],
+"fr": [
+"Social-démocratie",
+"Libéralisme social",
+"Progressisme",
+"Fédéralisme européen"
+],
+"wp": "Democratic Coalition (Hungary)"
+},
+"hungary|Fidesz-KDNP": {
+"en": [
+"Christian nationalism",
+"Illiberalism",
+"Authoritarianism",
+"National conservatism"
+],
+"fr": [
+"Nationalisme chrétien",
+"Illibéralisme",
+"Autoritarisme",
+"Conservatisme national"
+],
+"wp": ":Fidesz–KDNP"
+},
+"hungary|Our Homeland Movement": {
+"en": [
+"Ultranationalism",
+"Hungarian irredentism",
+"Neo-fascism",
+"Right-wing populism"
+],
+"fr": [
+"Ultranationalisme",
+"Irrédentisme hongrois",
+"Néofascisme",
+"Populisme de droite"
+],
+"wp": "Our Homeland Movement"
+},
+"indonesia|Golkar": {
+"en": [
+"Pancasila",
+"Conservatism",
+"National conservatism",
+"Developmentalism"
+],
+"fr": [
+"Pancasila",
+"Conservatisme",
+"Conservatisme national",
+"Développementalisme"
+],
+"wp": "Golkar"
+},
+"indonesia|PDI-P": {
+"en": [
+"Pancasila",
+"Indonesian nationalism",
+"Marhaenism",
+"Social democracy"
+],
+"fr": [
+"Pancasila",
+"Nationalisme indonésien",
+"Marhaénisme",
+"Social-démocratie"
+],
+"wp": "Indonesian Democratic Party of Struggle"
+},
+"iran|Front of Islamic Revolution Stability": {
+"en": [
+"Islamic fundamentalism",
+"Guardianship of the Islamic Jurist",
+"Mahdism"
+],
+"fr": [
+"Fondamentalisme islamique",
+"Velayat-e faqih",
+"Mahdisme"
+],
+"wp": "Front of Islamic Revolution Stability"
+},
+"iran|Principlists": {
+"en": [
+"Conservatism",
+"Khomeinism",
+"Shia theocracy",
+"Guardianship of the Islamic Jurist"
+],
+"fr": [
+"Conservatisme",
+"Khomeinisme",
+"Théocratie chiite",
+"Velayat-e faqih"
+],
+"wp": "Iranian principlists"
+},
+"iran|Reformists": {
+"en": [
+"Reformism",
+"Republicanism",
+"Liberalism",
+"Islamic democracy"
+],
+"fr": [
+"Réformisme",
+"Républicanisme",
+"Libéralisme",
+"Démocratie islamique"
+],
+"wp": "Iranian reformists"
+},
+"iraq|Kurdistan Democratic Party": {
+"en": [
+"Kurdish nationalism",
+"National conservatism",
+"Economic liberalism",
+"Authoritarianism"
+],
+"fr": [
+"Nationalisme kurde",
+"Conservatisme national",
+"Libéralisme économique",
+"Autoritarisme"
+],
+"wp": "Kurdistan Democratic Party"
+},
+"iraq|Patriotic Union of Kurdistan": {
+"en": [
+"Kurdish nationalism",
+"Left-wing nationalism",
+"Regionalism",
+"Secularism"
+],
+"fr": [
+"Nationalisme kurde",
+"Nationalisme de gauche",
+"Régionalisme",
+"Sécularisme"
+],
+"wp": "Patriotic Union of Kurdistan"
+},
+"iraq|Reconstruction and Development Coalition": {
+"en": [
+"Iraqi nationalism",
+"Realpolitik",
+"Reformism"
+],
+"fr": [
+"Nationalisme irakien",
+"Realpolitik",
+"Réformisme"
+],
+"wp": "Reconstruction and Development Coalition"
+},
+"iraq|State of Law": {
+"en": [
+"Shia Islamism",
+"Khomeinism",
+"Authoritarianism",
+"Secularism"
+],
+"fr": [
+"Islamisme chiite",
+"Khomeinisme",
+"Autoritarisme",
+"Sécularisme"
+],
+"wp": "State of Law Coalition"
+},
+"ireland|Fianna Fáil": {
+"en": [
+"Conservatism",
+"Christian democracy",
+"Conservative liberalism",
+"Irish republicanism"
+],
+"fr": [
+"Conservatisme",
+"Démocratie chrétienne",
+"Libéralisme conservateur",
+"Républicanisme irlandais"
+],
+"wp": "Fianna Fáil"
+},
+"ireland|Fine Gael": {
+"en": [
+"Liberal conservatism",
+"Christian democracy"
+],
+"fr": [
+"Conservatisme libéral",
+"Démocratie chrétienne"
+],
+"wp": "Fine Gael"
+},
+"ireland|Labour Party": {
+"en": [
+"Social democracy",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Européisme"
+],
+"wp": "Labour Party (Ireland)"
+},
+"ireland|Sinn Féin": {
+"en": [
+"Irish republicanism",
+"Democratic socialism",
+"Left-wing nationalism"
+],
+"fr": [
+"Républicanisme irlandais",
+"Socialisme démocratique",
+"Nationalisme de gauche"
+],
+"wp": "Sinn Féin"
+},
+"ireland|Social Democrats": {
+"en": [
+"Social democracy",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Européisme"
+],
+"wp": "Social Democrats (Ireland)"
+},
+"israel|Joint List": {
+"en": [
+"Progressivism",
+"Anti-Zionism",
+"Secularism"
+],
+"fr": [
+"Progressisme",
+"Antisionisme",
+"Sécularisme"
+],
+"wp": "Joint List"
+},
+"israel|Likud": {
+"en": [
+"Conservatism",
+"National conservatism",
+"Economic liberalism",
+"Right-wing populism"
+],
+"fr": [
+"Conservatisme",
+"Conservatisme national",
+"Libéralisme économique",
+"Populisme de droite"
+],
+"wp": "Likud"
+},
+"israel|Otzma Yehudit": {
+"en": [
+"Kahanism",
+"Ultranationalism"
+],
+"fr": [
+"Kahanisme",
+"Ultranationalisme"
+],
+"wp": "Otzma Yehudit"
+},
+"israel|Ra'am": {
+"en": [
+"Conservatism",
+"Social conservatism",
+"Islamism"
+],
+"fr": [
+"Conservatisme",
+"Conservatisme social",
+"Islamisme"
+],
+"wp": "Ra'am"
+},
+"israel|Shas": {
+"en": [
+"Social conservatism",
+"Conservatism",
+"Social democracy"
+],
+"fr": [
+"Conservatisme social",
+"Conservatisme",
+"Social-démocratie"
+],
+"wp": "Shas"
+},
+"israel|The Democrats": {
+"en": [
+"Social democracy",
+"Liberal Zionism",
+"Labor Zionism"
+],
+"fr": [
+"Social-démocratie",
+"Sionisme libéral",
+"Sionisme travailliste"
+],
+"wp": "The Democrats (Israel)"
+},
+"israel|Together": {
+"en": [
+"Liberal Zionism",
+"Economic liberalism"
+],
+"fr": [
+"Sionisme libéral",
+"Libéralisme économique"
+],
+"wp": "B'Yachad (political alliance)"
+},
+"israel|United Torah Judaism": {
+"en": [
+"Conservatism",
+"Social conservatism",
+"Social democracy"
+],
+"fr": [
+"Conservatisme",
+"Conservatisme social",
+"Social-démocratie"
+],
+"wp": "United Torah Judaism"
+},
+"israel|Yisrael Beiteinu": {
+"en": [
+"Conservatism",
+"Economic liberalism",
+"National liberalism"
+],
+"fr": [
+"Conservatisme",
+"Libéralisme économique",
+"Libéralisme national"
+],
+"wp": "Yisrael Beiteinu"
+},
+"italy|Azione": {
+"en": [
+"Liberalism"
+],
+"fr": [
+"Libéralisme"
+],
+"wp": "Action (Italian political party)"
+},
+"italy|Brothers of Italy": {
+"en": [
+"National conservatism",
+"Right-wing populism",
+"Post-fascism",
+"Neo-fascism"
+],
+"fr": [
+"Conservatisme national",
+"Populisme de droite",
+"Postfascisme",
+"Néofascisme"
+],
+"wp": "Brothers of Italy"
+},
+"italy|Democratic Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Democratic Party (Italy)"
+},
+"italy|Five Star Movement": {
+"en": [
+"Populism",
+"Direct democracy",
+"Green politics"
+],
+"fr": [
+"Populisme",
+"Démocratie directe",
+"Écologisme"
+],
+"wp": "Five Star Movement"
+},
+"italy|Futuro Nazionale": {
+"en": [
+"Ultranationalism",
+"Ultraconservatism",
+"Right-wing populism"
+],
+"fr": [
+"Ultranationalisme",
+"Ultraconservatisme",
+"Populisme de droite"
+],
+"wp": "National Future"
+},
+"italy|Greens and Left Alliance": {
+"en": [
+"Democratic socialism",
+"Green politics"
+],
+"fr": [
+"Socialisme démocratique",
+"Écologisme"
+],
+"wp": "Greens and Left Alliance"
+},
+"italy|Italia Viva": {
+"en": [
+"Liberalism"
+],
+"fr": [
+"Libéralisme"
+],
+"wp": "Italia Viva"
+},
+"italy|League": {
+"en": [
+"Right-wing populism",
+"Conservatism",
+"Nationalism",
+"Regionalism"
+],
+"fr": [
+"Populisme de droite",
+"Conservatisme",
+"Nationalisme",
+"Régionalisme"
+],
+"wp": "Lega (political party)"
+},
+"ivory-coast|African Peoples' Party - Côte d'Ivoire": {
+"en": [
+"Democratic socialism",
+"Pan-Africanism",
+"African socialism",
+"Anti-imperialism"
+],
+"fr": [
+"Socialisme démocratique",
+"Panafricanisme",
+"Socialisme africain",
+"Anti-impérialisme"
+],
+"wp": ":African People's Party – Côte d'Ivoire"
+},
+"ivory-coast|Democratic Party of Côte d'Ivoire": {
+"en": [
+"Conservatism",
+"Economic liberalism",
+"Planned liberalism",
+"Pan-Africanism"
+],
+"fr": [
+"Conservatisme",
+"Libéralisme économique",
+"Libéralisme planifié",
+"Panafricanisme"
+],
+"wp": "Democratic Party of Ivory Coast – African Democratic Rally"
+},
+"ivory-coast|Rally of Houphouëtists for Democracy and Peace": {
+"en": [
+"Liberal conservatism"
+],
+"fr": [
+"Conservatisme libéral"
+],
+"wp": "Rally of Houphouëtists for Democracy and Peace"
+},
+"jamaica|Jamaica Labour Party": {
+"en": [
+"Nationalism",
+"Conservatism",
+"Economic liberalism",
+"Republicanism"
+],
+"fr": [
+"Nationalisme",
+"Conservatisme",
+"Libéralisme économique",
+"Républicanisme"
+],
+"wp": "Jamaica Labour Party"
+},
+"jamaica|People's National Party": {
+"en": [
+"Social democracy",
+"Republicanism",
+"Democratic socialism",
+"Left-wing populism"
+],
+"fr": [
+"Social-démocratie",
+"Républicanisme",
+"Socialisme démocratique",
+"Populisme de gauche"
+],
+"wp": "People's National Party"
+},
+"japan|Constitutional Democratic Party": {
+"en": [
+"Liberalism"
+],
+"fr": [
+"Libéralisme"
+],
+"wp": "Constitutional Democratic Party (Japan)"
+},
+"japan|Democratic Party for the People": {
+"en": [
+"Conservatism",
+"Reformism",
+"Right-wing populism"
+],
+"fr": [
+"Conservatisme",
+"Réformisme",
+"Populisme de droite"
+],
+"wp": "Democratic Party For the People"
+},
+"japan|Japan Innovation Party": {
+"en": [
+"Conservatism",
+"Japanese nationalism",
+"Libertarian conservatism",
+"Neoliberalism"
+],
+"fr": [
+"Conservatisme",
+"Nationalisme japonais",
+"Conservatisme libertarien",
+"Néolibéralisme"
+],
+"wp": "Japan Innovation Party"
+},
+"japan|Japanese Communist Party": {
+"en": [
+"Communism",
+"Democratic socialism"
+],
+"fr": [
+"Communisme",
+"Socialisme démocratique"
+],
+"wp": "Japanese Communist Party"
+},
+"japan|Komeito": {
+"en": [
+"Engaged Buddhism"
+],
+"fr": [
+"Bouddhisme engagé"
+],
+"wp": "Komeito"
+},
+"japan|Liberal Democratic Party": {
+"en": [
+"Conservatism",
+"Japanese nationalism"
+],
+"fr": [
+"Conservatisme",
+"Nationalisme japonais"
+],
+"wp": "Liberal Democratic Party (Japan)"
+},
+"japan|Sanseitō": {
+"en": [
+"Japanese nationalism",
+"Ultraconservatism",
+"Conservatism",
+"Right-wing populism"
+],
+"fr": [
+"Nationalisme japonais",
+"Ultraconservatisme",
+"Conservatisme",
+"Populisme de droite"
+],
+"wp": "Sanseitō"
+},
+"japan|Team Mirai": {
+"en": [
+"E-democracy",
+"Pluralism",
+"Technocracy",
+"Social liberalism"
+],
+"fr": [
+"Démocratie électronique",
+"Pluralisme",
+"Technocratie",
+"Libéralisme social"
+],
+"wp": "Team Mirai"
+},
+"jordan|National Charter Party (Mithaq)": {
+"en": [
+"Civic nationalism",
+"Monarchism",
+"Anti-corruption",
+"Welfare state"
+],
+"fr": [
+"Nationalisme civique",
+"Monarchisme",
+"Lutte contre la corruption",
+"État-providence"
+],
+"wp": "National Charter Party"
+},
+"jordan|Umma Party (formerly Islamic Action Front)": {
+"en": [
+"Islamism"
+],
+"fr": [
+"Islamisme"
+],
+"wp": "Umma Party (Jordan)"
+},
+"kazakhstan|Aq Jol": {
+"en": [
+"Liberal conservatism",
+"Economic liberalism",
+"Secularism",
+"Pro-Europeanism"
+],
+"fr": [
+"Conservatisme libéral",
+"Libéralisme économique",
+"Sécularisme",
+"Européisme"
+],
+"wp": "Aq Jol"
+},
+"kazakhstan|Auyl": {
+"en": [
+"Social democracy",
+"Agrarianism"
+],
+"fr": [
+"Social-démocratie",
+"Agrarisme"
+],
+"wp": "Auyl"
+},
+"kazakhstan|Respublica": {
+"en": [
+"Social market economy",
+"Open government",
+"E-democracy",
+"Reformism"
+],
+"fr": [
+"Économie sociale de marché",
+"Gouvernement ouvert",
+"Démocratie électronique",
+"Réformisme"
+],
+"wp": "Respublica (Kazakh political party)"
+},
+"kenya|Orange Democratic Movement": {
+"en": [
+"Social democracy",
+"Populism"
+],
+"fr": [
+"Social-démocratie",
+"Populisme"
+],
+"wp": "Orange Democratic Movement"
+},
+"kenya|United Democratic Alliance": {
+"en": [
+"Conservatism"
+],
+"fr": [
+"Conservatisme"
+],
+"wp": "United Democratic Alliance (Kenya)"
+},
+"kosovo|Alliance for the Future of Kosovo": {
+"en": [
+"National conservatism",
+"Economic liberalism",
+"Unification of Albania and Kosovo"
+],
+"fr": [
+"Conservatisme national",
+"Libéralisme économique",
+"Union de l'Albanie et du Kosovo"
+],
+"wp": "Alliance for the Future of Kosovo"
+},
+"kosovo|Democratic League of Kosovo": {
+"en": [
+"Liberal conservatism",
+"Social conservatism",
+"Economic liberalism",
+"Albanian nationalism"
+],
+"fr": [
+"Conservatisme libéral",
+"Conservatisme social",
+"Libéralisme économique",
+"Nationalisme albanais"
+],
+"wp": "Democratic League of Kosovo"
+},
+"kosovo|Democratic Party of Kosovo": {
+"en": [
+"National conservatism",
+"Social conservatism",
+"Economic liberalism",
+"Unification of Albania and Kosovo"
+],
+"fr": [
+"Conservatisme national",
+"Conservatisme social",
+"Libéralisme économique",
+"Union de l'Albanie et du Kosovo"
+],
+"wp": "Democratic Party of Kosovo"
+},
+"kosovo|Serb List": {
+"en": [
+"Minority interests",
+"Serbian nationalism",
+"Populism"
+],
+"fr": [
+"Défense des minorités",
+"Nationalisme serbe",
+"Populisme"
+],
+"wp": "Serb List (Kosovo)"
+},
+"kosovo|Vetëvendosje (Self-Determination)": {
+"en": [
+"Social democracy",
+"Democratic socialism",
+"Albanian nationalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Socialisme démocratique",
+"Nationalisme albanais",
+"Européisme"
+],
+"wp": "Vetëvendosje"
+},
+"latvia|Latvia First": {
+"en": [
+"National conservatism",
+"Right-wing populism"
+],
+"fr": [
+"Conservatisme national",
+"Populisme de droite"
+],
+"wp": "Latvia First"
+},
+"latvia|National Alliance": {
+"en": [
+"National conservatism",
+"Economic liberalism",
+"Right-wing populism"
+],
+"fr": [
+"Conservatisme national",
+"Libéralisme économique",
+"Populisme de droite"
+],
+"wp": "National Alliance (Latvia)"
+},
+"latvia|New Unity": {
+"en": [
+"Liberalism",
+"Liberal conservatism",
+"Civic nationalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme",
+"Conservatisme libéral",
+"Nationalisme civique",
+"Européisme"
+],
+"wp": "New Unity"
+},
+"latvia|Progressives": {
+"en": [
+"Social democracy",
+"Green politics",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Écologisme",
+"Européisme"
+],
+"wp": "The Progressives (Latvia)"
+},
+"latvia|United List": {
+"en": [
+"Conservatism"
+],
+"fr": [
+"Conservatisme"
+],
+"wp": "United List"
+},
+"lebanon|Amal Movement": {
+"en": [
+"Lebanese nationalism",
+"Secularism",
+"Islamism"
+],
+"fr": [
+"Nationalisme libanais",
+"Sécularisme",
+"Islamisme"
+],
+"wp": "Amal Movement"
+},
+"lebanon|Free Patriotic Movement": {
+"en": [
+"Christian democracy",
+"Lebanese nationalism",
+"Civic nationalism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Nationalisme libanais",
+"Nationalisme civique"
+],
+"wp": "Free Patriotic Movement"
+},
+"lebanon|Hezbollah": {
+"en": [
+"Islamic nationalism",
+"Khomeinism",
+"Shia Islamism",
+"Jihadism"
+],
+"fr": [
+"Nationalisme islamique",
+"Khomeinisme",
+"Islamisme chiite",
+"Djihadisme"
+],
+"wp": "Hezbollah"
+},
+"lebanon|Kataeb": {
+"en": [
+"Lebanese nationalism",
+"Christian democracy",
+"Social conservatism",
+"Christian nationalism"
+],
+"fr": [
+"Nationalisme libanais",
+"Démocratie chrétienne",
+"Conservatisme social",
+"Nationalisme chrétien"
+],
+"wp": "Kataeb Party"
+},
+"lebanon|Lebanese Forces": {
+"en": [
+"Lebanese nationalism",
+"Right-wing nationalism",
+"Christian democracy"
+],
+"fr": [
+"Nationalisme libanais",
+"Nationalisme de droite",
+"Démocratie chrétienne"
+],
+"wp": "Lebanese Forces"
+},
+"lebanon|Progressive Socialist Party": {
+"en": [
+"Socialism"
+],
+"fr": [
+"Socialisme"
+],
+"wp": "Progressive Socialist Party"
+},
+"libya|Justice and Construction Party": {
+"en": [
+"Islamic democracy",
+"Islamism",
+"Pan-Islamism"
+],
+"fr": [
+"Démocratie islamique",
+"Islamisme",
+"Panislamisme"
+],
+"wp": "Justice and Construction Party"
+},
+"libya|National Forces Alliance": {
+"en": [
+"Libyan nationalism",
+"Islamic democracy",
+"Economic liberalism",
+"Liberalism"
+],
+"fr": [
+"Nationalisme libyen",
+"Démocratie islamique",
+"Libéralisme économique",
+"Libéralisme"
+],
+"wp": "National Forces Alliance"
+},
+"liechtenstein|Democrats for Liechtenstein": {
+"en": [
+"Conservative liberalism",
+"National conservatism",
+"Economic liberalism",
+"Right-wing populism"
+],
+"fr": [
+"Libéralisme conservateur",
+"Conservatisme national",
+"Libéralisme économique",
+"Populisme de droite"
+],
+"wp": "Democrats for Liechtenstein"
+},
+"liechtenstein|Free List": {
+"en": [
+"Social democracy",
+"Green politics",
+"Secularism",
+"Multiculturalism"
+],
+"fr": [
+"Social-démocratie",
+"Écologisme",
+"Sécularisme",
+"Multiculturalisme"
+],
+"wp": "Free List (Liechtenstein)"
+},
+"liechtenstein|Patriotic Union": {
+"en": [
+"Conservatism",
+"Liberal conservatism",
+"Christian democracy",
+"Economic liberalism"
+],
+"fr": [
+"Conservatisme",
+"Conservatisme libéral",
+"Démocratie chrétienne",
+"Libéralisme économique"
+],
+"wp": "Patriotic Union (Liechtenstein)"
+},
+"liechtenstein|Progressive Citizens' Party": {
+"en": [
+"Conservatism",
+"National conservatism",
+"Economic liberalism",
+"Constitutional monarchism"
+],
+"fr": [
+"Conservatisme",
+"Conservatisme national",
+"Libéralisme économique",
+"Monarchie constitutionnelle"
+],
+"wp": "Progressive Citizens' Party"
+},
+"lithuania|Dawn of Nemunas": {
+"en": [
+"Right-wing populism",
+"National conservatism",
+"Anti-establishment"
+],
+"fr": [
+"Populisme de droite",
+"Conservatisme national",
+"Antisystème"
+],
+"wp": "Dawn of Nemunas"
+},
+"lithuania|Democrats “For Lithuania”": {
+"en": [
+"Green politics",
+"Green conservatism",
+"Social democracy"
+],
+"fr": [
+"Écologisme",
+"Conservatisme vert",
+"Social-démocratie"
+],
+"wp": "Union of Democrats \"For Lithuania\""
+},
+"lithuania|Farmers and Greens Union": {
+"en": [
+"Green conservatism",
+"Left-wing populism",
+"Christian democracy",
+"Social conservatism"
+],
+"fr": [
+"Conservatisme vert",
+"Populisme de gauche",
+"Démocratie chrétienne",
+"Conservatisme social"
+],
+"wp": "Lithuanian Farmers and Greens Union"
+},
+"lithuania|Homeland Union - Christian Democrats": {
+"en": [
+"Christian democracy",
+"Liberal conservatism",
+"Economic liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme libéral",
+"Libéralisme économique",
+"Européisme"
+],
+"wp": "Homeland Union"
+},
+"lithuania|Liberals' Movement": {
+"en": [
+"Conservative liberalism",
+"Classical liberalism"
+],
+"fr": [
+"Libéralisme conservateur",
+"Libéralisme classique"
+],
+"wp": "Liberals' Movement (Lithuania)"
+},
+"lithuania|Social Democratic Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Social Democratic Party of Lithuania"
+},
+"luxembourg|Alternative Democratic Reform Party": {
+"en": [
+"National conservatism",
+"Euroscepticism"
+],
+"fr": [
+"Conservatisme national",
+"Euroscepticisme"
+],
+"wp": "Alternative Democratic Reform Party"
+},
+"luxembourg|Christian Social People's Party": {
+"en": [
+"Christian democracy",
+"Conservatism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme"
+],
+"wp": "Christian Social People's Party"
+},
+"luxembourg|Democratic Party": {
+"en": [
+"Liberalism",
+"Economic liberalism",
+"Social liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme économique",
+"Libéralisme social",
+"Européisme"
+],
+"wp": "Democratic Party (Luxembourg)"
+},
+"luxembourg|Luxembourg Socialist Workers' Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Luxembourg Socialist Workers' Party"
+},
+"luxembourg|The Greens": {
+"en": [
+"Green politics",
+"Pro-Europeanism"
+],
+"fr": [
+"Écologisme",
+"Européisme"
+],
+"wp": "The Greens (Luxembourg)"
+},
+"madagascar|Isika Rehetra Miaraka amin'i Andry Rajoelina": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Young Malagasies Determined"
+},
+"madagascar|Tiako i Madagasikara": {
+"en": [
+"Liberal conservatism",
+"Populism",
+"Economic liberalism"
+],
+"fr": [
+"Conservatisme libéral",
+"Populisme",
+"Libéralisme économique"
+],
+"wp": "Tiako i Madagasikara"
+},
+"malaysia|Barisan Nasional": {
+"en": [
+"Conservatism",
+"Social conservatism",
+"National conservatism",
+"Economic liberalism"
+],
+"fr": [
+"Conservatisme",
+"Conservatisme social",
+"Conservatisme national",
+"Libéralisme économique"
+],
+"wp": "Barisan Nasional"
+},
+"malaysia|Gabungan Parti Sarawak": {
+"en": [
+"Nationalism",
+"Multiculturalism",
+"National conservatism",
+"Self-determination"
+],
+"fr": [
+"Nationalisme",
+"Multiculturalisme",
+"Conservatisme national",
+"Autodétermination"
+],
+"wp": "Gabungan Parti Sarawak"
+},
+"malaysia|Gabungan Rakyat Sabah": {
+"en": [
+"Regionalism",
+"Nationalism",
+"Multiracialism"
+],
+"fr": [
+"Régionalisme",
+"Nationalisme",
+"Multiracialisme"
+],
+"wp": "Gabungan Rakyat Sabah"
+},
+"malaysia|Pakatan Harapan": {
+"en": [
+"Progressivism",
+"Multiracialism"
+],
+"fr": [
+"Progressisme",
+"Multiracialisme"
+],
+"wp": "Pakatan Harapan"
+},
+"malaysia|Perikatan Nasional": {
+"en": [
+"Islamism",
+"Islamic fundamentalism",
+"Religious conservatism",
+"Ketuanan Melayu"
+],
+"fr": [
+"Islamisme",
+"Fondamentalisme islamique",
+"Conservatisme religieux",
+"Suprématie malaise (Ketuanan Melayu)"
+],
+"wp": "Perikatan Nasional"
+},
+"malta|ADPD - Green Party": {
+"en": [
+"Green politics",
+"Progressivism"
+],
+"fr": [
+"Écologisme",
+"Progressisme"
+],
+"wp": "AD+PD"
+},
+"malta|Labour Party": {
+"en": [
+"Social democracy",
+"Populism",
+"Democratic socialism"
+],
+"fr": [
+"Social-démocratie",
+"Populisme",
+"Socialisme démocratique"
+],
+"wp": "Labour Party (Malta)"
+},
+"malta|Nationalist Party": {
+"en": [
+"Christian democracy",
+"Conservatism",
+"National conservatism",
+"Italophilia"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme",
+"Conservatisme national",
+"Italophilie"
+],
+"wp": "Nationalist Party (Malta)"
+},
+"mexico|Citizens' Movement": {
+"en": [
+"Social democracy",
+"Social liberalism",
+"Progressivism"
+],
+"fr": [
+"Social-démocratie",
+"Libéralisme social",
+"Progressisme"
+],
+"wp": "Citizens' Movement (Mexico)"
+},
+"mexico|Ecologist Green Party of Mexico": {
+"en": [
+"Green politics",
+"Green conservatism",
+"Environmentalism",
+"Pragmatism"
+],
+"fr": [
+"Écologisme",
+"Conservatisme vert",
+"Environnementalisme",
+"Pragmatisme"
+],
+"wp": "Ecologist Green Party of Mexico"
+},
+"mexico|Institutional Revolutionary Party": {
+"en": [
+"Big tent",
+"Corporatism",
+"Revolutionary nationalism",
+"Social democracy"
+],
+"fr": [
+"Attrape-tout",
+"Corporatisme",
+"Nationalisme révolutionnaire",
+"Social-démocratie"
+],
+"wp": "Institutional Revolutionary Party"
+},
+"mexico|Labour Party": {
+"en": [
+"Socialism",
+"Maoism",
+"Socialism of the 21st century"
+],
+"fr": [
+"Socialisme",
+"Maoïsme",
+"Socialisme du XXIe siècle"
+],
+"wp": "Labor Party (Mexico)"
+},
+"mexico|Morena (National Regeneration Movement)": {
+"en": [
+"Post-neoliberalism",
+"Progressivism",
+"Left-wing nationalism",
+"Left-wing populism"
+],
+"fr": [
+"Postnéolibéralisme",
+"Progressisme",
+"Nationalisme de gauche",
+"Populisme de gauche"
+],
+"wp": "Morena (political party)"
+},
+"mexico|National Action Party": {
+"en": [
+"National conservatism",
+"Christian democracy"
+],
+"fr": [
+"Conservatisme national",
+"Démocratie chrétienne"
+],
+"wp": "National Action Party (Mexico)"
+},
+"moldova|Our Party": {
+"en": [
+"Left-wing populism",
+"Social conservatism",
+"Moldovenism",
+"Soft Euroscepticism"
+],
+"fr": [
+"Populisme de gauche",
+"Conservatisme social",
+"Moldavisme",
+"Euroscepticisme modéré"
+],
+"wp": "Our Party (Moldova)"
+},
+"moldova|Party of Action and Solidarity": {
+"en": [
+"Liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme",
+"Européisme"
+],
+"wp": "Party of Action and Solidarity"
+},
+"moldova|Party of Socialists": {
+"en": [
+"Democratic socialism",
+"Socialism",
+"Social conservatism",
+"Moldovenism"
+],
+"fr": [
+"Socialisme démocratique",
+"Socialisme",
+"Conservatisme social",
+"Moldavisme"
+],
+"wp": "Party of Socialists of the Republic of Moldova"
+},
+"monaco|Horizon Monaco": {
+"en": [
+"Conservatism",
+"Euroscepticism",
+"Monarchism"
+],
+"fr": [
+"Conservatisme",
+"Euroscepticisme",
+"Monarchisme"
+],
+"wp": "Horizon Monaco"
+},
+"monaco|Monegasque National Union": {
+"en": [
+"Conservatism",
+"Liberalism",
+"Euroscepticism",
+"Monarchism"
+],
+"fr": [
+"Conservatisme",
+"Libéralisme",
+"Euroscepticisme",
+"Monarchisme"
+],
+"wp": "Monegasque National Union"
+},
+"monaco|New Ideas for Monaco": {
+"en": [
+"Environmentalism"
+],
+"fr": [
+"Environnementalisme"
+],
+"wp": "New Ideas for Monaco"
+},
+"monaco|Priorité Monaco": {
+"en": [
+"Liberalism",
+"Euroscepticism",
+"Monarchism"
+],
+"fr": [
+"Libéralisme",
+"Euroscepticisme",
+"Monarchisme"
+],
+"wp": "Priorité Monaco"
+},
+"mongolia|Civil Will-Green Party": {
+"en": [
+"Green liberalism"
+],
+"fr": [
+"Libéralisme vert"
+],
+"wp": "Civil Will–Green Party"
+},
+"mongolia|Democratic Party": {
+"en": [
+"Liberal conservatism",
+"Liberalism",
+"Economic liberalism",
+"Nationalism"
+],
+"fr": [
+"Conservatisme libéral",
+"Libéralisme",
+"Libéralisme économique",
+"Nationalisme"
+],
+"wp": "Democratic Party (Mongolia)"
+},
+"mongolia|HUN Party": {
+"en": [
+"Liberalism",
+"Pragmatism"
+],
+"fr": [
+"Libéralisme",
+"Pragmatisme"
+],
+"wp": "HUN Party"
+},
+"mongolia|Mongolian People's Party": {
+"en": [
+"Social democracy",
+"Communism",
+"Marxism–Leninism",
+"Stalinism"
+],
+"fr": [
+"Social-démocratie",
+"Communisme",
+"Marxisme-léninisme",
+"Stalinisme"
+],
+"wp": "Mongolian People's Party"
+},
+"mongolia|National Coalition": {
+"en": [
+"Big tent",
+"Anti-corruption"
+],
+"fr": [
+"Attrape-tout",
+"Lutte contre la corruption"
+],
+"wp": "National Coalition (Mongolia)"
+},
+"montenegro|Bosniak Party": {
+"en": [
+"Bosniak nationalism",
+"Social conservatism",
+"Minority interests",
+"Pro-Europeanism"
+],
+"fr": [
+"Nationalisme bosniaque",
+"Conservatisme social",
+"Défense des minorités",
+"Européisme"
+],
+"wp": "Bosniak Party"
+},
+"montenegro|Democratic Party of Socialists": {
+"en": [
+"Social democracy",
+"Social liberalism",
+"Populism",
+"Montenegrin nationalism"
+],
+"fr": [
+"Social-démocratie",
+"Libéralisme social",
+"Populisme",
+"Nationalisme monténégrin"
+],
+"wp": "Democratic Party of Socialists of Montenegro"
+},
+"montenegro|Europe Now!": {
+"en": [
+"Populism",
+"Economic liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Populisme",
+"Libéralisme économique",
+"Européisme"
+],
+"wp": "Europe Now!"
+},
+"montenegro|For the Future of Montenegro": {
+"en": [
+"Cultural conservatism",
+"Anti-corruption",
+"Russophilia"
+],
+"fr": [
+"Conservatisme culturel",
+"Lutte contre la corruption",
+"Russophilie"
+],
+"wp": "For the Future of Montenegro"
+},
+"montenegro|United Reform Action": {
+"en": [
+"Green liberalism",
+"Social liberalism",
+"Progressivism",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme vert",
+"Libéralisme social",
+"Progressisme",
+"Européisme"
+],
+"wp": "United Reform Action"
+},
+"morocco|Authenticity and Modernity Party": {
+"en": [
+"Progressivism",
+"Social liberalism",
+"Reformism",
+"Monarchism"
+],
+"fr": [
+"Progressisme",
+"Libéralisme social",
+"Réformisme",
+"Monarchisme"
+],
+"wp": "Authenticity and Modernity Party"
+},
+"morocco|Istiqlal Party": {
+"en": [
+"Conservatism",
+"Arab nationalism",
+"Monarchism",
+"Moroccan nationalism"
+],
+"fr": [
+"Conservatisme",
+"Nationalisme arabe",
+"Monarchisme",
+"Nationalisme marocain"
+],
+"wp": "Istiqlal Party"
+},
+"morocco|Justice and Development Party": {
+"en": [
+"Islamic democracy",
+"Conservatism",
+"Social conservatism",
+"Moroccan nationalism"
+],
+"fr": [
+"Démocratie islamique",
+"Conservatisme",
+"Conservatisme social",
+"Nationalisme marocain"
+],
+"wp": "Justice and Development Party (Morocco)"
+},
+"morocco|National Rally of Independents": {
+"en": [
+"Liberalism",
+"Classical liberalism",
+"Liberal conservatism",
+"Monarchism"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme classique",
+"Conservatisme libéral",
+"Monarchisme"
+],
+"wp": "National Rally of Independents"
+},
+"morocco|Party of Progress and Socialism": {
+"en": [
+"Democratic socialism",
+"Progressivism",
+"Secularism"
+],
+"fr": [
+"Socialisme démocratique",
+"Progressisme",
+"Sécularisme"
+],
+"wp": "Party of Progress and Socialism"
+},
+"morocco|Socialist Union of Popular Forces": {
+"en": [
+"Social democracy",
+"Social liberalism"
+],
+"fr": [
+"Social-démocratie",
+"Libéralisme social"
+],
+"wp": "Socialist Union of Popular Forces"
+},
+"myanmar|National League for Democracy": {
+"en": [
+"Liberalism",
+"Social liberalism",
+"Social democracy"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme social",
+"Social-démocratie"
+],
+"wp": "National League for Democracy"
+},
+"myanmar|National Unity Party": {
+"en": [
+"Federalism",
+"Nationalism",
+"Populism",
+"Social market economy"
+],
+"fr": [
+"Fédéralisme",
+"Nationalisme",
+"Populisme",
+"Économie sociale de marché"
+],
+"wp": "National Unity Party (Myanmar)"
+},
+"myanmar|Shan Nationalities Democratic Party": {
+"en": [
+"Conservatism",
+"Minority interests"
+],
+"fr": [
+"Conservatisme",
+"Défense des minorités"
+],
+"wp": "Shan and Nationalities Democratic Party"
+},
+"myanmar|Union Solidarity and Development Party": {
+"en": [
+"Militarism",
+"Ultranationalism",
+"Buddhist nationalism",
+"Right-wing populism"
+],
+"fr": [
+"Militarisme",
+"Ultranationalisme",
+"Nationalisme bouddhiste",
+"Populisme de droite"
+],
+"wp": "Union Solidarity and Development Party"
+},
+"netherlands|Christian Democratic Appeal": {
+"en": [
+"Christian democracy",
+"Conservatism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme"
+],
+"wp": "Christian Democratic Appeal"
+},
+"netherlands|De Nederlandse Alliantie": {
+"en": [
+"Right-wing populism",
+"Conservative liberalism"
+],
+"fr": [
+"Populisme de droite",
+"Libéralisme conservateur"
+],
+"wp": "De Nederlandse Alliantie"
+},
+"netherlands|Democrats 66": {
+"en": [
+"Social liberalism",
+"Progressivism"
+],
+"fr": [
+"Libéralisme social",
+"Progressisme"
+],
+"wp": "Democrats 66"
+},
+"netherlands|Forum for Democracy": {
+"en": [
+"National conservatism",
+"Right-wing populism",
+"Neo-fascism"
+],
+"fr": [
+"Conservatisme national",
+"Populisme de droite",
+"Néofascisme"
+],
+"wp": "Forum for Democracy"
+},
+"netherlands|JA21": {
+"en": [
+"Right-wing populism",
+"Conservative liberalism",
+"Fortuynism"
+],
+"fr": [
+"Populisme de droite",
+"Libéralisme conservateur",
+"Fortuynisme"
+],
+"wp": "JA21"
+},
+"netherlands|Party for Freedom": {
+"en": [
+"Nationalism",
+"Right-wing populism",
+"Euroscepticism"
+],
+"fr": [
+"Nationalisme",
+"Populisme de droite",
+"Euroscepticisme"
+],
+"wp": "Party for Freedom"
+},
+"netherlands|People's Party for Freedom and Democracy": {
+"en": [
+"Conservative liberalism",
+"Liberal conservatism"
+],
+"fr": [
+"Libéralisme conservateur",
+"Conservatisme libéral"
+],
+"wp": "People's Party for Freedom and Democracy"
+},
+"netherlands|Progressief Nederland": {
+"en": [
+"Social democracy",
+"Green politics"
+],
+"fr": [
+"Social-démocratie",
+"Écologisme"
+],
+"wp": "Progressief Nederland"
+},
+"new-zealand|ACT": {
+"en": [
+"Classical liberalism",
+"Right-libertarianism",
+"Conservatism"
+],
+"fr": [
+"Libéralisme classique",
+"Libertarianisme de droite",
+"Conservatisme"
+],
+"wp": "ACT New Zealand"
+},
+"new-zealand|Green Party": {
+"en": [
+"Green politics",
+"Social democracy"
+],
+"fr": [
+"Écologisme",
+"Social-démocratie"
+],
+"wp": "Green Party of Aotearoa New Zealand"
+},
+"new-zealand|Labour Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "New Zealand Labour Party"
+},
+"new-zealand|NZ First": {
+"en": [
+"Right-wing populism",
+"Nationalism",
+"Social conservatism"
+],
+"fr": [
+"Populisme de droite",
+"Nationalisme",
+"Conservatisme social"
+],
+"wp": "New Zealand First"
+},
+"new-zealand|National Party": {
+"en": [
+"Conservatism",
+"Liberalism"
+],
+"fr": [
+"Conservatisme",
+"Libéralisme"
+],
+"wp": "New Zealand National Party"
+},
+"new-zealand|Te Pāti Māori": {
+"en": [
+"Māori rights",
+"Tino rangatiratanga",
+"Progressivism"
+],
+"fr": [
+"Droits des Maoris",
+"Autodétermination maorie",
+"Progressisme"
+],
+"wp": "Te Pāti Māori"
+},
+"nicaragua|Constitutionalist Liberal Party": {
+"en": [
+"Liberalism",
+"Conservatism",
+"Neoliberalism"
+],
+"fr": [
+"Libéralisme",
+"Conservatisme",
+"Néolibéralisme"
+],
+"wp": "Constitutionalist Liberal Party"
+},
+"nicaragua|Sandinista National Liberation Front": {
+"en": [
+"Sandinista ideology",
+"Socialism of the 21st century",
+"Christian left",
+"Christian socialism"
+],
+"fr": [
+"Sandinisme",
+"Socialisme du XXIe siècle",
+"Gauche chrétienne",
+"Socialisme chrétien"
+],
+"wp": "Sandinista National Liberation Front"
+},
+"nigeria|African Democratic Congress": {
+"en": [
+"Big tent",
+"Decentralization"
+],
+"fr": [
+"Attrape-tout",
+"Décentralisation"
+],
+"wp": "African Democratic Congress"
+},
+"nigeria|All Progressives Congress": {
+"en": [
+"Big tent",
+"Social conservatism"
+],
+"fr": [
+"Attrape-tout",
+"Conservatisme social"
+],
+"wp": "All Progressives Congress"
+},
+"nigeria|Labour Party": {
+"en": [
+"Social democracy",
+"Populism"
+],
+"fr": [
+"Social-démocratie",
+"Populisme"
+],
+"wp": "Labour Party (Nigeria)"
+},
+"nigeria|New Nigeria Peoples Party": {
+"en": [
+"Welfare state",
+"Ultraconservatism",
+"Populism"
+],
+"fr": [
+"État-providence",
+"Ultraconservatisme",
+"Populisme"
+],
+"wp": "New Nigeria People's Party"
+},
+"nigeria|Peoples Democratic Party": {
+"en": [
+"Social conservatism",
+"Economic liberalism",
+"Big tent"
+],
+"fr": [
+"Conservatisme social",
+"Libéralisme économique",
+"Attrape-tout"
+],
+"wp": "Peoples Democratic Party (Nigeria)"
+},
+"north-macedonia|Democratic Union for Integration": {
+"en": [
+"Minority interests",
+"Pro-Europeanism"
+],
+"fr": [
+"Défense des minorités",
+"Européisme"
+],
+"wp": "Democratic Union for Integration"
+},
+"north-macedonia|Levica": {
+"en": [
+"Socialism",
+"Anti-capitalism",
+"Anti-neoliberalism",
+"Populism"
+],
+"fr": [
+"Socialisme",
+"Anticapitalisme",
+"Antinéolibéralisme",
+"Populisme"
+],
+"wp": "The Left (North Macedonia)"
+},
+"north-macedonia|Social Democratic Union (SDSM)": {
+"en": [
+"Social democracy",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Européisme"
+],
+"wp": "Social Democratic Union of Macedonia"
+},
+"north-macedonia|VMRO-DPMNE": {
+"en": [
+"Conservatism",
+"Christian democracy",
+"Macedonian nationalism"
+],
+"fr": [
+"Conservatisme",
+"Démocratie chrétienne",
+"Nationalisme macédonien"
+],
+"wp": "VMRO-DPMNE"
+},
+"norway|Centre Party": {
+"en": [
+"Agrarianism",
+"Economic nationalism",
+"Euroscepticism"
+],
+"fr": [
+"Agrarisme",
+"Nationalisme économique",
+"Euroscepticisme"
+],
+"wp": "Centre Party (Norway)"
+},
+"norway|Conservative Party": {
+"en": [
+"Liberal conservatism",
+"Pro-Europeanism"
+],
+"fr": [
+"Conservatisme libéral",
+"Européisme"
+],
+"wp": "Conservative Party (Norway)"
+},
+"norway|Labour Party": {
+"en": [
+"Social democracy",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Européisme"
+],
+"wp": "Labour Party (Norway)"
+},
+"norway|Progress Party": {
+"en": [
+"National conservatism",
+"Right-libertarianism",
+"Right-wing populism"
+],
+"fr": [
+"Conservatisme national",
+"Libertarianisme de droite",
+"Populisme de droite"
+],
+"wp": "Progress Party (Norway)"
+},
+"norway|Red Party": {
+"en": [
+"Communism",
+"Anti-capitalism",
+"Socialism",
+"Democratic socialism"
+],
+"fr": [
+"Communisme",
+"Anticapitalisme",
+"Socialisme",
+"Socialisme démocratique"
+],
+"wp": "Red Party (Norway)"
+},
+"norway|Socialist Left": {
+"en": [
+"Socialism",
+"Democratic socialism",
+"Eco-socialism",
+"Republicanism"
+],
+"fr": [
+"Socialisme",
+"Socialisme démocratique",
+"Écosocialisme",
+"Républicanisme"
+],
+"wp": "Socialist Left Party"
+},
+"pakistan|Pakistan Muslim League (Nawaz)": {
+"en": [
+"Conservatism",
+"Pakistani nationalism"
+],
+"fr": [
+"Conservatisme",
+"Nationalisme pakistanais"
+],
+"wp": "Pakistan Muslim League"
+},
+"pakistan|Pakistan Peoples Party": {
+"en": [
+"Social democracy",
+"Third Way",
+"Islamic democracy",
+"Big tent"
+],
+"fr": [
+"Social-démocratie",
+"Troisième voie",
+"Démocratie islamique",
+"Attrape-tout"
+],
+"wp": "Pakistan People's Party"
+},
+"pakistan|Pakistan Tehreek-e-Insaf": {
+"en": [
+"Populism",
+"Secularism",
+"Big tent"
+],
+"fr": [
+"Populisme",
+"Sécularisme",
+"Attrape-tout"
+],
+"wp": "Pakistan Tehreek-e-Insaf"
+},
+"palestine|Fatah": {
+"en": [
+"Palestinian nationalism",
+"Social democracy",
+"Liberalism",
+"Secularism"
+],
+"fr": [
+"Nationalisme palestinien",
+"Social-démocratie",
+"Libéralisme",
+"Sécularisme"
+],
+"wp": "Fatah"
+},
+"palestine|Hamas": {
+"en": [
+"Sunni Islamism",
+"Islamic fundamentalism",
+"Palestinian nationalism",
+"Anti-Zionism"
+],
+"fr": [
+"Islamisme sunnite",
+"Fondamentalisme islamique",
+"Nationalisme palestinien",
+"Antisionisme"
+],
+"wp": "Hamas"
+},
+"palestine|Palestinian National Initiative": {
+"en": [
+"Palestinian nationalism",
+"Social democracy",
+"Democratic socialism",
+"Secularism"
+],
+"fr": [
+"Nationalisme palestinien",
+"Social-démocratie",
+"Socialisme démocratique",
+"Sécularisme"
+],
+"wp": "Palestinian National Initiative"
+},
+"palestine|Popular Front for the Liberation of Palestine": {
+"en": [
+"Communism",
+"Marxism–Leninism",
+"Revolutionary socialism",
+"Palestinian nationalism"
+],
+"fr": [
+"Communisme",
+"Marxisme-léninisme",
+"Socialisme révolutionnaire",
+"Nationalisme palestinien"
+],
+"wp": "Popular Front for the Liberation of Palestine"
+},
+"panama|Democratic Revolutionary Party": {
+"en": [
+"Social democracy",
+"Left-wing populism",
+"Social conservatism",
+"Third Way"
+],
+"fr": [
+"Social-démocratie",
+"Populisme de gauche",
+"Conservatisme social",
+"Troisième voie"
+],
+"wp": "Democratic Revolutionary Party"
+},
+"panama|Realizando Metas": {
+"en": [
+"Conservatism",
+"Conservative liberalism",
+"Right-wing populism",
+"Economic liberalism"
+],
+"fr": [
+"Conservatisme",
+"Libéralisme conservateur",
+"Populisme de droite",
+"Libéralisme économique"
+],
+"wp": "Realizing Goals"
+},
+"papua-new-guinea|Pangu Pati": {
+"en": [
+"Indigenism",
+"Economic development",
+"Economic nationalism"
+],
+"fr": [
+"Indigénisme",
+"Développement économique",
+"Nationalisme économique"
+],
+"wp": "Pangu Pati"
+},
+"papua-new-guinea|People's National Congress": {
+"en": [
+"Populism"
+],
+"fr": [
+"Populisme"
+],
+"wp": "People's National Congress (Papua New Guinea)"
+},
+"paraguay|Authentic Radical Liberal Party": {
+"en": [
+"Liberalism",
+"Progressivism"
+],
+"fr": [
+"Libéralisme",
+"Progressisme"
+],
+"wp": "Authentic Radical Liberal Party"
+},
+"paraguay|Colorado Party (ANR)": {
+"en": [
+"Conservatism",
+"Nationalism",
+"Economic liberalism"
+],
+"fr": [
+"Conservatisme",
+"Nationalisme",
+"Libéralisme économique"
+],
+"wp": "Colorado Party (Paraguay)"
+},
+"peru|Fuerza Popular": {
+"en": [
+"Fujimorism",
+"Conservatism",
+"Neoliberalism",
+"Right-wing populism"
+],
+"fr": [
+"Fujimorisme",
+"Conservatisme",
+"Néolibéralisme",
+"Populisme de droite"
+],
+"wp": "Popular Force"
+},
+"peru|Juntos por el Perú": {
+"en": [
+"Anti-Fujimorism",
+"Anti-neoliberalism",
+"Democratic socialism",
+"Progressivism"
+],
+"fr": [
+"Antifujimorisme",
+"Antinéolibéralisme",
+"Socialisme démocratique",
+"Progressisme"
+],
+"wp": "Together for Peru"
+},
+"peru|Renovación Popular": {
+"en": [
+"Ultraconservatism",
+"Conservatism",
+"Christian right",
+"Right-wing populism"
+],
+"fr": [
+"Ultraconservatisme",
+"Conservatisme",
+"Droite chrétienne",
+"Populisme de droite"
+],
+"wp": "Popular Renewal"
+},
+"philippines|Akbayan": {
+"en": [
+"Progressivism",
+"Democratic socialism",
+"Social democracy",
+"Participatory politics"
+],
+"fr": [
+"Progressisme",
+"Socialisme démocratique",
+"Social-démocratie",
+"Démocratie participative"
+],
+"wp": "Akbayan"
+},
+"philippines|Liberal Party": {
+"en": [
+"Liberalism",
+"Social liberalism",
+"Progressivism"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme social",
+"Progressisme"
+],
+"wp": "Liberal Party (Philippines)"
+},
+"philippines|Partido Federal ng Pilipinas": {
+"en": [
+"Federalism",
+"Populism",
+"Conservatism",
+"Social democracy"
+],
+"fr": [
+"Fédéralisme",
+"Populisme",
+"Conservatisme",
+"Social-démocratie"
+],
+"wp": "Partido Federal ng Pilipinas"
+},
+"poland|Civic Coalition": {
+"en": [
+"Liberal conservatism",
+"Christian democracy",
+"Pro-Europeanism"
+],
+"fr": [
+"Conservatisme libéral",
+"Démocratie chrétienne",
+"Européisme"
+],
+"wp": "Civic Coalition (political alliance)"
+},
+"poland|Confederation Liberty and Independence": {
+"en": [
+"Right-wing populism",
+"Economic liberalism",
+"National conservatism",
+"Euroscepticism"
+],
+"fr": [
+"Populisme de droite",
+"Libéralisme économique",
+"Conservatisme national",
+"Euroscepticisme"
+],
+"wp": "Confederation Liberty and Independence"
+},
+"poland|Development Plus": {
+"en": [
+"Christian democracy",
+"Conservatism",
+"Pro-Europeanism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme",
+"Européisme"
+],
+"wp": "Development Plus"
+},
+"poland|Law and Justice": {
+"en": [
+"National conservatism",
+"Paternalistic conservatism",
+"Right-wing populism",
+"Illiberal democracy"
+],
+"fr": [
+"Conservatisme national",
+"Conservatisme paternaliste",
+"Populisme de droite",
+"Démocratie illibérale"
+],
+"wp": "Law and Justice"
+},
+"poland|Poland 2050": {
+"en": [
+"Christian democracy",
+"Liberal conservatism",
+"Social conservatism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme libéral",
+"Conservatisme social"
+],
+"wp": "Poland 2050"
+},
+"poland|Polish Coalition": {
+"en": [
+"Christian democracy",
+"Conservatism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme"
+],
+"wp": "Polish Coalition"
+},
+"poland|The Left": {
+"en": [
+"Social democracy",
+"Social liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Libéralisme social",
+"Européisme"
+],
+"wp": "The Left (Poland)"
+},
+"portugal|Chega": {
+"en": [
+"National conservatism",
+"Right-wing populism",
+"Social conservatism",
+"Euroscepticism"
+],
+"fr": [
+"Conservatisme national",
+"Populisme de droite",
+"Conservatisme social",
+"Euroscepticisme"
+],
+"wp": "Chega"
+},
+"portugal|Liberal Initiative": {
+"en": [
+"Liberalism"
+],
+"fr": [
+"Libéralisme"
+],
+"wp": "Liberal Initiative"
+},
+"portugal|Livre": {
+"en": [
+"Green politics",
+"Social democracy",
+"Libertarian socialism",
+"Liberal socialism"
+],
+"fr": [
+"Écologisme",
+"Social-démocratie",
+"Socialisme libertaire",
+"Socialisme libéral"
+],
+"wp": "LIVRE"
+},
+"portugal|Portuguese Communist Party": {
+"en": [
+"Communism",
+"Marxism–Leninism",
+"Social conservatism",
+"Anti-revisionism"
+],
+"fr": [
+"Communisme",
+"Marxisme-léninisme",
+"Conservatisme social",
+"Antirévisionnisme"
+],
+"wp": "Portuguese Communist Party"
+},
+"portugal|Social Democratic Party": {
+"en": [
+"Liberal conservatism",
+"Christian democracy"
+],
+"fr": [
+"Conservatisme libéral",
+"Démocratie chrétienne"
+],
+"wp": "Social Democratic Party (Portugal)"
+},
+"portugal|Socialist Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Socialist Party (Portugal)"
+},
+"romania|Alliance for the Union of Romanians": {
+"en": [
+"Conservatism",
+"Christian right",
+"Right-wing populism",
+"Ultranationalism"
+],
+"fr": [
+"Conservatisme",
+"Droite chrétienne",
+"Populisme de droite",
+"Ultranationalisme"
+],
+"wp": "Alliance for the Union of Romanians"
+},
+"romania|Democratic Alliance of Hungarians in Romania": {
+"en": [
+"Minority interests",
+"Transylvanianism",
+"Social conservatism",
+"Christian democracy"
+],
+"fr": [
+"Défense des minorités",
+"Transylvanisme",
+"Conservatisme social",
+"Démocratie chrétienne"
+],
+"wp": "Democratic Union of Hungarians in Romania"
+},
+"romania|National Liberal Party": {
+"en": [
+"Liberal conservatism"
+],
+"fr": [
+"Conservatisme libéral"
+],
+"wp": "National Liberal Party (Romania)"
+},
+"romania|Save Romania Union": {
+"en": [
+"Liberalism",
+"Pro-Europeanism",
+"Anti-corruption"
+],
+"fr": [
+"Libéralisme",
+"Européisme",
+"Lutte contre la corruption"
+],
+"wp": "Save Romania Union"
+},
+"romania|Social Democratic Party": {
+"en": [
+"Social democracy",
+"Social conservatism",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Conservatisme social",
+"Européisme"
+],
+"wp": "Social Democratic Party (Romania)"
+},
+"russia|A Just Russia": {
+"en": [
+"Democratic socialism",
+"Social democracy",
+"Social conservatism",
+"Left-wing nationalism"
+],
+"fr": [
+"Socialisme démocratique",
+"Social-démocratie",
+"Conservatisme social",
+"Nationalisme de gauche"
+],
+"wp": "A Just Russia"
+},
+"russia|Communist Party of the Russian Federation": {
+"en": [
+"Communism",
+"Marxism–Leninism",
+"Left-conservatism",
+"Soviet patriotism"
+],
+"fr": [
+"Communisme",
+"Marxisme-léninisme",
+"Conservatisme de gauche",
+"Patriotisme soviétique"
+],
+"wp": "Communist Party of the Russian Federation"
+},
+"russia|Liberal Democratic Party": {
+"en": [
+"Russian nationalism",
+"Right-wing populism",
+"Social conservatism",
+"Pan-Slavism"
+],
+"fr": [
+"Nationalisme russe",
+"Populisme de droite",
+"Conservatisme social",
+"Panslavisme"
+],
+"wp": "Liberal Democratic Party of Russia"
+},
+"russia|New People": {
+"en": [
+"Populism",
+"Communitarianism",
+"Liberalism",
+"Regionalism"
+],
+"fr": [
+"Populisme",
+"Communautarisme",
+"Libéralisme",
+"Régionalisme"
+],
+"wp": "New People (Russia)"
+},
+"russia|United Russia": {
+"en": [
+"Putinism",
+"Conservatism",
+"Statism",
+"Russian nationalism"
+],
+"fr": [
+"Poutinisme",
+"Conservatisme",
+"Étatisme",
+"Nationalisme russe"
+],
+"wp": "United Russia"
+},
+"russia|Yabloko": {
+"en": [
+"Social liberalism",
+"Progressivism",
+"Pacifism",
+"Feminism"
+],
+"fr": [
+"Libéralisme social",
+"Progressisme",
+"Pacifisme",
+"Féminisme"
+],
+"wp": "Yabloko"
+},
+"rwanda|Liberal Party": {
+"en": [
+"Liberalism"
+],
+"fr": [
+"Libéralisme"
+],
+"wp": "Liberal Party (Rwanda)"
+},
+"rwanda|Social Democratic Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Social Democratic Party (Rwanda)"
+},
+"saint-lucia|Saint Lucia Labour Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Saint Lucia Labour Party"
+},
+"saint-lucia|United Workers Party": {
+"en": [
+"Christian democracy",
+"Conservatism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme"
+],
+"wp": "United Workers Party (Saint Lucia)"
+},
+"san-marino|Future Republic": {
+"en": [
+"Liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme",
+"Européisme"
+],
+"wp": "Future Republic"
+},
+"san-marino|Party of Socialists and Democrats": {
+"en": [
+"Social democracy",
+"Democratic socialism",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Socialisme démocratique",
+"Européisme"
+],
+"wp": "Party of Socialists and Democrats"
+},
+"san-marino|RETE Movement": {
+"en": [
+"Social democracy",
+"Progressivism",
+"Environmentalism"
+],
+"fr": [
+"Social-démocratie",
+"Progressisme",
+"Environnementalisme"
+],
+"wp": "RETE Movement"
+},
+"san-marino|Sammarinese Christian Democratic Party": {
+"en": [
+"Christian democracy"
+],
+"fr": [
+"Démocratie chrétienne"
+],
+"wp": "Sammarinese Christian Democratic Party"
+},
+"senegal|African Patriots of Senegal for Work, Ethics and Fraternity": {
+"en": [
+"Left-wing nationalism",
+"Pan-Africanism",
+"Democratic socialism",
+"Social conservatism"
+],
+"fr": [
+"Nationalisme de gauche",
+"Panafricanisme",
+"Socialisme démocratique",
+"Conservatisme social"
+],
+"wp": "PASTEF"
+},
+"senegal|Alliance for the Republic": {
+"en": [
+"Economic liberalism",
+"Moderate conservatism",
+"Social conservatism"
+],
+"fr": [
+"Libéralisme économique",
+"Conservatisme modéré",
+"Conservatisme social"
+],
+"wp": "Alliance for the Republic (Senegal)"
+},
+"senegal|Rewmi": {
+"en": [
+"Liberalism",
+"Economic liberalism"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme économique"
+],
+"wp": "Rewmi"
+},
+"serbia|Alliance of Vojvodina Hungarians": {
+"en": [
+"Minority interests",
+"Regionalism",
+"Conservatism"
+],
+"fr": [
+"Défense des minorités",
+"Régionalisme",
+"Conservatisme"
+],
+"wp": "Alliance of Vojvodina Hungarians"
+},
+"serbia|Serbian Progressive Party": {
+"en": [
+"Populism",
+"Right-wing populism",
+"Serbian nationalism",
+"Illiberalism"
+],
+"fr": [
+"Populisme",
+"Populisme de droite",
+"Nationalisme serbe",
+"Illibéralisme"
+],
+"wp": "Serbian Progressive Party"
+},
+"serbia|Serbian Radical Party": {
+"en": [
+"Ultranationalism",
+"Serbian irredentism",
+"Right-wing populism",
+"Russophilia"
+],
+"fr": [
+"Ultranationalisme",
+"Irrédentisme serbe",
+"Populisme de droite",
+"Russophilie"
+],
+"wp": "Serbian Radical Party"
+},
+"serbia|Socialist Party of Serbia": {
+"en": [
+"Social democracy",
+"Populism"
+],
+"fr": [
+"Social-démocratie",
+"Populisme"
+],
+"wp": "Socialist Party of Serbia"
+},
+"serbia|Student List": {
+"en": [
+"Reformism",
+"Anti-corruption"
+],
+"fr": [
+"Réformisme",
+"Lutte contre la corruption"
+],
+"wp": "Student List"
+},
+"singapore|People's Action Party": {
+"en": [
+"Pragmatic conservatism",
+"Communitarianism",
+"Economic liberalism",
+"Singaporean nationalism"
+],
+"fr": [
+"Conservatisme pragmatique",
+"Communautarisme",
+"Libéralisme économique",
+"Nationalisme singapourien"
+],
+"wp": "People's Action Party"
+},
+"singapore|Progress Singapore Party": {
+"en": [
+"Liberalism",
+"Progressivism"
+],
+"fr": [
+"Libéralisme",
+"Progressisme"
+],
+"wp": "Progress Singapore Party"
+},
+"singapore|Workers' Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Workers' Party (Singapore)"
+},
+"slovakia|Christian Democratic Movement": {
+"en": [
+"Christian democracy",
+"Social conservatism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme social"
+],
+"wp": "Christian Democratic Movement"
+},
+"slovakia|Direction - Social Democracy": {
+"en": [
+"Social democracy",
+"Left-wing populism",
+"Left-wing nationalism",
+"Left-conservatism"
+],
+"fr": [
+"Social-démocratie",
+"Populisme de gauche",
+"Nationalisme de gauche",
+"Conservatisme de gauche"
+],
+"wp": "Direction – Social Democracy"
+},
+"slovakia|Freedom and Solidarity": {
+"en": [
+"Right-libertarianism",
+"Classical liberalism",
+"Conservative liberalism"
+],
+"fr": [
+"Libertarianisme de droite",
+"Libéralisme classique",
+"Libéralisme conservateur"
+],
+"wp": "Freedom and Solidarity"
+},
+"slovakia|Progressive Slovakia": {
+"en": [
+"Social liberalism",
+"Liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme social",
+"Libéralisme",
+"Européisme"
+],
+"wp": "Progressive Slovakia"
+},
+"slovakia|Slovak National Party": {
+"en": [
+"Ultranationalism",
+"National conservatism",
+"Right-wing populism"
+],
+"fr": [
+"Ultranationalisme",
+"Conservatisme national",
+"Populisme de droite"
+],
+"wp": "Slovak National Party"
+},
+"slovakia|Voice - Social Democracy": {
+"en": [
+"Social democracy",
+"Left-wing populism",
+"Left-wing nationalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Populisme de gauche",
+"Nationalisme de gauche",
+"Européisme"
+],
+"wp": ":Voice – Social Democracy"
+},
+"slovenia|Democrats": {
+"en": [
+"Conservative liberalism"
+],
+"fr": [
+"Libéralisme conservateur"
+],
+"wp": "Democrats (Slovenia)"
+},
+"slovenia|Freedom Movement": {
+"en": [
+"Social liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme social",
+"Européisme"
+],
+"wp": "Freedom Movement (Slovenia)"
+},
+"slovenia|Resni.ca": {
+"en": [
+"Right-wing populism",
+"Economic liberalism",
+"Ultraconservatism",
+"Sovereigntism"
+],
+"fr": [
+"Populisme de droite",
+"Libéralisme économique",
+"Ultraconservatisme",
+"Souverainisme"
+],
+"wp": "Resni.ca"
+},
+"slovenia|Slovenian Democratic Party": {
+"en": [
+"National conservatism",
+"Slovenian nationalism",
+"Right-wing populism"
+],
+"fr": [
+"Conservatisme national",
+"Nationalisme slovène",
+"Populisme de droite"
+],
+"wp": "Slovenian Democratic Party"
+},
+"slovenia|Social Democrats": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Social Democrats (Slovenia)"
+},
+"south-africa|African National Congress": {
+"en": [
+"Social democracy",
+"African nationalism"
+],
+"fr": [
+"Social-démocratie",
+"Nationalisme africain"
+],
+"wp": "African National Congress"
+},
+"south-africa|Economic Freedom Fighters": {
+"en": [
+"Communism",
+"Marxism–Leninism",
+"Sankarism",
+"Anti-capitalism"
+],
+"fr": [
+"Communisme",
+"Marxisme-léninisme",
+"Sankarisme",
+"Anticapitalisme"
+],
+"wp": "Economic Freedom Fighters"
+},
+"south-africa|Inkatha Freedom Party": {
+"en": [
+"Social conservatism",
+"Economic conservatism",
+"Anti-communism",
+"Constitutional monarchism"
+],
+"fr": [
+"Conservatisme social",
+"Conservatisme économique",
+"Anticommunisme",
+"Monarchie constitutionnelle"
+],
+"wp": "Inkatha Freedom Party"
+},
+"south-korea|People Power Party": {
+"en": [
+"Conservatism",
+"South Korean nationalism",
+"Right-wing populism"
+],
+"fr": [
+"Conservatisme",
+"Nationalisme sud-coréen",
+"Populisme de droite"
+],
+"wp": "People Power Party"
+},
+"south-korea|Rebuilding Korea Party": {
+"en": [
+"Progressivism",
+"Liberalism"
+],
+"fr": [
+"Progressisme",
+"Libéralisme"
+],
+"wp": "Rebuilding Korea Party"
+},
+"south-korea|Reform Party": {
+"en": [
+"Conservatism",
+"Libertarian conservatism"
+],
+"fr": [
+"Conservatisme",
+"Conservatisme libertarien"
+],
+"wp": "Reform Party (South Korea)"
+},
+"spain|Basque Nationalist Party": {
+"en": [
+"Basque nationalism",
+"Social democracy"
+],
+"fr": [
+"Nationalisme basque",
+"Social-démocratie"
+],
+"wp": "Basque Nationalist Party"
+},
+"spain|EH Bildu": {
+"en": [
+"Basque independence",
+"Left-wing nationalism",
+"Abertzale left",
+"Socialism"
+],
+"fr": [
+"Indépendantisme basque",
+"Nationalisme de gauche",
+"Gauche abertzale",
+"Socialisme"
+],
+"wp": "EH Bildu"
+},
+"spain|Junts per Catalunya": {
+"en": [
+"Catalan independence",
+"Populism"
+],
+"fr": [
+"Indépendantisme catalan",
+"Populisme"
+],
+"wp": "Together for Catalonia (2020)"
+},
+"spain|People's Party": {
+"en": [
+"Conservatism",
+"Christian democracy"
+],
+"fr": [
+"Conservatisme",
+"Démocratie chrétienne"
+],
+"wp": "People's Party (Spain)"
+},
+"spain|Podemos": {
+"en": [
+"Left-wing populism",
+"Social democracy",
+"Democratic socialism",
+"Republicanism"
+],
+"fr": [
+"Populisme de gauche",
+"Social-démocratie",
+"Socialisme démocratique",
+"Républicanisme"
+],
+"wp": "Podemos (Spanish political party)"
+},
+"spain|Republican Left of Catalonia": {
+"en": [
+"Catalan independence",
+"Republicanism",
+"Social democracy",
+"Democratic socialism"
+],
+"fr": [
+"Indépendantisme catalan",
+"Républicanisme",
+"Social-démocratie",
+"Socialisme démocratique"
+],
+"wp": "Republican Left of Catalonia"
+},
+"spain|Spanish Socialist Workers' Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Spanish Socialist Workers' Party"
+},
+"spain|Vox": {
+"en": [
+"Ultranationalism",
+"National conservatism",
+"Right-wing populism",
+"Political unitarism"
+],
+"fr": [
+"Ultranationalisme",
+"Conservatisme national",
+"Populisme de droite",
+"Unitarisme"
+],
+"wp": "Vox (political party)"
+},
+"suriname|National Democratic Party": {
+"en": [
+"Nationalism"
+],
+"fr": [
+"Nationalisme"
+],
+"wp": "National Democratic Party (Suriname)"
+},
+"suriname|National Party of Suriname": {
+"en": [
+"Social democracy",
+"Third Way"
+],
+"fr": [
+"Social-démocratie",
+"Troisième voie"
+],
+"wp": "National Party of Suriname"
+},
+"suriname|Progressive Reform Party": {
+"en": [
+"Social democracy",
+"Third Way",
+"Civic nationalism"
+],
+"fr": [
+"Social-démocratie",
+"Troisième voie",
+"Nationalisme civique"
+],
+"wp": "Progressive Reform Party (Suriname)"
+},
+"sweden|Centre Party": {
+"en": [
+"Liberalism",
+"Agrarianism"
+],
+"fr": [
+"Libéralisme",
+"Agrarisme"
+],
+"wp": "Centre Party (Sweden)"
+},
+"sweden|Christian Democrats": {
+"en": [
+"Christian democracy",
+"Conservatism",
+"Social conservatism",
+"Agrarianism"
+],
+"fr": [
+"Démocratie chrétienne",
+"Conservatisme",
+"Conservatisme social",
+"Agrarisme"
+],
+"wp": "Christian Democrats (Sweden)"
+},
+"sweden|Green Party": {
+"en": [
+"Green politics"
+],
+"fr": [
+"Écologisme"
+],
+"wp": "Green Party (Sweden)"
+},
+"sweden|Left Party": {
+"en": [
+"Socialism",
+"Eco-socialism",
+"Euroscepticism",
+"Republicanism"
+],
+"fr": [
+"Socialisme",
+"Écosocialisme",
+"Euroscepticisme",
+"Républicanisme"
+],
+"wp": "Left Party (Sweden)"
+},
+"sweden|Liberals": {
+"en": [
+"Conservative liberalism",
+"Liberalism"
+],
+"fr": [
+"Libéralisme conservateur",
+"Libéralisme"
+],
+"wp": "Liberals (Sweden)"
+},
+"sweden|Moderates": {
+"en": [
+"Liberal conservatism",
+"Pro-Europeanism"
+],
+"fr": [
+"Conservatisme libéral",
+"Européisme"
+],
+"wp": "Moderate Party"
+},
+"sweden|Social Democratic Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Swedish Social Democratic Party"
+},
+"sweden|Sweden Democrats": {
+"en": [
+"National conservatism",
+"Right-wing populism",
+"Euroscepticism"
+],
+"fr": [
+"Conservatisme national",
+"Populisme de droite",
+"Euroscepticisme"
+],
+"wp": "Sweden Democrats"
+},
+"switzerland|FDP.The Liberals": {
+"en": [
+"Liberalism",
+"Conservative liberalism",
+"Classical liberalism"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme conservateur",
+"Libéralisme classique"
+],
+"wp": "The Liberals (Switzerland)"
+},
+"switzerland|Social Democratic Party": {
+"en": [
+"Social democracy",
+"Pro-Europeanism"
+],
+"fr": [
+"Social-démocratie",
+"Européisme"
+],
+"wp": "Social Democratic Party of Switzerland"
+},
+"switzerland|Swiss People's Party": {
+"en": [
+"National conservatism",
+"Economic liberalism",
+"Right-wing populism",
+"Agrarianism"
+],
+"fr": [
+"Conservatisme national",
+"Libéralisme économique",
+"Populisme de droite",
+"Agrarisme"
+],
+"wp": "Swiss People's Party"
+},
+"taiwan|Democratic Progressive Party": {
+"en": [
+"Social liberalism",
+"Progressivism",
+"Taiwanese nationalism",
+"Anti-communism"
+],
+"fr": [
+"Libéralisme social",
+"Progressisme",
+"Nationalisme taïwanais",
+"Anticommunisme"
+],
+"wp": "Democratic Progressive Party"
+},
+"taiwan|Kuomintang": {
+"en": [
+"Chinese nationalism",
+"Three Principles of the People",
+"Conservatism"
+],
+"fr": [
+"Nationalisme chinois",
+"Trois principes du peuple",
+"Conservatisme"
+],
+"wp": "Kuomintang"
+},
+"taiwan|Taiwan People's Party": {
+"en": [
+"Civic nationalism",
+"Social liberalism",
+"Populism",
+"Big tent"
+],
+"fr": [
+"Nationalisme civique",
+"Libéralisme social",
+"Populisme",
+"Attrape-tout"
+],
+"wp": "Taiwan People's Party"
+},
+"tajikistan|Agrarian Party": {
+"en": [
+"Agrarianism"
+],
+"fr": [
+"Agrarisme"
+],
+"wp": "Agrarian Party of Tajikistan"
+},
+"tajikistan|Islamic Renaissance Party": {
+"en": [
+"Islamism",
+"Anti-communism"
+],
+"fr": [
+"Islamisme",
+"Anticommunisme"
+],
+"wp": "Islamic Renaissance Party of Tajikistan"
+},
+"tajikistan|Party of Economic Reforms": {
+"en": [
+"Social liberalism",
+"Third Way",
+"Agrarian reform"
+],
+"fr": [
+"Libéralisme social",
+"Troisième voie",
+"Réforme agraire"
+],
+"wp": "Party of Economic Reforms of Tajikistan"
+},
+"tajikistan|People's Democratic Party": {
+"en": [
+"Nationalism",
+"Statism"
+],
+"fr": [
+"Nationalisme",
+"Étatisme"
+],
+"wp": "People's Democratic Party of Tajikistan"
+},
+"tajikistan|Social Democratic Party": {
+"en": [
+"Social democracy",
+"Progressivism",
+"Secularism",
+"Civic nationalism"
+],
+"fr": [
+"Social-démocratie",
+"Progressisme",
+"Sécularisme",
+"Nationalisme civique"
+],
+"wp": "Social Democratic Party (Tajikistan)"
+},
+"thailand|Bhumjaithai": {
+"en": [
+"Conservatism",
+"Economic liberalism",
+"Monarchism",
+"Populism"
+],
+"fr": [
+"Conservatisme",
+"Libéralisme économique",
+"Monarchisme",
+"Populisme"
+],
+"wp": "Bhumjaithai Party"
+},
+"thailand|Democrat Party": {
+"en": [
+"Conservative liberalism",
+"Classical liberalism",
+"Constitutional monarchism",
+"Neoliberalism"
+],
+"fr": [
+"Libéralisme conservateur",
+"Libéralisme classique",
+"Monarchie constitutionnelle",
+"Néolibéralisme"
+],
+"wp": "Democrat Party (Thailand)"
+},
+"thailand|Palang Pracharath": {
+"en": [
+"Militarism",
+"National conservatism",
+"Right-wing populism",
+"Monarchism"
+],
+"fr": [
+"Militarisme",
+"Conservatisme national",
+"Populisme de droite",
+"Monarchisme"
+],
+"wp": "Palang Pracharath Party"
+},
+"thailand|People's Party": {
+"en": [
+"Progressivism",
+"Social democracy"
+],
+"fr": [
+"Progressisme",
+"Social-démocratie"
+],
+"wp": "People's Party (Thailand)"
+},
+"thailand|Pheu Thai": {
+"en": [
+"Liberal conservatism",
+"Economic liberalism",
+"Thaksinomics",
+"Populism"
+],
+"fr": [
+"Conservatisme libéral",
+"Libéralisme économique",
+"Thaksinomics",
+"Populisme"
+],
+"wp": "Pheu Thai Party"
+},
+"thailand|United Thai Nation": {
+"en": [
+"Thai nationalism",
+"Modern conservatism",
+"Monarchism",
+"Ultraconservatism"
+],
+"fr": [
+"Nationalisme thaïlandais",
+"Conservatisme moderne",
+"Monarchisme",
+"Ultraconservatisme"
+],
+"wp": "United Thai Nation Party"
+},
+"trinidad-and-tobago|People's National Movement": {
+"en": [
+"Liberalism",
+"Social liberalism",
+"Moderation",
+"Nationalism"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme social",
+"Modération",
+"Nationalisme"
+],
+"wp": "People's National Movement"
+},
+"trinidad-and-tobago|Tobago People's Party": {
+"en": [
+"Autonomism",
+"Self-determination"
+],
+"fr": [
+"Autonomisme",
+"Autodétermination"
+],
+"wp": "Tobago People's Party"
+},
+"trinidad-and-tobago|United National Congress": {
+"en": [
+"Social democracy",
+"Labor rights",
+"Civic nationalism",
+"Multiculturalism"
+],
+"fr": [
+"Social-démocratie",
+"Droits des travailleurs",
+"Nationalisme civique",
+"Multiculturalisme"
+],
+"wp": "United National Congress"
+},
+"tunisia|Ennahda": {
+"en": [
+"Social conservatism",
+"Economic liberalism",
+"Islamism",
+"Conservative democracy"
+],
+"fr": [
+"Conservatisme social",
+"Libéralisme économique",
+"Islamisme",
+"Démocratie conservatrice"
+],
+"wp": "Ennahda"
+},
+"tunisia|National Salvation Front": {
+"en": [
+"Big tent"
+],
+"fr": [
+"Attrape-tout"
+],
+"wp": "National Salvation Front (Tunisia)"
+},
+"turkey|Good Party": {
+"en": [
+"Kemalism",
+"Turkish nationalism",
+"National conservatism",
+"Pro-Europeanism"
+],
+"fr": [
+"Kémalisme",
+"Nationalisme turc",
+"Conservatisme national",
+"Européisme"
+],
+"wp": "Good Party"
+},
+"turkmenistan|Democratic Party of Turkmenistan": {
+"en": [
+"Nationalism",
+"Authoritarianism",
+"Militarism",
+"Populism"
+],
+"fr": [
+"Nationalisme",
+"Autoritarisme",
+"Militarisme",
+"Populisme"
+],
+"wp": "Democratic Party of Turkmenistan"
+},
+"turkmenistan|Party of Industrialists and Entrepreneurs": {
+"en": [
+"Industrialism",
+"Statism"
+],
+"fr": [
+"Industrialisme",
+"Étatisme"
+],
+"wp": "Party of Industrialists and Entrepreneurs of Turkmenistan"
+},
+"ukraine|Batkivshchyna": {
+"en": [
+"Populism",
+"National Democracy",
+"Ukrainian nationalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Populisme",
+"Démocratie nationale",
+"Nationalisme ukrainien",
+"Européisme"
+],
+"wp": "Batkivshchyna"
+},
+"ukraine|European Solidarity": {
+"en": [
+"Liberal conservatism",
+"Christian democracy",
+"National Democracy",
+"Anti-corruption"
+],
+"fr": [
+"Conservatisme libéral",
+"Démocratie chrétienne",
+"Démocratie nationale",
+"Lutte contre la corruption"
+],
+"wp": "European Solidarity"
+},
+"ukraine|Holos": {
+"en": [
+"Liberalism",
+"Anti-corruption",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme",
+"Lutte contre la corruption",
+"Européisme"
+],
+"wp": "Holos (Ukraine)"
+},
+"ukraine|Platform for Life and Peace": {
+"en": [
+"Social democracy",
+"Pro-Europeanism",
+"Russophilia"
+],
+"fr": [
+"Social-démocratie",
+"Européisme",
+"Russophilie"
+],
+"wp": "Platform for Life and Peace"
+},
+"ukraine|Servant of the People": {
+"en": [
+"Radical centrism",
+"Liberalism",
+"Valence populism",
+"Ukrainian nationalism"
+],
+"fr": [
+"Centrisme radical",
+"Libéralisme",
+"Populisme de valence",
+"Nationalisme ukrainien"
+],
+"wp": "Servant of the People"
+},
+"uk|Conservative Party": {
+"en": [
+"Conservatism",
+"British unionism",
+"Economic liberalism"
+],
+"fr": [
+"Conservatisme",
+"Unionisme britannique",
+"Libéralisme économique"
+],
+"wp": "Conservative Party (UK)"
+},
+"uk|Democratic Unionist Party": {
+"en": [
+"British unionism",
+"British nationalism",
+"Ulster loyalism",
+"National conservatism"
+],
+"fr": [
+"Unionisme britannique",
+"Nationalisme britannique",
+"Loyalisme d'Ulster",
+"Conservatisme national"
+],
+"wp": "Democratic Unionist Party"
+},
+"uk|Green Party": {
+"en": [
+"Green politics"
+],
+"fr": [
+"Écologisme"
+],
+"wp": "Green Party (UK)"
+},
+"uk|Labour Party": {
+"en": [
+"Social democracy"
+],
+"fr": [
+"Social-démocratie"
+],
+"wp": "Labour Party (UK)"
+},
+"uk|Liberal Democrats": {
+"en": [
+"Liberalism",
+"Social liberalism",
+"Pro-Europeanism"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme social",
+"Européisme"
+],
+"wp": "Liberal Democrats (UK)"
+},
+"uk|Plaid Cymru": {
+"en": [
+"Welsh nationalism",
+"Welsh independence",
+"Social democracy"
+],
+"fr": [
+"Nationalisme gallois",
+"Indépendantisme gallois",
+"Social-démocratie"
+],
+"wp": "Plaid Cymru"
+},
+"uk|Reform UK": {
+"en": [
+"Right-wing populism",
+"Euroscepticism"
+],
+"fr": [
+"Populisme de droite",
+"Euroscepticisme"
+],
+"wp": "Reform UK"
+},
+"uk|Scottish National Party": {
+"en": [
+"Scottish nationalism",
+"Scottish independence",
+"Social democracy"
+],
+"fr": [
+"Nationalisme écossais",
+"Indépendantisme écossais",
+"Social-démocratie"
+],
+"wp": "Scottish National Party"
+},
+"uk|Sinn Féin": {
+"en": [
+"Irish republicanism",
+"Democratic socialism",
+"Left-wing nationalism"
+],
+"fr": [
+"Républicanisme irlandais",
+"Socialisme démocratique",
+"Nationalisme de gauche"
+],
+"wp": "Sinn Féin"
+},
+"uruguay|Broad Front": {
+"en": [
+"Progressivism",
+"Social democracy",
+"Democratic socialism"
+],
+"fr": [
+"Progressisme",
+"Social-démocratie",
+"Socialisme démocratique"
+],
+"wp": "Broad Front (Uruguay)"
+},
+"uruguay|Colorado Party": {
+"en": [
+"Conservatism",
+"Liberalism",
+"Republicanism"
+],
+"fr": [
+"Conservatisme",
+"Libéralisme",
+"Républicanisme"
+],
+"wp": "Colorado Party (Uruguay)"
+},
+"uruguay|National Party": {
+"en": [
+"Liberal conservatism",
+"Christian democracy",
+"Progressive conservatism"
+],
+"fr": [
+"Conservatisme libéral",
+"Démocratie chrétienne",
+"Conservatisme progressiste"
+],
+"wp": "National Party (Uruguay)"
+},
+"uruguay|Sovereign Identity": {
+"en": [
+"Nationalism",
+"Conspiracy theory",
+"Sovereigntism",
+"Identitarianism"
+],
+"fr": [
+"Nationalisme",
+"Complotisme",
+"Souverainisme",
+"Identitarisme"
+],
+"wp": "Sovereign Identity"
+},
+"usa|Democratic Party": {
+"en": [
+"Liberalism"
+],
+"fr": [
+"Libéralisme"
+],
+"wp": "Democratic Party (United States)"
+},
+"usa|Republican Party": {
+"en": [
+"Right-wing populism",
+"Trumpism",
+"Neo-nationalism"
+],
+"fr": [
+"Populisme de droite",
+"Trumpisme",
+"Néonationalisme"
+],
+"wp": "Republican Party (United States)"
+},
+"uzbekistan|Adolat": {
+"en": [
+"Social democracy",
+"Labourism"
+],
+"fr": [
+"Social-démocratie",
+"Travaillisme"
+],
+"wp": "Justice Social Democratic Party"
+},
+"uzbekistan|Milliy Tiklanish": {
+"en": [
+"National conservatism"
+],
+"fr": [
+"Conservatisme national"
+],
+"wp": "Milliy Tiklanish"
+},
+"uzbekistan|New Uzbekistan Party": {
+"en": [
+"Economic liberalism",
+"Civic nationalism"
+],
+"fr": [
+"Libéralisme économique",
+"Nationalisme civique"
+],
+"wp": "New Uzbekistan Party"
+},
+"venezuela|United Socialist Party of Venezuela": {
+"en": [
+"Chavismo",
+"Bolivarianism",
+"Socialism of the 21st century",
+"Left-wing populism"
+],
+"fr": [
+"Chavisme",
+"Bolivarisme",
+"Socialisme du XXIe siècle",
+"Populisme de gauche"
+],
+"wp": "United Socialist Party of Venezuela"
+},
+"venezuela|Vente Venezuela": {
+"en": [
+"Liberalism",
+"Conservative liberalism",
+"Chavismo"
+],
+"fr": [
+"Libéralisme",
+"Libéralisme conservateur",
+"Chavisme"
+],
+"wp": "Vente Venezuela"
+},
+"vietnam|Communist Party of Vietnam": {
+"en": [
+"Communism",
+"Marxism–Leninism",
+"Ho Chi Minh Thought"
+],
+"fr": [
+"Communisme",
+"Marxisme-léninisme",
+"Pensée Hô Chi Minh"
+],
+"wp": "Communist Party of Vietnam"
+},
+"vietnam|Vietnam Fatherland Front": {
+"en": [
+"Ho Chi Minh Thought",
+"Labourism",
+"Anti-corruption"
+],
+"fr": [
+"Pensée Hô Chi Minh",
+"Travaillisme",
+"Lutte contre la corruption"
+],
+"wp": "Vietnam Fatherland Front"
+}
+}

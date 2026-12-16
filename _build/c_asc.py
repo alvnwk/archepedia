@@ -68,7 +68,7 @@ UZ = {
     "parl": {"chambers": [
         {"name": ("Chambre législative", "Legislative Chamber"), "meta": ("Élue le 27 octobre 2024", "Elected on 27 October 2024"), "rows": 6,
          "groups": [["PDP", ("Parti démocratique populaire", "People's Democratic Party"), 20, "#c8102e"], ["Adolat", ("Adolat (social-démocrate)", "Adolat (Social Democratic)"), 21, "#e57373"],
-                    ["Eco", ("Parti écologique", "Ecological Party"), 16, "#3aaa35"], ["UzLiDeP", ("Parti libéral-démocrate", "Liberal Democratic Party"), 64, "#1e88e5"],
+                    ["Eco", ("Parti écologique", "Ecological Party"), 16, "#3aaa35"], ["UzLiDeP", ("Parti Nouvel Ouzbékistan (ex-libéral-démocrate)", "New Uzbekistan Party (formerly Liberal Democratic)"), 64, "#1e88e5"],
                     ["MT", ("Milliy Tiklanish (Renaissance nationale)", "Milliy Tiklanish (National Revival)"), 29, "#0d47a1"]],
          "note": ("Les cinq partis enregistrés soutiennent le président. Le Sénat (65 membres, non élus au suffrage direct) n'est pas représenté ici.", "All five registered parties support the president. The Senate (65 members, not directly elected) is not shown here."),
          "src": [W("Legislative_Chamber_of_Uzbekistan"), ("Commission électorale centrale", "https://saylov.uz/en")]},
@@ -76,7 +76,7 @@ UZ = {
     "parties": {
         "intro": ("Cinq partis enregistrés, sans opposition au président.", "Five registered parties, none opposed to the president."),
         "list": [
-            (("Parti libéral-démocrate", "Liberal Democratic Party"), "UzLiDeP", ("Centre droit, pro-entreprises", "Centre-right, pro-business"), ("Parti qui a présenté la candidature de Mirziyoïev.", "The party that nominated Mirziyoyev.")),
+            (("Parti Nouvel Ouzbékistan", "New Uzbekistan Party"), "", ("Parti du pouvoir, se dit centriste", "Party of power, calls itself centrist"), ("Nom adopté en 2026 par le Parti libéral-démocrate (UzLiDeP), qui avait présenté la candidature de Mirziyoïev.", "Name adopted in 2026 by the Liberal Democratic Party (UzLiDeP), which had nominated Mirziyoyev.")),
             (("Milliy Tiklanish", "Milliy Tiklanish"), "", ("Conservateur, national", "Conservative, nationalist"), ("« Renaissance nationale ».", "\"National Revival\".")),
             (("Adolat", "Adolat"), "", ("Social-démocrate", "Social democratic"), ("« Justice ».", "\"Justice\".")),
             (("Parti démocratique populaire", "People's Democratic Party"), "PDP", ("Gauche", "Left"), ("Héritier du Parti communiste de la période soviétique.", "Successor to the Soviet-era Communist Party.")),
