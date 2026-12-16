@@ -414,6 +414,13 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/elections-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/elections-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/elections-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/elections-2026/"/>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/estonia/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/estonie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/estonia/"/>
@@ -971,6 +978,13 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/egypte/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/egypt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/egypt/"/>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/elections-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/elections-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/elections-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/elections-2026/"/>
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
@@ -2087,6 +2101,13 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/records-et-reperes/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/records-et-reperes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/records-and-landmarks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/records-and-landmarks/"/>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/republique-dominicaine/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/republique-dominicaine/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/dominican-republic/"/>
@@ -2910,6 +2931,13 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/qatar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/qatar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/qatar/"/>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/records-and-landmarks/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/records-et-reperes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/records-and-landmarks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/records-and-landmarks/"/>
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>

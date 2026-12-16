@@ -1,0 +1,8075 @@
+{
+"france": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Elected by local councillors",
+""
+],
+[
+"National Assembly",
+"Lower chamber of legislature",
+"Two-round system",
+""
+]
+],
+"const": {
+"art": "Constitution of France",
+"date": "1958-10-04",
+"words": "10180",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise",
+"lab": "Constitution française du 4 octobre 1958"
+}
+},
+"navbox": "French elections",
+"pres": {
+"t": "2022 French presidential election",
+"turnout": 73.69,
+"date": "2022-04-10",
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2022",
+"lab": "élection présidentielle française de 2022"
+}
+},
+"leg": {
+"t": "2024 French legislative election",
+"turnout": 66.71,
+"date": "2024-06-30",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_fran%C3%A7aises_de_2024",
+"lab": "élections législatives françaises de 2024"
+}
+},
+"refs": [
+{
+"t": "1972 French European Communities enlargement referendum",
+"date": "1972-04-23",
+"yes": 68.3,
+"y": 1972,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_fran%C3%A7ais_sur_l%27%C3%A9largissement_des_Communaut%C3%A9s_europ%C3%A9ennes",
+"lab": "Référendum sur l'élargissement de la CEE"
+}
+},
+{
+"t": "1988 French Matignon Accords referendum",
+"date": "1988-11-06",
+"yes": 80.0,
+"y": 1988,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_de_1988_sur_l%27autod%C3%A9termination_de_la_Nouvelle-Cal%C3%A9donie",
+"lab": "référendum sur l'autodétermination en Nouvelle-Calédonie"
+}
+},
+{
+"t": "1992 French Maastricht Treaty referendum",
+"date": null,
+"yes": 51.0,
+"y": 1992,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_fran%C3%A7ais_sur_le_trait%C3%A9_de_Maastricht",
+"lab": "Référendum français sur le traité de Maastricht"
+}
+},
+{
+"t": "2000 French constitutional referendum",
+"date": null,
+"yes": 73.2,
+"y": 2000,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_fran%C3%A7ais_de_2000",
+"lab": "Référendum sur le quinquennat présidentiel"
+}
+},
+{
+"t": "2005 French European Constitution referendum",
+"date": null,
+"yes": 45.3,
+"y": 2005,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_fran%C3%A7ais_sur_le_trait%C3%A9_%C3%A9tablissant_une_Constitution_pour_l%27Europe",
+"lab": "Référendum français sur le traité établissant une Constitution pour l'Europe"
+}
+}
+]
+},
+"germany": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Federal Convention",
+""
+],
+[
+"Bundesrat",
+"Upper chamber of legislature",
+"Elected by State Governments",
+""
+],
+[
+"Bundestag",
+"Lower chamber of legislature",
+"Mixed-member proportional representation",
+""
+]
+],
+"const": {
+"art": "Basic Law for the Federal Republic of Germany",
+"date": "1949-05-08",
+"words": "27379",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Loi_fondamentale_de_la_R%C3%A9publique_f%C3%A9d%C3%A9rale_d%27Allemagne",
+"lab": "loi fondamentale pour la République fédérale d'Allemagne"
+}
+},
+"navbox": "German elections",
+"pres": {
+"t": "1932 German presidential election",
+"turnout": 86.21,
+"date": "1932-03-13",
+"y": 1932,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_allemande_de_1932",
+"lab": "élection présidentielle allemande de 1932"
+}
+},
+"leg": {
+"t": "2025 German federal election",
+"turnout": 82.5,
+"date": "2025-02-23",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_f%C3%A9d%C3%A9rales_allemandes_de_2025",
+"lab": "élections fédérales allemandes de 2025"
+}
+}
+},
+"uk": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"House of Lords",
+"Upper chamber of legislature",
+"* Life peer appointed by the King (729 seats)\n* Lords Spiritual appointed by the Church of England (26 seats)",
+""
+],
+[
+"House of Commons",
+"Lower chamber of legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of the United Kingdom",
+"date": null,
+"words": null,
+"uncodified": true,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Royaume-Uni",
+"lab": "constitution du Royaume-Uni"
+}
+},
+"navbox": "British elections",
+"leg": {
+"t": "2024 United Kingdom general election",
+"turnout": 59.7,
+"date": "2024-07-04",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_britanniques_de_2024",
+"lab": "élections générales britanniques de 2024"
+}
+},
+"refs": [
+{
+"t": "1975 United Kingdom European Communities membership referendum",
+"date": null,
+"yes": 67.2,
+"yes_text": "Yes",
+"no_text": "No",
+"turnout": 64.6,
+"y": 1975,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_le_maintien_du_Royaume-Uni_dans_les_Communaut%C3%A9s_europ%C3%A9ennes",
+"lab": "Référendum sur le maintien du Royaume-Uni dans les Communautés européennes"
+}
+},
+{
+"t": "2011 United Kingdom Alternative Vote referendum",
+"date": null,
+"yes": 32.1,
+"turnout": 42.2,
+"y": 2011,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_britannique_de_2011_sur_le_vote_alternatif",
+"lab": "Référendum britannique sur le mode de scrutin de 2011"
+}
+},
+{
+"t": "2016 United Kingdom European Union membership referendum",
+"date": null,
+"yes": 51.9,
+"yes_text": "Leave",
+"no_text": "Remain",
+"turnout": 72.2,
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l%27appartenance_du_Royaume-Uni_%C3%A0_l%27Union_europ%C3%A9enne",
+"lab": "référendum sur l'appartenance du Royaume-Uni à l'Union européenne"
+}
+}
+]
+},
+"spain": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"*  plurality block voting (limit on size of party slates, to produce mixed representation)  (208 seats)\n* Elected by regional legislatures (57 seats)",
+""
+],
+[
+"Congress of Deputies",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Spain",
+"date": "1978-12-06",
+"words": "17608",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_espagnole_de_1978",
+"lab": "Constitution espagnole de 1978"
+}
+},
+"navbox": "Spanish elections",
+"pres": {
+"t": "1936 Spanish presidential election",
+"turnout": null,
+"date": "1936-04-26",
+"y": 1936,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"leg": {
+"t": "2026 Spanish general election",
+"turnout": 73.8,
+"date": "2026-11-29",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_espagnoles_de_2026",
+"lab": "élections générales espagnoles de 2026"
+}
+},
+"refs": [
+{
+"t": "1966 Spanish organic law referendum",
+"date": "1966-12-14",
+"yes": 98.1,
+"turnout": 88.8,
+"y": 1966,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_la_Loi_Organique_de_l%27%C3%89tat",
+"lab": "Référendum sur la Loi Organique de l'État"
+}
+},
+{
+"t": "1976 Spanish political reform referendum",
+"date": null,
+"yes": 97.4,
+"turnout": 77.7,
+"y": 1976,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_espagnol_de_1976",
+"lab": "Référendum sur le projet de loi pour la réforme politique de 1976"
+}
+},
+{
+"t": "1978 Spanish constitutional referendum",
+"date": null,
+"yes": 91.8,
+"turnout": 67.1,
+"y": 1978,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_espagnol_de_1978",
+"lab": "Référendum constitutionnel espagnol de 1978"
+}
+},
+{
+"t": "1986 Spanish NATO membership referendum",
+"date": "1986-03-12",
+"yes": 56.9,
+"turnout": 59.4,
+"y": 1986,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_espagnol_sur_l%27OTAN_de_1986",
+"lab": "Référendum espagnol sur l'OTAN de 1986"
+}
+},
+{
+"t": "2005 Spanish European Constitution referendum",
+"date": "2005-02-20",
+"yes": 81.8,
+"turnout": 41.8,
+"y": 2005,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_espagnol_sur_la_Constitution_europ%C3%A9enne",
+"lab": "Référendum espagnol sur la constitution européenne"
+}
+}
+]
+},
+"italy": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Italian Parliament and regional councils",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Party-list proportional representation with majority jackpot system",
+"55% of seats to the most voted party that wins at least 42% of popular vote; if not, seats are allocated proportionally."
+],
+[
+"Chamber of Deputies",
+"Lower chamber of legislature",
+"Party-list proportional representation with majority jackpot system"
+]
+],
+"const": {
+"art": "Constitution of Italy",
+"date": "1947-12-22",
+"words": "11708",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_R%C3%A9publique_italienne",
+"lab": "Constitution de l'Italie"
+}
+},
+"navbox": "Italian elections",
+"leg": {
+"t": "2022 Italian general election",
+"turnout": 63.85,
+"date": "2022-09-25",
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_parlementaires_italiennes_de_2022",
+"lab": "élections parlementaires italiennes de 2022"
+}
+},
+"refs": [
+{
+"t": "2016 Italian oil drilling referendum",
+"date": null,
+"yes": 85.8,
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_italien_d%27avril_2016",
+"lab": "Référendum italien de 2016"
+}
+},
+{
+"t": "2020 Italian constitutional referendum",
+"date": null,
+"yes": 70.0,
+"turnout": 51.1,
+"y": 2020,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_italien_de_2020",
+"lab": "Référendum constitutionnel italien de 2020"
+}
+},
+{
+"t": "2022 Italian referendum",
+"date": null,
+"yes": 54.0,
+"yes_text": "Yes",
+"no_text": "No",
+"turnout": 21.0,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_italien_de_2022",
+"lab": "Référendum italien de 2022"
+}
+},
+{
+"t": "2025 Italian referendum",
+"date": null,
+"yes": 85.1,
+"yes_text": "Yes",
+"no_text": "No",
+"turnout": 29.6,
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_italien_de_2025",
+"lab": "Référendum italien de 2025"
+}
+},
+{
+"t": "2026 Italian constitutional referendum",
+"date": null,
+"yes": 46.8,
+"turnout": 55.7,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_italien_de_2026",
+"lab": "Référendum constitutionnel italien de 2026"
+}
+}
+]
+},
+"usa": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Elected by the Electoral College",
+"The Electoral College is elected by first-past-the-post in all states"
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"* First-past-the-post (44 States)\n* Nonpartisan blanket primary (2 States)\n* Two-round system (2 States)\n* Instant-runoff voting (2 States)",
+""
+],
+[
+"House of Representatives",
+"Lower chamber of legislature",
+"* First-past-the-post (44 States)\n* Nonpartisan blanket primary (2 States)\n* Two-round system (2 States)\n* Instant-runoff voting (2 States)",
+""
+]
+],
+"const": {
+"art": "Constitution of the United States",
+"date": "1788-06-21",
+"words": "7762",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_des_%C3%89tats-Unis",
+"lab": "constitution des États-Unis"
+}
+},
+"navbox": "United States presidential elections",
+"pres": {
+"t": "2024 United States presidential election",
+"turnout": 64.3,
+"date": "2024-11-05",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_2024",
+"lab": "élection présidentielle américaine de 2024"
+}
+},
+"leg": {
+"t": "2024 United States House of Representatives elections",
+"turnout": 61.3,
+"date": "2024-11-05",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_am%C3%A9ricaines_de_la_Chambre_des_repr%C3%A9sentants_de_2024",
+"lab": "élections américaines de la Chambre des représentants de 2024"
+}
+}
+},
+"israel": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Knesset",
+""
+],
+[
+"Knesset",
+"Unicameral legislature",
+"Party-list proportional representation, with at-large districting",
+""
+]
+],
+"const": {
+"art": "Basic Laws of Israel",
+"date": null,
+"words": null,
+"uncodified": true,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Lois_fondamentales_d%27Isra%C3%ABl",
+"lab": "Lois fondamentales d'Israël"
+}
+},
+"navbox": "Israeli elections",
+"leg": {
+"t": "2026 Israeli legislative election",
+"turnout": 77.98,
+"date": null,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_isra%C3%A9liennes_de_2026",
+"lab": "élections législatives israéliennes de 2026"
+}
+}
+},
+"russia": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Federation Council",
+"Upper chamber of legislature",
+"Elected by federal subjects' legislatures",
+""
+],
+[
+"State Duma",
+"Lower chamber of legislature",
+"Mixed-member majoritarian representation:\n* First-past-the-post (225 seats)\n* Party-list proportional representation (225 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Russia",
+"date": "1993-12-12",
+"words": "12908",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_russe_de_1993",
+"lab": "Constitution de la Fédération de Russie"
+}
+},
+"navbox": "Russian elections",
+"pres": {
+"t": "2024 Russian presidential election",
+"turnout": 77.49,
+"date": null,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_russe_de_2024",
+"lab": "élection présidentielle russe de 2024"
+}
+},
+"leg": {
+"t": "2026 Russian legislative election",
+"turnout": 59.58,
+"date": null,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_russes_de_2026",
+"lab": "élections législatives russes de 2026"
+}
+},
+"refs": [
+{
+"t": "1991 Russian presidential referendum",
+"date": "1991-03-17",
+"yes": 71.4,
+"y": 1991,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_russe_de_1991",
+"lab": "Référendum présidentiel russe de 1991"
+}
+},
+{
+"t": "1993 Russian constitutional referendum",
+"date": null,
+"yes": 58.4,
+"y": 1993,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_russe_de_1993",
+"lab": "Référendum constitutionnel russe"
+}
+},
+{
+"t": "1993 Russian government referendum",
+"date": null,
+"multi": false,
+"y": 1993,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_russe_de_1993",
+"lab": "Référendum gouvernemental russe de 1993"
+}
+},
+{
+"t": "2020 Russian constitutional referendum",
+"date": null,
+"yes": 78.6,
+"turnout": 67.9,
+"y": 2020,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_russe_de_2020",
+"lab": "Référendum constitutionnel russe de 2020"
+}
+}
+]
+},
+"netherlands": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Elected by provincial councils",
+""
+],
+[
+"House of Representatives",
+"Lower chamber of legislature",
+"Party-list proportional representation with at-large districting",
+""
+]
+],
+"navbox": "Dutch elections",
+"leg": {
+"t": "2025 Dutch general election",
+"turnout": 78.3,
+"date": "2025-10-29",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_n%C3%A9erlandaises_de_2025",
+"lab": "élections législatives néerlandaises de 2025"
+}
+},
+"refs": [
+{
+"t": "2005 Dutch European Constitution referendum",
+"date": null,
+"yes": 38.5,
+"turnout": 63.3,
+"y": 2005,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_n%C3%A9erlandais_sur_le_trait%C3%A9_%C3%A9tablissant_une_Constitution_pour_l%27Europe",
+"lab": "Référendum néerlandais sur le Traité établissant une Constitution pour l'Europe"
+}
+},
+{
+"t": "2016 Dutch Ukraine–European Union Association Agreement referendum",
+"date": null,
+"yes": 38.5,
+"yes_text": "For",
+"no_text": "Against",
+"turnout": 32.3,
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_n%C3%A9erlandais_sur_l%27accord_d%27association_entre_l%27Ukraine_et_l%27Union_europ%C3%A9enne",
+"lab": "Référendum néerlandais sur l'accord d'association entre l'Ukraine et l'Union européenne"
+}
+},
+{
+"t": "2018 Dutch Intelligence and Security Services Act referendum",
+"date": "2018-03-21",
+"yes": 48.5,
+"yes_text": "For",
+"no_text": "Against",
+"turnout": 51.5,
+"y": 2018,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_n%C3%A9erlandais_de_2018",
+"lab": "Référendum néerlandais de 2018"
+}
+}
+]
+},
+"belgium": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"* Elected by regional parliaments (50 seats)\n* Elected by the Senate (10 seats)",
+""
+],
+[
+"Chamber of Representatives",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Belgium",
+"date": "1831-02-07",
+"words": "16119",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Belgique",
+"lab": "Constitution de la Belgique"
+}
+},
+"navbox": "Belgian elections",
+"leg": {
+"t": "2024 Belgian federal election",
+"turnout": 88.45,
+"date": null,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_f%C3%A9d%C3%A9rales_belges_de_2024",
+"lab": "élections législatives fédérales belges de 2024"
+}
+}
+},
+"poland": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"First-past-the-post",
+""
+],
+[
+"Sejm",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Poland",
+"date": "1997-04-02",
+"words": "19602",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_polonaise_de_1997",
+"lab": "Constitution de la troisième République de Pologne"
+}
+},
+"navbox": "Polish elections",
+"pres": {
+"t": "2025 Polish presidential election",
+"turnout": 67.31,
+"date": "2025-05-18",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_polonaise_de_2025",
+"lab": "élection présidentielle polonaise de 2025"
+}
+},
+"leg": {
+"t": "2023 Polish parliamentary election",
+"turnout": 74.38,
+"date": "2023-10-15",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_parlementaires_polonaises_de_2023",
+"lab": "élections parlementaires polonaises de 2023"
+}
+},
+"refs": [
+{
+"t": "1996 Polish referendum",
+"date": null,
+"y": 1996,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1997 Polish constitutional referendum",
+"date": null,
+"yes": 53.5,
+"y": 1997,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2003 Polish European Union membership referendum",
+"date": null,
+"yes": 77.4,
+"y": 2003,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_polonais_sur_l%27adh%C3%A9sion_%C3%A0_l%27Union_europ%C3%A9enne",
+"lab": "Référendum polonais sur l'entrée dans l'Union Européenne"
+}
+},
+{
+"t": "2015 Polish referendum",
+"date": "2015-09-06",
+"y": 2015,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_polonais_de_2015",
+"lab": "Référendum polonais de 2015"
+}
+},
+{
+"t": "2023 Polish referendum",
+"date": null,
+"multi": true,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_polonais_de_2023",
+"lab": "référendum polonais de 2023"
+}
+}
+]
+},
+"portugal": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Assembly of the Republic",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Portugal",
+"date": "1976-04-25",
+"words": "35219",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_portugaise_de_1976",
+"lab": "Constitution portugaise de 1976"
+}
+},
+"navbox": "Portuguese elections",
+"pres": {
+"t": "2026 Portuguese presidential election",
+"turnout": 52.39,
+"date": null,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_portugaise_de_2026",
+"lab": "élection présidentielle portugaise de 2026"
+}
+},
+"leg": {
+"t": "2025 Portuguese legislative election",
+"turnout": 58.3,
+"date": "2025-05-18",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_portugaises_de_2025",
+"lab": "élections législatives portugaises de 2025"
+}
+},
+"refs": [
+{
+"t": "1998 Portuguese abortion referendum",
+"date": "1998-06-28",
+"yes": 49.1,
+"y": 1998,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_portugais_sur_l%27interruption_volontaire_de_grossesse_de_1998",
+"lab": "référendum portugais sur l'interruption volontaire de grossesse de 1998"
+}
+},
+{
+"t": "2007 Portuguese abortion referendum",
+"date": null,
+"yes": 59.3,
+"y": 2007,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_portugais_sur_l%27interruption_volontaire_de_grossesse_de_2007",
+"lab": "référendum portugais sur l'interruption volontaire de grossesse de 2007"
+}
+}
+]
+},
+"sweden": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Riksdag",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Basic Laws of Sweden",
+"date": null,
+"words": null,
+"uncodified": true,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Su%C3%A8de",
+"lab": "Constitution de la Suède"
+}
+},
+"navbox": "Swedish elections",
+"leg": {
+"t": "2026 Swedish general election",
+"turnout": 84.9,
+"date": "2026-09-13",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_su%C3%A9doises_de_2026",
+"lab": "élections législatives suédoises de 2026"
+}
+}
+},
+"austria": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Federal Council",
+"Upper chamber of legislature",
+"Appointed by federal states' legislatures",
+""
+],
+[
+"National Council",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Austria",
+"date": "1920-10-01",
+"words": "41366",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_f%C3%A9d%C3%A9rale_de_l%27Autriche",
+"lab": "Constitution fédérale de l'Autriche"
+}
+},
+"navbox": "Austrian elections",
+"pres": {
+"t": "2022 Austrian presidential election",
+"turnout": 65.19,
+"date": "2022-10-09",
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_autrichienne_de_2022",
+"lab": "élection présidentielle autrichienne de 2022"
+}
+},
+"leg": {
+"t": "2024 Austrian legislative election",
+"turnout": 77.7,
+"date": null,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_autrichiennes_de_2024",
+"lab": "élections législatives autrichiennes de 2024"
+}
+}
+},
+"greece": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Hellenic Parliament",
+""
+],
+[
+"Hellenic Parliament",
+"Unicameral legislature",
+"Party-list proportional representation with majority bonus system",
+""
+]
+],
+"const": {
+"art": "Constitution of Greece",
+"date": "1975-06-11",
+"words": "26989",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_grecque_de_1975",
+"lab": "Constitution grecque"
+}
+},
+"navbox": "Greek elections",
+"leg": {
+"t": "May 2023 Greek parliamentary  election",
+"turnout": 61.76,
+"date": "2023-05-21",
+"y": 2023
+},
+"refs": [
+{
+"t": "1946 Greek referendum",
+"date": null,
+"yes": 68.4,
+"turnout": 86.6,
+"y": 1946,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_grec_de_1946",
+"lab": "Référendum grec de 1946"
+}
+},
+{
+"t": "1968 Greek constitutional referendum",
+"date": null,
+"yes": 92.1,
+"y": 1968,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1973 Greek republic referendum",
+"date": null,
+"yes": 78.6,
+"turnout": 75.0,
+"y": 1973,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_grec_de_1973",
+"lab": "Référendum grec de 1973"
+}
+},
+{
+"t": "1974 Greek republic referendum",
+"date": null,
+"yes": 69.2,
+"yes_text": "Republic",
+"no_text": "Constitutional&nbsp;monarchy",
+"turnout": 75.6,
+"y": 1974,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_grec_de_1974",
+"lab": "Référendum grec de 1974"
+}
+},
+{
+"t": "2015 Greek bailout referendum",
+"date": null,
+"yes": 38.7,
+"turnout": 62.5,
+"y": 2015,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_grec_de_2015",
+"lab": "Référendum grec de 2015"
+}
+}
+]
+},
+"denmark": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Folketing",
+"Unicameral legislature",
+"Party-list proportional representation",
+"40 levelling seats allocated based on overall party vote shares."
+]
+],
+"const": {
+"art": "Constitution of Denmark",
+"date": "1849-05-25",
+"words": "6221",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_danoise_de_1953",
+"lab": "constitution du Danemark du 5 juin 1953"
+}
+},
+"navbox": "Danish elections",
+"leg": {
+"t": "2026 Danish general election",
+"turnout": 83.99,
+"date": "2026-03-24",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_danoises_de_2026",
+"lab": "Élections législatives danoises de 2026"
+}
+},
+"refs": [
+{
+"t": "2000 Danish euro referendum",
+"date": "2000-09-28",
+"yes": 46.8,
+"y": 2000,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_danois_de_2000",
+"lab": "Référendum danois de 2000"
+}
+},
+{
+"t": "2009 Danish Act of Succession referendum",
+"date": null,
+"multi": false,
+"y": 2009,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_danois_de_2009",
+"lab": "référendum danois sur la Loi sur la succession de 2009"
+}
+},
+{
+"t": "2014 Danish Unified Patent Court membership referendum",
+"date": "2014-05-25",
+"yes": 62.5,
+"turnout": 55.9,
+"y": 2014,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_danois_de_2014",
+"lab": "Référendum danois de 2014"
+}
+},
+{
+"t": "2015 Danish European Union opt-out referendum",
+"date": null,
+"yes": 46.9,
+"turnout": 72.0,
+"y": 2015,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_danois_de_2015",
+"lab": "Référendum danois de 2015"
+}
+},
+{
+"t": "2022 Danish European Union opt-out referendum",
+"date": null,
+"yes": 66.9,
+"turnout": 65.8,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_danois_de_2022",
+"lab": "Référendum danois de 2022"
+}
+}
+]
+},
+"finland": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Parliament",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Finland",
+"date": "2000-03-01",
+"words": "12640",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_finlandaise_de_2000",
+"lab": "Constitution de la Finlande"
+}
+},
+"navbox": "Finnish elections",
+"pres": {
+"t": "2024 Finnish presidential election",
+"turnout": 71.55,
+"date": "2024-01-28",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_finlandaise_de_2024",
+"lab": "élection présidentielle finlandaise de 2024"
+}
+},
+"leg": {
+"t": "2023 Finnish parliamentary election",
+"turnout": 68.5,
+"date": "2023-04-02",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_finlandaises_de_2023",
+"lab": "élections législatives finlandaises de 2023"
+}
+},
+"refs": [
+{
+"t": "1994 Finnish European Union membership referendum",
+"date": null,
+"yes": 56.9,
+"y": 1994,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_finlandais_sur_l%27adh%C3%A9sion_%C3%A0_l%27Union_europ%C3%A9enne",
+"lab": "Référendum finlandais de 1994"
+}
+}
+]
+},
+"ireland": {
+"sys": [
+[
+"President",
+"Head of State",
+"Instant-runoff voting",
+""
+],
+[
+"Seanad Éireann",
+"Upper chamber of legislature",
+"* Elected by vocational panels (43 seats)\n* Appointed by the Taoiseach (11 seats)\n* Elected by the graduates of 2 universities (6 seats)",
+""
+],
+[
+"Dáil Éireann",
+"Lower chamber of legislature",
+"Single transferable vote",
+""
+]
+],
+"const": {
+"art": "Constitution of Ireland",
+"date": "1937-12-29",
+"words": "16007",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_l%27Irlande",
+"lab": "Constitution de l'Irlande"
+}
+},
+"navbox": "Irish elections",
+"pres": {
+"t": "2025 Irish presidential election",
+"turnout": 45.8,
+"date": "2025-10-24",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_irlandaise_de_2025",
+"lab": "élection présidentielle irlandaise de 2025"
+}
+},
+"leg": {
+"t": "2024 Irish general election",
+"turnout": 59.7,
+"date": "2024-11-29",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_irlandaises_de_2024",
+"lab": "élections générales irlandaises de 2024"
+}
+},
+"refs": [
+{
+"t": "2015 Irish constitutional referendums",
+"date": null,
+"multi": false,
+"y": 2015,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendums_irlandais_de_2015",
+"lab": "référendum constitutionnel irlandais de 2015"
+}
+},
+{
+"t": "Thirty-seventh Amendment of the Constitution of Ireland",
+"date": null,
+"yes": 64.9,
+"turnout": 43.8,
+"y": 2018,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_irlandais_sur_la_suppression_du_d%C3%A9lit_de_blasph%C3%A8me",
+"lab": "Référendum constitutionnel irlandais sur la suppression du délit de blasphème"
+}
+},
+{
+"t": "Thirty-sixth Amendment of the Constitution of Ireland",
+"date": null,
+"yes": 66.4,
+"turnout": 64.1,
+"y": 2018,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/36%C3%A8me_amendement_de_la_Constitution_de_l%27Irlande",
+"lab": "36ème amendement de la Constitution de l'Irlande"
+}
+},
+{
+"t": "Thirty-eighth Amendment of the Constitution of Ireland",
+"date": null,
+"yes": 82.1,
+"turnout": 50.8,
+"y": 2019,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_irlandais_de_2019_sur_les_conditions_du_divorce",
+"lab": "Référendum constitutionnel irlandais de 2019 sur les conditions du divorce"
+}
+},
+{
+"t": "2024 Irish constitutional referendums",
+"date": null,
+"multi": true,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendums_constitutionnels_irlandais_de_2024",
+"lab": "Référendums constitutionnels irlandais de 2024"
+}
+}
+]
+},
+"czechia": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Two-round system",
+""
+],
+[
+"Chamber of Deputies",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of the Czech Republic",
+"date": "1992-12-16",
+"words": "14580",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Tch%C3%A9quie",
+"lab": "Constitution de la République tchèque"
+}
+},
+"navbox": "Czech elections",
+"pres": {
+"t": "2023 Czech presidential election",
+"turnout": 68.19,
+"date": null,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_tch%C3%A8que_de_2023",
+"lab": "élection présidentielle tchèque de 2023"
+}
+},
+"leg": {
+"t": "2025 Czech parliamentary election",
+"turnout": 68.95,
+"date": null,
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_tch%C3%A8ques_de_2025",
+"lab": "élections législatives tchèques de 2025"
+}
+},
+"refs": [
+{
+"t": "2003 Czech European Union membership referendum",
+"date": null,
+"yes": 77.3,
+"y": 2003,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_tch%C3%A8que_sur_l%27adh%C3%A9sion_%C3%A0_l%27Union_europ%C3%A9enne",
+"lab": "Référendum portant sur l'entrée de la République tchèque dans l'Union européenne"
+}
+}
+]
+},
+"hungary": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the National Assembly",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"Mixed-member majoritarian representation:\n* First-past-the-post (106 seats)\n* Party-list proportional representation (93 seats)",
+"Combination of partially compensatory system"
+]
+],
+"const": {
+"art": "Fundamental Law of Hungary",
+"date": "2011-04-18",
+"words": "15247",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Loi_fondamentale_de_la_Hongrie",
+"lab": "Loi fondamentale de la Hongrie"
+}
+},
+"navbox": "Hungarian elections",
+"leg": {
+"t": "2026 Hungarian parliamentary election",
+"turnout": 78.99,
+"date": "2026-04-12",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_hongroises_de_2026",
+"lab": "élections législatives hongroises de 2026"
+}
+},
+"refs": [
+{
+"t": "2003 Hungarian European Union membership referendum",
+"date": "2003-04-12",
+"yes": 83.8,
+"y": 2003,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_hongrois_sur_l%27adh%C3%A9sion_%C3%A0_l%27Union_europ%C3%A9enne",
+"lab": "Référendums hongrois de 2003"
+}
+},
+{
+"t": "2004 Hungarian dual citizenship referendum",
+"date": null,
+"multi": false,
+"y": 2004,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2008 Hungarian fees abolition referendum",
+"date": null,
+"multi": false,
+"y": 2008,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2016 Hungarian migrant quota referendum",
+"date": "2016-10-02",
+"yes": 1.6,
+"turnout": 44.0,
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_hongrois_de_2016",
+"lab": "référendum hongrois de 2016"
+}
+},
+{
+"t": "2022 Hungarian LGBTQ in education referendum",
+"date": "2022-04-03",
+"y": 2022
+}
+]
+},
+"romania": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Party-list proportional representation",
+""
+],
+[
+"Chamber of Deputies",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Romania",
+"date": "1991-11-21",
+"words": "14663",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_roumaine_de_1991",
+"lab": "Constitution de la Roumanie"
+}
+},
+"navbox": "Romanian elections",
+"pres": {
+"t": "2025 Romanian presidential election",
+"turnout": 53.21,
+"date": "2025-05-04",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_roumaine_de_2025",
+"lab": "élection présidentielle roumaine de 2025"
+}
+},
+"leg": {
+"t": "2024 Romanian parliamentary election",
+"turnout": 52.5,
+"date": "2024-12-01",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_parlementaires_roumaines_de_2024",
+"lab": "élections parlementaires roumaines de 2024"
+}
+}
+},
+"switzerland": {
+"sys": [
+[
+"Federal Council",
+"Head of State and Government",
+"Elected by the Federal Assembly",
+""
+],
+[
+"Council of States",
+"Upper chamber of legislature",
+"* Two-round system (41 seats)\n* Party-list proportional representation (4 seats)\n* Landsgemeinde (1 seat)",
+""
+],
+[
+"National Council",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Swiss Federal Constitution",
+"date": "1999-04-18",
+"words": "16484",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Suisse",
+"lab": "Constitution fédérale de la Confédération suisse"
+}
+},
+"navbox": "Swiss elections",
+"leg": {
+"t": "2023 Swiss federal election",
+"turnout": 46.6,
+"date": "2023-10-22",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_f%C3%A9d%C3%A9rales_suisses_de_2023",
+"lab": "élections fédérales suisses de 2023"
+}
+}
+},
+"norway": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Storting",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Norway",
+"date": "1814-05-17",
+"words": "7307",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Norv%C3%A8ge",
+"lab": "Constitution de Norvège"
+}
+},
+"navbox": "Norwegian elections",
+"leg": {
+"t": "2025 Norwegian parliamentary election",
+"turnout": 80.1,
+"date": "2025-09-08",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_norv%C3%A9giennes_de_2025",
+"lab": "élections législatives norvégiennes de 2025"
+}
+}
+},
+"bulgaria": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"navbox": "Bulgarian elections",
+"pres": {
+"t": "2026 Bulgarian presidential election",
+"turnout": 22.98,
+"date": null,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_bulgare_de_2026",
+"lab": "élection présidentielle bulgare de 2026"
+}
+},
+"leg": {
+"t": "2026 Bulgarian parliamentary election",
+"turnout": 50.7,
+"date": "2026-04-19",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_bulgares_de_2026",
+"lab": "Élections législatives bulgares de 2026"
+}
+}
+},
+"croatia": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Parliament",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Croatia",
+"date": "1990-12-22",
+"words": "10898",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Croatie",
+"lab": "Constitution de la Croatie"
+}
+},
+"navbox": "Croatian elections",
+"pres": {
+"t": "2024–25 Croatian presidential election",
+"turnout": 46.01,
+"date": "2024-12-29",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_croate_de_2024-2025",
+"lab": "élection présidentielle croate de 2024"
+}
+},
+"leg": {
+"t": "2024 Croatian parliamentary election",
+"turnout": 62.31,
+"date": "2024-04-17",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_croates_de_2024",
+"lab": "élections législatives croates de 2024"
+}
+},
+"refs": [
+{
+"t": "1991 Croatian independence referendum",
+"date": null,
+"multi": false,
+"y": 1991,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l%27ind%C3%A9pendance_de_la_Croatie",
+"lab": "référendum sur l'indépendance de la Croatie de 1991"
+}
+},
+{
+"t": "2012 Croatian European Union membership referendum",
+"date": null,
+"yes": 66.7,
+"turnout": 43.5,
+"y": 2012,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_croate_sur_l%27adh%C3%A9sion_%C3%A0_l%27Union_europ%C3%A9enne",
+"lab": "Référendum sur l'adhésion de la Croatie à l'Union européenne"
+}
+},
+{
+"t": "2013 Croatian constitutional referendum",
+"date": "2013-12-01",
+"yes": 66.3,
+"turnout": 37.9,
+"y": 2013,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_croate_de_2013",
+"lab": "Référendum constitutionnel croate de 2013"
+}
+}
+]
+},
+"cyprus": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"House of Representatives",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Cyprus",
+"date": "1960-08-16",
+"words": "37006",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_r%C3%A9publique_de_Chypre",
+"lab": "Constitution de la république de Chypre"
+}
+},
+"navbox": "Cypriot elections",
+"pres": {
+"t": "2023 Cypriot presidential election",
+"turnout": 72.05,
+"date": "2023-02-05",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_chypriote_de_2023",
+"lab": "élection présidentielle chypriote de 2023"
+}
+},
+"leg": {
+"t": "2026 Cypriot legislative election",
+"turnout": 66.91,
+"date": "2026-05-24",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_chypriotes_de_2026",
+"lab": "élections législatives chypriotes de 2026"
+}
+}
+},
+"estonia": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Riigikogu",
+""
+],
+[
+"Riigikogu",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Estonia",
+"date": "1992-06-28",
+"words": "11344",
+"fr": {
+"url": null,
+"lab": "Constitution de l'Estonie"
+}
+},
+"navbox": "Estonian elections",
+"pres": {
+"t": "1992 Estonian presidential election",
+"turnout": 67.95,
+"date": "1992-09-20",
+"y": 1992,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"leg": {
+"t": "2023 Estonian parliamentary election",
+"turnout": 63.53,
+"date": "2023-03-05",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_estoniennes_de_2023",
+"lab": "élections législatives estoniennes de 2023"
+}
+}
+},
+"latvia": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Saeima",
+""
+],
+[
+"Saeima",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Latvia",
+"date": "1922-11-07",
+"words": "4917",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Lettonie",
+"lab": "Constitution de la Lettonie"
+}
+},
+"navbox": "Latvian elections",
+"leg": {
+"t": "2026 Latvian parliamentary election",
+"turnout": 51.79,
+"date": "2026-10-03",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_lettonnes_de_2026",
+"lab": "élections législatives lettonnes de 2026"
+}
+}
+},
+"lithuania": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Seimas",
+"Unicameral legislature",
+"Mixed-member majoritarian representation:\n* Two-round system (71 seats)\n* Party-list proportional representation (70 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Lithuania",
+"date": "1992-10-25",
+"words": "12214",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_lituanienne_de_1992",
+"lab": "Constitution lituanienne du 25 octobre 1992"
+}
+},
+"navbox": "Lithuanian elections",
+"pres": {
+"t": "2024 Lithuanian presidential election",
+"turnout": 59.95,
+"date": "2024-05-12",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_lituanienne_de_2024",
+"lab": "élection présidentielle lituanienne de 2024"
+}
+},
+"leg": {
+"t": "2024 Lithuanian parliamentary election",
+"turnout": 52.2,
+"date": "2024-10-13",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_lituaniennes_de_2024",
+"lab": "élections législatives lituaniennes de 2024"
+}
+},
+"refs": [
+{
+"t": "2008 Lithuanian nuclear power referendum",
+"date": "2008-10-12",
+"yes": 91.4,
+"y": 2008,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_lituanien_de_2008",
+"lab": "Référendum lituanien de 2008"
+}
+},
+{
+"t": "2012 Lithuanian nuclear power referendum",
+"date": "2012-10-14",
+"yes": 35.2,
+"y": 2012,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_lituanien_sur_la_construction_d%27une_nouvelle_centrale_nucl%C3%A9aire",
+"lab": "Référendum lituanien de 2012"
+}
+},
+{
+"t": "2014 Lithuanian constitutional referendum",
+"date": null,
+"yes": 72.8,
+"y": 2014,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_lituanien_de_2014",
+"lab": "Référendum lituanien de 2014"
+}
+},
+{
+"t": "2019 Lithuanian constitutional referendum",
+"date": "2019-05-12",
+"y": 2019,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_lituanien_de_2019",
+"lab": "Référendum lituanien de 2019"
+}
+},
+{
+"t": "2024 Lithuanian constitutional referendum",
+"date": null,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_lituanien_de_2024",
+"lab": "Référendum constitutionnel lituanien de 2024"
+}
+}
+]
+},
+"luxembourg": {
+"sys": [
+[
+"Grand Duke",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Chamber of Deputies",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Luxembourg",
+"date": "1868-10-17",
+"words": "5601",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Luxembourg",
+"lab": "Constitution du Luxembourg"
+}
+},
+"navbox": "Luxembourgian elections",
+"leg": {
+"t": "2023 Luxembourg general election",
+"turnout": 87.2,
+"date": "2023-10-08",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_luxembourgeoises_de_2023",
+"lab": "élections législatives luxembourgeoises de 2023"
+}
+},
+"refs": [
+{
+"t": "2005 Luxembourg European Constitution referendum",
+"date": "2005-07-10",
+"yes": 56.5,
+"y": 2005,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_luxembourgeois_sur_le_trait%C3%A9_%C3%A9tablissant_une_Constitution_pour_l%27Europe",
+"lab": "référendum luxembourgeois sur le traité établissant une Constitution pour l'Europe"
+}
+},
+{
+"t": "2015 Luxembourg constitutional referendum",
+"date": "2015",
+"multi": false,
+"y": 2015,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_luxembourgeois_de_2015",
+"lab": "référendum luxembourgeois de 2015"
+}
+}
+]
+},
+"malta": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the House of Representatives",
+""
+],
+[
+"House of Representatives",
+"Unicameral legislature",
+"Single transferable vote",
+""
+]
+],
+"const": {
+"art": "Constitution of Malta",
+"date": "1964-09-21",
+"words": "31820",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_Malte",
+"lab": "Constitution de Malte"
+}
+},
+"navbox": "Maltese elections",
+"leg": {
+"t": "2026 Maltese general election",
+"turnout": 87.47,
+"date": "2026-05-30",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_maltaises_de_2026",
+"lab": "élections générales maltaises de 2026"
+}
+},
+"refs": [
+{
+"t": "1956 Maltese United Kingdom integration referendum",
+"date": null,
+"yes": 77.0,
+"y": 1956,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_maltais_de_1956_sur_l%27int%C3%A9gration_au_Royaume-Uni",
+"lab": "Référendum maltais de 1956 sur l'intégration au Royaume-Uni"
+}
+},
+{
+"t": "1964 Maltese constitutional referendum",
+"date": null,
+"yes": 54.5,
+"y": 1964,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2003 Maltese European Union membership referendum",
+"date": null,
+"yes": 53.6,
+"turnout": 90.9,
+"y": 2003,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_maltais_sur_l%27adh%C3%A9sion_%C3%A0_l%27Union_europ%C3%A9enne",
+"lab": "Référendum maltais sur l'adhésion à l'Union européenne"
+}
+},
+{
+"t": "2011 Maltese divorce referendum",
+"date": null,
+"yes": 53.2,
+"turnout": 71.6,
+"y": 2011,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2015 Maltese spring hunting referendum",
+"date": "2015-04-11",
+"yes": 50.4,
+"y": 2015,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_maltais_de_2015",
+"lab": "Référendum maltais de 2015"
+}
+}
+]
+},
+"slovakia": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"National Council",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Slovakia",
+"date": "1992-10-01",
+"words": "18402",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Slovaquie",
+"lab": "Constitution de la République slovaque de 1992"
+}
+},
+"navbox": "Slovak elections",
+"pres": {
+"t": "2024 Slovak presidential election",
+"turnout": 51.9,
+"date": "2024-03-23",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_slovaque_de_2024",
+"lab": "élection présidentielle slovaque de 2024"
+}
+},
+"leg": {
+"t": "2023 Slovak parliamentary election",
+"turnout": 68.5,
+"date": null,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_slovaques_de_2023",
+"lab": "élections législatives slovaques de 2023"
+}
+},
+"refs": [
+{
+"t": "2004 Slovak early parliamentary elections referendum",
+"date": "2004-04-03",
+"yes": 87.9,
+"y": 2004,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2010 Slovak political reform referendum",
+"date": null,
+"multi": false,
+"y": 2010,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2015 Slovak same-sex marriage referendum",
+"date": null,
+"multi": false,
+"y": 2015,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_slovaque_de_2015",
+"lab": "Référendum slovaque de 2015"
+}
+},
+{
+"t": "2023 Slovak constitutional referendum",
+"date": null,
+"yes": 98.4,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_slovaque_de_2023",
+"lab": "Référendum slovaque de 2023"
+}
+},
+{
+"t": "2026 Slovak referendum",
+"date": null,
+"multi": true,
+"y": 2026,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
+},
+"slovenia": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"National Council",
+"Upper chamber of legislature",
+"Elected by groups of experts",
+""
+],
+[
+"National Assembly",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Slovenia",
+"date": "1991-12-23",
+"words": "11406",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_r%C3%A9publique_de_Slov%C3%A9nie",
+"lab": "Constitution de la Slovénie"
+}
+},
+"navbox": "Slovenian elections",
+"pres": {
+"t": "2022 Slovenian presidential election",
+"turnout": 51.73,
+"date": "2022-10-23",
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_slov%C3%A8ne_de_2022",
+"lab": "élection présidentielle slovène de 2022"
+}
+},
+"leg": {
+"t": "2026 Slovenian parliamentary election",
+"turnout": 70.25,
+"date": "2026-03-22",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_slov%C3%A8nes_de_2026",
+"lab": "Élections législatives slovènes de 2026"
+}
+},
+"refs": [
+{
+"t": "2022 Slovenian referendum",
+"date": "2022",
+"multi": false,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_slov%C3%A8ne_de_2022",
+"lab": "référendum slovène de 2022"
+}
+},
+{
+"t": "2024 Slovenian referendum",
+"date": null,
+"multi": false,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_slov%C3%A8ne_de_2024",
+"lab": "référendum slovène de 2024"
+}
+},
+{
+"t": "2025 Slovenian assisted dying referendum",
+"date": null,
+"yes": 46.6,
+"turnout": 41.1,
+"y": 2025,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "December 2026 Slovenian referendum",
+"y": 2026
+},
+{
+"t": "October 2026 Slovenian referendum",
+"date": null,
+"multi": false,
+"y": 2026,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
+},
+"iceland": {
+"sys": [
+[
+"President",
+"Head of State",
+"First-past-the-post",
+""
+],
+[
+"Alþing",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Iceland",
+"date": "1944-06-17",
+"words": "4089",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_islandaise_de_1944",
+"lab": "Constitution islandaise du 17 juin 1944"
+}
+},
+"navbox": "Icelandic elections",
+"pres": {
+"t": "2024 Icelandic presidential election",
+"turnout": 80.78,
+"date": "2024-06-01",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_islandaise_de_2024",
+"lab": "élection présidentielle islandaise de 2024"
+}
+},
+"leg": {
+"t": "2024 Icelandic parliamentary election",
+"turnout": 80.18,
+"date": "2024-11-30",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_islandaises_de_2024",
+"lab": "élections législatives islandaises de 2024"
+}
+},
+"refs": [
+{
+"t": "2010 Icelandic Icesave referendum",
+"date": null,
+"yes": 1.9,
+"y": 2010,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_islandais_de_2010",
+"lab": "Référendum islandais sur le remboursement de la dette"
+}
+},
+{
+"t": "2011 Icelandic Icesave referendum",
+"date": null,
+"yes": 40.2,
+"y": 2011,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_islandais_de_2011",
+"lab": "Référendum islandais sur le remboursement de la dette"
+}
+},
+{
+"t": "2012 Icelandic constitutional referendum",
+"date": null,
+"y": 2012,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_islandais_de_2012",
+"lab": "Référendum constitutionnel islandais de 2012"
+}
+},
+{
+"t": "2026 Icelandic European Union membership negotiations referendum",
+"date": null,
+"yes": 47.2,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_islandais_de_2026",
+"lab": "Référendum islandais de 2026"
+}
+}
+]
+},
+"ukraine": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Verkhovna Rada",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Ukraine",
+"date": "1996-06-28",
+"words": "19299",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_ukrainienne_de_1996",
+"lab": "Constitution de l'Ukraine"
+}
+},
+"navbox": "Ukrainian elections",
+"pres": {
+"t": "2019 Ukrainian presidential election",
+"turnout": 62.88,
+"date": "2019-03-31",
+"y": 2019,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_ukrainienne_de_2019",
+"lab": "élection présidentielle ukrainienne de 2019"
+}
+},
+"leg": {
+"t": "2019 Ukrainian parliamentary election",
+"turnout": 49.24,
+"date": "2019-07-21",
+"y": 2019,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_ukrainiennes_de_2019",
+"lab": "élections législatives ukrainiennes de 2019"
+}
+},
+"refs": [
+{
+"t": "1991 Ukrainian independence referendum",
+"date": "1991-12-01",
+"yes": 92.3,
+"turnout": 84.2,
+"y": 1991,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l%27ind%C3%A9pendance_de_l%27Ukraine",
+"lab": "Référendum ukrainien de décembre 1991"
+}
+},
+{
+"t": "1991 Ukrainian sovereignty referendum",
+"date": null,
+"yes": 81.7,
+"y": 1991,
+"fr": {
+"url": null,
+"lab": "référendum sur la souveraineté de l'Ukraine"
+}
+},
+{
+"t": "2000 Ukrainian constitutional referendum",
+"date": null,
+"multi": false,
+"y": 2000,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_ukrainien_de_2000",
+"lab": "Référendum ukrainien de 2000"
+}
+}
+]
+},
+"moldova": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Parliament",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Moldova",
+"date": "1994-07-29",
+"words": "12818",
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"navbox": "Moldovan elections",
+"pres": {
+"t": "2024 Moldovan presidential election",
+"turnout": 51.74,
+"date": "2024-10-20",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_moldave_de_2024",
+"lab": "élection présidentielle moldave de 2024"
+}
+},
+"leg": {
+"t": "2025 Moldovan parliamentary election",
+"turnout": 52.21,
+"date": "2025-09-28",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_moldaves_de_2025",
+"lab": "élections législatives moldaves de 2025"
+}
+},
+"refs": [
+{
+"t": "1994 Moldovan referendum",
+"date": "1994-03-06",
+"yes": 97.9,
+"y": 1994,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_moldave_de_1994",
+"lab": "Référendum moldave de 1994"
+}
+},
+{
+"t": "1999 Moldovan constitutional referendum",
+"date": "1999-05-23",
+"yes": 64.2,
+"y": 1999,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_moldave_de_1999",
+"lab": "Référendum constitutionnel moldave de 1999"
+}
+},
+{
+"t": "2010 Moldovan constitutional referendum",
+"date": "2010-09-05",
+"yes": 87.8,
+"y": 2010,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_moldave_de_2010",
+"lab": "Référendum constitutionnel moldave de 2010"
+}
+},
+{
+"t": "2019 Moldovan referendum",
+"date": null,
+"multi": false,
+"y": 2019,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_moldave_de_2019",
+"lab": "Référendum moldave de 2019"
+}
+},
+{
+"t": "2024 Moldovan European Union membership constitutional referendum",
+"date": null,
+"yes": 50.4,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_moldave_de_2024",
+"lab": "référendum moldave sur l'adhésion à l'Union européenne"
+}
+}
+]
+},
+"belarus": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Council of Republic",
+"Upper chamber of legislature",
+"Elected by regional councils",
+""
+],
+[
+"House of Representatives",
+"Lower chamber of legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of Belarus",
+"date": "1994-03-15",
+"words": "13278",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Bi%C3%A9lorussie",
+"lab": "Constitution de la Biélorussie"
+}
+},
+"navbox": "Belarusian elections",
+"pres": {
+"t": "2025 Belarusian presidential election",
+"turnout": 85.7,
+"date": "2025-01-26",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_bi%C3%A9lorusse_de_2025",
+"lab": "élection présidentielle biélorusse de 2025"
+}
+},
+"leg": {
+"t": "2024 Belarusian parliamentary election",
+"turnout": 73.09,
+"date": "2024-02-25",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_bi%C3%A9lorusses_de_2024",
+"lab": "élections législatives biélorusses de 2024"
+}
+}
+},
+"serbia": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Serbia",
+"date": "2006-11-08",
+"words": "19891",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Serbie",
+"lab": "Constitution serbe de 2006"
+}
+},
+"navbox": "Serbian elections",
+"pres": {
+"t": "2026 Serbian presidential election",
+"turnout": null,
+"date": "2026-12-27",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_serbe_de_2026",
+"lab": "élection présidentielle serbe de 2026"
+}
+},
+"leg": {
+"t": "2026 Serbian parliamentary election",
+"turnout": 68.89,
+"date": "2026-10-25",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_serbes_de_2026",
+"lab": "élections législatives serbes de 2026"
+}
+},
+"refs": [
+{
+"t": "1992 Serbian constitutional referendum",
+"date": "1992",
+"multi": false,
+"y": 1992,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1992 Serbian early elections referendum",
+"date": "1992-10-11",
+"yes": 96.4,
+"y": 1992,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1998 Serbian foreign mediation in Kosovo referendum",
+"date": null,
+"yes": 3.5,
+"y": 1998,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2006 Serbian constitutional referendum",
+"date": null,
+"yes": 97.3,
+"turnout": 54.9,
+"y": 2006,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_serbe_de_2006",
+"lab": "Référendum constitutionnel serbe de 2006"
+}
+},
+{
+"t": "2022 Serbian constitutional referendum",
+"date": null,
+"yes": 60.2,
+"turnout": 30.6,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_serbe_de_2022",
+"lab": "référendum constitutionnel serbe de 2022"
+}
+}
+]
+},
+"bosnia": {
+"sys": [
+[
+"Presidency",
+"Heads of State",
+"First-past-the-post",
+""
+],
+[
+"House of Peoples",
+"Upper chamber of legislature",
+"Elected by entities legislatures",
+""
+],
+[
+"House of Representatives",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"navbox": "Bosnian elections",
+"pres": {
+"t": "2026 Bosnian general election",
+"turnout": 43.39,
+"date": "2026-10-04",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_bosniennes_de_2026",
+"lab": "élections générales bosniennes de 2026"
+}
+},
+"leg": {
+"t": "2026 Bosnian general election",
+"turnout": 43.39,
+"date": "2026-10-04",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_bosniennes_de_2026",
+"lab": "élections générales bosniennes de 2026"
+}
+},
+"refs": [
+{
+"t": "1992 Bosnian independence referendum",
+"date": null,
+"yes": 99.7,
+"y": 1992,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_bosnien_de_1992",
+"lab": "Référendum sur l'indépendance de la Bosnie-Herzégovine"
+}
+}
+]
+},
+"montenegro": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Parliament",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Montenegro",
+"date": "2007-10-19",
+"words": "11572",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Mont%C3%A9n%C3%A9gro",
+"lab": "Constitution du Monténégro"
+}
+},
+"navbox": "Montenegrin elections",
+"pres": {
+"t": "2023 Montenegrin presidential election",
+"turnout": 64.07,
+"date": "2023-03-19",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_mont%C3%A9n%C3%A9grine_de_2023",
+"lab": "élection présidentielle monténégrine de 2023"
+}
+},
+"leg": {
+"t": "2023 Montenegrin parliamentary election",
+"turnout": 56.28,
+"date": "2023-06-11",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_mont%C3%A9n%C3%A9grines_de_2023",
+"lab": "élections législatives monténégrines de 2023"
+}
+},
+"refs": [
+{
+"t": "1992 Montenegrin independence referendum",
+"date": null,
+"yes": 96.8,
+"turnout": 66.0,
+"y": 1992
+},
+{
+"t": "2006 Montenegrin independence referendum",
+"date": null,
+"yes": 55.5,
+"turnout": 86.5,
+"y": 2006,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_de_2006_sur_l%27ind%C3%A9pendance_du_Mont%C3%A9n%C3%A9gro",
+"lab": "Référendum de 2006 sur l'indépendance du Monténégro"
+}
+}
+]
+},
+"north-macedonia": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Assembly",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of North Macedonia",
+"date": "1991-11-17",
+"words": "13486",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Mac%C3%A9doine_du_Nord",
+"lab": "Constitution de la République de Macédoine"
+}
+},
+"navbox": "North Macedonian elections",
+"pres": {
+"t": "2024 North Macedonian presidential election",
+"turnout": 49.91,
+"date": "2024-04-24",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_mac%C3%A9donienne_de_2024",
+"lab": "élection présidentielle macédonienne de 2024"
+}
+},
+"leg": {
+"t": "2024 North Macedonian parliamentary election",
+"turnout": 55.44,
+"date": "2024-05-08",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_mac%C3%A9doniennes_de_2024",
+"lab": "élections législatives macédoniennes de 2024"
+}
+},
+"refs": [
+{
+"t": "1991 Macedonian independence referendum",
+"date": null,
+"yes": 96.5,
+"turnout": 75.7,
+"y": 1991,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l%27ind%C3%A9pendance_de_la_Mac%C3%A9doine",
+"lab": "Référendum sur l'indépendance de la Macédoine"
+}
+},
+{
+"t": "2018 Macedonian referendum",
+"date": null,
+"yes": 94.2,
+"turnout": 36.9,
+"y": 2018,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_mac%C3%A9donien_de_2018",
+"lab": "Référendum macédonien de 2018"
+}
+}
+]
+},
+"albania": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Parliament",
+""
+],
+[
+"Parliament",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Albania",
+"date": "1998-11-28",
+"words": "13826",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_l%27Albanie",
+"lab": "Constitution de l'Albanie"
+}
+},
+"navbox": "Albanian elections",
+"leg": {
+"t": "2025 Albanian parliamentary election",
+"turnout": 44.83,
+"date": "2025-05-11",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_albanaises_de_2025",
+"lab": "élections législatives albanaises de 2025"
+}
+}
+},
+"kosovo": {
+"const": {
+"art": "Constitution of Kosovo",
+"date": "2008-06-15",
+"words": null,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Kosovo",
+"lab": "constitution du Kosovo"
+}
+},
+"navbox": "Kosovan elections",
+"pres": {
+"t": "1992 Kosovan general election",
+"turnout": null,
+"date": "1992-05-24",
+"y": 1992,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"leg": {
+"t": "2026 Kosovan parliamentary election",
+"turnout": 41.45,
+"date": "2026-06-07",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_kosovares_de_2026",
+"lab": "Élections législatives kosovares de 2026"
+}
+},
+"refs": [
+{
+"t": "1991 Kosovan independence referendum",
+"date": null,
+"yes": 100.0,
+"y": 1991,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_d%27ind%C3%A9pendance_de_1991_au_Kosovo",
+"lab": "Référendum d'indépendance de 1991 au Kosovo"
+}
+}
+]
+},
+"andorra": {
+"sys": [
+[
+"Co-Princes",
+"Head of State",
+"* Two-round system (French Prince)\n* Appointed by the Pope (Episcopal Prince)",
+""
+],
+[
+"General Council",
+"Unicameral legislature",
+"Mixed-member majoritarian representation:\n* Party-list proportional representation (14 seats)\n* Party block voting (14 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Andorra",
+"date": "1993-04-28",
+"words": "8740",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_d%27Andorre",
+"lab": "Constitution d'Andorre"
+}
+},
+"navbox": "Andorran elections",
+"leg": {
+"t": "2023 Andorran parliamentary election",
+"turnout": null,
+"date": "2023-04-02",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_andorranes_de_2023",
+"lab": "élections législatives andorranes de 2023"
+}
+}
+},
+"monaco": {
+"sys": [
+[
+"Prince",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"National Council",
+"Unicameral legislature",
+"* Plurality block voting (16 seats)\n* Party-list proportional representation (8 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Monaco",
+"date": "1962-12-17",
+"words": "3814",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_mon%C3%A9gasque_de_1962",
+"lab": "Constitution monégasque du 17 décembre 1962"
+}
+},
+"navbox": "Monegasque elections",
+"leg": {
+"t": "2023 Monegasque general election",
+"turnout": 57.26,
+"date": "2023-02-05",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_nationales_mon%C3%A9gasques_de_2023",
+"lab": "élections nationales monégasques de 2023"
+}
+}
+},
+"san-marino": {
+"sys": [
+[
+"Captains Regent",
+"Head of State",
+"Elected by the Grand and General Council",
+""
+],
+[
+"Grand and General Council",
+"Unicameral legislature",
+"Two-round party-list proportional representation with a majority jackpot in the second round only.",
+"If no party gets a majority a runoff will be held between the two most voted parties"
+]
+],
+"const": {
+"art": "Constitution of San Marino",
+"date": null,
+"words": null,
+"uncodified": true,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_Saint-Marin",
+"lab": "Constitution de Saint-Marin"
+}
+},
+"navbox": "Sammarinese elections",
+"leg": {
+"t": "2024 San Marino general election",
+"turnout": 50.73,
+"date": "2024-06-09",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_saint-marinaises_de_2024",
+"lab": "élections législatives saint-marinaises de 2024"
+}
+}
+},
+"liechtenstein": {
+"sys": [
+[
+"Prince",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Landtag",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Liechtenstein",
+"date": "1921-10-05",
+"words": "9513",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Liechtenstein",
+"lab": "Constitution du Liechtenstein"
+}
+},
+"navbox": "Liechtenstein elections",
+"leg": {
+"t": "2025 Liechtenstein general election",
+"turnout": 76.34,
+"date": "2025-02-09",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_liechtensteinoises_de_2025",
+"lab": "élections législatives liechtensteinoises de 2025"
+}
+}
+},
+"vatican": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"const": {
+"art": "Fundamental Law of Vatican City State",
+"date": "2000-11-26",
+"words": null,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Loi_fondamentale_de_l%27%C3%89tat_de_la_Cit%C3%A9_du_Vatican",
+"lab": "Loi fondamentale de l’État de la Cité du Vatican"
+}
+}
+},
+"turkey": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Grand National Assembly",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Turkey",
+"date": "1982-11-07",
+"words": "29727",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_turque_de_1982",
+"lab": "Constitution turque de 1982"
+}
+},
+"navbox": "Turkish elections",
+"pres": {
+"t": "2023 Turkish presidential election",
+"turnout": 87.04,
+"date": null,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_turque_de_2023",
+"lab": "élection présidentielle turque de 2023"
+}
+},
+"leg": {
+"t": "2023 Turkish parliamentary election",
+"turnout": 87.05,
+"date": "2023-05-14",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_turques_de_2023",
+"lab": "élections législatives turques de 2023"
+}
+},
+"refs": [
+{
+"t": "1987 Turkish constitutional referendum",
+"date": "1987-09-06",
+"yes": 50.2,
+"y": 1987,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1988 Turkish constitutional referendum",
+"date": null,
+"yes": 35.0,
+"y": 1988,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2007 Turkish constitutional referendum",
+"date": "2007-10-21",
+"yes": 69.0,
+"y": 2007,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2010 Turkish constitutional referendum",
+"date": null,
+"yes": 57.9,
+"y": 2010,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_turc_de_2010",
+"lab": "Référendum sur la Constitution turque de 2010"
+}
+},
+{
+"t": "2017 Turkish constitutional referendum",
+"date": null,
+"yes": 51.4,
+"y": 2017,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_turc_de_2017",
+"lab": "référendum constitutionnel turc de 2017"
+}
+}
+]
+},
+"georgia": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Electoral College",
+""
+],
+[
+"Parliament",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Georgia (country)",
+"date": "1995-08-24",
+"words": "11490",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_G%C3%A9orgie",
+"lab": "Constitution de Géorgie"
+}
+},
+"navbox": "Georgian elections",
+"pres": {
+"t": "2018 Georgian presidential election",
+"turnout": 46.83,
+"date": "2018-10-28",
+"y": 2018,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_g%C3%A9orgienne_de_2018",
+"lab": "élection présidentielle géorgienne de 2018"
+}
+},
+"leg": {
+"t": "2024 Georgian parliamentary election",
+"turnout": 60.2,
+"date": "2024-10-26",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_g%C3%A9orgiennes_de_2024",
+"lab": "élections législatives géorgiennes de 2024"
+}
+},
+"refs": [
+{
+"t": "1991 Georgian independence referendum",
+"date": "1991-03-31",
+"yes": 99.5,
+"y": 1991,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l%27ind%C3%A9pendance_de_la_G%C3%A9orgie",
+"lab": "Référendum géorgien de 1991"
+}
+},
+{
+"t": "2003 Georgian constitutional referendum",
+"date": null,
+"yes": 89.6,
+"y": 2003,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_g%C3%A9orgien_de_2003",
+"lab": "Référendum géorgien de 2003"
+}
+},
+{
+"t": "2008 Georgian referendum",
+"date": null,
+"multi": false,
+"y": 2008,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_g%C3%A9orgien_de_2008",
+"lab": "Référendum géorgien de 2008"
+}
+}
+]
+},
+"armenia": {
+"sys": [
+[
+"President",
+"Head of State",
+"Appointed by the National Assembly",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"Two-round party-list proportional representation with majority/minority jackpot",
+"If no party gets a majority a runoff will be held between the two most voted parties"
+]
+],
+"const": {
+"art": "Constitution of Armenia",
+"date": "1995-07-05",
+"words": "13786",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_arm%C3%A9nienne_de_1995",
+"lab": "Constitution de la République d'Arménie"
+}
+},
+"navbox": "Armenian elections",
+"pres": {
+"t": "2013 Armenian presidential election",
+"turnout": null,
+"date": "2013-02-05",
+"y": 2013,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_arm%C3%A9nienne_de_2013",
+"lab": "élection présidentielle arménienne de 2013"
+}
+},
+"leg": {
+"t": "2026 Armenian parliamentary election",
+"turnout": 58.76,
+"date": "2026-06-07",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_arm%C3%A9niennes_de_2026",
+"lab": "élections législatives arméniennes de 2026"
+}
+},
+"refs": [
+{
+"t": "1991 Armenian independence referendum",
+"date": "1991-09-21",
+"yes": 99.5,
+"y": 1991,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l%27ind%C3%A9pendance_de_l%27Arm%C3%A9nie",
+"lab": "Référendum sur l'indépendance de l'Arménie de 1991"
+}
+},
+{
+"t": "1995 Armenian constitutional referendum",
+"date": "1995-07-05",
+"yes": 70.3,
+"y": 1995,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_arm%C3%A9nien_de_1995",
+"lab": "Référendum constitutionnel arménien de 1995"
+}
+},
+{
+"t": "2003 Armenian constitutional referendum",
+"date": "2003-05-25",
+"yes": 50.3,
+"y": 2003,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_arm%C3%A9nien_de_2003",
+"lab": "Référendum constitutionnel arménien de 2003"
+}
+},
+{
+"t": "2005 Armenian constitutional referendum",
+"date": null,
+"yes": 94.5,
+"y": 2005,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_arm%C3%A9nien_de_2005",
+"lab": "Référendum constitutionnel arménien de 2005"
+}
+},
+{
+"t": "2015 Armenian constitutional referendum",
+"date": "2015-12-06",
+"yes": 66.2,
+"y": 2015,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_arm%C3%A9nien_de_2015",
+"lab": "Référendum constitutionnel arménien de 2015"
+}
+}
+]
+},
+"azerbaijan": {
+"sys": [
+[
+"President",
+"Head of State",
+"First-past-the-post",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of Azerbaijan",
+"date": "1995-11-12",
+"words": "17354",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_r%C3%A9publique_d%27Azerba%C3%AFdjan",
+"lab": "Constitution de la République d'Azerbaïdjan"
+}
+},
+"navbox": "Azerbaijani elections",
+"pres": {
+"t": "2024 Azerbaijani presidential election",
+"turnout": 76.26,
+"date": null,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_azerba%C3%AFdjanaise_de_2024",
+"lab": "élection présidentielle azerbaïdjanaise de 2024"
+}
+},
+"leg": {
+"t": "2024 Azerbaijani parliamentary election",
+"turnout": null,
+"date": "2024-09-01",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_azerba%C3%AFdjanaises_de_2024",
+"lab": "élections législatives azerbaïdjanaises de 2024"
+}
+},
+"refs": [
+{
+"t": "1993 Azerbaijani vote of confidence referendum",
+"date": null,
+"yes": 2.1,
+"turnout": 92.0,
+"y": 1993,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_r%C3%A9vocatoire_azerba%C3%AFdjanais_de_1993",
+"lab": "Référendum azerbaïdjanais de 1993"
+}
+},
+{
+"t": "1995 Azerbaijani constitutional referendum",
+"date": "2003",
+"multi": false,
+"y": 1995,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_azerba%C3%AFdjanais_de_1995",
+"lab": "Référendum constitutionnel de 1995 en Azerbaïdjan"
+}
+},
+{
+"t": "2002 Azerbaijani constitutional referendum",
+"date": "2013-11-11",
+"multi": false,
+"y": 2002,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_azerba%C3%AFdjanais_de_2002",
+"lab": "Référendum azerbaïdjanais de 2002"
+}
+},
+{
+"t": "2009 Azerbaijani constitutional referendum",
+"date": "2008",
+"multi": false,
+"y": 2009,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_azerba%C3%AFdjanais_de_2009",
+"lab": "Référendum constitutionnel de 2009 en Azerbaïdjan"
+}
+},
+{
+"t": "2016 Azerbaijani constitutional referendum",
+"date": null,
+"multi": false,
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_azerba%C3%AFdjanais_de_2016",
+"lab": "Référendum azerbaïdjanais de 2016"
+}
+}
+]
+},
+"canada": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Appointed by the Governor General",
+""
+],
+[
+"House of Commons",
+"Lower chamber of legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of Canada",
+"date": null,
+"words": null,
+"uncodified": true,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Canada",
+"lab": "Constitution du Canada"
+}
+},
+"navbox": "Canadian elections",
+"leg": {
+"t": "2025 Canadian federal election",
+"turnout": 69.5,
+"date": null,
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_f%C3%A9d%C3%A9rales_canadiennes_de_2025",
+"lab": "élections fédérales canadiennes de 2025"
+}
+}
+},
+"mexico": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"First-past-the-post",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Mixed-member majoritarian representation:\n* Limited voting (96 seats)\n* Party-list proportional representation (32 seats)",
+"Limited voting: 2 seats to most voted party, 1 seat to second most voted party"
+],
+[
+"Chamber of Deputies",
+"Unicameral legislature",
+"Mixed-member majoritarian representation:\n* First-past-the-post (300 seats)\n* Party-list proportional representation (200 seats)",
+"A party cannot get more seats overall than 8% above its result nationally. A party can't win more than 300 seats overall."
+]
+],
+"const": {
+"art": "Constitution of Mexico",
+"date": "1917-02-05",
+"words": "57087",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_mexicaine_de_1917",
+"lab": "Constitution mexicaine de 1917"
+}
+},
+"navbox": "Mexican elections",
+"pres": {
+"t": "2024 Mexican general election",
+"turnout": 61.05,
+"date": "2024-06-02",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_f%C3%A9d%C3%A9rales_mexicaines_de_2024",
+"lab": "élections fédérales mexicaines de 2024"
+}
+},
+"leg": {
+"t": "2024 Mexican general election",
+"turnout": 61.05,
+"date": "2024-06-02",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_f%C3%A9d%C3%A9rales_mexicaines_de_2024",
+"lab": "élections fédérales mexicaines de 2024"
+}
+}
+},
+"china": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"const": {
+"art": "Constitution of the Republic of China",
+"date": "1947-12-25",
+"words": null,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_r%C3%A9publique_de_Chine",
+"lab": "Constitution de la République de Chine"
+}
+},
+"navbox": "Chinese elections",
+"pres": {
+"t": "First session of the 14th National People's Congress#State positions",
+"turnout": null,
+"date": "2022",
+"y": 2023
+},
+"leg": {
+"t": "14th National People's Congress",
+"turnout": null,
+"date": "2023-02-25",
+"y": 2022
+}
+},
+"japan": {
+"sys": [
+[
+"Emperor",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"House of Councillors",
+"Upper chamber of legislature",
+"Mixed-member majoritarian representation:\n* Single non-transferable vote (148 seats)\n* Party-list proportional representation (100 seats)",
+""
+],
+[
+"House of Representatives",
+"Lower chamber of legislature",
+"Mixed-member majoritarian representation:\n* First-past-the-post (289 seats)\n* Party-list proportional representation (176 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Japan",
+"date": "1947-05-03",
+"words": "4998",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Japon",
+"lab": "Constitution du Japon"
+}
+},
+"navbox": "Japanese elections",
+"leg": {
+"t": "2026 Japanese general election",
+"turnout": 56.26,
+"date": null,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_japonaises_de_2026",
+"lab": "Élections législatives japonaises de 2026"
+}
+}
+},
+"algeria": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Council of the Nation",
+"Upper chamber of legislature",
+"*Indirectly elected (2/3)\n*Appointed by the President (1/3)",
+""
+],
+[
+"People's National Assembly",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Algeria",
+"date": "2020-12-30",
+"words": null,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_l%27Alg%C3%A9rie",
+"lab": "Constitution de l'Algérie"
+}
+},
+"navbox": "Algerian elections",
+"pres": {
+"t": "2024 Algerian presidential election",
+"turnout": 46.1,
+"date": "2024-09-07",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_alg%C3%A9rienne_de_2024",
+"lab": "élection présidentielle algérienne de 2024"
+}
+},
+"leg": {
+"t": "2026 Algerian parliamentary election",
+"turnout": 20.88,
+"date": "2026-07-02",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_alg%C3%A9riennes_de_2026",
+"lab": "élections législatives algériennes de 2026"
+}
+}
+},
+"morocco": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"House of Councillors",
+"Upper chamber of legislature",
+"Elected by regions",
+""
+],
+[
+"House of Representatives",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Morocco",
+"date": "1962-12-14",
+"words": "15897",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitutions_marocaines",
+"lab": "Constitution du Maroc"
+}
+},
+"navbox": "Moroccan elections",
+"leg": {
+"t": "2026 Moroccan general election",
+"turnout": 38.08,
+"date": "2026-09-23",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_marocaines_de_2026",
+"lab": "élections législatives marocaines de 2026"
+}
+}
+},
+"madagascar": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"* Elected by the electoral colleges of the provinces (12 seats)\n* Appointed by the President (6 seats)",
+""
+],
+[
+"National Assembly",
+"Lower chamber of legislature",
+"* First-past-the-post (77 seats)\n* Party-list proportional representation (86 seats)",
+""
+]
+],
+"navbox": "Malagasy elections",
+"pres": {
+"t": "2023 Malagasy presidential election",
+"turnout": 46.35,
+"date": null,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_malgache_de_2023",
+"lab": "élection présidentielle malgache de 2023"
+}
+},
+"leg": {
+"t": "2024 Malagasy parliamentary election",
+"turnout": 46.78,
+"date": "2024-05-29",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_malgaches_de_2024",
+"lab": "élections législatives malgaches de 2024"
+}
+}
+},
+"burkina-faso": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"const": {
+"art": "Constitution of Burkina Faso",
+"date": "1991-06-11",
+"words": "10030",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Burkina_Faso",
+"lab": "Constitution du Burkina Faso"
+}
+},
+"navbox": "Burkinabé elections",
+"pres": {
+"t": "2020 Burkinabè general election",
+"turnout": 50.22,
+"date": "2020",
+"y": 2020,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_burkinab%C3%A8_de_2020",
+"lab": "élection présidentielle de 2020 au Burkina Faso"
+}
+},
+"leg": {
+"t": "2020 Burkinabè general election",
+"turnout": 50.22,
+"date": "2020",
+"y": 2020,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_burkinab%C3%A8_de_2020",
+"lab": "élection présidentielle de 2020 au Burkina Faso"
+}
+}
+},
+"congo": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Elected by regional councils",
+""
+],
+[
+"National Assembly",
+"Lower chamber of legislature",
+"Two-round system",
+""
+]
+],
+"navbox": "Republic of the Congo elections",
+"pres": {
+"t": "2026 Republic of the Congo presidential election",
+"turnout": 84.99,
+"date": "2026-03-15",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_de_2026_en_r%C3%A9publique_du_Congo",
+"lab": "Election présidentielle de 2026 en République du Congo"
+}
+},
+"leg": {
+"t": "2022 Republic of the Congo parliamentary election",
+"turnout": null,
+"date": "2022-07-10",
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_de_2022_en_r%C3%A9publique_du_Congo",
+"lab": "élections législatives de 2022 en république du Congo"
+}
+}
+},
+"senegal": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"Mixed-member majoritarian representation:\n* First-past-the-post/Party block voting (112 seats)\n* Party-list proportional representation (53 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Senegal",
+"date": "2001-01-01",
+"words": "10866",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_S%C3%A9n%C3%A9gal",
+"lab": "Constitution du Sénégal"
+}
+},
+"navbox": "Senegalese elections",
+"pres": {
+"t": "2024 Senegalese presidential election",
+"turnout": 61.3,
+"date": null,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_s%C3%A9n%C3%A9galaise_de_2024",
+"lab": "élection présidentielle sénégalaise de 2024"
+}
+},
+"leg": {
+"t": "2024 Senegalese parliamentary election",
+"turnout": 49.51,
+"date": "2024-11-17",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_s%C3%A9n%C3%A9galaises_de_2024",
+"lab": "élections législatives sénégalaises de 2024"
+}
+}
+},
+"drc": {
+"sys": [
+[
+"President",
+"Head of State",
+"First-past-the-post",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"* Elected by provincial parliaments (108 seats)\n* Senator for life (variable seats)",
+""
+],
+[
+"National Assembly",
+"Lower chamber of legislature",
+"* Party-list proportional representation (436 seats)\n* First-past-the-post (64 seats)",
+""
+]
+],
+"navbox": "Democratic Republic of the Congo elections",
+"pres": {
+"t": "2023 Democratic Republic of the Congo general election",
+"turnout": 42.65,
+"date": null,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_de_2023_en_r%C3%A9publique_d%C3%A9mocratique_du_Congo",
+"lab": "élection présidentielle de 2023 en république démocratique du Congo"
+}
+},
+"leg": {
+"t": "2023 Democratic Republic of the Congo general election",
+"turnout": 42.65,
+"date": null,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_de_2023_en_r%C3%A9publique_d%C3%A9mocratique_du_Congo",
+"lab": "élection présidentielle de 2023 en république démocratique du Congo"
+}
+}
+},
+"iran": {
+"sys": [
+[
+"Supreme Leader",
+"Head of State",
+"Elected by the Assembly of Experts",
+""
+],
+[
+"President",
+"Head of Government",
+"Two-round system",
+""
+],
+[
+"Islamic Consultative Assembly",
+"Unicameral legislature",
+"* Two-round system\n* Two-round plurality block voting",
+""
+],
+[
+"Assembly of Experts",
+"Electoral College",
+"* First-past-the-post\n* Plurality block voting",
+""
+]
+],
+"const": {
+"art": "Constitution of Iran",
+"date": "1979-12-03",
+"words": "16179",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_l%27Iran",
+"lab": "Constitution de l'Iran"
+}
+},
+"navbox": "Iranian elections",
+"pres": {
+"t": "2024 Iranian presidential election",
+"turnout": 39.93,
+"date": "2024-06-28",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_iranienne_de_2024",
+"lab": "élection présidentielle iranienne de 2024"
+}
+},
+"leg": {
+"t": "2024 Iranian legislative election",
+"turnout": 40.64,
+"date": null,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_iraniennes_de_2024",
+"lab": "élections législatives iraniennes de 2024"
+}
+},
+"refs": [
+{
+"t": "1953 Iranian parliamentary dissolution referendum",
+"date": null,
+"yes": 99.9,
+"y": 1953,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1963 Iranian referendum",
+"date": null,
+"yes": 99.9,
+"turnout": 91.7,
+"y": 1963,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1979 Iranian Islamic Republic referendum",
+"date": null,
+"yes": 99.3,
+"y": 1979,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_la_R%C3%A9publique_islamique_iranienne_de_1979",
+"lab": "Référendum sur la République islamique iranienne de 1979"
+}
+},
+{
+"t": "1979 Iranian constitutional referendum",
+"date": null,
+"yes": 99.5,
+"y": 1979,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1989 Iranian constitutional referendum",
+"date": "1989-07-28",
+"yes": 97.6,
+"y": 1989,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
+},
+"iraq": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Council of Representatives",
+""
+],
+[
+"Council of Representatives",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Iraq",
+"date": "2005-10-15",
+"words": "11550",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_l%27Irak",
+"lab": "Constitution de l'Irak"
+}
+},
+"navbox": "Iraqi elections",
+"leg": {
+"t": "2025 Iraqi parliamentary election",
+"turnout": 56.04,
+"date": null,
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_irakiennes_de_2025",
+"lab": "élections législatives irakiennes de 2025"
+}
+},
+"refs": [
+{
+"t": "2005 Iraqi constitutional referendum",
+"date": null,
+"yes": 78.6,
+"y": 2005,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_irakien_de_2005",
+"lab": "Référendum sur la constitution de l'Irak"
+}
+}
+]
+},
+"lebanon": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Parliament",
+""
+],
+[
+"Parliament",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Lebanon",
+"date": "1926-05-23",
+"words": "6296",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Liban",
+"lab": "Constitution du Liban"
+}
+},
+"navbox": "Lebanese elections",
+"leg": {
+"t": "2022 Lebanese general election",
+"turnout": 49.19,
+"date": "2022-05-15",
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_libanaises_de_2022",
+"lab": "élections législatives libanaises de 2022"
+}
+}
+},
+"australia": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Single transferable vote",
+""
+],
+[
+"House of Representatives",
+"Lower chamber of legislature",
+"Instant-runoff voting",
+""
+]
+],
+"const": {
+"art": "Constitution of Australia",
+"date": "1901-01-01",
+"words": "17318",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_l%27Australie",
+"lab": "Constitution de l'Australie"
+}
+},
+"navbox": "Australian elections",
+"leg": {
+"t": "2025 Australian federal election",
+"turnout": 90.7,
+"date": "2025-05-03",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_f%C3%A9d%C3%A9rales_australiennes_de_2025",
+"lab": "élections fédérales australiennes de 2025"
+}
+},
+"refs": [
+{
+"t": "1984 Australian referendum",
+"date": null,
+"multi": false,
+"y": 1984,
+"fr": {
+"url": null,
+"lab": "référendums australiens de 1984"
+}
+},
+{
+"t": "1988 Australian referendum",
+"date": null,
+"multi": false,
+"y": 1988,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_australien_de_1988",
+"lab": "référendums australiens de 1988"
+}
+},
+{
+"t": "1999 Australian republic referendum",
+"date": null,
+"multi": true,
+"y": 1999,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_australien_de_1999",
+"lab": "Référendum australien de 1999"
+}
+},
+{
+"t": "Australian Marriage Law Postal Survey",
+"date": null,
+"yes": 61.6,
+"turnout": 79.5,
+"y": 2017,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Consultation_australienne_sur_la_l%C3%A9galisation_du_mariage_entre_personnes_de_m%C3%AAme_sexe",
+"lab": "Consultation australienne sur la légalisation du mariage entre personnes de même sexe"
+}
+},
+{
+"t": "2023 Australian Indigenous Voice referendum",
+"date": null,
+"yes": 39.9,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_australien_de_2023",
+"lab": "Référendum constitutionnel australien de 2023"
+}
+}
+]
+},
+"brunei": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"const": {
+"art": "Constitution of Brunei",
+"date": "1959-09-29",
+"words": "13869",
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"navbox": "Bruneian elections",
+"leg": {
+"t": "1965 Bruneian general election",
+"turnout": null,
+"date": "1965",
+"y": 1965,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+},
+"india": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Electoral College",
+"Electoral college consists elected members of the Parliament and state legislative assemblies"
+],
+[
+"Rajya Sabha",
+"Upper chamber of legislature",
+"* Elected by state legislative assemblies (233 seats)\n* Appointed by the President (12 seats)",
+""
+],
+[
+"Lok Sabha",
+"Lower chamber of legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of India",
+"date": "1949-11-26",
+"words": "146385",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_l%27Inde",
+"lab": "constitution de l'Inde"
+}
+},
+"navbox": "Indian elections",
+"leg": {
+"t": "2024 Indian general election",
+"turnout": 66.1,
+"date": null,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_indiennes_de_2024",
+"lab": "élections législatives indiennes de 2024"
+}
+}
+},
+"brazil": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Staggered terms \n* Plurality block voting (54 seats, two-seat contests)\n* First-past-the-post (27 seats)",
+""
+],
+[
+"Chamber of Deputies",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Brazil",
+"date": "1988-10-05",
+"words": "64488",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_br%C3%A9silienne_de_1988",
+"lab": "Constitution brésilienne de 1988"
+}
+},
+"navbox": "Brazilian elections",
+"pres": {
+"t": "2026 Brazilian general election",
+"turnout": 78.92,
+"date": "2026-10-04",
+"y": 2026,
+"fr": {
+"url": null,
+"lab": "élections générales brésiliennes de 2026"
+}
+},
+"leg": {
+"t": "2026 Brazilian general election",
+"turnout": 78.92,
+"date": "2026-10-04",
+"y": 2026,
+"fr": {
+"url": null,
+"lab": "élections générales brésiliennes de 2026"
+}
+}
+},
+"saudi-arabia": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"const": {
+"art": "Basic Law of Saudi Arabia",
+"date": "1992-03-01",
+"words": "6335",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Loi_fondamentale_de_l%27Arabie_saoudite",
+"lab": "Loi fondamentale de l'Arabie saoudite"
+}
+},
+"navbox": "Saudi Arabian elections"
+},
+"south-africa": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Elected by the National Assembly",
+""
+],
+[
+"National Council of Provinces",
+"Upper chamber of legislature",
+"Elected by the Provinces' Legislatures",
+""
+],
+[
+"National Assembly",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of South Africa",
+"date": "1997-02-04",
+"words": "43062",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_sud-africaine_de_1996",
+"lab": "Constitution de l'Afrique du Sud"
+}
+},
+"navbox": "South African elections",
+"leg": {
+"t": "2024 South African general election",
+"turnout": 58.64,
+"date": "2024-05-29",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_sud-africaines_de_2024",
+"lab": "élections générales sud-africaines de 2024"
+}
+},
+"refs": [
+{
+"t": "1960 South African republic referendum",
+"date": null,
+"yes": 52.3,
+"turnout": 90.8,
+"y": 1960,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sud-africain_de_1960",
+"lab": "Référendum sur la République"
+}
+},
+{
+"t": "1983 South African constitutional referendum",
+"date": null,
+"yes": 66.3,
+"turnout": 76.0,
+"y": 1983,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_la_constitution",
+"lab": "Référendum sur la constitution"
+}
+},
+{
+"t": "1992 South African apartheid referendum",
+"date": null,
+"yes": 68.7,
+"turnout": 85.1,
+"y": 1992,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_la_fin_de_l%27apartheid",
+"lab": "Référendum sur la fin de l'apartheid"
+}
+}
+]
+},
+"south-korea": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"First-past-the-post",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"Mixed-member majoritarian representation (de facto):\n* First-past-the-post (254 seats)\n* Party-list proportional representation (46 seats)",
+""
+]
+],
+"navbox": "South Korean elections",
+"pres": {
+"t": "2025 South Korean presidential election",
+"turnout": 79.38,
+"date": "2025-06-03",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_sud-cor%C3%A9enne_de_2025",
+"lab": "élection présidentielle sud-coréenne de 2025"
+}
+},
+"leg": {
+"t": "2024 South Korean legislative election",
+"turnout": 66.97,
+"date": "2024-04-10",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_sud-cor%C3%A9ennes_de_2024",
+"lab": "élections législatives sud-coréennes de 2024"
+}
+}
+},
+"argentina": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+"45% of the vote, or 40% of the vote and a 10% lead over the second candidate to win in first round"
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Limited voting",
+"2 seats to most voted party, 1 seat to second most voted party"
+],
+[
+"Chamber of Deputies",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Argentina",
+"date": "1853-05-01",
+"words": "12514",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_l%27Argentine",
+"lab": "Constitution de l'Argentine"
+}
+},
+"navbox": "Argentine elections",
+"pres": {
+"t": "2023 Argentine general election",
+"turnout": 77.14,
+"date": null,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_argentine_de_2023",
+"lab": "élection présidentielle argentine de 2023"
+}
+},
+"leg": {
+"t": "2025 Argentine legislative election",
+"turnout": 67.26,
+"date": "2025-10-26",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_argentines_de_2025",
+"lab": "élections législatives argentines de 2025"
+}
+},
+"refs": [
+{
+"t": "1984 Argentine Beagle conflict dispute resolution referendum",
+"date": "1984-11-25",
+"yes": 82.6,
+"turnout": 70.1,
+"y": 1984,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
+},
+"indonesia": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+"Some areas use the noken system."
+],
+[
+"Regional Representative Council",
+"Upper chamber of legislature",
+"Single non-transferable vote"
+],
+[
+"People's Representative Council",
+"Lower chamber of legislature",
+"Party-list proportional representation"
+]
+],
+"const": {
+"art": "Constitution of Indonesia",
+"date": "1945-08-18",
+"words": "5915",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_l%27Indon%C3%A9sie",
+"lab": "constitution de l'Indonésie"
+}
+},
+"navbox": "Indonesian elections",
+"pres": {
+"t": "2024 Indonesian presidential election",
+"turnout": 82.39,
+"date": "2024-02-14",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_indon%C3%A9sienne_de_2024",
+"lab": "élection présidentielle indonésienne de 2024"
+}
+},
+"leg": {
+"t": "2024 Indonesian general election",
+"turnout": 82.39,
+"date": "2024-02-24",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_indon%C3%A9siennes_de_2024",
+"lab": "élections législatives indonésiennes de 2024"
+}
+}
+},
+"syria": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"const": {
+"art": "Constitutional Declaration of the Syrian Arab Republic",
+"date": "2025-03-13",
+"words": "6800",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_constitutionnelle_de_la_R%C3%A9publique_arabe_syrienne",
+"lab": "Constitution syrienne de 2025"
+}
+},
+"navbox": "Syrian elections",
+"pres": {
+"t": "2021 Syrian presidential election",
+"turnout": 78.64,
+"date": "2021-05-26",
+"y": 2021,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_syrienne_de_2021",
+"lab": "élection présidentielle syrienne de 2021"
+}
+},
+"leg": {
+"t": "2025 Syrian parliamentary election",
+"turnout": null,
+"date": null,
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_syriennes_de_2025-2026",
+"lab": "élections législatives syriennes de 2025"
+}
+},
+"refs": [
+{
+"t": "1958 Syrian United Arab Republic referendum",
+"date": null,
+"multi": false,
+"y": 1958,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1961 Syrian constitutional referendum",
+"date": null,
+"yes": 97.1,
+"y": 1961,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1971 Syrian Federation of Arab Republics referendum",
+"date": null,
+"yes": 96.4,
+"y": 1971,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1973 Syrian constitutional referendum",
+"date": null,
+"yes": 97.8,
+"y": 1973,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2012 Syrian constitutional referendum",
+"date": null,
+"yes": 90.9,
+"turnout": 57.4,
+"y": 2012,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_syrien_de_2012",
+"lab": "Référendum constitutionnel syrien de 2012"
+}
+}
+]
+},
+"palestine": {
+"const": {
+"art": "Palestinian National Covenant",
+"date": "1964-05-28",
+"words": null,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Charte_nationale_palestinienne",
+"lab": "Charte nationale palestinienne"
+}
+},
+"navbox": "Palestinian elections",
+"pres": {
+"t": "2005 Palestinian presidential election",
+"turnout": 73.42,
+"date": null,
+"y": 2005,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_palestinienne_de_2005",
+"lab": "élection présidentielle palestinienne de 2005"
+}
+},
+"leg": {
+"t": "2006 Palestinian legislative election",
+"turnout": 71.18,
+"date": "2006-01-25",
+"y": 2006,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_palestiniennes_de_2006",
+"lab": "élections législatives palestiniennes de 2006"
+}
+}
+},
+"sudan": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"const": {
+"art": "Constitution of Sudan",
+"date": "2019-08-04",
+"words": null,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Soudan",
+"lab": "Constitution du Soudan"
+}
+},
+"navbox": "Sudanese elections",
+"pres": {
+"t": "2015 Sudanese general election",
+"turnout": 46.4,
+"date": null,
+"y": 2015,
+"fr": {
+"url": null,
+"lab": "élection générale soudanaise de 2015"
+}
+},
+"leg": {
+"t": "2015 Sudanese general election",
+"turnout": 46.4,
+"date": null,
+"y": 2015,
+"fr": {
+"url": null,
+"lab": "élection générale soudanaise de 2015"
+}
+}
+},
+"venezuela": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"First-past-the-post",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"Mixed-member proportional:\n* Party-list proportional representation (65 seats)\n* First-past-the-post (97 seats), three Indigenous seats",
+""
+]
+],
+"const": {
+"art": "Constitution of Venezuela",
+"date": "1999-12-20",
+"words": "37344",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_r%C3%A9publique_bolivarienne_du_Venezuela",
+"lab": "Constitution du Venezuela de 1999"
+}
+},
+"navbox": "Venezuelan elections",
+"pres": {
+"t": "2024 Venezuelan presidential election",
+"turnout": 57.9,
+"date": "2024-07-28",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_v%C3%A9n%C3%A9zu%C3%A9lienne_de_2024",
+"lab": "élection présidentielle vénézuélienne de 2024"
+}
+},
+"leg": {
+"t": "2025 Venezuelan parliamentary election",
+"turnout": null,
+"date": "2025-05-25",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_v%C3%A9n%C3%A9zu%C3%A9liennes_de_2025",
+"lab": "élections législatives vénézuéliennes de 2025"
+}
+}
+},
+"mali": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"const": {
+"art": "Constitution of Mali",
+"date": "1992-01-12",
+"words": "7503",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_malienne_de_1992",
+"lab": "Constitution du Mali"
+}
+},
+"navbox": "Malian elections",
+"pres": {
+"t": "2018 Malian presidential election",
+"turnout": 42.7,
+"date": "2018-07-29",
+"y": 2018,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_malienne_de_2018",
+"lab": "élection présidentielle malienne de 2018"
+}
+},
+"leg": {
+"t": "2020 Malian parliamentary election",
+"turnout": 35.58,
+"date": "2020-03-29",
+"y": 2020,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_maliennes_de_2020",
+"lab": "élections législatives maliennes de 2020"
+}
+}
+},
+"niger": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"const": {
+"art": "Constitution of Niger",
+"date": "2010-11-25",
+"words": "14806",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Niger",
+"lab": "Constitution du Niger"
+}
+},
+"navbox": "Nigerien elections",
+"pres": {
+"t": "2020–21 Nigerien general election",
+"turnout": 69.68,
+"date": "2020-12-27",
+"y": 2020,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_nig%C3%A9rienne_de_2020-2021",
+"lab": "élection présidentielle nigérienne de 2020-2021"
+}
+},
+"leg": {
+"t": "2020–21 Nigerien general election",
+"turnout": 69.68,
+"date": "2020-12-27",
+"y": 2020,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_nig%C3%A9rienne_de_2020-2021",
+"lab": "élection présidentielle nigérienne de 2020-2021"
+}
+}
+},
+"afghanistan": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"navbox": "Afghan elections",
+"pres": {
+"t": "2019 Afghan presidential election",
+"turnout": null,
+"date": "2019-09-28",
+"y": 2019,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_afghane_de_2019",
+"lab": "élection présidentielle afghane de 2019"
+}
+},
+"leg": {
+"t": "2018 Afghan parliamentary election",
+"turnout": null,
+"date": null,
+"y": 2018,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_afghanes_de_2018",
+"lab": "élections législatives afghanes de 2018"
+}
+}
+},
+"pakistan": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Electoral College",
+"Electoral college consists of the Parliament and provincial assemblies"
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Elected by the provincial assemblies",
+""
+],
+[
+"National Assembly",
+"Lower chamber of legislature",
+"* First-past-the-post (266 seats)\n* Reserved for women and minorities appointed to parties proportionally to seats already won (70 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Pakistan",
+"date": "1973-08-14",
+"words": "56240",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Pakistan",
+"lab": "constitution du Pakistan"
+}
+},
+"navbox": "Pakistani elections",
+"leg": {
+"t": "2024 Pakistani general election",
+"turnout": 47.8,
+"date": "2024-02-08",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_pakistanaises_de_2024",
+"lab": "élections législatives pakistanaises de 2024"
+}
+},
+"refs": [
+{
+"t": "1960 Pakistani presidential confidence referendum",
+"date": "1960-02-15",
+"yes": 96.4,
+"turnout": 98.2,
+"y": 1960,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1984 Pakistani Islamisation programme referendum",
+"date": null,
+"yes": 98.5,
+"yes_text": "Yes",
+"no_text": "No",
+"y": 1984,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2002 Pakistani referendum",
+"date": null,
+"yes": 98.0,
+"yes_text": "Yes",
+"no_text": "No",
+"y": 2002,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
+},
+"tunisia": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"National Council of Regions and Districts",
+"Upper chamber legislature",
+"Elected by the regional and district councils",
+""
+],
+[
+"Assembly of the Representatives of the People",
+"Lower chamber of legislature",
+"Two-round system",
+""
+]
+],
+"const": {
+"art": "Constitution of Tunisia",
+"date": "2014-01-26",
+"words": "9508",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Tunisie",
+"lab": "Constitution de la Tunisie"
+}
+},
+"navbox": "Tunisian elections",
+"pres": {
+"t": "2024 Tunisian presidential election",
+"turnout": 28.8,
+"date": "2024-10-06",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_tunisienne_de_2024",
+"lab": "élection présidentielle tunisienne de 2024"
+}
+},
+"leg": {
+"t": "2022–23 Tunisian parliamentary election",
+"turnout": 11.22,
+"date": "2022-12-17",
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_tunisiennes_de_2022-2023",
+"lab": "élections législatives tunisiennes de 2022-2023"
+}
+}
+},
+"egypt": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"House of Representatives",
+"Unicameral legislature",
+"Mixed-member majoritarian representation:\n* Two-round system (284 seats)\n* Party-list proportional representation (284 seats)\n* Appointed by the President (28 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Egypt",
+"date": "2014-01-18",
+"words": "22626",
+"fr": {
+"url": null,
+"lab": "Constitution égyptienne"
+}
+},
+"navbox": "Egyptian elections",
+"pres": {
+"t": "2023 Egyptian presidential election",
+"turnout": 66.88,
+"date": null,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_%C3%A9gyptienne_de_2023",
+"lab": "élection présidentielle égyptienne de 2023"
+}
+},
+"leg": {
+"t": "2025 Egyptian parliamentary election",
+"turnout": null,
+"date": null,
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_%C3%A9gyptiennes_de_2025",
+"lab": "élections parlementaires égyptiennes de 2025"
+}
+}
+},
+"colombia": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Party-list proportional representation",
+""
+],
+[
+"Chamber of Representatives",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Colombia",
+"date": "1991-07-04",
+"words": "46902"
+},
+"navbox": "Colombian elections",
+"pres": {
+"t": "2026 Colombian presidential election",
+"turnout": 57.89,
+"date": "2026-05-31",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_colombienne_de_2026",
+"lab": "élection présidentielle colombienne de 2026"
+}
+},
+"leg": {
+"t": "2026 Colombian parliamentary election",
+"turnout": 50.62,
+"date": "2026-03-08",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_colombiennes_de_2026",
+"lab": "Élections législatives colombiennes de 2026"
+}
+}
+},
+"chile": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Party-list proportional representation",
+""
+],
+[
+"Chamber of Deputies",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Chile",
+"date": "1980-09-11",
+"words": "25821",
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"navbox": "Chilean elections",
+"pres": {
+"t": "2025 Chilean general election",
+"turnout": 85.42,
+"date": "2025-11-16",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_chilienne_de_2025",
+"lab": "élection présidentielle chilienne de 2025"
+}
+},
+"leg": {
+"t": "2025 Chilean general election",
+"turnout": 85.42,
+"date": "2025-11-16",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_chilienne_de_2025",
+"lab": "élection présidentielle chilienne de 2025"
+}
+}
+},
+"peru": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Parallel voting:\n* First-past-the-post (26 seats)\n* Party-list proportional representation (34 seats)",
+"5% national electoral threshold"
+],
+[
+"Chamber of Deputies",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Peru",
+"date": "1993-12-31",
+"words": "19216",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_p%C3%A9ruvienne_de_1993",
+"lab": "Constitution péruvienne de 1993"
+}
+},
+"navbox": "Peruvian elections",
+"pres": {
+"t": "2026 Peruvian general election",
+"turnout": 73.81,
+"date": null,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_p%C3%A9ruvienne_de_2026",
+"lab": "élection présidentielle péruvienne de 2026"
+}
+},
+"leg": {
+"t": "2026 Peruvian general election",
+"turnout": 73.81,
+"date": null,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_p%C3%A9ruvienne_de_2026",
+"lab": "élection présidentielle péruvienne de 2026"
+}
+}
+},
+"cuba": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the National Assembly",
+""
+],
+[
+"National Assembly of People's Power",
+"Unicameral legislature",
+"Two-round system",
+""
+]
+],
+"const": {
+"art": "Constitution of Cuba",
+"date": "2019-04-10",
+"words": "12893",
+"fr": {
+"url": null,
+"lab": "Constitution de Cuba"
+}
+},
+"navbox": "Cuban elections",
+"pres": {
+"t": "1958 Cuban general election",
+"turnout": null,
+"date": "1958-11-03",
+"y": 1958,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_cubaine_de_1958",
+"lab": "élection présidentielle cubaine de 1958"
+}
+},
+"leg": {
+"t": "2023 Cuban parliamentary election",
+"turnout": 75.84,
+"date": "2023-03-26",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_cubaines_de_2023",
+"lab": "élections législatives cubaines de 2023"
+}
+}
+},
+"thailand": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Elected by groups of experts",
+""
+],
+[
+"House of Representatives",
+"Lower chamber of legislature",
+"Mixed-member majoritarian representation:\n* First-past-the-post (400 seats)\n* Party-list proportional representation (100 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Thailand",
+"date": "2017-04-06",
+"words": "7683",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Tha%C3%AFlande",
+"lab": "Constitution de la Thaïlande"
+}
+},
+"navbox": "Thai elections",
+"leg": {
+"t": "2026 Thai general election",
+"turnout": 71.42,
+"date": "2026-02-08",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_tha%C3%AFlandaises_de_2026",
+"lab": "élections législatives thaïlandaises de 2026"
+}
+},
+"refs": [
+{
+"t": "2007 Thai constitutional referendum",
+"date": "2007-08-19",
+"yes": 57.8,
+"turnout": 57.6,
+"y": 2007,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2016 Thai constitutional referendum",
+"date": "2016-08-07",
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_tha%C3%AFlandais_de_2016",
+"lab": "Référendum constitutionnel thaïlandais de 2016"
+}
+},
+{
+"t": "2026 Thai constitutional referendum",
+"date": null,
+"yes": 65.8,
+"yes_text": "For",
+"no_text": "Against",
+"turnout": 69.7,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_tha%C3%AFlandais_de_2026",
+"lab": "Référendum constitutionnel thaïlandais de 2026"
+}
+}
+]
+},
+"new-zealand": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Parliament",
+"Unicameral legislature",
+"Mixed-member proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of New Zealand",
+"date": null,
+"words": null,
+"uncodified": true,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Nouvelle-Z%C3%A9lande",
+"lab": "Constitution de la Nouvelle-Zélande"
+}
+},
+"navbox": "New Zealand elections",
+"leg": {
+"t": "2026 New Zealand general election",
+"turnout": 77.2,
+"date": "2026-11-07",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_n%C3%A9o-z%C3%A9landaises_de_2026",
+"lab": "élections législatives néo-zélandaises de 2026"
+}
+}
+},
+"kazakhstan": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Kurultai",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Kazakhstan",
+"date": "2026-07-01",
+"words": "13482",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_kazakhe_de_2026",
+"lab": "Constitution kazakhe de 2026"
+}
+},
+"navbox": "Kazakhstani elections",
+"pres": {
+"t": "2022 Kazakh presidential election",
+"turnout": null,
+"date": null,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_kazakhe_de_2022",
+"lab": "élection présidentielle kazakhe de 2022"
+}
+},
+"leg": {
+"t": "2026 Kazakh legislative election",
+"turnout": 74.08,
+"date": null,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_kazakhes_de_2026",
+"lab": "Élections législatives kazakhes de 2026"
+}
+}
+},
+"uzbekistan": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"* Elected by members of local councils (84 seats)\n* Appointed by the President (16 seats)",
+""
+],
+[
+"Legislative Chamber",
+"Lower chamber of legislature",
+"Mixed-member majoritarian representation:\n* First-past-the-post (75 seats)\n* Party-list proportional representation (75 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Uzbekistan",
+"date": "1992-12-08",
+"words": "7941",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_l%27Ouzb%C3%A9kistan",
+"lab": "Constitution de l'Ouzbékistan"
+}
+},
+"navbox": "Uzbekistani elections",
+"pres": {
+"t": "2023 Uzbek presidential election",
+"turnout": 79.88,
+"date": "2023-07-09",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_ouzb%C3%A8ke_de_2023",
+"lab": "élection présidentielle ouzbèke de 2023"
+}
+},
+"leg": {
+"t": "2024 Uzbek parliamentary election",
+"turnout": null,
+"date": "2024-10-27",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_ouzb%C3%A8kes_de_2024",
+"lab": "élections législatives ouzbèkes de 2024"
+}
+}
+},
+"turkmenistan": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Assembly",
+"Unicameral of legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of Turkmenistan",
+"date": "1992-05-18",
+"words": "5735",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Turkm%C3%A9nistan",
+"lab": "Constitution du Turkménistan"
+}
+},
+"navbox": "Turkmenistani elections",
+"pres": {
+"t": "2022 Turkmenistan presidential election",
+"turnout": 97.17,
+"date": null,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_turkm%C3%A8ne_de_2022",
+"lab": "élection présidentielle turkmène de 2022"
+}
+},
+"leg": {
+"t": "2023 Turkmen parliamentary election",
+"turnout": 91.12,
+"date": "2023-03-01",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_turkm%C3%A8nes_de_2023",
+"lab": "élections législatives turkmènes de 2023"
+}
+},
+"refs": [
+{
+"t": "1991 Turkmen independence referendum",
+"date": null,
+"y": 1991,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l%27ind%C3%A9pendance_du_Turkm%C3%A9nistan",
+"lab": "Référendum turkmène d'indépendance de 1991"
+}
+},
+{
+"t": "1994 Turkmen presidential term referendum",
+"date": "2001",
+"multi": false,
+"y": 1994,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_pr%C3%A9sidentiel_turkm%C3%A8ne_de_1994",
+"lab": "Référendum présidentiel turkmène de 1994"
+}
+}
+]
+},
+"kyrgyzstan": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Supreme Council",
+"Unicameral legislature",
+"Single non-transferable vote",
+""
+]
+],
+"const": {
+"art": "Constitution of Kyrgyzstan",
+"date": "2010-06-27",
+"words": "14327",
+"fr": {
+"url": null,
+"lab": "Constitution du Kirghizistan"
+}
+},
+"navbox": "Kyrgyzstani elections",
+"pres": {
+"t": "2021 Kyrgyz presidential election",
+"turnout": 39.16,
+"date": "2021-01-10",
+"y": 2021,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_kirghize_de_2021",
+"lab": "élection présidentielle kirghize de 2021"
+}
+},
+"leg": {
+"t": "2025 Kyrgyz parliamentary election",
+"turnout": 36.4,
+"date": "2025-11-30",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_kirghizes_de_2025",
+"lab": "élections législatives kirghizes de 2025"
+}
+},
+"refs": [
+{
+"t": "2007 Kyrgyz constitutional referendum",
+"date": null,
+"multi": false,
+"y": 2007,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_kirghize_de_2007",
+"lab": "Référendum constitutionnel kirghize de 2007"
+}
+},
+{
+"t": "2010 Kyrgyz constitutional referendum",
+"date": null,
+"yes": 91.8,
+"y": 2010,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_kirghize_de_2010",
+"lab": "Référendum constitutionnel kirghize de 2010"
+}
+},
+{
+"t": "2016 Kyrgyz constitutional referendum",
+"date": "2016-12-11",
+"yes": 83.7,
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_kirghize_de_2016",
+"lab": "Référendum constitutionnel kirghize de 2016"
+}
+},
+{
+"t": "2021 Kyrgyz constitutional referendum",
+"date": null,
+"multi": false,
+"y": 2021,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_kirghize_de_2021",
+"lab": "Référendum constitutionnel kirghize de 2021"
+}
+},
+{
+"t": "2021 Kyrgyz government system referendum",
+"date": null,
+"yes": 88.2,
+"yes_text": "Presidential",
+"no_text": "Parliamentary",
+"y": 2021,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_kirghize_de_janvier_2021",
+"lab": "Référendum constitutionnel kirghize de 2021"
+}
+}
+]
+},
+"tajikistan": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"National Assembly",
+"Upper chamber of legislature",
+"* Elected by deputies of local majlisi (25 seats)\n* Appointed by the President (8 seats)",
+""
+],
+[
+"Assembly of Representatives",
+"Lower chamber of legislature",
+"Mixed-member majoritarian representation:\n* Two-round system (41 seats)\n* Party-list proportional representation (22 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Tajikistan",
+"date": "1994-11-06",
+"words": "7917",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Tadjikistan",
+"lab": "Constitution du Tadjikistan"
+}
+},
+"navbox": "Tajikistani elections",
+"pres": {
+"t": "2020 Tajik presidential election",
+"turnout": 85.44,
+"date": "2020-10-11",
+"y": 2020,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_tadjike_de_2020",
+"lab": "élection présidentielle tadjike de 2020"
+}
+},
+"leg": {
+"t": "2025 Tajik parliamentary election",
+"turnout": 85.35,
+"date": "2025-03-02",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_tadjikes_de_2025",
+"lab": "élections législatives tadjikes de 2025"
+}
+},
+"refs": [
+{
+"t": "1994 Tajik constitutional referendum",
+"date": null,
+"yes": 95.7,
+"y": 1994,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_tadjik_de_1994",
+"lab": "Référendum tadjik de 1994"
+}
+},
+{
+"t": "1999 Tajik constitutional referendum",
+"date": "1999-09-26",
+"yes": 75.3,
+"y": 1999,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_tadjik_de_1999",
+"lab": "Référendum tadjik de 1999"
+}
+},
+{
+"t": "2003 Tajik constitutional referendum",
+"date": null,
+"yes": 92.8,
+"y": 2003,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_tadjik_de_2003",
+"lab": "Référendum tadjik de 2003"
+}
+},
+{
+"t": "2016 Tajik constitutional referendum",
+"date": "2016-05-22",
+"yes": 96.6,
+"y": 2016,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
+},
+"vietnam": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the National Assembly",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"Plurality block voting",
+""
+]
+],
+"const": {
+"art": "Constitution of Vietnam",
+"date": "2013-11-28",
+"words": "11344",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_r%C3%A9publique_socialiste_du_Vietnam",
+"lab": "Constitution de la République socialiste du Viêt Nam"
+}
+},
+"navbox": "Vietnamese elections",
+"pres": {
+"t": "1971 South Vietnamese presidential election",
+"turnout": 87.97,
+"date": "1971-10-02",
+"y": 1971,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"refs": [
+{
+"t": "1955 State of Vietnam referendum",
+"date": "1955-10-23",
+"yes": 98.9,
+"yes_text": "Republic",
+"no_text": "Monarchy",
+"y": 1955,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
+},
+"ethiopia": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Federal Parliamentary Assembly",
+""
+],
+[
+"House of Federation",
+"Upper chamber of legislature",
+"Elected by the State Councils",
+""
+],
+[
+"House of Peoples' Representatives",
+"Lower chamber of legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of Ethiopia",
+"date": "1995-08-21",
+"words": "13630"
+},
+"navbox": "Ethiopian elections",
+"leg": {
+"t": "2026 Ethiopian general election",
+"turnout": 95.7,
+"date": "2026-06-01",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_%C3%A9thiopiennes_de_2026",
+"lab": "élections législatives éthiopiennes de 2026"
+}
+},
+"refs": [
+{
+"t": "1987 Ethiopian constitutional referendum",
+"date": "2026",
+"multi": false,
+"y": 1987,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
+},
+"uae": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"const": {
+"art": "Constitution of the United Arab Emirates",
+"date": "1971-12-02",
+"words": "11557",
+"fr": {
+"url": null,
+"lab": "Constitution des Émirats arabes unis"
+}
+},
+"navbox": "United Arab Emirates elections"
+},
+"qatar": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"const": {
+"art": "Constitution of Qatar",
+"date": "2004-04-09",
+"words": "6848",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Qatar",
+"lab": "Constitution du Qatar"
+}
+},
+"navbox": "Qatari elections",
+"leg": {
+"t": "2021 Qatari general election",
+"turnout": 63.5,
+"date": "2021-10-02",
+"y": 2021,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_qatariennes_de_2021",
+"lab": "élections législatives qatariennes de 2021"
+}
+}
+},
+"nigeria": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+"Most voted and as well as over 25% of the vote in 3/4 of the states to win in first round"
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"First-past-the-post",
+""
+],
+[
+"House of Representatives",
+"Unicameral legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of Nigeria",
+"date": "1999-05-29",
+"words": "66263",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Nigeria",
+"lab": "Constitution du Nigeria"
+}
+},
+"navbox": "Nigerian elections",
+"pres": {
+"t": "2023 Nigerian presidential election",
+"turnout": 26.71,
+"date": "2023-02-25",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_nig%C3%A9riane_de_2023",
+"lab": "élection présidentielle nigériane de 2023"
+}
+},
+"leg": {
+"t": "2023 Nigerian House of Representatives election",
+"turnout": null,
+"date": "2023-02-25",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_nig%C3%A9rianes_de_2023",
+"lab": "élections législatives nigérianes de 2023"
+}
+}
+},
+"kenya": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+"50% of the vote and 25% of the vote in 24 counties"
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"* First-past-the-post (47 seats)\n* Appointed (20 seats)",
+""
+],
+[
+"National Assembly",
+"Lower chamber of legislature",
+"* First-past-the-post (337 seats)\n* Appointed (12 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Kenya",
+"date": "2010-08-27",
+"words": "48818",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Kenya",
+"lab": "Constitution du Kenya"
+}
+},
+"navbox": "Kenyan elections",
+"pres": {
+"t": "2022 Kenyan general election",
+"turnout": 64.77,
+"date": "2022-08-09",
+"y": 2022,
+"fr": {
+"url": null,
+"lab": "élection présidentielle kényane de 2022"
+}
+},
+"leg": {
+"t": "2022 Kenyan general election",
+"turnout": 64.77,
+"date": "2022-08-09",
+"y": 2022,
+"fr": {
+"url": null,
+"lab": "élection présidentielle kényane de 2022"
+}
+}
+},
+"philippines": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"First-past-the-post",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Plurality block voting (plurality at-large voting)",
+""
+],
+[
+"House of Representatives",
+"Lower chamber of legislature",
+"Mixed-member majoritarian representation:\n* First-past-the-post (253 seats)\n* Party-list proportional representation (63 seats)",
+"Party-list PR: No party can wins more than 3 seats."
+]
+],
+"const": {
+"art": "Constitution of the Philippines",
+"date": "1987-02-02",
+"words": "21954",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_des_Philippines",
+"lab": "Constitution des Philippines"
+}
+},
+"navbox": "Philippine elections",
+"leg": {
+"t": "2025 Philippine general election",
+"turnout": 82.2,
+"date": null,
+"y": 2025,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"refs": [
+{
+"t": "1977 Philippine presidential referendum",
+"date": null,
+"yes": 90.5,
+"y": 1977,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1981 Philippine constitutional plebiscite",
+"date": "1981-04-07",
+"y": 1981,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1981 Philippine presidential election and referendum",
+"date": null,
+"yes": 81.1,
+"turnout": 80.9,
+"y": 1981,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1984 Philippine constitutional plebiscite",
+"date": "1984-01-27",
+"y": 1984,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1987 Philippine constitutional plebiscite",
+"date": null,
+"yes": 77.0,
+"y": 1987,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
+},
+"malaysia": {
+"sys": [
+[
+"Yang di-Pertuan Agong",
+"Head of State",
+"Elective monarchy",
+""
+],
+[
+"Dewan Negara",
+"Upper chamber of legislature",
+"* Appointed by the Yang di-Pertuan Agong (44 seats)\n* Elected by the state legislative assemblies (26 seats)",
+""
+],
+[
+"Dewan Rakyat",
+"Lower chamber of legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of Malaysia",
+"date": "1957-08-27",
+"words": "64080",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Malaisie",
+"lab": "Constitution de la Malaisie"
+}
+},
+"navbox": "Malaysian general elections",
+"leg": {
+"t": "2022 Malaysian general election",
+"turnout": 74.7,
+"date": null,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_malaisiennes_de_2022",
+"lab": "élections législatives malaisiennes de 2022"
+}
+}
+},
+"jordan": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Appointed by the King",
+""
+],
+[
+"Chamber of Deputies",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Jordan",
+"date": "1952-01-11",
+"words": "10239",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Jordanie",
+"lab": "Constitution de la Jordanie"
+}
+},
+"navbox": "Jordanian elections",
+"leg": {
+"t": "2024 Jordanian general election",
+"turnout": 32.25,
+"date": "2024-09-10",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_jordaniennes_de_2024",
+"lab": "élections législatives jordaniennes de 2024"
+}
+}
+},
+"ecuador": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+"50% of the vote, or 40% of the vote and a 10% lead over the second candidate to win in first round"
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Ecuador",
+"date": "2008-10-20",
+"words": "54555"
+},
+"navbox": "Ecuadorian elections",
+"pres": {
+"t": "2025 Ecuadorian general election",
+"turnout": 82.0,
+"date": null,
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_%C3%A9quatorienne_de_2025",
+"lab": "élection présidentielle équatorienne de 2025"
+}
+},
+"leg": {
+"t": "2025 Ecuadorian general election",
+"turnout": 82.0,
+"date": null,
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_%C3%A9quatorienne_de_2025",
+"lab": "élection présidentielle équatorienne de 2025"
+}
+}
+},
+"bolivia": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+"50% of the vote, or 40% of the vote and a 10% lead over the second candidate to win in first round"
+],
+[
+"Chamber of Senators",
+"Upper chamber of legislature",
+"Party-list proportional representation",
+""
+],
+[
+"Chamber of Deputies",
+"Lower chamber of legislature",
+"Mixed-member proportional representation",
+"7 seats are reserved indigenous seats elected by the usos y costumbres."
+]
+],
+"const": {
+"art": "Constitution of Bolivia",
+"date": "2009-02-07",
+"words": "39375",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_bolivienne_de_2009",
+"lab": "Constitution Politique de l'État Plurinational de Bolivie"
+}
+},
+"navbox": "Bolivian elections",
+"pres": {
+"t": "2025 Bolivian general election",
+"turnout": 86.95,
+"date": "2025-08-17",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_boliviennes_de_2025",
+"lab": "élections générales boliviennes de 2025"
+}
+},
+"leg": {
+"t": "2025 Bolivian general election",
+"turnout": 86.95,
+"date": "2025-08-17",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_boliviennes_de_2025",
+"lab": "élections générales boliviennes de 2025"
+}
+}
+},
+"bangladesh": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the Jatiya Sangsad",
+""
+],
+[
+"Jatiya Sangsad",
+"Unicameral legislature",
+"* First-past-the-post (300 seats)\n* Reserved for women (50 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Bangladesh",
+"date": "1972-11-04",
+"words": "27643",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Bangladesh",
+"lab": "Constitution du Bangladesh"
+}
+},
+"navbox": "Bangladeshi elections",
+"pres": {
+"t": "1986 Bangladeshi presidential election",
+"turnout": 54.89,
+"date": "1986-10-15",
+"y": 1986,
+"fr": {
+"url": null,
+"lab": "élection présidentielle bangladaise de 1986"
+}
+},
+"leg": {
+"t": "2026 Bangladeshi general election",
+"turnout": 59.44,
+"date": "2026-02-12",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_bangladaises_de_2026",
+"lab": "élections législatives bangladaises de 2026"
+}
+},
+"refs": [
+{
+"t": "1977 Bangladeshi presidential confidence referendum",
+"date": null,
+"yes": 98.9,
+"turnout": 88.1,
+"y": 1977,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1985 Bangladeshi military rule referendum",
+"date": null,
+"yes": 94.5,
+"y": 1985,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1991 Bangladeshi constitutional referendum",
+"date": null,
+"yes": 84.4,
+"y": 1991,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_bangladais_de_1991",
+"lab": "Référendum constitutionnel de 1991 au Bangladesh"
+}
+},
+{
+"t": "2026 Bangladeshi constitutional referendum",
+"date": null,
+"yes": 68.3,
+"turnout": 60.0,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_bangladais_de_2026",
+"lab": "référendum constitutionnel bangladais de 2026"
+}
+}
+]
+},
+"taiwan": {
+"sys": [
+[
+"President",
+"Head of State",
+"First-past-the-post",
+""
+],
+[
+"Legislative Yuan",
+"Unicameral legislature",
+"Mixed-member majoritarian representation:\n* First-past-the-post (73 seats)\n* Party-list proportional representation (34 seats)\n* Single non-transferable vote (6 seats)",
+""
+]
+],
+"navbox": "Republic of China elections",
+"pres": {
+"t": "2024 Taiwanese presidential election",
+"turnout": 71.86,
+"date": "2024-01-13",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_ta%C3%AFwanaise_de_2024",
+"lab": "élection présidentielle taïwanaise de 2024"
+}
+},
+"leg": {
+"t": "2024 Taiwanese legislative election",
+"turnout": 71.28,
+"date": null,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_ta%C3%AFwanaises_de_2024",
+"lab": "élections législatives taïwanaises de 2024"
+}
+},
+"refs": [
+{
+"t": "2018 Taiwanese referendum",
+"date": null,
+"multi": false,
+"y": 2018,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_ta%C3%AFwanais_de_2018",
+"lab": "Référendum taïwanais de 2018"
+}
+},
+{
+"t": "2021 Taiwanese referendum",
+"date": null,
+"y": 2021,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_ta%C3%AFwanais_de_2021",
+"lab": "Référendum taïwanais de 2021"
+}
+},
+{
+"t": "2022 Taiwanese constitutional referendum",
+"date": null,
+"yes": 53.0,
+"turnout": 59.0,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_ta%C3%AFwanais_de_2022",
+"lab": "référendum constitutionnel taïwanais de 2022"
+}
+},
+{
+"t": "2025 Taiwanese referendum",
+"date": null,
+"yes": 74.2,
+"turnout": 29.5,
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_ta%C3%AFwanais_de_2025",
+"lab": "Référendum taïwanais de 2025"
+}
+},
+{
+"t": "2026 Taiwanese referendum",
+"date": "2026-08-18",
+"yes": 62.0,
+"turnout": 62.8,
+"y": 2026,
+"fr": {
+"url": null,
+"lab": "Référendum taïwanais de 2026"
+}
+}
+]
+},
+"singapore": {
+"sys": [
+[
+"President",
+"Head of State",
+"First-past-the-post",
+""
+],
+[
+"Parliament",
+"Unicameral legislature",
+"* Party block voting (82 seats in 18 districts)\n* First-past-the-post (15 seats)\n* Best losers (appointed, up to 12 seats)\n* Nominated Member of Parliament (appointed by the president, up to 9 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Singapore",
+"date": "1965-08-09",
+"words": "40076",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_Singapour",
+"lab": "Constitution de la République de Singapour"
+}
+},
+"navbox": "Singaporean elections",
+"pres": {
+"t": "2023 Singaporean presidential election",
+"turnout": 93.41,
+"date": "2023-09-01",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_singapourienne_de_2023",
+"lab": "élection présidentielle singapourienne de 2023"
+}
+},
+"leg": {
+"t": "2025 Singaporean general election",
+"turnout": 92.83,
+"date": "2025-05-03",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_singapouriennes_de_2025",
+"lab": "élections législatives singapouriennes de 2025"
+}
+},
+"refs": [
+{
+"t": "1962 Singaporean integration referendum",
+"date": null,
+"yes": 97.7,
+"yes_text": "Option A",
+"no_text": "Option B",
+"y": 1962,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
+},
+"ivory-coast": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"* Elected by regional councils (66 seats)\n* Appointed by the President (33 seats)",
+""
+],
+[
+"National Assembly",
+"Lower chamber of legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of Ivory Coast",
+"date": "2016-11-08",
+"words": "7897",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_C%C3%B4te_d%27Ivoire",
+"lab": "Constitution de la Côte d'Ivoire"
+}
+},
+"navbox": "Ivorian elections",
+"pres": {
+"t": "2025 Ivorian presidential election",
+"turnout": null,
+"date": "2025-10-25",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_ivoirienne_de_2025",
+"lab": "élection présidentielle ivoirienne de 2025"
+}
+},
+"leg": {
+"t": "2025 Ivorian parliamentary election",
+"turnout": 35.07,
+"date": "2025-12-27",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_ivoiriennes_de_2025",
+"lab": "élections législatives ivoiriennes de 2025"
+}
+}
+},
+"ghana": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Parliament",
+"Unicameral legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of Ghana",
+"date": "1992-04-28",
+"words": "53985",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Ghana",
+"lab": "Constitution du Ghana"
+}
+},
+"navbox": "Ghanaian elections",
+"pres": {
+"t": "2024 Ghanaian general election",
+"turnout": 63.97,
+"date": "2024-12-07",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_ghan%C3%A9enne_de_2024",
+"lab": "élections générales ghanéennes de 2024"
+}
+},
+"leg": {
+"t": "2024 Ghanaian general election",
+"turnout": 63.97,
+"date": "2024-12-07",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_ghan%C3%A9enne_de_2024",
+"lab": "élections générales ghanéennes de 2024"
+}
+},
+"refs": [
+{
+"t": "1960 Ghanaian constitutional referendum",
+"date": "1960-04-27",
+"yes": 88.5,
+"y": 1960,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_ghan%C3%A9en_de_1960",
+"lab": "Référendum constitutionnel ghanéen de 1960"
+}
+},
+{
+"t": "1964 Ghanaian constitutional referendum",
+"date": "1964-01-31",
+"yes": 99.9,
+"y": 1964,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1978 Ghanaian governmental referendum",
+"date": "1978-03-30",
+"yes": 60.1,
+"y": 1978,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1992 Ghanaian constitutional referendum",
+"date": "1992-04-28",
+"yes": 92.6,
+"y": 1992,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
+},
+"uruguay": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Chamber of Senators",
+"Upper chamber of legislature",
+"Party-list proportional representation",
+""
+],
+[
+"Chamber of Representatives",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Uruguay",
+"date": "1830-07-18",
+"words": "29911",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_l%27Uruguay",
+"lab": "constitution de l'Uruguay"
+}
+},
+"navbox": "Uruguayan elections",
+"pres": {
+"t": "2024 Uruguayan general election",
+"turnout": 89.6,
+"date": "2024-10-27",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_uruguayennes_de_2024",
+"lab": "élections générales uruguayennes de 2024"
+}
+},
+"leg": {
+"t": "2024 Uruguayan general election",
+"turnout": 89.6,
+"date": "2024-10-27",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_uruguayennes_de_2024",
+"lab": "élections générales uruguayennes de 2024"
+}
+}
+},
+"yemen": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"const": {
+"art": "Constitution of Yemen",
+"date": "1991-05-16",
+"words": null,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"navbox": "Yemeni elections",
+"pres": {
+"t": "2012 Yemeni presidential election",
+"turnout": 64.78,
+"date": "2012-02-21",
+"y": 2012,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_y%C3%A9m%C3%A9nite_de_2012",
+"lab": "élection présidentielle yéménite de 2012"
+}
+},
+"leg": {
+"t": "2003 Yemeni parliamentary election",
+"turnout": 76.58,
+"date": "2003-04-27",
+"y": 2003,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+},
+"kuwait": {
+"sys": [
+[
+"Emir",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"Single non-transferable vote",
+""
+]
+],
+"const": {
+"art": "Constitution of Kuwait",
+"date": "1962-11-11",
+"words": "8197",
+"fr": {
+"url": null,
+"lab": "Constitution du Koweït"
+}
+},
+"navbox": "Kuwaiti elections",
+"leg": {
+"t": "2024 Kuwaiti general election",
+"turnout": 62.1,
+"date": "2024-04-04",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_kowe%C3%AFtiennes_de_2024",
+"lab": "élections législatives koweïtiennes de 2024"
+}
+}
+},
+"oman": {
+"sys": [
+[
+"Sultan",
+"Head of State and Government",
+"Hereditary monarchy",
+""
+],
+[
+"Council of State",
+"Upper chamber of legislature",
+"Appointed by the Sultan",
+""
+],
+[
+"Consultative Assembly",
+"Lower chamber of legislature",
+"Single non-transferable vote",
+""
+]
+],
+"navbox": "Omani elections",
+"leg": {
+"t": "2023 Omani general election",
+"turnout": 65.85,
+"date": "2023-10-29",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_omanaises_de_2023",
+"lab": "élections législatives omanaises de 2023"
+}
+}
+},
+"bahrain": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Consultative Council",
+"Upper chamber of legislature",
+"Appointed by the King",
+""
+],
+[
+"Council of Representatives",
+"Lower chamber of legislature",
+"Two-round system",
+""
+]
+],
+"const": {
+"art": "Constitution of Bahrain",
+"date": "2002-02-14",
+"words": "10806",
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"navbox": "Bahraini elections",
+"leg": {
+"t": "2022 Bahraini general election",
+"turnout": null,
+"date": "2022-11-12",
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_bahre%C3%AFniennes_de_2022",
+"lab": "élections législatives bahreïniennes de 2022"
+}
+}
+},
+"rwanda": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"First-past-the-post",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"* Elected by provincial councils (12 seats)\n* Appointed by the President (8 seats)",
+""
+],
+[
+"Chamber of Deputies",
+"Lower chamber of legislature",
+"* Party-list proportional representation (53 seats)\n* Elected by local and national councils (27 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Rwanda",
+"date": "2003-05-26",
+"words": "16940",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Rwanda",
+"lab": "Constitution du Rwanda"
+}
+},
+"navbox": "Rwandan elections",
+"pres": {
+"t": "2024 Rwandan general election",
+"turnout": 98.2,
+"date": "2024-07-15",
+"y": 2024,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"leg": {
+"t": "2024 Rwandan general election",
+"turnout": 98.2,
+"date": "2024-07-15",
+"y": 2024,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+},
+"paraguay": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"First-past-the-post",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Party-list proportional representation",
+""
+],
+[
+"Chamber of Deputies",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Paraguay",
+"date": "1992-06-20",
+"words": "25461",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Paraguay",
+"lab": "Constitution du Paraguay"
+}
+},
+"navbox": "Paraguayan elections",
+"pres": {
+"t": "2023 Paraguayan general election",
+"turnout": 63.29,
+"date": null,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_paraguayennes_de_2023",
+"lab": "élections générales paraguayennes de 2023"
+}
+},
+"leg": {
+"t": "2023 Paraguayan general election",
+"turnout": 63.29,
+"date": null,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_paraguayennes_de_2023",
+"lab": "élections générales paraguayennes de 2023"
+}
+}
+},
+"north-korea": {
+"sys": [
+[
+"Supreme People's Assembly",
+"Unicameral legislature",
+"First-past-the-post",
+""
+]
+],
+"navbox": "North Korean elections",
+"leg": {
+"t": "2026 North Korean parliamentary election",
+"turnout": 99.99,
+"date": "2026-03-15",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_nord-cor%C3%A9ennes_de_2026",
+"lab": "élections législatives nord-coréennes de 2024"
+}
+}
+},
+"mongolia": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"State Great Khural",
+"Unicameral legislature",
+"Mixed-member majoritarian representation:\n* Party-list proportional representation (78 seats)\n* Plurality block voting (48 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Mongolia",
+"date": "1992-01-13",
+"words": "8250",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Mongolie",
+"lab": "Constitution de la Mongolie"
+}
+},
+"navbox": "Mongolian elections",
+"pres": {
+"t": "2021 Mongolian presidential election",
+"turnout": 59.29,
+"date": "2021-06-09",
+"y": 2021,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_mongole_de_2021",
+"lab": "élection présidentielle mongole de 2021"
+}
+},
+"leg": {
+"t": "2024 Mongolian parliamentary election",
+"turnout": 69.85,
+"date": "2024-06-28",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_mongoles_de_2024",
+"lab": "élections législatives mongoles de 2024"
+}
+}
+},
+"myanmar": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Elected by the Presidential Electoral College",
+""
+],
+[
+"Amyotha Hluttaw",
+"Upper chamber of legislature",
+"Mixed-member majoritarian representation:\n* First-past-the-post (84 seats)\n* Party-list proportional representation (84 seats)",
+""
+],
+[
+"Pyithu Hluttaw",
+"Lower chamber of legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of Myanmar",
+"date": "2008-05-29",
+"words": "40492",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Birmanie",
+"lab": "Constitution de la Birmanie"
+}
+},
+"navbox": "Burmese elections",
+"pres": {
+"t": "2026 Myanmar presidential election",
+"turnout": 99.66,
+"date": "2026-04-03",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_birmane_de_2026",
+"lab": "Élection présidentielle birmane de 2026"
+}
+},
+"leg": {
+"t": "2025–26 Myanmar general election",
+"turnout": 52.0,
+"date": null,
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_parlementaires_birmanes_de_2025-2026",
+"lab": "Élections législatives birmanes de 2025-2026"
+}
+},
+"refs": [
+{
+"t": "1973 Burmese constitutional referendum",
+"date": "1973-12-15",
+"yes": 94.5,
+"y": 1973,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_birman_de_1973",
+"lab": "Référendum constitutionnel birman de 1973"
+}
+},
+{
+"t": "2008 Myanmar constitutional referendum",
+"date": null,
+"yes": 93.8,
+"y": 2008,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_birman_de_2008",
+"lab": "Référendum constitutionnel birman de 2008"
+}
+}
+]
+},
+"libya": {
+"sys": [
+[
+"Currently no national elections are held"
+]
+],
+"const": {
+"art": "Libyan interim Constitutional Declaration",
+"date": "2011-08-03",
+"words": null,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_constitutionnelle_provisoire_de_la_Libye",
+"lab": "Constitution de la Libye"
+}
+},
+"navbox": "Libyan elections",
+"leg": {
+"t": "2014 Libyan parliamentary election",
+"turnout": 18.0,
+"date": "2014-06-25",
+"y": 2014,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_libyennes_de_2014",
+"lab": "élections législatives libyennes de 2014"
+}
+},
+"refs": [
+{
+"t": "1971 Libyan Federation of Arab Republics referendum",
+"date": "1971-09-01",
+"yes": 98.7,
+"y": 1971,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_libyen_de_1971_sur_l%27Union_des_R%C3%A9publiques_arabes",
+"lab": "Référendum libyen de 1971 sur la République arabe unie"
+}
+}
+]
+},
+"haiti": {
+"sys": [
+[
+"President",
+"Head of State",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Two-round system",
+""
+],
+[
+"Chamber of Deputies",
+"Lower chamber of legislature",
+"Two-round system",
+""
+]
+],
+"const": {
+"art": "Constitution of Haiti",
+"date": "2012-06-20",
+"words": "18488",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9vision_constitutionnelle_ha%C3%AFtienne_de_2011",
+"lab": "Constitution d'Haïti"
+}
+},
+"navbox": "Haitian elections",
+"pres": {
+"t": "November 2016 Haitian presidential election",
+"turnout": 18.11,
+"date": "2016-10-05",
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_ha%C3%AFtienne_de_novembre_2016",
+"lab": "élection présidentielle haïtienne de novembre 2016"
+}
+},
+"leg": {
+"t": "2015–17 Haitian parliamentary election",
+"turnout": null,
+"date": "2015-08-09",
+"y": 2015,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_parlementaires_ha%C3%AFtiennes_de_2015-2016",
+"lab": "élections générales haïtiennes de 2015-2016"
+}
+}
+},
+"cameroon": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"First-past-the-post",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"* Elected by municipal councils (70 seats)\n* Appointed by the President (30 seats)",
+""
+],
+[
+"National Assembly",
+"Lower chamber of legislature",
+"* First-past-the-post (58 seats)\n* Party-list proportional representation with a conditional majority jackpot (122 seats)",
+"A party receiving over 50% of the vote in a constituency wins all the seats, if no party get over 50% of the vote, the most voted party is wins half the seats."
+]
+],
+"const": {
+"art": "Constitution of Cameroon",
+"date": "1996-01-18",
+"words": "8444",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Cameroun",
+"lab": "Constitution du Cameroun"
+}
+},
+"navbox": "Cameroonian elections",
+"pres": {
+"t": "2025 Cameroonian presidential election",
+"turnout": 57.76,
+"date": null,
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_camerounaise_de_2025",
+"lab": "élection présidentielle camerounaise de 2025"
+}
+},
+"leg": {
+"t": "2026 Cameroonian parliamentary election",
+"turnout": null,
+"date": null,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_camerounaises_de_2027",
+"lab": "Élections législatives camerounaises de 2027"
+}
+}
+},
+"guatemala": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Congress of the Republic",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Guatemala",
+"date": "1986-01-14",
+"words": "28692",
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"navbox": "Guatemalan elections",
+"pres": {
+"t": "2023 Guatemalan general election",
+"turnout": 60.78,
+"date": null,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_guat%C3%A9malt%C3%A8que_de_2023",
+"lab": "élection présidentielle guatémaltèque de 2023"
+}
+},
+"leg": {
+"t": "2023 Guatemalan general election",
+"turnout": 60.78,
+"date": null,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_guat%C3%A9malt%C3%A8que_de_2023",
+"lab": "élection présidentielle guatémaltèque de 2023"
+}
+},
+"refs": [
+{
+"t": "1994 Guatemalan constitutional referendum",
+"date": null,
+"yes": 83.9,
+"y": 1994,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1999 Guatemalan constitutional referendum",
+"date": null,
+"multi": false,
+"y": 1999,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2018 Guatemalan territorial dispute referendum",
+"date": null,
+"yes": 95.9,
+"y": 2018,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_guat%C3%A9malt%C3%A8que_de_2018",
+"lab": "Référendum guatémaltèque de 2018"
+}
+}
+]
+},
+"belize": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Appointed by the Governor-General",
+""
+],
+[
+"House of Representatives",
+"Lower chamber of legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of Belize",
+"date": "1981-09-21",
+"words": "39629",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Belize",
+"lab": "Constitution du Belize"
+}
+},
+"navbox": "Belizean elections",
+"leg": {
+"t": "2025 Belizean general election",
+"turnout": 64.97,
+"date": "2025-03-12",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_b%C3%A9liziennes_de_2025",
+"lab": "élections législatives béliziennes de 2025"
+}
+}
+},
+"honduras": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"First-past-the-post",
+""
+],
+[
+"National Congress",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Honduras",
+"date": "1982-01-20",
+"words": "23434",
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"navbox": "Honduran elections",
+"pres": {
+"t": "2025 Honduran general election",
+"turnout": null,
+"date": "2025-11-30",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_honduriennes_de_2025",
+"lab": "élections générales honduriennes de 2025"
+}
+},
+"leg": {
+"t": "2025 Honduran general election",
+"turnout": null,
+"date": "2025-11-30",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_honduriennes_de_2025",
+"lab": "élections générales honduriennes de 2025"
+}
+}
+},
+"el-salvador": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Legislative Assembly",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of El Salvador",
+"date": "1983-12-20",
+"words": "22823",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Salvador",
+"lab": "Constitution du Salvador"
+}
+},
+"navbox": "Salvadoran elections",
+"pres": {
+"t": "2024 Salvadoran presidential election",
+"turnout": 52.6,
+"date": "2024-02-04",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_salvadorienne_de_2024",
+"lab": "élection présidentielle salvadorienne de 2024"
+}
+},
+"leg": {
+"t": "2024 Salvadoran legislative election",
+"turnout": 52.02,
+"date": null,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_salvadoriennes_de_2024",
+"lab": "élections législatives salvadoriennes de 2024"
+}
+}
+},
+"nicaragua": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"First-past-the-post",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Nicaragua",
+"date": "1987-01-01",
+"words": "20535",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_nicaraguayenne_de_1987",
+"lab": "Constitution du Nicaragua"
+}
+},
+"navbox": "Nicaraguan elections",
+"pres": {
+"t": "2021 Nicaraguan general election",
+"turnout": 65.26,
+"date": null,
+"y": 2021,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_nicaraguayennes_de_2021",
+"lab": "élections générales nicaraguayennes de 2021"
+}
+},
+"leg": {
+"t": "2021 Nicaraguan general election",
+"turnout": 65.26,
+"date": null,
+"y": 2021,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_nicaraguayennes_de_2021",
+"lab": "élections générales nicaraguayennes de 2021"
+}
+}
+},
+"costa-rica": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+"40% of the vote to win in the first round"
+],
+[
+"Legislative Assembly",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Costa Rica",
+"date": "1949-11-07",
+"words": "16705",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Costa_Rica",
+"lab": "Constitution du Costa Rica"
+}
+},
+"navbox": "Costa Rican elections",
+"pres": {
+"t": "2026 Costa Rican general election",
+"turnout": 69.22,
+"date": "2026-02-01",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_costaricienne_de_2026",
+"lab": "Élection présidentielle costaricienne de 2026"
+}
+},
+"leg": {
+"t": "2026 Costa Rican general election",
+"turnout": 69.22,
+"date": "2026-02-01",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_costaricienne_de_2026",
+"lab": "Élection présidentielle costaricienne de 2026"
+}
+},
+"refs": [
+{
+"t": "2007 Costa Rican Dominican Republic – Central America Free Trade Agreement referendum",
+"date": "2007-10-07",
+"yes": 51.6,
+"y": 2007,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
+},
+"panama": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"First-past-the-post",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"* Party-list proportional representation (45 seats)\n* First-past-the-post (26 seats)",
+""
+]
+],
+"const": {
+"art": "Constitution of Panama",
+"date": "1972-10-11",
+"words": "26097",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Panama",
+"lab": "Constitution du Panama"
+}
+},
+"navbox": "Panamanian elections",
+"pres": {
+"t": "2024 Panamanian general election",
+"turnout": 77.64,
+"date": "2024-05-05",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_panam%C3%A9ennes_de_2024",
+"lab": "élections législatives panaméennes de 2024"
+}
+},
+"leg": {
+"t": "2024 Panamanian general election",
+"turnout": 77.64,
+"date": "2024-05-05",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_panam%C3%A9ennes_de_2024",
+"lab": "élections législatives panaméennes de 2024"
+}
+}
+},
+"dominican-republic": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Two-round system",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"First-past-the-post",
+""
+],
+[
+"Chamber of Deputies",
+"Lower chamber of legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of the Dominican Republic",
+"date": "2010-01-26",
+"words": "29710",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_de_la_R%C3%A9publique_dominicaine",
+"lab": "Constitution de la République dominicaine"
+}
+},
+"navbox": "Dominican Republic elections",
+"pres": {
+"t": "2024 Dominican Republic general election",
+"turnout": 54.37,
+"date": "2024-05-19",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_parlementaires_dominicaines_de_2024",
+"lab": "élections parlementaires dominicaines de 2024"
+}
+},
+"leg": {
+"t": "2024 Dominican Republic general election",
+"turnout": 54.37,
+"date": "2024-05-19",
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_parlementaires_dominicaines_de_2024",
+"lab": "élections parlementaires dominicaines de 2024"
+}
+}
+},
+"jamaica": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Appointed by the Governor-General",
+""
+],
+[
+"House of Representatives",
+"Lower chamber of legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of Jamaica",
+"date": "1962-01-01",
+"words": "38048",
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"navbox": "Jamaican elections",
+"leg": {
+"t": "2025 Jamaican general election",
+"turnout": 39.96,
+"date": "2025-09-03",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_jama%C3%AFcaines_de_2025",
+"lab": "élections législatives jamaïcaines de 2025"
+}
+}
+},
+"bahamas": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Appointed by the Governor-General",
+""
+],
+[
+"House of Assembly",
+"Lower chamber of legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Constitution of the Bahamas",
+"date": "1973-07-10",
+"words": "41835"
+},
+"navbox": "Bahamian elections",
+"leg": {
+"t": "2026 Bahamian general election",
+"turnout": null,
+"date": "2026-05-12",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_baham%C3%A9ennes_de_2026",
+"lab": "élections législatives bahaméennes de 2026"
+}
+}
+},
+"trinidad-and-tobago": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by all members of the Senate and House of Representatives",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Appointed by the President",
+""
+],
+[
+"House of Representatives",
+"Lower chamber of legislature",
+"First-past-the-post",
+""
+]
+],
+"navbox": "Trinidad and Tobago elections",
+"leg": {
+"t": "2025 Trinidad and Tobago general election",
+"turnout": 53.92,
+"date": "2025-04-28",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_trinidadiennes_de_2025",
+"lab": "élections législatives trinidadiennes de 2025"
+}
+}
+},
+"dominica": {
+"sys": [
+[
+"President",
+"Head of State",
+"Elected by the House of Assembly",
+""
+],
+[
+"House of Assembly",
+"Unicameral legislature",
+"* First-past-the-post (21 seats)\n* Elected by the Assembly or appointed by the President (9 seats)\n* Attorney General (1 seat)\n* Speaker (1 seat)",
+""
+]
+],
+"const": {
+"art": "Constitution of Dominica",
+"date": "1978-11-03",
+"words": "36080"
+},
+"navbox": "Dominican elections",
+"leg": {
+"t": "2026 Dominican general election",
+"turnout": null,
+"date": "2026-12-16",
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_dominiquaises_de_2026",
+"lab": "élections législatives dominiquaises de 2026"
+}
+}
+},
+"saint-lucia": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"Senate",
+"Upper chamber of legislature",
+"Appointed by the Governor-General",
+""
+],
+[
+"House of Assembly",
+"Lower chamber of legislature",
+"First-past-the-post",
+""
+]
+],
+"const": {
+"art": "Politics of Saint Lucia",
+"date": "1978-12-20",
+"words": "38271",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Politique_%C3%A0_Sainte-Lucie",
+"lab": "Politique à Sainte-Lucie"
+}
+},
+"navbox": "Saint Lucian elections",
+"leg": {
+"t": "2025 Saint Lucian general election",
+"turnout": 48.45,
+"date": null,
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_saint-luciennes_de_2025",
+"lab": "élections législatives saint-luciennes de 2025"
+}
+}
+},
+"guyana": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"First-past-the-post",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Guyana",
+"date": "1980-10-06",
+"words": "46221",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Constitution_du_Guyana",
+"lab": "Constitution du Guyana"
+}
+},
+"navbox": "Guyanese elections",
+"leg": {
+"t": "2025 Guyanese general election",
+"turnout": 58.41,
+"date": "2025-09-01",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_guyaniennes_de_2025",
+"lab": "élections générales guyaniennes de 2025"
+}
+}
+},
+"suriname": {
+"sys": [
+[
+"President",
+"Head of State and Government",
+"Elected by the National Assembly",
+""
+],
+[
+"National Assembly",
+"Unicameral legislature",
+"Party-list proportional representation",
+""
+]
+],
+"const": {
+"art": "Constitution of Suriname",
+"date": "1987-09-30",
+"words": "12488",
+"fr": {
+"url": null,
+"lab": null
+}
+},
+"navbox": "Surinamese elections",
+"leg": {
+"t": "2025 Surinamese general election",
+"turnout": 69.36,
+"date": "2025-05-25",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_surinamaises_de_2025",
+"lab": "élections législatives surinamaises de 2025"
+}
+}
+},
+"greenland": {
+"navbox": "Greenlandic elections",
+"leg": {
+"t": "2025 Greenlandic general election",
+"turnout": 70.9,
+"date": "2025-03-11",
+"y": 2025,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_groenlandaises_de_2025",
+"lab": "élections législatives groenlandaises de 2025"
+}
+},
+"refs": [
+{
+"t": "1978 Greenlandic alcohol referendum",
+"date": null,
+"multi": false,
+"y": 1978,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1979 Greenlandic home rule referendum",
+"date": null,
+"yes": 73.1,
+"y": 1979,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l%27autonomie_du_Groenland_de_1979",
+"lab": "Référendum sur l'autonomie du Groenland de 1979"
+}
+},
+{
+"t": "1982 Greenlandic European Communities membership referendum",
+"date": null,
+"yes": 47.0,
+"y": 1982,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_le_retrait_du_Groenland_des_Communaut%C3%A9s_europ%C3%A9ennes",
+"lab": "Référendum sur le retrait du Groenland de la Communauté économique européenne"
+}
+},
+{
+"t": "2008 Greenlandic self-government referendum",
+"date": null,
+"yes": 76.2,
+"turnout": 72.0,
+"y": 2008,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l%27autonomie_du_Groenland_de_2008",
+"lab": "Référendum sur l'autonomie du Groenland de 2008"
+}
+}
+]
+},
+"papua-new-guinea": {
+"sys": [
+[
+"King",
+"Head of State",
+"Hereditary monarchy",
+""
+],
+[
+"National Parliament",
+"Unicameral legislature",
+"Instant runoff voting",
+""
+]
+],
+"const": {
+"art": "Law of Papua New Guinea",
+"date": "1975-09-16",
+"words": "58490",
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Droit_papouan-n%C3%A9o-guin%C3%A9en",
+"lab": "Droit papouan-néo-guinéen"
+}
+},
+"navbox": "Papua New Guinean elections",
+"leg": {
+"t": "2022 Papua New Guinean general election",
+"turnout": null,
+"date": null,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_papou-n%C3%A9o-guin%C3%A9ennes_de_2022",
+"lab": "élections législatives papou-néo-guinéennes de 2022"
+}
+}
+}
+}
