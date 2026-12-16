@@ -3630,5 +3630,35 @@
   "artist": "Office of the President of Mongolia",
   "date": "circa 2022",
   "page": "https://commons.wikimedia.org/wiki/File:Official_presidential_portrait_of_Ukhnaagiin_Khurelsukh.jpg"
+ },
+ "Mohamed al-Menfi": {
+  "file": "Mohamed al-Menfi (2023-07-23) (cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mohamed_al-Menfi_%282023-07-23%29_%28cropped%29.jpg/500px-Mohamed_al-Menfi_%282023-07-23%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 646,
+  "lic": "Attribution",
+  "artist": "European Union",
+  "date": "2023-07-23",
+  "page": "https://commons.wikimedia.org/wiki/File:Mohamed_al-Menfi_(2023-07-23)_(cropped).jpg"
+ },
+ "Min Aung Hlaing": {
+  "file": "President Min Aung Hlaing 2026 (cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/President_Min_Aung_Hlaing_2026_%28cropped%29.jpg/500px-President_Min_Aung_Hlaing_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 667,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Zawzawaungthwin",
+  "date": "2026-04-10",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Min_Aung_Hlaing_2026_(cropped).jpg"
+ },
+ "Nyo Saw": {
+  "file": "Nyo Saw (2).png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Nyo_Saw_%282%29.png/500px-Nyo_Saw_%282%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 500,
+  "h": 516,
+  "lic": "CC0",
+  "artist": "Zawzawaungthwin",
+  "date": "2026",
+  "page": "https://commons.wikimedia.org/wiki/File:Nyo_Saw_(2).png"
  }
 }
