@@ -17,6 +17,7 @@ THEMES = [
     ("parlement", ("Parlement et gouvernement", "Parliament and government")),
     ("elections", ("Élections", "Elections")),
     ("monde", ("Organisations internationales", "International organisations")),
+    ("ideologies", ("Idéologies des partis", "Party ideologies")),
     ("pays", ("Lexique des fiches", "Profile glossaries")),
 ]
 

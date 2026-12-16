@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "68"
+V = "70"
 
 
 def norm(t):
@@ -296,12 +296,18 @@ def person(r, p, lead=False):
 IDEO = json.loads((HERE / "ideologies.json").read_text(encoding="utf-8")) if (HERE / "ideologies.json").exists() else {}
 
 
+def ideo_id(label_fr):
+    """Ancre de l'idéologie dans la page Comprendre."""
+    return "ideo-" + _re.sub(r"[^a-z0-9]+", "-", norm(label_fr)).strip("-")[:48]
+
+
 def ideo_html(r, slug, p):
     """Idéologies principales d'un parti (infobox Wikipédia), en étiquettes."""
     x = IDEO.get(f"{slug}|{p[0][1]}")
     if not x:
         return ""
-    tags = "".join(f"<li>{e(t)}</li>" for t in x[r.lang])
+    u = r.url("understand")
+    tags = "".join(f'<li><a href="{u}#{ideo_id(f)}">{e(t)}</a></li>' for f, t in zip(x["fr"], x[r.lang]))
 
     return f'<ul class="clean ideo" aria-label="{r.t(("Idéologies", "Ideologies"))}">{tags}</ul>'
 
@@ -309,8 +315,8 @@ def ideo_html(r, slug, p):
 def ideo_note(r, slug, pa):
     if not any(f"{slug}|{x[0][1]}" in IDEO for x in pa["list"]):
         return ""
-    return ('<p class="src">' + r.t(("Idéologies : celles que retient l'encadré de l'article Wikipédia (en anglais) de chaque parti, avec l'intitulé de l'article français correspondant. Ce sont des repères, pas un jugement d'Archè.",
-                                     "Ideologies: those listed in the infobox of each party's English Wikipedia article. They are reference points, not a judgement by Archè.")) + "</p>")
+    return ('<p class="src">' + r.t(("Idéologies : celles que retient l'encadré de l'article Wikipédia (en anglais) de chaque parti, traduites par Archè. Ce sont des repères, pas un jugement d'Archè. Touchez une étiquette pour lire sa définition.",
+                                     "Ideologies: those listed in the infobox of each party's English Wikipedia article. They are reference points, not a judgement by Archè. Tap a label to read its definition.")) + "</p>")
 
 
 def cards(r, items, cls="grid3", card_cls="card"):
@@ -617,9 +623,9 @@ def country_page(slug, d, lang):
         order = ["Parti communiste français", "La France insoumise", "Les Écologistes", "Parti socialiste", "Place publique", "Renaissance", "Mouvement démocrate",
                  "Horizons", "Les Républicains", "Union des droites pour la République", "Rassemblement national", "Reconquête"]
         if fr_parties:
-            I = json.dumps([IDEO.get(f"france|{n}", {}).get(lang, []) for n in order], ensure_ascii=False)
-            o.append("<script>(function(){var I=" + I + ";[].forEach.call(document.querySelectorAll('#parties .party'),function(c,i){var l=I[i];if(!l||!l.length)return;"
-                     "var u=document.createElement('ul');u.className='clean ideo';l.forEach(function(t){var li=document.createElement('li');li.textContent=t;u.appendChild(li)});c.appendChild(u)})})()</script>\n")
+            I = json.dumps([[[t, ideo_id(f)] for f, t in zip(IDEO.get(f"france|{n}", {}).get("fr", []), IDEO.get(f"france|{n}", {}).get(lang, []))] for n in order], ensure_ascii=False)
+            o.append("<script>(function(){var I=" + I + ",U=" + json.dumps(r.url("understand")) + ";[].forEach.call(document.querySelectorAll('#parties .party'),function(c,i){var l=I[i];if(!l||!l.length)return;"
+                     "var u=document.createElement('ul');u.className='clean ideo';u.setAttribute('aria-label'," + json.dumps(r.t(("Idéologies", "Ideologies"))) + ");l.forEach(function(t){var li=document.createElement('li'),a=document.createElement('a');a.href=U+'#'+t[1];a.textContent=t[0];li.appendChild(a);u.appendChild(li)});c.appendChild(u)})})()</script>\n")
         o.append("</body>\n</html>\n")
         return path, "".join(o)
     # Regime
@@ -1920,6 +1926,31 @@ def understand_data():
     return notions, lex
 
 
+def ideo_notions():
+    """Idéologies affichées sous les partis : une notion par étiquette, rattachée aux pays de ces partis."""
+    import c_ideo_def as ID
+    import ideo_fr as IF
+    known = set(C.COUNTRIES) | {"france"}
+    keys, en, wp = {}, {}, {}
+    for k_, v in IDEO.items():
+        c = k_.split("|", 1)[0]
+        for f, t in zip(v["fr"], v["en"]):
+            en.setdefault(f, t)
+            lst = keys.setdefault(f, [])
+            if c in known and c not in lst:
+                lst.append(c)
+    for title, lab in IF.FR.items():
+        wp.setdefault(lab, title)
+    out = []
+    for f, (fam, dfr, den) in ID.D.items():
+        if f not in en:
+            continue
+        w = wp.get(f, en[f])
+        out.append({"id": ideo_id(f), "fam": fam, "t": (f, en[f]), "d": (dfr, den), "keys": keys[f],
+                    "src": [(("Wikipédia (en anglais)", "Wikipedia"), "https://en.wikipedia.org/wiki/" + w.replace(" ", "_"))]})
+    return out, ID.FAM
+
+
 def _first_src(k):
     """La première source citée par la fiche (en général l'institution officielle)."""
     if k == "france":
@@ -1996,6 +2027,18 @@ def understand_page(lang):
     for tid, tname in X.THEMES:
         if tid == "pays":
             continue
+        if tid == "ideologies":
+            ino, fams = ideo_notions()
+            grp = []
+            for fid, fname in fams:
+                its = sorted([n for n in ino if n["fam"] == fid], key=lambda n: norm(r.t(n["t"])))
+                if not its:
+                    continue
+                items = "".join(art(n["id"], tid, n["keys"], n["t"], n["d"], tags(n["keys"], False, False), hl="h4", sr=srcs(n["src"])) for n in its)
+                grp.append(f'<div class="cx-grp" data-k=""><h3 class="sub">{e(r.t(fname))}</h3><div class="cx-list">{items}</div></div>')
+            secs.append(f'<section class="s cx-sec" id="t-{tid}"><div class="wrap"><h2 class="t">{e(r.t(tname))}</h2>'
+                        f'<p class="intro">{r.t(("Les étiquettes affichées sous les partis politiques des fiches. Elles reprennent l’encadré de l’article Wikipédia (en anglais) de chaque parti ; les définitions sont rédigées par Archè, sans jugement. « Concerne » renvoie aux pays où au moins un parti porte cette étiquette.", "The labels shown under political parties in the profiles. They follow the infobox of each party’s English Wikipedia article; definitions are written by Archè, without judgement. “Applies to” lists the countries where at least one party carries the label."))}</p>{"".join(grp)}</div></section>')
+            continue
         items = "".join(art(n["id"], tid, n["keys"], n["t"], n["d"], tags(n["keys"], n.get("ex"), not n["keys"]), general=not n["keys"], sr=srcs(n.get("src"))) for n in notions if n["th"] == tid)
         secs.append(f'<section class="s cx-sec" id="t-{tid}"><div class="wrap"><h2 class="t">{e(r.t(tname))}</h2><div class="cx-list">{items}</div></div></section>')
     order = sorted(lex, key=lambda k: (_is_org(k), norm(_kname(r, k))))
@@ -2013,7 +2056,7 @@ def understand_page(lang):
             f'<optgroup label="{r.t(("Organisations", "Organisations"))}">' + "".join(f'<option value="{k}" data-u="{r.url(k)}">{e(_kname(r, k))}</option>' for k in orgs) + "</optgroup>")
     pills = f'<button type="button" class="pill" data-th-btn="all" aria-pressed="true">{r.t(("Tout", "All"))}</button>' + "".join(
         f'<button type="button" class="pill" data-th-btn="{tid}" aria-pressed="false">{e(r.t(tn))}</button>' for tid, tn in X.THEMES)
-    total = len(notions) + sum(len(v) for v in lex.values())
+    total = len(notions) + sum(len(v) for v in lex.values()) + len(ideo_notions()[0])
     o = [head(r, title, desc, path, alt), header(r, "", alt, r.t(("Comprendre", "Understand")))]
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
@@ -2290,6 +2333,8 @@ def search_index(lang):
     for k, items in lex.items():
         for t, _ in items:
             out.append([r.t(t), r.t(("Comprendre", "Understand")) + f" · {_kname(r, k)}", f"{u}#lx-{k}-{_slugify(t[0])}", 3, ""])
+    for n in ideo_notions()[0]:
+        out.append([r.t(n["t"]), r.t(("Comprendre · idéologie", "Understand · ideology")), f"{u}#{n['id']}", 3, norm(n["t"][1] if r.lang == "fr" else n["t"][0])])
     seen, res = set(), []
     for x in out:
         key = (norm(x[0]), x[2])
