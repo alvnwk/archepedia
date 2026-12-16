@@ -1,19 +1,19 @@
 """Archè · Norvège / Norway. Vérifié le 6 décembre 2026."""
 from common import D6, SECTIONS, ISSUES_I
-D14 = ("14 décembre 2026", "14 December 2026")
+D14 = ("16 décembre 2026", "16 December 2026")
 
 NO = {
     "name": ("Norvège", "Norway"),
     "date": D14,
-    "desc": ("La vie politique norvégienne en clair : monarchie parlementaire, roi Harald V, gouvernement travailliste de Jonas Gahr Støre, Storting, élections de 2025, partis, pétrole et relations avec l'UE. Archè, une création Nova Civic.",
-             "Norwegian politics explained: parliamentary monarchy, King Harald V, Jonas Gahr Støre's Labour government, the Storting, the 2025 election, parties, oil and relations with the EU. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique norvégienne en clair : monarchie parlementaire, roi Haakon VIII, gouvernement travailliste de Jonas Gahr Støre, Storting, élections de 2025, partis, pétrole et relations avec l'UE. Archè, une création Nova Civic.",
+             "Norwegian politics explained: parliamentary monarchy, King Haakon VIII, Jonas Gahr Støre's Labour government, the Storting, the 2025 election, parties, oil and relations with the EU. Archè, a Nova Civic creation."),
     "flag": ["#ba0c2f", "#f3efe6", "#00205b"],
     "lead": ("Une monarchie parlementaire riche de son pétrole, restée hors de l'Union européenne. Réélu en septembre 2025, le travailliste Jonas Gahr Støre gouverne seul, en minorité, avec le soutien au cas par cas de quatre partis de gauche et du centre. Le Parti du progrès, à droite, est devenu la deuxième force du pays.",
              "A parliamentary monarchy made wealthy by oil, which has stayed outside the European Union. Re-elected in September 2025, Labour's Jonas Gahr Støre governs alone, as a minority, with case-by-case support from four left and centre parties. The right-wing Progress Party has become the country's second force."),
     "facts": [
         (("Régime", "System"), ("Monarchie parlementaire", "Parliamentary monarchy"), ("Gouvernements souvent minoritaires", "Often minority governments")),
         (("Constitution", "Constitution"), ("17 mai 1814", "17 May 1814"), ("La plus ancienne d'Europe encore en vigueur", "Europe's oldest still in force")),
-        (("Chef de l'État", "Head of state"), ("Le roi Harald V", "King Harald V"), ("Depuis le 17 janvier 1991", "Since 17 January 1991")),
+        (("Chef de l'État", "Head of state"), ("Le roi Haakon VIII", "King Haakon VIII"), ("Depuis le 28 août 2026", "Since 28 August 2026")),
         (("Premier ministre", "Prime Minister"), ("Jonas Gahr Støre (Ap)", "Jonas Gahr Støre (Lab)"), ("Depuis le 14 octobre 2021", "Since 14 October 2021")),
         (("Parlement", "Parliament"), ("Storting, 169 députés", "Storting, 169 members"), ("Monocaméral", "Unicameral")),
         (("Prochaines élections", "Next election"), ("Législatives, septembre 2029", "General election, September 2029"), ("Pas de dissolution possible", "No early dissolution")),
@@ -29,11 +29,12 @@ NO = {
         ],
         "next_src": [("Storting", "https://www.stortinget.no/en/")],
         "news": [
+            {"d": ("28 août 2026", "28 August 2026"), "h": ("Mort du roi Harald V, Haakon VIII lui succède", "King Harald V dies, Haakon VIII succeeds him"), "p": ("Le roi Harald V meurt à 89 ans, après 35 ans de règne. Son fils devient roi sous le nom de Haakon VIII et prête serment devant le Storting le 1er septembre ; la princesse Ingrid Alexandra devient héritière du trône.", "King Harald V dies aged 89, after 35 years on the throne. His son becomes king as Haakon VIII and takes his oath before the Storting on 1 September; Princess Ingrid Alexandra becomes heir to the throne.")},
             {"d": ("11 septembre 2026", "11 September 2026"), "h": ("Remaniement", "Reshuffle"), "p": ("Jonas Gahr Støre fait entrer quatre nouveaux ministres.", "Jonas Gahr Støre brings in four new ministers.")},
             {"d": ("8 septembre 2025", "8 September 2025"), "h": ("Élections législatives", "General election"), "p": ("Les travaillistes gagnent avec 28 % ; le Parti du progrès devient deuxième avec 23,9 %.", "Labour wins with 28%; the Progress Party comes second with 23.9%.")},
             {"d": ("4 février 2025", "4 February 2025"), "h": ("Fin de la coalition", "End of the coalition"), "p": ("Le Parti du centre quitte le gouvernement ; Jens Stoltenberg, ancien secrétaire général de l'OTAN, devient ministre des Finances.", "The Centre Party leaves the government; Jens Stoltenberg, former NATO Secretary General, becomes finance minister.")},
         ],
-        "src": [("Gouvernement norvégien", "https://www.regjeringen.no/en/")],
+        "src": [("Gouvernement norvégien", "https://www.regjeringen.no/en/"), ("AP / OPB, 28 août 2026", "https://www.opb.org/article/2026/08/28/norway-s-king-harald-v-dies-at-89-and-his-son-becomes-king-haakon-viii/")],
     },
     "regime": {
         "intro": ("La Constitution d'Eidsvoll de 1814 a fondé une monarchie limitée ; le parlementarisme s'impose en 1884.", "The 1814 Eidsvoll Constitution founded a limited monarchy; parliamentary government took hold in 1884."),
@@ -49,11 +50,11 @@ NO = {
         "src": [("Constitution de la Norvège", "https://www.stortinget.no/en/In-English/About-the-Storting/The-Constitution/"), ("Storting", "https://www.stortinget.no/en/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 14 décembre 2026, puis le gouvernement.", "The highest offices on 14 December 2026, then the government."),
+        "intro": ("Les plus hautes fonctions au 16 décembre 2026, puis le gouvernement.", "The highest offices on 16 December 2026, then the government."),
         "people": [
-            {"role": ("Roi de Norvège", "King of Norway"), "name": "Harald V", "photo": "Harald V",
-             "text": ("Roi depuis 1991, doyen des monarques d'Europe ; le prince héritier Haakon assure de plus en plus de fonctions.", "King since 1991, Europe's oldest reigning monarch; Crown Prince Haakon takes on more and more duties."),
-             "facts": [(("Roi depuis", "King since"), ("17 janvier 1991", "17 January 1991")), (("Né en", "Born"), ("1937, à Skaugum", "1937, at Skaugum"))]},
+            {"role": ("Roi de Norvège", "King of Norway"), "name": "Haakon VIII", "photo": "Haakon VIII",
+             "text": ("Roi depuis la mort de son père Harald V, le 28 août 2026 ; il avait souvent assuré la régence pendant la maladie du roi. Il a prêté serment devant le Storting le 1er septembre 2026.", "King since the death of his father Harald V on 28 August 2026; he had often acted as regent during the king's illness. He took his oath before the Storting on 1 September 2026."),
+             "facts": [(("Roi depuis", "King since"), ("28 août 2026", "28 August 2026")), (("Né en", "Born"), ("1973, à Oslo", "1973, in Oslo"))]},
             {"role": ("Premier ministre", "Prime Minister"), "name": "Jonas Gahr Støre", "photo": "Jonas Gahr Støre",
              "text": ("Ancien ministre des Affaires étrangères, chef du Parti travailliste depuis 2014, réélu en 2025.", "Former foreign minister, Labour leader since 2014, re-elected in 2025."),
              "facts": [(("En fonction depuis", "In office since"), ("14 octobre 2021", "14 October 2021")), (("Parti", "Party"), ("Parti travailliste", "Labour Party")), (("Né en", "Born"), ("1960, à Oslo", "1960, in Oslo"))]},

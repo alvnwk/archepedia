@@ -101,7 +101,7 @@ CMP2 = {
     "norway": {
         "name": ("Norvège", "Norway"),
         "regime": [("Monarchie parlementaire", "Parliamentary monarchy"), ("Constitution de 1814", "1814 Constitution")],
-        "state": [("Le roi Harald V", "King Harald V"), ("Depuis 1991", "Since 1991")],
+        "state": [("Le roi Haakon VIII", "King Haakon VIII"), ("Depuis 2026", "Since 2026")],
         "gov": [("Jonas Gahr Støre", "Jonas Gahr Støre"), ("Premier ministre depuis 2021", "Prime Minister since 2021")],
         "coalition": [("Travaillistes seuls", "Labour alone"), ("Minoritaire : 53 sièges sur 169", "Minority: 53 of 169 seats")],
         "lower": [("Storting, 169 sièges", "Storting, 169 seats"), ("Majorité : 85", "Majority: 85")],

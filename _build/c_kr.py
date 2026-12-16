@@ -2,7 +2,7 @@
 from common import ISSUES_I, SECTIONS
 from c_cn import ASIA
 
-D8 = ("8 décembre 2026", "8 December 2026")
+D8 = ("16 décembre 2026", "16 December 2026")
 
 KR = {
     "name": ("Corée du Sud", "South Korea"),
@@ -16,7 +16,7 @@ KR = {
     "facts": [
         (("Régime", "System"), ("République présidentielle", "Presidential republic"), ("Constitution de 1987", "1987 constitution")),
         (("Président", "President"), ("Lee Jae-myung (Parti démocrate)", "Lee Jae-myung (Democratic Party)"), ("Élu le 3 juin 2025", "Elected on 3 June 2025")),
-        (("Premier ministre", "Prime Minister"), ("Kim Min-seok", "Kim Min-seok"), ("Depuis juillet 2025", "Since July 2025")),
+        (("Première ministre", "Prime Minister"), ("Han Seong-sook", "Han Seong-sook"), ("Depuis le 1er juillet 2026", "Since 1 July 2026")),
         (("Parlement", "Parliament"), ("Assemblée nationale, 300 députés", "National Assembly, 300 members"), ("Majorité du Parti démocrate", "Democratic Party majority")),
         (("Prochaines législatives", "Next parliamentary election"), ("Avril 2028", "April 2028"), ("Mandat de quatre ans", "Four-year term")),
         (("Mandat présidentiel", "Presidential term"), ("Cinq ans, non renouvelable", "Five years, single term"), ("Jusqu'en 2030", "Until 2030")),
@@ -31,6 +31,7 @@ KR = {
         ],
         "next_src": [("Wikipédia, élections partielles de 2026", "https://en.wikipedia.org/wiki/2026_South_Korean_by-elections")],
         "news": [
+            {"d": ("30 juin 2026", "30 June 2026"), "h": ("Han Seong-sook Première ministre", "Han Seong-sook becomes prime minister"), "p": ("L'Assemblée nationale confirme Han Seong-sook, ancienne patronne de Naver, comme Première ministre ; le Parti du pouvoir au peuple boycotte le vote. Elle prend ses fonctions le 1er juillet.", "The National Assembly confirms Han Seong-sook, former head of Naver, as prime minister; the People Power Party boycotts the vote. She takes office on 1 July.")},
             {"d": ("3 juin 2026", "3 June 2026"), "h": ("Victoire démocrate aux élections locales", "Democratic win in local elections"), "p": ("Le Parti démocrate remporte 12 des 16 grandes mairies et provinces, mais le conservateur Oh Se-hoon est réélu maire de Séoul. Aux législatives partielles, les démocrates gagnent 9 sièges sur 14.", "The Democratic Party wins 12 of the 16 major mayoral and provincial races, but conservative Oh Se-hoon is re-elected mayor of Seoul. In parliamentary by-elections, the Democrats win 9 of 14 seats."), "hot": True},
             {"d": ("3 juin 2025", "3 June 2025"), "h": ("Lee Jae-myung élu président", "Lee Jae-myung elected president"), "p": ("Élection anticipée après la destitution de Yoon Suk-yeol, confirmée par la Cour constitutionnelle le 4 avril 2025.", "An early election after Yoon Suk-yeol's removal, upheld by the Constitutional Court on 4 April 2025.")},
             {"d": ("3 décembre 2024", "3 December 2024"), "h": ("Loi martiale", "Martial law"), "p": ("Le président Yoon décrète la loi martiale ; l'Assemblée la fait lever en quelques heures, puis le destitue.", "President Yoon declares martial law; the Assembly forces it to be lifted within hours, then impeaches him.")},
@@ -45,7 +46,7 @@ KR = {
             {"k": ("La Cour constitutionnelle", "The Constitutional Court"), "h": ("9 juges", "9 justices"), "p": ("Elle confirme ou rejette les destitutions ; elle a démis deux présidents, en 2017 et 2025.", "It upholds or rejects impeachments; it has removed two presidents, in 2017 and 2025.")},
         ],
         "callout": ("Plusieurs anciens présidents ont été condamnés après leur mandat ; Yoon Suk-yeol est poursuivi pour insurrection.", "Several former presidents have been convicted after leaving office; Yoon Suk-yeol is being prosecuted for insurrection."),
-        "src": [("Assemblée nationale", "https://korea.assembly.go.kr/"), ("Wikipédia, Lee Jae-myung", "https://en.wikipedia.org/wiki/Lee_Jae_Myung")],
+        "src": [("Assemblée nationale", "https://korea.assembly.go.kr/"), ("Seoul Economic Daily, 30 juin 2026", "https://en.sedaily.com/politics/2026/06/30/breaking-news-han-sung-sook-confirmed-as-prime-minister-23"), ("Wikipédia, Lee Jae-myung", "https://en.wikipedia.org/wiki/Lee_Jae_Myung")],
     },
     "gov": {
         "intro": ("Les principales fonctions au 8 décembre 2026.", "The main offices on 8 December 2026."),
@@ -53,9 +54,9 @@ KR = {
             {"role": ("Président de la République", "President"), "name": "Lee Jae-myung", "photo": "Lee Jae-myung",
              "text": ("Avocat, ancien maire de Seongnam et gouverneur du Gyeonggi ; battu de peu en 2022, élu en 2025.", "A lawyer, former mayor of Seongnam and governor of Gyeonggi; narrowly defeated in 2022, elected in 2025."),
              "facts": [(("En fonction depuis", "In office since"), ("4 juin 2025", "4 June 2025"))]},
-            {"role": ("Premier ministre", "Prime Minister"), "name": "Kim Min-seok", "photo": "Kim Min-seok",
-             "text": ("Député démocrate, proche du président.", "A Democratic MP close to the president."),
-             "facts": [(("En fonction depuis", "In office since"), ("Juillet 2025", "July 2025"))]},
+            {"role": ("Première ministre", "Prime Minister"), "name": "Han Seong-sook", "photo": "Han Seong-sook",
+             "text": ("Ancienne patronne de Naver et ministre des PME, nommée par Lee Jae-myung pour piloter la transition vers l'intelligence artificielle ; deuxième femme Première ministre du pays. Elle succède à Kim Min-seok, démissionnaire en juin 2026.", "Former head of Naver and SME minister, appointed by Lee Jae-myung to lead the shift to artificial intelligence; the country's second woman prime minister. She succeeds Kim Min-seok, who resigned in June 2026."),
+             "facts": [(("En fonction depuis", "In office since"), ("1er juillet 2026", "1 July 2026"))]},
         ],
         "table": {"h": ("Les derniers présidents", "Recent presidents"), "head": [("Nom", "Name"), ("Période", "Period"), ("Fin", "End")],
                   "rows": [["Park Geun-hye", "2013 - 2017", ("Destituée", "Removed")], ["Moon Jae-in", "2017 - 2022", ("Fin de mandat", "End of term")],

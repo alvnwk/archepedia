@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "70"
+V = "71"
 
 
 def norm(t):
@@ -552,6 +552,10 @@ def country_page(slug, d, lang):
         ids = [x[0] for x in secs]
         at = next((ids.index(x) for x in ("histoire", "lexique", "sources") if x in ids), len(ids))
         secs.insert(at, ("donnees", ("Données et statistiques", "Data and statistics")))
+    if _fz_rows(slug):
+        ids = [x[0] for x in secs]
+        at = next((ids.index(x) for x in ("histoire", "lexique", "sources") if x in ids), len(ids))
+        secs.insert(at, ("dirigeants", ("Dirigeants depuis 1945", "Leaders since 1945")))
     SL = dict(secs)
     def L(key, uik):
         return e(r.t(SL[key])) if key in SL and d.get("own_titles") else ui(r, uik)
@@ -605,7 +609,7 @@ def country_page(slug, d, lang):
         # Fiche dont le corps est écrit en HTML (France) : le générateur s'occupe du reste.
         fdir = HERE / d["body"]
         body = (fdir / f"corps.{lang}.html").read_text(encoding="utf-8")
-        ss = stats_section(r, slug)
+        ss = stats_section(r, slug) + frise_section(r, slug)
         if ss:
             for anchor in ('<section class="s" id="histoire"', '<section class="s" id="sources"'):
                 if anchor in body:
@@ -714,6 +718,7 @@ def country_page(slug, d, lang):
 </div></section>
 """)
     o.append(stats_section(r, slug))
+    o.append(frise_section(r, slug))
     # History
     tl = "".join(f'<li><b>{e(r.t(y))}</b><span>{e(r.t(t))}</span></li>' for y, t in d["history"])
     o.append(f"""<section class="s" id="histoire"><div class="wrap">
@@ -1761,6 +1766,192 @@ def _stat_cards(r, slug):
         g["soc"].append((("Utilisateurs d'Internet", "Internet users"), dec(S["net"]["v"]), "%", S["net"]["v"] / 100,
                          r.t((f"Part de la population, {S['net']['y']}", f"Share of the population, {S['net']['y']}")), "net", None))
     return g
+
+
+# ---------------------------------------------------------------------------
+# Frise des dirigeants depuis 1945 (chef de l'État, chef du gouvernement), d'après Wikidata (frise_fetch.py).
+FRISE = json.loads((HERE / "frise.json").read_text(encoding="utf-8")) if (HERE / "frise.json").exists() else {}
+FZ_TODAY = "2026-12-16"
+# Suisse : P1906 désigne les membres du Conseil fédéral (7 à la fois), pas un chef de l'État ; Saint-Marin : deux capitaines-régents tous les six mois.
+FZ_SKIP = {("switzerland", "hs"), ("san-marino", "hs"), ("libya", "hg")}  # Libye : gouvernements rivaux depuis 2022
+# Fonctions exercées à plusieurs en même temps (présidence collégiale, coprinces) : plusieurs pistes ; ailleurs une seule.
+FZ_CO = {"bosnia", "andorra"}
+FZ_PAL = ["#6d8fb3", "#b5835a", "#7a9e7e", "#a07aa8", "#c2a14d", "#5f9ea0", "#b86b77", "#8a8f5a", "#7f7fb8", "#a8876a"]
+
+
+def _fz_y(d):
+    y, m, dd = (int(x) for x in d[:10].split("-"))
+    return y + (m - 1) / 12 + (dd - 1) / 365
+
+
+def _fz_lum(c):
+    c = c.lstrip("#")
+    if len(c) == 3:
+        c = "".join(x * 2 for x in c)
+    try:
+        r_, g, b = (int(c[i:i + 2], 16) for i in (0, 2, 4))
+    except ValueError:
+        return 0.5
+    return (0.299 * r_ + 0.587 * g + 0.114 * b) / 255
+
+
+def _fz_rows(k):
+    c = FRISE.get("countries", {}).get(k)
+    if not c:
+        return None
+    lanes = []
+    for ln in ("hs", "hg"):
+        rows = [x for x in c.get(ln, []) if x["s"] <= FZ_TODAY]
+        if (k, ln) in FZ_SKIP or len(rows) > 150:
+            continue
+        if rows:
+            lanes.append((ln, rows))
+    if not lanes or sum(len(r_) for _, r_ in lanes) < 3:
+        return None
+    if len(lanes) == 2:
+        a, b = ({x["p"] for x in r_} for _, r_ in lanes)
+        if len(a & b) >= 0.7 * len(b):
+            lanes = [("both", lanes[0][1])]
+    return c, lanes
+
+
+_FZ_PART = {"de", "du", "des", "la", "le", "les", "von", "van", "der", "den", "d'", "bin", "ben", "ibn", "al", "el", "y", "e", "da", "do", "dos", "das", "di", "del", "of", "af", "zu", "et"}
+_FZ_ROMAN = _re.compile(r"^[IVXL]+$") if "_re" in globals() else None
+
+
+def _fz_initials(name):
+    import re as _r
+    nm = name.split(",")[0].strip()
+    words = [w for w in _r.split(r"[\s‑-]+", nm) if w]
+    rom = next((i for i, w in enumerate(words) if _r.fullmatch(r"[IVXL]+", w)), None)
+    if rom is not None:
+        base = [w for w in words[:rom] if w.lower() not in _FZ_PART]
+        return "".join(w[0].upper() for w in base) + " " + words[rom]
+    sig = [w for w in words if w.lower().strip("'’") not in _FZ_PART and not w.lower().startswith(("d'", "d’")) or len(words) == 1]
+    sig = [w.split("'")[-1].split("’")[-1] or w for w in sig] or words
+    ini = "".join(w[0].upper() for w in sig if w[0].isalpha())
+    return ini[:4] or nm[:2]
+
+
+def frise_section(r, k):
+    got = _fz_rows(k)
+    if not got:
+        return ""
+    c, lanes = got
+    P, PA, OF = FRISE["people"], FRISE["parties"], FRISE["offices"]
+    t0 = max(1945.0, min(_fz_y(x["s"]) for _, rows in lanes for x in rows))
+    t0 = float(int(t0))
+    t1 = _fz_y(FZ_TODAY)
+    span = t1 - t0
+    used, pal = {}, {}
+
+    def color(pq):
+        if not pq:
+            return "#cfc9bc"
+        if PA.get(pq, {}).get("c"):
+            return PA[pq]["c"]
+        if pq not in pal:
+            pal[pq] = FZ_PAL[len(pal) % len(FZ_PAL)]
+        return pal[pq]
+
+    def yr(d):
+        return d[:4] if d else ""
+
+    def pname(q):
+        return P.get(q, {}).get(r.lang) or P.get(q, {}).get("en") or "?"
+
+    def paname(q):
+        return (PA.get(q, {}).get(r.lang) or PA.get(q, {}).get("en")) if q else r.t(("Sans parti ou non renseigné", "No party or not recorded"))
+
+    lane_lab = {"hs": c["off"].get("P1906"), "hg": c["off"].get("P1313")}
+    default = {"hs": ("Chef de l'État", "Head of state"), "hg": ("Chef du gouvernement", "Head of government"), "both": ("Chef de l'État et du gouvernement", "Head of state and government")}
+    html_l, lists, all_segs, shown = [], [], [], []
+    same_off = lane_lab["hs"] and lane_lab["hs"] == lane_lab["hg"]
+    for ln, rows in lanes:
+        oq = lane_lab.get("hs" if ln == "both" else ln)
+        olab = (OF.get(oq, {}).get(r.lang) or OF.get(oq, {}).get("en") or "") if oq and (ln == "both" or not same_off) else ""
+        if olab.lower().startswith(("liste", "list ", "premiers ministres", "prime ministers")):
+            olab = ""
+        lab = (olab[:1].upper() + olab[1:]) if olab else r.t(default[ln])
+        tracks = []
+        segs = []
+        hs_rows = lanes[0][1] if ln == "hg" and lanes[0][0] == "hs" else []
+        for x in rows:
+            if not pname(x["p"]).strip() or pname(x["p"]) == "?":
+                continue
+            if any(y["p"] == x["p"] and y["s"] < (x["e"] or FZ_TODAY) and (y["e"] or FZ_TODAY) > x["s"] for y in hs_rows):
+                continue  # un président inscrit par erreur comme chef du gouvernement
+            if x["pa"] and not (PA.get(x["pa"], {}).get("fr") or PA.get(x["pa"], {}).get("en")):
+                x = dict(x, pa=None)
+            s_ = max(_fz_y(x["s"]), t0)
+            e_ = min(_fz_y(x["e"]) if x["e"] else t1, t1)
+            if e_ <= t0 or e_ - s_ <= 0:
+                continue
+            ti = next((i for i, last in enumerate(tracks) if s_ >= last - 0.08), None)
+            if ti is None:
+                if len(tracks) >= (3 if k in FZ_CO else 1):
+                    continue
+                tracks.append(0)
+                ti = len(tracks) - 1
+            tracks[ti] = e_
+            segs.append((x, s_, e_, ti))
+            shown.append(x)
+        all_segs.append((ln, lab, rows, segs, len(tracks)))
+    # initiales : uniques dans la frise
+    ini = {}
+    for x in sorted(shown, key=lambda y: y["s"]):
+        q = x["p"]
+        if q in ini:
+            continue
+        base = _fz_initials(pname(q))
+        cand, n = base, 1
+        last = [w for w in pname(q).split() if w.lower() not in _FZ_PART]
+        while cand in ini.values():
+            n += 1
+            ext = last[-1][1:n] if last and len(last[-1]) >= n else ""
+            cand = base + ext if ext and base + ext not in ini.values() else f"{base}{n}"
+        ini[q] = cand
+    for ln, lab, rows, segs, ntr in all_segs:
+        if not segs:
+            continue
+        sh = []
+        for x, s_, e_, ti in segs:
+            col = color(x["pa"])
+            used[x["pa"]] = col
+            fg = "#111" if _fz_lum(col) > 0.6 else "#fff"
+            nm = pname(x["p"])
+            tip = f'{nm} · {paname(x["pa"])} · {yr(x["s"])}–{yr(x["e"]) or r.t(("auj.", "now"))}'
+            left = (s_ - t0) / span * 100
+            w = min(max((e_ - s_) / span * 100, .25), 100 - left)
+            sh.append(f'<li class="fz-seg" style="left:{left:.3f}%;width:{w:.3f}%;top:{ti * 34}px;background:{col};color:{fg}" title="{e(tip)}"><span>{e(ini[x["p"]])}</span></li>')
+        segs = sh
+        tracks = [0] * ntr
+        h = 34 * len(tracks)
+        html_l.append(f'<div class="fz-lane"><p class="fz-lab">{e(lab)}</p><ul class="clean fz-bar" style="height:{h}px">{"".join(segs)}</ul></div>')
+        li = "".join(f'<li><b>{e(pname(x["p"]))}</b> <span>{yr(x["s"])}–{yr(x["e"]) or r.t(("aujourd’hui", "today"))} · {e(paname(x["pa"]))}</span></li>' for x in rows if (x["e"] or FZ_TODAY) >= f"{int(t0)}")
+        lists.append(f'<div><h4>{e(lab)}</h4><ol class="fz-list">{li}</ol></div>')
+    if not html_l:
+        return ""
+    step = 10 if span > 30 else 5
+    first = int(t0) + (-int(t0)) % step
+    ticks = "".join(f'<span style="left:{(y - t0) / span * 100:.2f}%">{y}</span>' for y in range(first, int(t1) + 1, step))
+    grid = "".join(f'<i class="fz-tk" style="left:{(y - t0) / span * 100:.2f}%"></i>' for y in range(first, int(t1) + 1, step))
+    leg = "".join(f'<li><i style="background:{col}"></i>{e(paname(q))}</li>' for q, col in sorted(used.items(), key=lambda kv: (kv[0] is None, norm(paname(kv[0]) or ""))))
+    key = "".join(f'<li><b>{e(v)}</b> : {e(pname(q))}</li>' for q, v in ini.items())
+    since = int(t0)
+    intro = r.t((f"Qui a dirigé le pays depuis {since}{'' if since == 1945 else ' (création de la fonction ou premières données disponibles)'} : chaque barre est un mandat, marquée des initiales du dirigeant et colorée selon son parti. Les noms complets sont sous la frise.",
+                 f"Who has led the country since {since}{'' if since == 1945 else ' (creation of the office or earliest data available)'}: each bar is a term, marked with the leader's initials and coloured by their party. Full names are listed below the timeline."))
+    wd = f'https://www.wikidata.org/wiki/{c["q"]}'
+    return f"""<section class="s" id="dirigeants"><div class="wrap">
+  <h2 class="t">{r.t(("Les dirigeants depuis 1945", "Leaders since 1945"))}</h2>
+  <p class="intro">{intro}</p>
+  <div class="fz"><div class="fz-in">{grid}{"".join(html_l)}<div class="fz-ax">{ticks}</div></div></div>
+  <ul class="clean fz-leg">{leg}</ul>
+  <ul class="clean fz-key">{key}</ul>
+  <details class="fz-det"><summary>{r.t(("Voir la liste des dirigeants", "See the list of leaders"))}</summary><div class="fz-cols">{"".join(lists)}</div></details>
+  <p class="src">{r.t(("Source : ", "Source: "))}<a href="{wd}" target="_blank" rel="noopener">Wikidata</a>{r.t((" (chefs d'État et de gouvernement, partis et couleurs des partis), relevé du ", " (heads of state and government, parties and party colours), retrieved on "))}{r.t(("16 décembre 2026", "16 December 2026"))}{r.t((". Les intérims très courts peuvent manquer ; le parti est celui du dirigeant pendant son mandat quand Wikidata le précise.", ". Very short interim terms may be missing; the party is the leader's party during the term where Wikidata specifies it."))}</p>
+</div></section>
+"""
 
 
 def stats_section(r, slug):
