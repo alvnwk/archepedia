@@ -21,15 +21,17 @@ REGIME_CATS = [
 ]
 REGIME = {
     "mon_parl": ["uk", "spain", "netherlands", "belgium", "sweden", "denmark", "norway", "luxembourg", "liechtenstein", "monaco",
-                 "andorra", "canada", "japan", "australia", "morocco", "thailand", "new-zealand", "malaysia", "jordan"],
+                 "andorra", "canada", "japan", "australia", "morocco", "thailand", "new-zealand", "malaysia", "jordan",
+                 "belize", "jamaica", "bahamas", "saint-lucia", "papua-new-guinea", "greenland"],
     "mon_abs": ["vatican", "brunei", "saudi-arabia", "uae", "qatar", "kuwait", "oman", "bahrain"],
     "rep_parl": ["germany", "italy", "israel", "poland", "greece", "finland", "ireland", "czechia", "hungary", "bulgaria", "croatia",
                  "estonia", "latvia", "malta", "slovakia", "slovenia", "iceland", "moldova", "serbia", "montenegro", "north-macedonia",
                  "albania", "kosovo", "san-marino", "georgia", "armenia", "austria", "bosnia", "switzerland", "iraq", "lebanon", "india",
-                 "pakistan", "south-africa", "ethiopia", "bangladesh", "singapore", "mongolia"],
+                 "pakistan", "south-africa", "ethiopia", "bangladesh", "singapore", "mongolia", "trinidad-and-tobago", "dominica", "suriname", "guyana"],
     "rep_semi": ["taiwan", "france", "portugal", "romania", "lithuania", "ukraine", "drc", "russia", "palestine"],
     "rep_pres": ["usa", "cyprus", "turkey", "mexico", "algeria", "congo", "senegal", "brazil", "south-korea", "argentina", "indonesia",
-                 "tunisia", "egypt", "colombia", "chile", "peru", "belarus", "azerbaijan", "kazakhstan", "nigeria", "kenya", "philippines", "ecuador", "bolivia", "ivory-coast", "ghana", "uruguay", "rwanda", "paraguay", "cameroon"],
+                 "tunisia", "egypt", "colombia", "chile", "peru", "belarus", "azerbaijan", "kazakhstan", "nigeria", "kenya", "philippines", "ecuador", "bolivia", "ivory-coast", "ghana", "uruguay", "rwanda", "paraguay", "cameroon",
+                 "guatemala", "honduras", "el-salvador", "nicaragua", "costa-rica", "panama", "dominican-republic"],
     "unique": ["china", "cuba", "iran", "afghanistan", "vietnam", "north-korea"],
     "mil": ["yemen", "myanmar", "libya", "haiti", "madagascar", "burkina-faso", "mali", "niger", "sudan", "syria", "venezuela"],
 }
@@ -167,8 +169,26 @@ ORIENT = {
     "libya": ("se", "Abdel Hamid Dbeibah, gouvernement d'unité nationale (Est contrôlé par Haftar)"),
     "haiti": ("se", "Alix Didier Fils-Aimé, Premier ministre de transition"),
     "cameroon": ("se", "Paul Biya, RDPC (parti dominant)"),
+    "guatemala": ("cg", "Bernardo Arévalo, Semilla"),
+    "belize": ("cg", "John Briceño, Parti uni du peuple"),
+    "honduras": ("d", "Nasry Asfura, Parti national"),
+    "el-salvador": ("se", "Nayib Bukele, Nouvelles idées (parti dominant)"),
+    "nicaragua": ("g", "Daniel Ortega et Rosario Murillo, Front sandiniste"),
+    "costa-rica": ("d", "Laura Fernández, Peuple souverain"),
+    "panama": ("d", "José Raúl Mulino, Realizando Metas"),
+    "dominican-republic": ("c", "Luis Abinader, Parti révolutionnaire moderne"),
+    "jamaica": ("cd", "Andrew Holness, Parti travailliste jamaïcain"),
+    "bahamas": ("cg", "Philip Davis, Parti libéral progressiste"),
+    "trinidad-and-tobago": ("cg", "Kamla Persad-Bissessar, Congrès national uni"),
+    "dominica": ("cg", "Roosevelt Skerrit, Parti travailliste de la Dominique"),
+    "saint-lucia": ("cg", "Philip J. Pierre, Parti travailliste de Sainte-Lucie"),
+    "guyana": ("cg", "Irfaan Ali, Parti progressiste du peuple"),
+    "suriname": ("cg", "Jennifer Geerlings-Simons, Parti national démocratique"),
+    "greenland": ("cd", "Jens-Frederik Nielsen, Demokraatit"),
+    "papua-new-guinea": ("c", "James Marape, Pangu Pati"),
 }
 ORIENT_EN = {
+    "Parti uni du peuple": "People's United Party", "Parti national": "National Party", "Nouvelles idées (parti dominant)": "Nuevas Ideas (dominant party)", "Daniel Ortega et Rosario Murillo, Front sandiniste": "Daniel Ortega and Rosario Murillo, Sandinista Front", "Peuple souverain": "Sovereign People's Party", "Parti révolutionnaire moderne": "Modern Revolutionary Party", "Parti travailliste jamaïcain": "Jamaica Labour Party", "Parti libéral progressiste": "Progressive Liberal Party", "Congrès national uni": "United National Congress", "Parti travailliste de la Dominique": "Dominica Labour Party", "Parti travailliste de Sainte-Lucie": "Saint Lucia Labour Party", "Parti progressiste du peuple": "People's Progressive Party", "Parti national démocratique": "National Democratic Party",
     "pouvoir issu de l'armée (USDP)": "army-backed rule (USDP)", "gouvernement d'unité nationale (Est contrôlé par Haftar)": "Government of National Unity (east held by Haftar)",
     "Premier ministre de transition": "transitional prime minister", "RDPC (parti dominant)": "CPDM (dominant party)",
     "Conseil présidentiel (Houthis à Sanaa)": "Presidential Council (Houthis in Sanaa)", "L'émir": "Emir", "Le roi": "King",
@@ -242,7 +262,7 @@ DEMO_CATS = [
     ("auth", ("Régime autoritaire (4 ou moins)", "Authoritarian regime (4 or less)"), "#a8433a"),
     ("na", ("Non évalué", "Not rated"), "#d9dce1"),
 ]
-DEMO = {"myanmar": 0.96, "libya": 2.31, "haiti": 2.81, "cameroon": 2.56, "yemen": 1.95, "kuwait": 2.78, "oman": 3.05, "bahrain": 2.45, "rwanda": 3.34, "paraguay": 6.04, "north-korea": 1.08, "mongolia": 6.5, "bangladesh": 4.27, "taiwan": 8.78, "singapore": 6.18, "ivory-coast": 4.24, "ghana": 6.24, "uruguay": 8.92, "malaysia": 7.11, "philippines": 6.31, "kenya": 5.05, "nigeria": 4.1, "jordan": 3.28, "ecuador": 5.2, "bolivia": 5.38, "thailand": 6.59, "new-zealand": 9.62, "kazakhstan": 2.91, "vietnam": 2.62, "ethiopia": 3.13, "uae": 3.18, "qatar": 3.17, "afghanistan": 0.25, "albania": 6.2, "algeria": 3.55, "argentina": 6.89, "armenia": 5.35, "australia": 8.85, "austria": 8.42,
+DEMO = {"guatemala": 4.65, "honduras": 4.87, "el-salvador": 4.57, "nicaragua": 1.97, "costa-rica": 8.29, "panama": 7.04, "dominican-republic": 6.75, "jamaica": 6.74, "trinidad-and-tobago": 7.09, "guyana": 6.09, "suriname": 7.03, "papua-new-guinea": 5.9, "myanmar": 0.96, "libya": 2.31, "haiti": 2.81, "cameroon": 2.56, "yemen": 1.95, "kuwait": 2.78, "oman": 3.05, "bahrain": 2.45, "rwanda": 3.34, "paraguay": 6.04, "north-korea": 1.08, "mongolia": 6.5, "bangladesh": 4.27, "taiwan": 8.78, "singapore": 6.18, "ivory-coast": 4.24, "ghana": 6.24, "uruguay": 8.92, "malaysia": 7.11, "philippines": 6.31, "kenya": 5.05, "nigeria": 4.1, "jordan": 3.28, "ecuador": 5.2, "bolivia": 5.38, "thailand": 6.59, "new-zealand": 9.62, "kazakhstan": 2.91, "vietnam": 2.62, "ethiopia": 3.13, "uae": 3.18, "qatar": 3.17, "afghanistan": 0.25, "albania": 6.2, "algeria": 3.55, "argentina": 6.89, "armenia": 5.35, "australia": 8.85, "austria": 8.42,
         "azerbaijan": 2.8, "belarus": 1.99, "belgium": 7.77, "bosnia": 5.23, "brazil": 6.76, "bulgaria": 6.34, "burkina-faso": 2.55,
         "canada": 9.08, "chile": 7.97, "china": 2.24, "colombia": 6.04, "congo": 2.79, "croatia": 6.5, "cuba": 2.58, "cyprus": 7.45,
         "czechia": 8.15, "denmark": 9.42, "drc": 1.92, "egypt": 2.79, "estonia": 8.07, "finland": 9.37, "france": 8.05, "georgia": 4.36,
@@ -269,6 +289,7 @@ DEATH_CATS = [
 ]
 # clé : (catégorie, année d'abolition ou None, dernière exécution ou None, note FR, note EN)
 DEATH = {
+    "guatemala": ("E", "2017", "2000"), "belize": ("L", None, "1985"), "honduras": ("A", "1956", "1940"), "el-salvador": ("E", "1983", "1973"), "nicaragua": ("A", "1979", None), "costa-rica": ("A", "1877", None), "panama": ("A", "1922", None), "dominican-republic": ("A", "1966", None), "jamaica": ("L", None, "1988"), "bahamas": ("L", None, "2000"), "trinidad-and-tobago": ("L", None, "1999"), "dominica": ("L", None, "1986"), "saint-lucia": ("L", None, "1995"), "guyana": ("L", None, "1997"), "suriname": ("A", "2015", "1982"), "papua-new-guinea": ("A", "2022", "1954"),
     "myanmar": ("P", None, "2022"), "libya": ("L", None, "2010"), "haiti": ("A", "1987", "1972"), "cameroon": ("L", None, "1997"),
     "yemen": ("P", None, "2025"), "kuwait": ("P", None, "2025"), "oman": ("P", None, "2024"), "bahrain": ("P", None, "2019"),
     "rwanda": ("A", "2007", "1998"), "paraguay": ("A", "1992", "1928"), "north-korea": ("P", None, "2025"), "mongolia": ("A", "2017", "2008"),
@@ -319,6 +340,7 @@ SUFF_CATS = [
 # clé : (année, note FR, note EN) ; l'année retenue est la première où les femmes ont voté à l'échelle nationale,
 # même sous conditions ; la note précise quand le droit est devenu égal à celui des hommes.
 SUFF = {
+    "guatemala": (1945, "Femmes sachant lire ; suffrage universel en 1965", "Literate women; universal suffrage in 1965"), "belize": (1954,), "honduras": (1955,), "el-salvador": (1939,), "nicaragua": (1955,), "costa-rica": (1949,), "panama": (1941, "Suffrage complet en 1946", "Full suffrage in 1946"), "dominican-republic": (1942,), "jamaica": (1944,), "bahamas": (1962,), "trinidad-and-tobago": (1946,), "dominica": (1951,), "saint-lucia": (1951,), "guyana": (1953,), "suriname": (1948,), "papua-new-guinea": (1964,), "greenland": (1948,),
     "myanmar": (1935, "Suffrage limité dès 1922", "Limited suffrage from 1922"), "libya": (1964,), "haiti": (1950,), "cameroon": (1946,),
     "yemen": (1967, "Yémen du Sud ; Yémen du Nord en 1970", "South Yemen; North Yemen in 1970"), "kuwait": (2005,), "oman": (2002, "Vote municipal à Mascate dès 1994", "Municipal vote in Muscat from 1994"),
     "bahrain": (2002, "Aucune élection entre 1973 et 2002", "No elections between 1973 and 2002"), "rwanda": (1961,), "paraguay": (1961,), "north-korea": (1946,), "mongolia": (1924,),
@@ -382,6 +404,7 @@ _G = ("Élections générales", "General election")
 _PL = ("Présidentielle et législatives", "Presidential and parliamentary elections")
 # clé : (date FR, date EN, scrutin) ou (catégorie, note FR, note EN) pour les cas sans date
 ELEC = {
+    "guatemala": ("27 juin 2027", "27 June 2027", _G), "belize": ("Au plus tard en 2030", "By 2030", _G), "honduras": ("Novembre 2029", "November 2029", _G), "el-salvador": ("28 février 2027", "28 February 2027", _G), "nicaragua": ("unset", "Prévues en novembre 2027, tenue incertaine", "Scheduled for November 2027, uncertain"), "costa-rica": ("Février 2030", "February 2030", _G), "panama": ("Mai 2029", "May 2029", _G), "dominican-republic": ("Mai 2028", "May 2028", _G), "jamaica": ("Au plus tard en 2030", "By 2030", _G), "bahamas": ("Au plus tard en 2031", "By 2031", _G), "trinidad-and-tobago": ("Au plus tard en 2030", "By 2030", _G), "dominica": ("16 décembre 2026", "16 December 2026", _G), "saint-lucia": ("Au plus tard en 2030", "By 2030", _G), "guyana": ("2030", "2030", _G), "suriname": ("Mai 2030", "May 2030", _L), "greenland": ("Au plus tard en 2029", "By 2029", _L), "papua-new-guinea": ("2027", "2027", _G), "western-sahara": ("none", "Territoire au statut non réglé", "Territory with unresolved status"),
     "myanmar": ("Vers 2030-2031", "Around 2030-2031", _L), "libya": ("17 février 2027", "17 February 2027", _PL),
     "haiti": ("18 juillet 2027", "18 July 2027", _G), "cameroon": ("7 février 2027", "7 February 2027", ("Législatives et municipales", "Parliamentary and local elections")),
     "yemen": ("none", "Pas d'élection depuis 2012 en raison de la guerre", "No election since 2012 because of the war"),
