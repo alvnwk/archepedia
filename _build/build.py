@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "74"
+V = "75"
 
 
 def norm(t):
@@ -212,14 +212,12 @@ def nav_groups(r):
         (("Explorer", "Explore"), [
             (home + "#pays", ("Choisir un pays", "Choose a country")),
             (r.url("leaders"), ("Dirigeants du monde", "World leaders")),
-            (r.url("records"), ("Records et repères", "Records and landmarks")),
             (r.url("compare"), ("Comparer les pays", "Compare countries")),
             (r.url("france") + "#trouver", ("Trouver mes élus (France)", "Find my representatives (France)")),
         ]),
         (("Suivre", "Follow"), [
             (r.url("articles"), ("Articles", "Articles")),
             (r.url("elections"), ("Prochaines élections", "Upcoming elections")),
-            (r.url("year"), ("Les élections de 2026", "The 2026 elections")),
             (r.url("calendar"), ("Calendrier politique", "Political calendar"), "nomenu"),
             (r.url("maps"), ("Vu sur les cartes", "Seen on the map")),
             (r.url("warrants"), ("Mandats d'arrêt internationaux", "International arrest warrants")),
@@ -1297,7 +1295,9 @@ def updates_page(lang):
     <p class="crumb"><a href="{home}">Archè</a> / {r.t(('Dernières modifications', 'Latest changes'))}</p>
     <h1 class="t">{r.t(('Dernières modifications', 'Latest changes'))}</h1>
     <p class="lead">{r.t(("La date et l'heure (heure de Paris) de la dernière modification de chaque page, classées comme sur l'accueil et par ordre alphabétique. Ouvrez une page pour voir ce qui a changé : en rouge ce qui a été retiré, en vert ce qui a été ajouté. Une fiche compte ses versions française et anglaise : la date est celle de la plus récente.", "The date and time (Paris time) each page was last changed, grouped as on the home page and in alphabetical order. Open a page to see what changed: removed lines in red, added lines in green. A profile covers its French and English versions: the date is that of the most recent one."))}</p>
-    <div class="tools"><a class="btn" href="{"/fr/rss.xml" if r.lang == "fr" else "/rss.xml"}">{r.t(("S'abonner au flux RSS des actualités", "Subscribe to the news RSS feed"))}</a></div>
+    <div class="tools rss-t"><button class="btn" type="button" data-rss="{SITE}{"/fr/rss.xml" if r.lang == "fr" else "/rss.xml"}">{r.t(("Copier l'adresse du flux RSS", "Copy the RSS feed address"))}</button><a class="btn" href="https://feedly.com/i/subscription/feed/{SITE}{"/fr/rss.xml" if r.lang == "fr" else "/rss.xml"}" target="_blank" rel="noopener">{r.t(("S'abonner avec Feedly", "Subscribe with Feedly"))}</a></div>
+    <p class="rss-m" id="rss-m" role="status" aria-live="polite" hidden></p>
+    <script>document.addEventListener('click',function(ev){{var b=ev.target.closest('[data-rss]');if(!b)return;var u=b.dataset.rss,m=document.getElementById('rss-m');function ok(){{m.textContent={json.dumps(r.t(("Adresse copiée : collez-la dans votre lecteur de flux RSS. ", "Address copied: paste it into your RSS reader. ")))}+u;m.hidden=false}}(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(ok,function(){{prompt({json.dumps(r.t(("Copiez cette adresse dans votre lecteur de flux RSS :", "Copy this address into your RSS reader:")))},u)}})}})</script>
     <dl class="facts"><div><dt>{r.t(('Dernière modification du site', 'Latest change to the site'))}</dt><dd id="upd-last">{e(last) or '—'}</dd></div></dl>
   </div>
 </div>
@@ -3821,275 +3821,7 @@ def election_events(r, slug, d, path):
 
 
 # ---------------------------------------------------------------------------------------------
-# Pages « Élections de l'année », « Records et repères » et flux RSS
-C.SLUGS.setdefault("year", ("elections-2026", "elections-2026"))
-C.SLUGS.setdefault("records", ("records-et-reperes", "records-and-landmarks"))
-Y26 = json.loads((HERE / "elections2026.json").read_text(encoding="utf-8")) if (HERE / "elections2026.json").exists() else []
-PX = json.loads((HERE / "people_extra.json").read_text(encoding="utf-8")) if (HERE / "people_extra.json").exists() else {}
-
-_ELAB = [(r"\(1st round\)", "(1er tour)", "(1st round)"), (r"\(2nd round\)", "(2d tour)", "(2nd round)"), (r"\((\d)(?:st|nd|rd|th) phase\)", r"(\1e phase)", None),
-         (r"House of Peoples' Representatives", "Chambre des représentants des peuples", None), (r"People's National Assembly", "Assemblée populaire nationale", None),
-         (r"House of Representatives", "Chambre des représentants", None), (r"House of Assembly", "Chambre d'assemblée", None), (r"Chamber of Deputies", "Chambre des députés", None),
-         (r"Congress of Deputies", "Congrès des députés", None), (r"National Assembly", "Assemblée nationale", None), (r"President of the State Affairs", "Président des Affaires de l'État", None),
-         (r"Vice President", "Vice-président", None), (r"Supreme Leader", "Guide suprême", None), (r"Federal Council", "Conseil fédéral", None), (r"State Duma", "Douma d'État", None),
-         (r"Kurultai", "Kouroultaï", None), (r"Presidency", "Présidence collégiale", None), (r"President", "Présidentielle", None), (r"Parliament", "Législatives", None),
-         (r"Senate \(series 2\)", "Sénat (renouvellement partiel)", None), (r"Senate", "Sénat", None), (r"Constitutional referendum", "Référendum constitutionnel", None),
-         (r"Referendums", "Référendums", None), (r"Referendum", "Référendum", None), (r" and ", " et ", None)]
-
-
-def _elab(r, s):
-    if r.lang == "en":
-        return s
-    for a, b, _ in _ELAB:
-        s = re.sub(a, b, s)
-    return s
-
-
-def _y26_groups():
-    """Regroupe les tours et phases d'un même scrutin (même article) ; une ligne par scrutin."""
-    g = {}
-    for x in Y26:
-        if x["slug"] == "switzerland" and x["lab"].startswith("Referendum"):
-            key = ("switzerland", "votations")
-        else:
-            same = next((k for k, v in g.items() if k[0] == x["slug"] and any(y["date"] == x["date"] for y in v)), None)
-            key = same or (x["slug"], x["t"])
-        g.setdefault(key, []).append(x)
-    out = []
-    for key, xs in g.items():
-        xs.sort(key=lambda x: x["date"])
-        out.append(xs)
-    out.sort(key=lambda xs: xs[0]["date"])
-    return out
-
-
-def _y26_news(slug, d0, d1, is_ref):
-    d = C.COUNTRIES.get(slug) or (C.FRANCE if slug == "france" else {})
-    best = None
-    a0, a1 = _dt.date.fromisoformat(d0), _dt.date.fromisoformat(d1)
-    kw = re.compile(r"référendum|votation" if is_ref else r"élu|élue|élection|législativ|présidenti|scrutin|remport|victoire|gagn|majorité|sièges|réélu|vague|en tête|défaite|raz-de-marée", re.I)
-    for it in (d.get("agenda") or {}).get("news", []):
-        k = date_key(it["d"][0])
-        try:
-            nd = _dt.date(*k) if k and k[0] > 1000 and k[1] and k[2] else None
-        except ValueError:
-            nd = None
-        if not nd or not (a0 <= nd <= a1 + _dt.timedelta(days=21)):
-            continue
-        if not kw.search(it["h"][0] + " " + it["p"][0]):
-            continue
-        delta = abs((nd - a1).days)
-        if not best or delta < best[0]:
-            best = (delta, it)
-    return best[1] if best else None
-
-
-def year_page(lang):
-    r = R(lang)
-    path, alt = r.url("year"), r.other("year")
-    name = r.t(("Les élections de 2026", "The 2026 elections"))
-    title = r.t(("Les élections de 2026 : bilan pays par pays · Archè", "The 2026 elections: country-by-country review · Archè"))
-    desc = r.t(("Toutes les élections et référendums nationaux de 2026 dans les pays présentés sur Archè : date, participation, ce qu'il faut retenir.",
-                "Every national election and referendum held in 2026 in the countries covered by Archè: date, turnout, key takeaways."))
-    home = "/fr/" if lang == "fr" else "/"
-    groups = _y26_groups()
-    rows, months = [], {}
-    n_turn = []
-    for xs in groups:
-        x0, x1 = xs[0], xs[-1]
-        slug = x0["slug"]
-        is_ref = all(re.search(r"referend", x["lab"], re.I) for x in xs)
-        swiss = slug == "switzerland" and is_ref
-        when = ", ".join(dict.fromkeys(_cdate(r, x["date"]).rsplit(" ", 1)[0] if r.lang == "fr" else _cdate(r, x["date"]).replace(", 2026", "") for x in xs))
-        labs = list(dict.fromkeys(re.sub(r"\s*\((?:1st|2nd) round\)|\s*\(\d(?:st|nd|rd|th) phase\)", "", x["lab"]) for x in xs))
-        lab = _elab(r, " ; ".join(labs)) if not swiss else r.t(("Votations fédérales", "Federal votes"))
-        if len(xs) > 1 and not swiss and len({x["date"] for x in xs}) > 1:
-            lab += r.t(((" (deux tours)" if len(xs) == 2 and "round" in x1["lab"] else f" ({len(xs)} étapes)"), (" (two rounds)" if len(xs) == 2 and "round" in x1["lab"] else f" ({len(xs)} stages)")))
-        tp = next((x["turnout"] for x in reversed(xs) if x.get("turnout") and x["turnout"] > 0), None)
-        if tp and not is_ref:
-            n_turn.append(tp)
-        news = None if swiss else _y26_news(slug, x0["date"], x1["date"], is_ref)
-        ongoing = any(x.get("ongoing") for x in xs) and x1["date"] >= "2026-12-16"
-        cname = r.t(C.COUNTRIES[slug]["name"]) if slug in C.COUNTRIES else r.t(("France", "France"))
-        what = ""
-        if news:
-            what = f'<b>{e(r.t(news["h"]))}.</b> {e(r.t(news["p"]))}'
-        elif ongoing:
-            what = r.t(("Scrutin du jour : résultats attendus.", "Held today: results awaited."))
-        elif swiss:
-            what = r.t(("Quatre dimanches de votation dans l'année, avec plusieurs objets chacun.", "Four voting Sundays in the year, each with several items."))
-        art = xs[-1]
-        wl = (art.get("t_fr") or {}).get("url") if lang == "fr" else None
-        wl = wl or "https://en.wikipedia.org/wiki/" + art["t"].replace(" ", "_")
-        if swiss:
-            wl = "https://www.bk.admin.ch/ch/f/pore/va/vab_2_2_4_1.html" if lang == "fr" else "https://www.bk.admin.ch/ch/e/pore/va/vab_2_2_4_1.html"
-        m = int(x0["date"][5:7])
-        months.setdefault(m, []).append(
-            f'<tr><td class="y-d">{e(when)}</td><th scope="row"><a href="{r.url(slug)}#agenda">{e(cname)}</a><small>{e(lab)}</small></th>'
-            f'<td class="y-t">{_pc(r, tp) if tp else "—"}</td><td class="y-w">{what + " " if what else ""}<a class="y-l" href="{e(wl)}" target="_blank" rel="noopener">{r.t(("Résultats détaillés", "Detailed results")) if not what else r.t(("Détails", "Details"))}</a></td></tr>')
-    body = ""
-    for m in sorted(months):
-        body += (f'<h2 class="sub" id="m{m}">{e(r.t(_CM[m - 1]).capitalize())}</h2><div class="tblw"><table class="tbl y26"><thead><tr><th scope="col">{r.t(("Date", "Date"))}</th>'
-                 f'<th scope="col">{r.t(("Pays et scrutin", "Country and vote"))}</th><th scope="col">{r.t(("Participation", "Turnout"))}</th><th scope="col">{r.t(("À retenir", "Key takeaway"))}</th></tr></thead><tbody>{"".join(months[m])}</tbody></table></div>')
-    n_el = len(groups)
-    n_c = len({xs[0]["slug"] for xs in groups})
-    med = sorted(n_turn)[len(n_turn) // 2] if n_turn else None
-    stat = lambda v, l: f'<div><dt>{e(r.t(l))}</dt><dd>{v}</dd></div>'
-    ld = [{"@type": "CollectionPage", "url": SITE + path, "name": name, "description": desc, "inLanguage": lang, "publisher": PUBLISHER}, crumbs_ld([("Archè", home), (name, path)])]
-    o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
-    o.append(f"""<div class="band" id="top">
-  <div class="wrap">
-    <p class="crumb"><a href="{home}">Archè</a> / {e(name)}</p>
-    <h1 class="t">{e(name)}</h1>
-    <p class="lead">{r.t(("Les élections et référendums nationaux tenus en 2026 dans les pays présentés sur Archè, mois par mois. La colonne « À retenir » reprend l'actualité vérifiée de la fiche du pays ; le lien « Détails » mène à l'article complet.", "National elections and referendums held in 2026 in the countries covered by Archè, month by month. The “Key takeaway” column comes from the checked news of the country profile; the “Details” link leads to the full article."))}</p>
-    <dl class="facts ld-stats">{stat(n_el, ("Scrutins", "Votes"))}{stat(n_c, ("Pays", "Countries"))}{stat(_pc(r, med) if med else "—", ("Participation médiane", "Median turnout"))}{stat(sum(1 for xs in groups if any(re.search(r"referend", x["lab"], re.I) for x in xs)), ("Avec référendum", "With a referendum"))}</dl>
-    <div class="tools"><a class="btn" href="{r.url("elections")}">{r.t(("Prochaines élections", "Upcoming elections"))}</a><a class="btn" href="{r.url("maps")}#scrutins">{r.t(("Carte des modes de scrutin", "Voting systems map"))}</a></div>
-  </div>
-</div>
-<main>
-<section class="s"><div class="wrap">
-  {body}
-  <p class="src">{r.t(("Sources : dates et articles de la page Wikipédia « 2026 national electoral calendar » ; participation lue dans l'encadré de chaque article (participation aux législatives ou au dernier tour connu) ; « À retenir » : actualités des fiches Archè. Données relevées le ", "Sources: dates and articles from Wikipedia's “2026 national electoral calendar”; turnout read from each article's infobox; “Key takeaway”: news from the Archè profiles. Data retrieved on "))}{r.t(CAT_DATE)}.{r.t((" Les élections indirectes (par un parlement ou un collège) sont incluses.", " Indirect elections (by a parliament or college) are included."))}</p>
-</div></section>
-</main>
-""")
-    o.append(footer(r))
-    o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
-    return path, "".join(o)
-
-
-def _terms_by_person(k):
-    """Mandats fusionnés par personne et par fonction : [(lane, personne, début, fin ou None, années)]."""
-    got = _fz_rows(k)
-    if not got:
-        return []
-    _, lanes = got
-    out = []
-    for ln, rows in lanes:
-        per = {}
-        for x in rows:
-            s = max(_fz_y(x["s"]), 1945.0)
-            e_ = _fz_y(x["e"]) if x["e"] else _fz_y(FZ_TODAY)
-            if e_ <= s:
-                continue
-            p = per.setdefault(x["p"], {"y": 0.0, "s": x["s"], "e": x["e"], "cur": False, "cs": None})
-            p["y"] += e_ - s
-            p["s"] = min(p["s"], x["s"])
-            if not x["e"]:
-                p["cur"] = True
-                p["cs"] = x["s"]
-        for q, p in per.items():
-            if p["cur"]:
-                ts = sorted((x["s"], x["e"] or FZ_TODAY) for x in rows if x["p"] == q)
-                cs = ts[-1][0]
-                for a, b in reversed(ts[:-1]):
-                    if _fz_y(cs) - _fz_y(b) <= 0.35:
-                        cs = min(cs, a)
-                    else:
-                        break
-                p["cs"] = cs
-            out.append((ln, q, p["cs"] if p["cur"] else p["s"], p["cur"], p["y"]))
-    return out
-
-
-def records_page(lang):
-    r = R(lang)
-    path, alt = r.url("records"), r.other("records")
-    name = r.t(("Records et repères", "Records and landmarks"))
-    title = r.t(("Records et repères : les dirigeants depuis 1945 · Archè", "Records and landmarks: leaders since 1945 · Archè"))
-    desc = r.t(("Les plus longs règnes et mandats depuis 1945, les dirigeants en poste depuis le plus longtemps, les plus jeunes et les plus âgés, et les premières femmes au pouvoir, pays par pays.",
-                "The longest reigns and terms since 1945, the longest-serving current leaders, the youngest and oldest, and the first women in power, country by country."))
-    home = "/fr/" if lang == "fr" else "/"
-    P = FRISE.get("people", {})
-    mon_c = set(K.REGIME.get("mon_parl", []) + K.REGIME.get("mon_abs", []))
-
-    def pn(q):
-        return P.get(q, {}).get(lang) or P.get(q, {}).get("en") or "?"
-
-    def cn(k):
-        return r.t(C.COUNTRIES[k]["name"]) if k in C.COUNTRIES else r.t(("France", "France"))
-    allt = []
-    for k in FRISE.get("countries", {}):
-        if k not in C.COUNTRIES and k != "france":
-            continue
-        for ln, q, s, cur, y in _terms_by_person(k):
-            if pn(q) == "?":
-                continue
-            mon = k in mon_c and ln in ("hs", "both")
-            allt.append((k, ln, q, s, cur, y, mon))
-
-    def yrs(v):
-        n = int(v)
-        return r.t((f"{n} ans", f"{n} years")) if n >= 1 else r.t(("moins d'un an", "under a year"))
-
-    def li(k, q, extra):
-        return f'<li><span class="rc-n">{e(pn(q))}</span><a href="{r.url(k)}#dirigeants">{e(cn(k))}</a><b>{extra}</b></li>'
-    seen = set()
-    top_mon = [t for t in sorted(allt, key=lambda t: -t[5]) if t[6] and not (t[2] in seen or seen.add(t[2]))][:10]
-    seen = set()
-    top_rep = [t for t in sorted(allt, key=lambda t: -t[5]) if not t[6] and not (t[2] in seen or seen.add(t[2]))][:15]
-    seen = set()
-    cur = [t for t in sorted(allt, key=lambda t: t[3]) if t[4] and not t[6] and not (t[2] in seen or seen.add(t[2]))][:15]
-    today = _dt.date(2026, 12, 16)
-
-    def age(q):
-        b = PX.get(q, {}).get("b")
-        try:
-            bd = _dt.date.fromisoformat(b) if b and len(b) == 10 and not b.startswith("-") else None
-        except ValueError:
-            bd = None
-        return (today - bd).days / 365.2425 if bd else None
-    curq = {}
-    for t in allt:
-        if t[4] and not PX.get(t[2], {}).get("d"):
-            curq.setdefault(t[2], t)
-    ages = sorted(((age(q), t) for q, t in curq.items() if age(q) and 30 <= age(q) <= 105), key=lambda x: x[0])
-    young, old = ages[:10], ages[-10:][::-1]
-    firsts = {}
-    for k, ln, q, s, cur_, y, mon in allt:
-        if PX.get(q, {}).get("f") and not mon:
-            if k not in firsts or s < firsts[k][1]:
-                firsts[k] = (q, s, ln)
-    nwom = len(firsts)
-    ncountry = len({t[0] for t in allt})
-    fl = "".join(li(k, q, s[:4]) for k, (q, s, ln) in sorted(firsts.items(), key=lambda kv: kv[1][1]))
-    secs = [
-        ("regnes", ("Les plus longs règnes depuis 1945", "The longest reigns since 1945"), ("Monarques, années de règne comptées à partir de 1945.", "Monarchs, years of reign counted from 1945."),
-         "".join(li(t[0], t[2], yrs(t[5])) for t in top_mon)),
-        ("mandats", ("Les plus longues présences au pouvoir", "The longest time in power"), ("Chefs d'État (hors monarques) et de gouvernement : années cumulées dans une même fonction depuis 1945, mandats successifs additionnés.", "Heads of state (excluding monarchs) and government: cumulative years in the same office since 1945, successive terms added up."),
-         "".join(li(t[0], t[2], yrs(t[5])) for t in top_rep)),
-        ("en-poste", ("En poste depuis le plus longtemps", "Longest-serving current leaders"), ("Dirigeants actuels, hors monarques.", "Current leaders, excluding monarchs."),
-         "".join(li(t[0], t[2], r.t(("depuis ", "since ")) + t[3][:4]) for t in cur)),
-        ("jeunes", ("Les plus jeunes dirigeants actuels", "The youngest current leaders"), ("Âge au 16 décembre 2026.", "Age on 16 December 2026."),
-         "".join(li(t[0], t[2], yrs(a)) for a, t in young)),
-        ("ages", ("Les plus âgés", "The oldest"), ("Âge au 16 décembre 2026.", "Age on 16 December 2026."),
-         "".join(li(t[0], t[2], yrs(a)) for a, t in old)),
-        ("femmes", ("Les premières femmes au pouvoir", "The first women in power"), (f"Première femme élue ou nommée à la tête de l'État ou du gouvernement (hors reines, qui héritent de la fonction), dans l'ordre chronologique : {nwom} pays sur {ncountry} présentés.", f"First woman elected or appointed head of state or government (excluding queens, who inherit the role), in chronological order: {nwom} of the {ncountry} countries covered."),
-         fl),
-    ]
-    blocks = "".join(f'<section class="rc" id="{sid}"><h2 class="sub">{e(r.t(t))}</h2><p class="rc-i">{e(r.t(i))}</p><ol class="clean rc-l">{l}</ol></section>' for sid, t, i, l in secs)
-    nav = "".join(f'<a class="btn" href="#{sid}">{e(r.t(t))}</a>' for sid, t, i, l in secs)
-    ld = [{"@type": "CollectionPage", "url": SITE + path, "name": name, "description": desc, "inLanguage": lang, "publisher": PUBLISHER}, crumbs_ld([("Archè", home), (name, path)])]
-    o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
-    o.append(f"""<div class="band" id="top">
-  <div class="wrap">
-    <p class="crumb"><a href="{home}">Archè</a> / {e(name)}</p>
-    <h1 class="t">{e(name)}</h1>
-    <p class="lead">{r.t(("Quelques repères tirés des frises des dirigeants de chaque fiche : durées au pouvoir, âges, premières femmes. Ce sont des faits, pas des classements de valeur.", "A few landmarks drawn from the leaders timelines on each profile: time in power, ages, first women. These are facts, not value rankings."))}</p>
-    <div class="tools">{nav}</div>
-  </div>
-</div>
-<main>
-<section class="s"><div class="wrap rc-grid">
-  {blocks}
-</div><div class="wrap"><p class="src">{r.t(("Source : Wikidata (fonctions, dates, sexe et date de naissance des dirigeants), relevé du ", "Source: Wikidata (offices, dates, sex and date of birth of leaders), retrieved on "))}{r.t(CAT_DATE)}{r.t((". Les intérims très courts peuvent manquer, et les durées sont comptées à partir de 1945 ou de la première année de chaque frise.", ". Very short interim terms may be missing, and durations are counted from 1945 or from the first year of each timeline."))}</p></div></section>
-</main>
-""")
-    o.append(footer(r))
-    o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
-    return path, "".join(o)
-
-
+# Flux RSS
 def rss_feed(lang):
     """Flux RSS des actualités des fiches et des articles (les 60 plus récents)."""
     r = R(lang)
@@ -4119,7 +3851,7 @@ def rss_feed(lang):
         pub = format_datetime(_dt.datetime(dd.year, dd.month, dd.day, 12, 0, tzinfo=_dt.timezone.utc))
         rows.append(f"<item><title>{html.escape(t)}</title><link>{html.escape(u)}</link><guid isPermaLink=\"false\">{html.escape(u + '|' + dd.isoformat() + '|' + t[:60])}</guid><pubDate>{pub}</pubDate><description>{html.escape(p)}</description></item>")
     home = SITE + ("/fr/" if lang == "fr" else "/")
-    feed = (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>{r.t(("Archè · actualités politiques", "Archè · political news"))}</title>'
+    feed = (f'<?xml version="1.0" encoding="UTF-8"?>\n<?xml-stylesheet type="text/xsl" href="/rss.xsl"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>{r.t(("Archè · actualités politiques", "Archè · political news"))}</title>'
             f'<link>{home}</link><atom:link href="{SITE}/{"fr/" if lang == "fr" else ""}rss.xml" rel="self" type="application/rss+xml"/>'
             f'<description>{r.t(("Les dernières actualités des fiches pays et les nouveaux articles d’Archè.", "The latest news from Archè country profiles and new articles."))}</description><language>{lang}</language>'
             + "".join(rows) + "</channel></rss>\n")
@@ -4185,8 +3917,6 @@ def main():
             write(*article_page(art, lang))
         write(*warrants_page(lang))
         write(*leaders_page(lang))
-        write(*year_page(lang))
-        write(*records_page(lang))
         rss_feed(lang)
         for pg in elections_pages(lang):
             write(*pg)
