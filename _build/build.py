@@ -1937,7 +1937,11 @@ def frise_section(r, k):
     ticks = "".join(f'<span style="left:{(y - t0) / span * 100:.2f}%">{y}</span>' for y in range(first, int(t1) + 1, step))
     grid = "".join(f'<i class="fz-tk" style="left:{(y - t0) / span * 100:.2f}%"></i>' for y in range(first, int(t1) + 1, step))
     leg = "".join(f'<li><i style="background:{col}"></i>{e(paname(q))}</li>' for q, col in sorted(used.items(), key=lambda kv: (kv[0] is None, norm(paname(kv[0]) or ""))))
-    key = "".join(f'<li><b>{e(v)}</b> : {e(pname(q))}</li>' for q, v in ini.items())
+    key = ""
+    for ln, lab, rows, segs, ntr in all_segs:
+        seen = list(dict.fromkeys(x["p"] for x, *_ in sorted(segs, key=lambda t: (t[1], t[0]["s"]))))
+        if seen:
+            key += f'<div class="fz-kg"><h4>{e(lab)}</h4><ul class="clean fz-key">' + "".join(f'<li><b>{e(ini[q])}</b> : {e(pname(q))}</li>' for q in seen) + "</ul></div>"
     since = int(t0)
     intro = r.t((f"Qui a dirigé le pays depuis {since}{'' if since == 1945 else ' (création de la fonction ou premières données disponibles)'} : chaque barre est un mandat, marquée des initiales du dirigeant et colorée selon son parti. Les noms complets sont sous la frise.",
                  f"Who has led the country since {since}{'' if since == 1945 else ' (creation of the office or earliest data available)'}: each bar is a term, marked with the leader's initials and coloured by their party. Full names are listed below the timeline."))
@@ -1947,7 +1951,7 @@ def frise_section(r, k):
   <p class="intro">{intro}</p>
   <div class="fz"><div class="fz-in">{grid}{"".join(html_l)}<div class="fz-ax">{ticks}</div></div></div>
   <ul class="clean fz-leg">{leg}</ul>
-  <ul class="clean fz-key">{key}</ul>
+  <div class="fz-keys">{key}</div>
   <details class="fz-det"><summary>{r.t(("Voir la liste des dirigeants", "See the list of leaders"))}</summary><div class="fz-cols">{"".join(lists)}</div></details>
   <p class="src">{r.t(("Source : ", "Source: "))}<a href="{wd}" target="_blank" rel="noopener">Wikidata</a>{r.t((" (chefs d'État et de gouvernement, partis et couleurs des partis), relevé du ", " (heads of state and government, parties and party colours), retrieved on "))}{r.t(("16 décembre 2026", "16 December 2026"))}{r.t((". Les intérims très courts peuvent manquer ; le parti est celui du dirigeant pendant son mandat quand Wikidata le précise.", ". Very short interim terms may be missing; the party is the leader's party during the term where Wikidata specifies it."))}</p>
 </div></section>
