@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "71"
+V = "72"
 
 
 def norm(t):
@@ -555,7 +555,7 @@ def country_page(slug, d, lang):
     if _fz_rows(slug):
         ids = [x[0] for x in secs]
         at = next((ids.index(x) for x in ("histoire", "lexique", "sources") if x in ids), len(ids))
-        secs.insert(at, ("dirigeants", ("Dirigeants depuis 1945", "Leaders since 1945")))
+        secs.insert(at, ("dirigeants", (f"Dirigeants depuis {_fz_since(slug)}", f"Leaders since {_fz_since(slug)}")))
     SL = dict(secs)
     def L(key, uik):
         return e(r.t(SL[key])) if key in SL and d.get("own_titles") else ui(r, uik)
@@ -1833,6 +1833,11 @@ def _fz_initials(name):
     return ini[:4] or nm[:2]
 
 
+def _fz_since(k):
+    got = _fz_rows(k)
+    return int(max(1945.0, min(_fz_y(x["s"]) for _, rows in got[1] for x in rows))) if got else 1945
+
+
 def frise_section(r, k):
     got = _fz_rows(k)
     if not got:
@@ -1885,8 +1890,8 @@ def frise_section(r, k):
                 x = dict(x, pa=None)
             s_ = max(_fz_y(x["s"]), t0)
             e_ = min(_fz_y(x["e"]) if x["e"] else t1, t1)
-            if e_ <= t0 or e_ - s_ <= 0:
-                continue
+            if e_ <= t0 or e_ - s_ <= 0 or (_fz_y(x["s"]) < t0 and e_ - t0 < 1):
+                continue  # fin d'un mandat commencé avant la frise : simple trait au bord
             ti = next((i for i, last in enumerate(tracks) if s_ >= last - 0.08), None)
             if ti is None:
                 if len(tracks) >= (3 if k in FZ_CO else 1):
@@ -1961,7 +1966,7 @@ def frise_section(r, k):
                  f"Who has led the country since {since}{'' if since == 1945 else ' (creation of the office or earliest data available)'}: each bar is a term, marked with the leader's initials and coloured by their party. Full names are listed below the timeline."))
     wd = f'https://www.wikidata.org/wiki/{c["q"]}'
     return f"""<section class="s" id="dirigeants"><div class="wrap">
-  <h2 class="t">{r.t(("Les dirigeants depuis 1945", "Leaders since 1945"))}</h2>
+  <h2 class="t">{r.t((f"Dirigeants depuis {since}", f"Leaders since {since}"))}</h2>
   <p class="intro">{intro}</p>
   <div class="fz"><div class="fz-in">{grid}{"".join(html_l)}<div class="fz-ax">{ticks}</div></div></div>
   <ul class="clean fz-leg">{leg}</ul>
