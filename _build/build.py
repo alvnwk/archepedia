@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "66"
+V = "67"
 
 
 def norm(t):
@@ -521,7 +521,11 @@ def country_page(slug, d, lang):
     flag = "".join(f'<span style="background:{c}"></span>' for c in d["flag"])
     facts = "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}<small>{e(r.t(s))}</small></dd></div>" for k, v, s in d["facts"])
     home = "/fr/" if lang == "fr" else "/"
-    secs = d["sections"]
+    secs = [x for x in d["sections"] if x[0] != "donnees"]
+    if slug in STATS and stats_section(r, slug):
+        ids = [x[0] for x in secs]
+        at = next((ids.index(x) for x in ("histoire", "lexique", "sources") if x in ids), len(ids))
+        secs.insert(at, ("donnees", ("Données et statistiques", "Data and statistics")))
     SL = dict(secs)
     def L(key, uik):
         return e(r.t(SL[key])) if key in SL and d.get("own_titles") else ui(r, uik)
@@ -574,7 +578,14 @@ def country_page(slug, d, lang):
     if d.get("body"):
         # Fiche dont le corps est écrit en HTML (France) : le générateur s'occupe du reste.
         fdir = HERE / d["body"]
-        o.append((fdir / f"corps.{lang}.html").read_text(encoding="utf-8"))
+        body = (fdir / f"corps.{lang}.html").read_text(encoding="utf-8")
+        ss = stats_section(r, slug)
+        if ss:
+            for anchor in ('<section class="s" id="histoire"', '<section class="s" id="sources"'):
+                if anchor in body:
+                    body = body.replace(anchor, ss + anchor, 1)
+                    break
+        o.append(body)
         o.append("</main>\n\n")
         o.append(footer(r, f'<a href="./">{e(name)}</a>'))
         o.append(f'<script src="/arche.js?v={V}"></script>\n')
@@ -669,6 +680,7 @@ def country_page(slug, d, lang):
   {src(r, iss.get('src'))}
 </div></section>
 """)
+    o.append(stats_section(r, slug))
     # History
     tl = "".join(f'<li><b>{e(r.t(y))}</b><span>{e(r.t(t))}</span></li>' for y, t in d["history"])
     o.append(f"""<section class="s" id="histoire"><div class="wrap">
@@ -1606,6 +1618,166 @@ def maps_data(r):
         D = {k: [nm(k), r.url(k), v[0], v[2] if len(v) > 2 else r.t(next(lab for cc, lab, _ in cats if cc == v[0])), v[1]] for k, v in data.items()}
         out.append((mid, title, intro, cats, counts, D, srcs))
     return out
+
+
+# ---------------------------------------------------------------------------
+# Section « Données et statistiques » des fiches pays (données : stats.json, voir stats_fetch.py)
+# ---------------------------------------------------------------------------
+STATS = json.loads((HERE / "stats.json").read_text(encoding="utf-8")) if (HERE / "stats.json").exists() else {}
+_MAPS_CACHE = {}
+
+
+def _maps_by_lang(r):
+    if r.lang not in _MAPS_CACHE:
+        _MAPS_CACHE[r.lang] = {m[0]: m for m in maps_data(r)}
+    return _MAPS_CACHE[r.lang]
+
+
+def _nf(r, v, dec=0):
+    s = f"{v:,.{dec}f}"
+    return s.replace(",", " ").replace(".", ",") if r.lang == "fr" else s
+
+
+def _rank(r, n, tot):
+    if r.lang == "fr":
+        return f"{n}{'er' if n == 1 else 'e'} sur {tot}"
+    suf = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+    return f"{n}{suf} of {tot}"
+
+
+STAT_SRC = {
+    "demo": (("The Economist Intelligence Unit, Democracy Index 2025", "The Economist Intelligence Unit, Democracy Index 2025"), "https://en.wikipedia.org/wiki/Democracy_Index"),
+    "fh": (("Freedom House, Freedom in the World 2026", "Freedom House, Freedom in the World 2026"), "https://freedomhouse.org/countries/freedom-world/scores"),
+    "rsf": (("Reporters sans frontières, classement 2026", "Reporters Without Borders, 2026 Index"), "https://rsf.org/fr/classement"),
+    "cpi": (("Transparency International, IPC 2025", "Transparency International, CPI 2025"), "https://www.transparency.org/en/cpi/2025"),
+    "fsi": (("Fund for Peace, Fragile States Index 2024", "Fund for Peace, Fragile States Index 2024"), "https://fragilestatesindex.org/global-data/"),
+    "gpi": (("Institute for Economics and Peace, Global Peace Index 2026", "Institute for Economics and Peace, Global Peace Index 2026"), "https://www.visionofhumanity.org/maps/"),
+    "hdi": (("PNUD, Rapport sur le développement humain 2026", "UNDP, Human Development Report 2026"), "https://hdr.undp.org/data-center/human-development-index"),
+    "wpar": (("Banque mondiale, d'après l'Union interparlementaire", "World Bank, from the Inter-Parliamentary Union"), "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS"),
+    "flab": (("Banque mondiale, d'après l'OIT", "World Bank, from the ILO"), "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS"),
+    "pop": (("Banque mondiale", "World Bank"), "https://data.worldbank.org/indicator/SP.POP.TOTL"),
+    "gdp": (("Banque mondiale", "World Bank"), "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"),
+    "life": (("Banque mondiale", "World Bank"), "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"),
+    "net": (("Banque mondiale, d'après l'UIT", "World Bank, from the ITU"), "https://data.worldbank.org/indicator/IT.NET.USER.ZS"),
+    "urb": (("Banque mondiale", "World Bank"), "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS"),
+}
+
+
+def _stat_cards(r, slug):
+    """Renvoie {groupe: [cartes]} ; chaque carte : (titre, valeur, unité, part de la barre ou None, explication, clé source, ancre de carte)."""
+    S = STATS.get(slug, {})
+    g = {"lib": [], "stab": [], "fem": [], "soc": []}
+    dec = lambda v, d=1: _nf(r, v, d)
+    # Démocratie et libertés
+    dv = K.DEMO.get(slug)
+    if dv is not None:
+        cat = next(lab for c, lab, _ in K.DEMO_CATS if c == K.demo_cat(dv))
+        g["lib"].append((("Indice de démocratie", "Democracy Index"), dec(dv, 2), "/ 10", dv / 10, r.t(cat), "demo", "democratie"))
+    if "fh" in S:
+        st = {"free": ("Pays « libre »", "Rated \"free\""), "partly": ("Pays « partiellement libre »", "Rated \"partly free\""), "not": ("Pays « non libre »", "Rated \"not free\"")}.get(S["fh"].get("status"))
+        g["lib"].append((("Droits politiques et libertés civiles", "Political rights and civil liberties"), dec(S["fh"]["v"], 0), "/ 100", S["fh"]["v"] / 100,
+                         r.t(st) if st else "", "fh", None))
+    if "rsf" in S:
+        g["lib"].append((("Liberté de la presse", "Press freedom"), dec(S["rsf"]["v"]), "/ 100", S["rsf"]["v"] / 100,
+                         _rank(r, S["rsf"]["rank"], 180), "rsf", None))
+    if "cpi" in S:
+        g["lib"].append((("Perception de la corruption", "Perceived corruption"), dec(S["cpi"]["v"], 0), "/ 100", S["cpi"]["v"] / 100,
+                         r.t(("100 = perçu comme très intègre · ", "100 = seen as very clean · ")) + _rank(r, S["cpi"]["rank"], S["cpi"]["n"]), "cpi", None))
+    # Stabilité et paix
+    if "fsi" in S:
+        v = S["fsi"]["v"]
+        g["stab"].append((("Indice de fragilité des États", "Fragile States Index"), dec(v), "/ 120", max(0, 120 - v) / 120,
+                          r.t(("Plus la note est basse, plus l'État est stable · ", "The lower the score, the more stable the state · ")) +
+                          r.t((f"{_rank(r, S['fsi']['rank'], S['fsi']['n'])} des plus fragiles", f"{_rank(r, S['fsi']['rank'], S['fsi']['n'])} most fragile")), "fsi", "alertes"))
+    if "gpi" in S:
+        v = S["gpi"]["v"]
+        g["stab"].append((("Indice mondial de la paix", "Global Peace Index"), dec(v, 2), r.t(("de 1 à 5", "from 1 to 5")), max(0, 5 - v) / 4,
+                          r.t(("1 = très paisible · ", "1 = very peaceful · ")) + r.t((f"{_rank(r, S['gpi']['rank'], S['gpi']['n'])} des plus paisibles", f"{_rank(r, S['gpi']['rank'], S['gpi']['n'])} most peaceful")),
+                          "gpi", "alertes"))
+    # Les femmes et le pouvoir
+    if "wpar" in S:
+        g["fem"].append((("Femmes au Parlement", "Women in parliament"), dec(S["wpar"]["v"]), "%", S["wpar"]["v"] / 100,
+                         r.t((f"Chambre basse ou unique, {S['wpar']['y']}", f"Lower or single chamber, {S['wpar']['y']}")), "wpar", "femmes"))
+    M = _maps_by_lang(r)
+    w = M["femmes"][5].get(slug)
+    if w:
+        g["fem"].append((("Femme à la tête de l'État ou du gouvernement", "A woman leading the state or government"),
+                         r.t(("Oui", "Yes")) if w[2] != "men" else r.t(("Non", "No")), "", None, f"{w[3]} : {w[4]}" if w[2] != "men" else w[3], None, "femmes"))
+    v = M["vote-des-femmes"][5].get(slug)
+    if v:
+        g["fem"].append((("Droit de vote des femmes", "Women's right to vote"), v[3], "", None, v[4] or r.t(("Première élection nationale ouverte aux femmes", "First national election open to women")), None, "vote-des-femmes"))
+    if "flab" in S:
+        g["fem"].append((("Femmes actives", "Women in the labour force"), dec(S["flab"]["v"]), "%", S["flab"]["v"] / 100,
+                         r.t((f"Part des femmes de 15 ans et plus qui travaillent ou cherchent un emploi, estimation {S['flab']['y']}", f"Share of women aged 15+ working or looking for work, {S['flab']['y']} estimate")), "flab", None))
+    # Population et développement
+    if "pop" in S:
+        p = S["pop"]["v"]
+        val, unit = (dec(p / 1e6, 1 if p < 1e8 else 0), r.t(("millions", "million"))) if p >= 1e6 else (_nf(r, p), r.t(("habitants", "people")))
+        g["soc"].append((("Population", "Population"), val, unit, None, str(S["pop"]["y"]), "pop", None))
+    if "gdp" in S:
+        g["soc"].append((("PIB par habitant", "GDP per person"), _nf(r, S["gdp"]["v"]), r.t(("dollars", "US dollars")), None,
+                         r.t((f"Dollars courants, {S['gdp']['y']}", f"Current dollars, {S['gdp']['y']}")), "gdp", None))
+    if "hdi" in S:
+        g["soc"].append((("Indice de développement humain", "Human Development Index"), _nf(r, S["hdi"]["v"], 3), r.t(("de 0 à 1", "from 0 to 1")), S["hdi"]["v"],
+                         r.t(("Santé, éducation et revenu · ", "Health, education and income · ")) + _rank(r, S["hdi"]["rank"], S["hdi"]["n"]), "hdi", None))
+    if "life" in S:
+        g["soc"].append((("Espérance de vie à la naissance", "Life expectancy at birth"), dec(S["life"]["v"]), r.t(("ans", "years")), None, str(S["life"]["y"]), "life", None))
+    if "urb" in S:
+        g["soc"].append((("Population urbaine", "Urban population"), dec(S["urb"]["v"]), "%", S["urb"]["v"] / 100, str(S["urb"]["y"]), "urb", None))
+    if "net" in S:
+        g["soc"].append((("Utilisateurs d'Internet", "Internet users"), dec(S["net"]["v"]), "%", S["net"]["v"] / 100,
+                         r.t((f"Part de la population, {S['net']['y']}", f"Share of the population, {S['net']['y']}")), "net", None))
+    return g
+
+
+def stats_section(r, slug):
+    g = _stat_cards(r, slug)
+    if sum(len(x) for x in g.values()) < 3:
+        return ""
+    maps_url = r.url("maps")
+    M = _maps_by_lang(r)
+    see = r.t(("Voir la carte", "See the map"))
+
+    def card(t, val, unit, part, note, sk, anchor):
+        bar = f'<span class="st-bar" aria-hidden="true"><i style="width:{max(2, min(100, part * 100)):.0f}%"></i></span>' if part is not None else ""
+        links = []
+        if sk:
+            lab, url = STAT_SRC[sk]
+            links.append(f'<a href="{e(url)}" target="_blank" rel="noopener">{e(r.t(lab))}</a>')
+        if anchor:
+            links.append(f'<a class="st-map" href="{maps_url}#{anchor}">{see}</a>')
+        return (f'<div class="card st"><span class="k">{e(r.t(t))}</span><p class="st-v"><b>{e(val)}</b> <span>{e(unit)}</span></p>{bar}'
+                f'<p class="st-n">{e(note)}</p><p class="st-s">{" · ".join(links)}</p></div>')
+
+    heads = {"lib": ("Démocratie et libertés", "Democracy and freedoms"), "stab": ("Stabilité et paix", "Stability and peace"),
+             "fem": ("Les femmes et le pouvoir", "Women and power"), "soc": ("Population et développement", "Population and development")}
+    body = ""
+    for gk, items in g.items():
+        if items:
+            body += f'<h3 class="sub">{e(r.t(heads[gk]))}</h3><div class="st-grid">' + "".join(card(*x) for x in items) + "</div>"
+    # Ce que montrent les cartes d'Archè pour ce pays
+    rows = ""
+    for mid in ("regime", "orientation", "elections", "alliances", "peine-de-mort", "alertes"):
+        m = M.get(mid)
+        if not m or slug not in m[5]:
+            continue
+        _, title, _, cats, _, D, _ = m
+        d = D[slug]
+        col = next(c[2] for c in cats if c[0] == d[2])
+        detail = d[4] if mid == "alertes" and d[4] else d[3] + (f" · {d[4]}" if d[4] and d[4] != d[3] else "")
+        rows += (f'<li><span class="sw" style="background:{col}" aria-hidden="true"></span><span><b>{e(r.t(title))}</b>'
+                 f'<em>{e(detail)}</em></span><a href="{maps_url}#{mid}">{see}</a></li>')
+    if rows:
+        body += f'<h3 class="sub">{r.t(("Ce pays sur les cartes d’Archè", "This country on Archè’s maps"))}</h3><ul class="clean st-maps">{rows}</ul>'
+    return f"""<section class="s" id="donnees"><div class="wrap">
+  <h2 class="t">{r.t(("Données et statistiques", "Data and statistics"))}</h2>
+  <p class="intro">{r.t(("Les principaux indicateurs internationaux. Les indices sont des évaluations d’organismes indépendants, chacun avec sa méthode : Archè les reproduit sans les commenter. Les barres se lisent toujours de la même façon : plus elles sont longues, plus la situation est favorable selon l’indice.",
+                        "The main international indicators. The indices are assessments by independent organisations, each with its own method: Archè reproduces them without comment. The bars always read the same way: the longer the bar, the better the situation according to the index."))}</p>
+  {body}
+  <p class="src">{r.t(("Données extraites le 16 décembre 2026 des publications citées, directement ou par les tableaux de Wikipédia qui les reprennent. Les rangs sont calculés sur l’ensemble des pays classés par chaque indice.",
+                       "Data taken on 16 December 2026 from the publications cited, directly or through the Wikipedia tables that reproduce them. Ranks are computed over all the countries covered by each index."))}</p>
+</div></section>
+"""
 
 
 def maps_page(lang):
