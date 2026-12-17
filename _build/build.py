@@ -3689,6 +3689,7 @@ def courses_page(lang):
         return (f'<div class="cx-th co-f" role="group" aria-label="{r.t(("Choisir les pays à afficher", "Choose the countries to show"))}">'
                 f'<button type="button" class="pill" data-co="all" aria-pressed="true">{r.t(("Tous", "All"))} <span class="ar-n">{len(tags)}</span></button>'
                 + "".join(f'<button type="button" class="pill" data-co="{k}" aria-pressed="false">{e(r.t(lb))} <span class="ar-n">{cnt[k]}</span></button>' for k, lb in CO.TAGS if cnt[k]) + "</div>")
+    bar_a = tagbar([x[5] for x in CO.AUTHORS])
     bar_t, bar_d, bar_c = tagbar([x[4] for x in CO.TEXTS]), tagbar([x[5] for x in CO.DECISIONS]), tagbar([x[0] for x in CO.CONSTITUTIONS])
     co_js = ("<script>(function(){[].forEach.call(document.querySelectorAll('[data-cosec]'),function(sec){"
              "var bs=[].slice.call(sec.querySelectorAll('[data-co]')),cs=[].slice.call(sec.querySelectorAll('[data-tags]')),em=sec.querySelector('.co-e');"
@@ -3699,7 +3700,7 @@ def courses_page(lang):
              "bs.forEach(function(b){b.addEventListener('click',function(){if(b.dataset.co==='all')bs.forEach(function(o){o.setAttribute('aria-pressed','false')});"
              "else b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');u()})})})})()</script>")
     frise_src = ", ".join(f'<a href="{e(u)}"{ext}>{e(r.t(lb))}</a>' for lb, u in CO.FRISE_SRC)
-    auths = "".join(f'<article class="card co-c"><p class="eyebrow">{a_[1]}</p><h3>{e(a_[0])}</h3><p class="co-w">{e(r.t(a_[2]))}</p><p>{e(r.t(a_[3]))}</p><a class="co-l" href="{e(a_[4])}"{ext}>{r.t(("Source", "Source"))}</a></article>' for a_ in CO.AUTHORS)
+    auths = "".join(f'<article class="card co-c" data-tags="{a_[5]}"><p class="eyebrow">{a_[1]}</p><h3>{e(a_[0])}</h3><p class="co-w">{e(r.t(a_[2]))}</p><p>{e(r.t(a_[3]))}</p><div class="co-tg">{chips(a_[5])}</div><a class="co-l" href="{e(a_[4])}"{ext}>{r.t(("Source", "Source"))}</a></article>' for a_ in CO.AUTHORS)
     o = [hd, header(r, "", alt, name)]
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
@@ -3737,10 +3738,12 @@ def courses_page(lang):
   {empty}
   <p class="src-n">{r.t(("Sources : ", "Sources: "))}{frise_src}.</p>
 </div></section>
-<section class="s" id="auteurs"><div class="wrap">
+<section class="s" id="auteurs" data-cosec><div class="wrap">
   <h2 class="t">{r.t(("Les grands auteurs", "Key thinkers"))}</h2>
   <p class="intro">{r.t(("Les penseurs dont les idées reviennent dans tout cours de droit constitutionnel, présentés par ce qu'ils ont proposé.", "The thinkers whose ideas come up in every constitutional law course, presented by what they proposed."))}</p>
+  {bar_a}
   <div class="grid3">{auths}</div>
+  {empty}
 </div></section>
 {co_js}
 <section class="s escld" aria-labelledby="escld-h"><div class="wrap">

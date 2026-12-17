@@ -10,7 +10,7 @@ _CC = "https://www.conseil-constitutionnel.fr"
 # Sélecteur de la page : chaque élément porte une ou plusieurs étiquettes (séparées par une espace).
 # Pour ajouter un pays ou un sujet : une ligne ici, puis l'étiquette sur les éléments concernés.
 TAGS = [("france", ("France", "France")), ("usa", ("États-Unis", "United States")), ("germany", ("Allemagne", "Germany")),
-        ("india", ("Inde", "India")), ("europe", ("Europe", "Europe"))]
+        ("india", ("Inde", "India")), ("austria", ("Autriche", "Austria")), ("switzerland", ("Suisse", "Switzerland")), ("europe", ("Europe", "Europe"))]
 
 # (titre, date, résumé, (libellé du lien, adresse), étiquette)
 TEXTS = [
@@ -132,28 +132,32 @@ FRISE = [
     ("1958", ("Constitution de 1958", "Constitution of 1958"), ("Ve République, toujours en vigueur.", "Fifth Republic, still in force.")),
 ]
 
-# (nom, dates, œuvre, résumé, source)
+# (nom, dates, œuvre, résumé, source, étiquette)
 AUTHORS = [
     ("Montesquieu", "1689-1755", ("De l'esprit des lois, 1748", "The Spirit of Law, 1748"),
      ("Pour éviter l'abus, « il faut que, par la disposition des choses, le pouvoir arrête le pouvoir ». Il distingue les puissances législative, exécutive et judiciaire.",
       "To prevent abuse, \"power must check power by the arrangement of things\". He distinguishes legislative, executive and judicial power."),
-     "https://en.wikipedia.org/wiki/The_Spirit_of_Law"),
+     "https://en.wikipedia.org/wiki/The_Spirit_of_Law", "france"),
     ("Jean-Jacques Rousseau", "1712-1778", ("Du contrat social, 1762", "The Social Contract, 1762"),
      ("La souveraineté appartient au peuple et s'exprime par la volonté générale. Elle ne peut pas être cédée ni représentée.",
       "Sovereignty belongs to the people and is expressed through the general will. It can be neither given away nor represented."),
-     "https://en.wikipedia.org/wiki/The_Social_Contract"),
+     "https://en.wikipedia.org/wiki/The_Social_Contract", "switzerland"),
+    ("Alexander Hamilton, James Madison, John Jay", "1787-1788", ("Le Fédéraliste (The Federalist Papers)", "The Federalist Papers"),
+     ("85 articles publiés sous le pseudonyme commun de « Publius » pour convaincre de ratifier la Constitution des États-Unis. Ils expliquent le fédéralisme et l'équilibre des pouvoirs (« checks and balances »), et servent encore à interpréter la Constitution.",
+      "85 essays published under the shared pseudonym \"Publius\" to win ratification of the US Constitution. They explain federalism and checks and balances, and are still used to interpret the Constitution."),
+     "https://en.wikipedia.org/wiki/The_Federalist_Papers", "usa"),
     ("Emmanuel-Joseph Sieyès", "1748-1836", ("Qu'est-ce que le tiers état ?, 1789", "What Is the Third Estate?, 1789"),
      ("La souveraineté appartient à la nation, qui s'exprime par ses représentants. Il distingue le pouvoir constituant, qui fait la constitution, des pouvoirs qu'elle crée.",
       "Sovereignty belongs to the nation, which speaks through its representatives. He distinguishes constituent power, which makes the constitution, from the powers it creates."),
-     "https://en.wikipedia.org/wiki/What_Is_the_Third_Estate%3F"),
+     "https://en.wikipedia.org/wiki/What_Is_the_Third_Estate%3F", "france"),
     ("Raymond Carré de Malberg", "1861-1935", ("Contribution à la théorie générale de l'État, 1920-1922", "Contribution to the General Theory of the State, 1920-1922"),
      ("Une théorie juridique de l'État et de la souveraineté nationale, appuyée sur le droit public français. L'ouvrage reste une référence des facultés de droit.",
       "A legal theory of the state and of national sovereignty, based on French public law. The work remains a reference in law schools."),
-     "https://en.wikipedia.org/wiki/Raymond_Carr%C3%A9_de_Malberg"),
+     "https://en.wikipedia.org/wiki/Raymond_Carr%C3%A9_de_Malberg", "france"),
     ("Hans Kelsen", "1881-1973", ("Théorie pure du droit, 1934", "Pure Theory of Law, 1934"),
      ("Le droit forme une pyramide de normes : chacune tire sa validité de la norme supérieure, avec la constitution au sommet. Il a inspiré la Cour constitutionnelle autrichienne de 1920, premier modèle européen.",
       "Law forms a pyramid of norms: each draws its validity from the higher norm, with the constitution at the top. He inspired the 1920 Austrian Constitutional Court, the first European model."),
-     "https://en.wikipedia.org/wiki/Pure_Theory_of_Law"),
+     "https://en.wikipedia.org/wiki/Pure_Theory_of_Law", "austria"),
 ]
 
 FRISE_US = [
