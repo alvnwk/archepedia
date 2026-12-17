@@ -316,6 +316,20 @@
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/courses/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/"/>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/courses/the-state/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/l-etat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/the-state/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/the-state/"/>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/croatia/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/croatie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/croatia/"/>
@@ -922,6 +936,20 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cour-penale-internationale/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/international-criminal-court/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/international-criminal-court/"/>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/cours/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/"/>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/cours/l-etat/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/l-etat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/the-state/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/the-state/"/>
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>

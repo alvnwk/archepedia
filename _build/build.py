@@ -225,6 +225,7 @@ def nav_groups(r):
         ]),
         (("Comprendre", "Understand"), [
             (r.url("understand"), ("Les notions expliquées", "Key notions explained")),
+            (r.url("courses"), ("Cours de droit constitutionnel", "Constitutional law courses")),
             (r.url("method"), ("Méthode et neutralité", "Method and neutrality")),
         ]),
     ]
@@ -318,6 +319,11 @@ def ideo_note(r, slug, pa):
         return ""
     return ('<p class="src">' + r.t(("Idéologies : celles que retient l'encadré de l'article Wikipédia (en anglais) de chaque parti, traduites par Archè. Ce sont des repères, pas un jugement d'Archè. Touchez une étiquette pour lire sa définition.",
                                      "Ideologies: those listed in the infobox of each party's English Wikipedia article. They are reference points, not a judgement by Archè. Tap a label to read its definition.")) + "</p>")
+
+
+def home_courses(r):
+    import c_cours as CO
+    return '<div class="grid3">' + "".join(f'<a class="card co-c co-cc" href="{_co_url(r, c_)}"><p class="eyebrow">{r.t(("Cours", "Course"))} {c_["num"]} · {e(r.t(c_["time"]))}</p><h3>{e(r.t(c_["title"]))}</h3><p>{e(r.t(c_["summary"]))}</p><span class="co-l">{r.t(("Lire le cours", "Read the course"))}</span></a>' for c_ in CO.COURSES) + "</div>"
 
 
 def cards(r, items, cls="grid3", card_cls="card"):
@@ -1001,6 +1007,13 @@ def home_page(lang):
 <section class="s home"><div class="wrap">
   <h2 class="t">{r.t(('Ce que contient chaque fiche', 'What each profile contains'))}</h2>
   {feats}
+</div></section>
+
+<section class="s home" id="cours"><div class="wrap">
+  <h2 class="t">{r.t(('Apprendre le droit constitutionnel', 'Learn constitutional law'))}</h2>
+  <p class="intro full">{r.t(("Des cours courts pour comprendre comment les États s'organisent, avec les textes fondamentaux, les grandes décisions de justice et l'histoire constitutionnelle de plusieurs pays.", "Short courses to understand how states are organised, with founding texts, landmark court rulings and the constitutional history of several countries."))}</p>
+  {home_courses(r)}
+  <p><a class="btn" href="{r.url("courses")}">{r.t(("Voir tous les cours", "See all courses"))}</a></p>
 </div></section>
 
 <section class="s home"><div class="wrap">
@@ -3656,7 +3669,7 @@ def elections_pages(lang):
 
 
 # ---------------------------------------------------------------------------
-# Cours (/fr/cours/, /courses/) : page d'essai, hors menu et hors plan du site (noindex).
+# Cours (/fr/cours/, /courses/) : cours de droit constitutionnel, textes, décisions, histoire constitutionnelle, auteurs.
 # ---------------------------------------------------------------------------
 C.SLUGS.setdefault("courses", ("cours", "courses"))
 
@@ -3672,7 +3685,7 @@ def courses_page(lang):
     home = "/fr/" if lang == "fr" else "/"
     ld = [{"@type": "CollectionPage", "url": SITE + path, "name": name, "description": desc, "inLanguage": lang, "publisher": PUBLISHER},
           crumbs_ld([("Archè", home), (name, path)])]
-    hd = head(r, title, desc, path, alt, ld=ld).replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">', 1)
+    hd = head(r, title, desc, path, alt, ld=ld)
     import c_cours as CO
     ext = ' target="_blank" rel="noopener"'
     toc = "".join(f'<a href="#{a}">{e(r.t(b))}</a>' for a, b in (("cours", ("Les cours", "Courses")), ("textes", ("Textes fondamentaux", "Founding texts")), ("decisions", ("Grandes décisions", "Landmark decisions")), ("constitutions", ("Histoire constitutionnelle", "Constitutional history")), ("auteurs", ("Grands auteurs", "Key thinkers"))))
@@ -3820,7 +3833,7 @@ def course_page(c, lang):
     toc = "".join(f'<a href="#{s_["id"]}">{e(r.t(s_["t"]))}</a>' for s_ in c["sections"]) + '<a href="#sources">Sources</a>'
     ld = [crumbs_ld([("Archè", home), (r.t(("Cours", "Courses")), idx), (r.t(c["title"]), path)]),
           {"@type": "LearningResource", "name": r.t(c["title"]), "description": desc, "inLanguage": lang, "url": SITE + path, "publisher": PUBLISHER, "timeRequired": "PT10M"}]
-    hd = head(r, title, desc, path, alt, ld=ld).replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">', 1)
+    hd = head(r, title, desc, path, alt, ld=ld)
     o = [hd, header(r, "", alt, name)]
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
