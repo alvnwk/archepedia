@@ -3677,7 +3677,7 @@ def courses_page(lang):
     ext = ' target="_blank" rel="noopener"'
     toc = "".join(f'<a href="#{a}">{e(r.t(b))}</a>' for a, b in (("cours", ("Les cours", "Courses")), ("textes", ("Textes fondamentaux", "Founding texts")), ("decisions", ("Grandes décisions", "Landmark decisions")), ("constitutions", ("Histoire constitutionnelle", "Constitutional history")), ("auteurs", ("Grands auteurs", "Key thinkers"))))
     tagn = dict(CO.TAGS)
-    course_cards = "".join(f'<a class="card co-c co-cc" href="{_co_url(r, c_)}"><p class="eyebrow">{r.t(("Cours", "Course"))} {c_["num"]} · {e(r.t(c_["time"]))}</p><h3>{e(r.t(c_["title"]))}</h3><p>{e(r.t(c_["summary"]))}</p><span class="co-l">{r.t(("Lire le cours", "Read the course"))} →</span></a>' for c_ in CO.COURSES)
+    course_cards = "".join(f'<a class="card co-c co-cc" href="{_co_url(r, c_)}"><p class="eyebrow">{r.t(("Cours", "Course"))} {c_["num"]} · {e(r.t(c_["time"]))}</p><h3>{e(r.t(c_["title"]))}</h3><p>{e(r.t(c_["summary"]))}</p><span class="co-l">{r.t(("Lire le cours", "Read the course"))}</span></a>' for c_ in CO.COURSES)
     chips = lambda g: "".join(f'<span class="ar-tag">{e(r.t(tagn[k]))}</span>' for k in g.split())
     texts = "".join(f'<article class="card co-c" data-tags="{g}"><p class="eyebrow">{e(r.t(d))}</p><h3>{e(r.t(t))}</h3><p>{e(r.t(x))}</p><div class="co-tg">{chips(g)}</div><a class="co-l" href="{e(u)}"{ext}>{r.t(("Lire le texte", "Read the text"))} · {e(r.t(lb))}</a></article>' for t, d, x, (lb, u), g in CO.TEXTS)
     decs = "".join(f'<article class="card co-c" data-tags="{g}"><p class="eyebrow">{e(r.t(j))} · {e(r.t(d))}</p><h3>{e(r.t(n) if isinstance(n, tuple) else n)}</h3><p>{e(r.t(x))}</p><div class="co-tg">{chips(g)}</div><a class="co-l" href="{e(u)}"{ext}>{r.t(("Source", "Source"))}</a></article>' for j, d, n, x, u, g in CO.DECISIONS)
@@ -3806,8 +3806,8 @@ def course_page(c, lang):
     prv = CO.COURSES[i - 1] if i > 0 else None
     nxt = CO.COURSES[i + 1] if i + 1 < len(CO.COURSES) else None
     nav = '<nav class="co-nav" aria-label="' + r.t(("Cours précédent et suivant", "Previous and next course")) + '">'
-    nav += (f'<a href="{_co_url(r, prv)}">← {r.t(("Cours", "Course"))} {prv["num"]} : {e(r.t(prv["title"]))}</a>' if prv else f'<a href="{idx}">← {r.t(("Tous les cours", "All courses"))}</a>')
-    nav += (f'<a href="{_co_url(r, nxt)}">{r.t(("Cours", "Course"))} {nxt["num"]} : {e(r.t(nxt["title"]))} →</a>' if nxt else f'<span>{r.t(("Le cours suivant est en préparation.", "The next course is being prepared."))}</span>')
+    nav += (f'<a href="{_co_url(r, prv)}">{r.t(("Cours", "Course"))} {prv["num"]} : {e(r.t(prv["title"]))}</a>' if prv else f'<a href="{idx}">{r.t(("Tous les cours", "All courses"))}</a>')
+    nav += (f'<a href="{_co_url(r, nxt)}">{r.t(("Cours", "Course"))} {nxt["num"]} : {e(r.t(nxt["title"]))}</a>' if nxt else f'<span>{r.t(("Le cours suivant est en préparation.", "The next course is being prepared."))}</span>')
     nav += "</nav>"
     srcs = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(r.t(lab))}</a></li>' for lab, u in allsrc)
     secs.append(f"""<section class="s" id="sources"><div class="wrap">
