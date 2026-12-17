@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "79"
+V = "80"
 
 
 def norm(t):
@@ -3675,20 +3675,28 @@ def courses_page(lang):
     hd = head(r, title, desc, path, alt, ld=ld).replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">', 1)
     import c_cours as CO
     ext = ' target="_blank" rel="noopener"'
-    toc = "".join(f'<a href="#{a}">{e(r.t(b))}</a>' for a, b in (("cours", ("Les cours", "Courses")), ("textes", ("Textes fondamentaux", "Founding texts")), ("decisions", ("Grandes décisions", "Landmark decisions")), ("constitutions", ("Constitutions françaises", "French constitutions")), ("auteurs", ("Grands auteurs", "Key thinkers"))))
+    toc = "".join(f'<a href="#{a}">{e(r.t(b))}</a>' for a, b in (("cours", ("Les cours", "Courses")), ("textes", ("Textes fondamentaux", "Founding texts")), ("decisions", ("Grandes décisions", "Landmark decisions")), ("constitutions", ("Histoire constitutionnelle", "Constitutional history")), ("auteurs", ("Grands auteurs", "Key thinkers"))))
     tagn = dict(CO.TAGS)
-    texts = "".join(f'<article class="card co-c" data-tag="{g}"><p class="eyebrow">{e(r.t(d))}</p><h3>{e(r.t(t))}</h3><p>{e(r.t(x))}</p><div class="co-tg"><span class="ar-tag">{e(r.t(tagn[g]))}</span></div><a class="co-l" href="{e(u)}"{ext}>{r.t(("Lire le texte", "Read the text"))} · {e(r.t(lb))}</a></article>' for t, d, x, (lb, u), g in CO.TEXTS)
-    cnt = {k: sum(1 for x_ in CO.TEXTS if x_[4] == k) for k, _ in CO.TAGS}
-    tagbar = (f'<div class="cx-th co-f" role="group" aria-label="{r.t(("Filtrer les textes par pays", "Filter texts by country"))}">'
-              f'<button type="button" class="pill" data-co="all" aria-pressed="true">{r.t(("Tous", "All"))} <span class="ar-n">{len(CO.TEXTS)}</span></button>'
-              + "".join(f'<button type="button" class="pill" data-co="{k}" aria-pressed="false">{e(r.t(lb))} <span class="ar-n">{cnt[k]}</span></button>' for k, lb in CO.TAGS) + "</div>")
-    co_js = ("<script>(function(){var bs=[].slice.call(document.querySelectorAll('[data-co]')),cs=[].slice.call(document.querySelectorAll('#textes [data-tag]'));"
+    chips = lambda g: "".join(f'<span class="ar-tag">{e(r.t(tagn[k]))}</span>' for k in g.split())
+    texts = "".join(f'<article class="card co-c" data-tags="{g}"><p class="eyebrow">{e(r.t(d))}</p><h3>{e(r.t(t))}</h3><p>{e(r.t(x))}</p><div class="co-tg">{chips(g)}</div><a class="co-l" href="{e(u)}"{ext}>{r.t(("Lire le texte", "Read the text"))} · {e(r.t(lb))}</a></article>' for t, d, x, (lb, u), g in CO.TEXTS)
+    decs = "".join(f'<article class="card co-c" data-tags="{g}"><p class="eyebrow">{e(r.t(j))} · {e(r.t(d))}</p><h3>{e(r.t(n) if isinstance(n, tuple) else n)}</h3><p>{e(r.t(x))}</p><div class="co-tg">{chips(g)}</div><a class="co-l" href="{e(u)}"{ext}>{r.t(("Source", "Source"))}</a></article>' for j, d, n, x, u, g in CO.DECISIONS)
+    frise = "".join(f'<div class="co-fr" data-tags="{g}"><h3 class="sub">{e(r.t(cn))}</h3><ol class="ar-steps">' + "".join(f'<li><span class="ar-d">{y}</span><h3>{e(r.t(n))}</h3><p>{e(r.t(x))}</p></li>' for y, n, x in items) + "</ol></div>" for g, cn, items in CO.CONSTITUTIONS)
+    allt = [x[4] for x in CO.TEXTS] + [x[5] for x in CO.DECISIONS] + [x[0] for x in CO.CONSTITUTIONS]
+    cnt = {k: sum(1 for g in allt if k in g.split()) for k, _ in CO.TAGS}
+    empty = f'<p class="empty co-e" hidden>{r.t(("Rien pour cette sélection pour l’instant.", "Nothing for this selection yet."))}</p>'
+    tagbar = (f'<div class="cx-th co-f" role="group" aria-label="{r.t(("Choisir les pays et espaces à afficher", "Choose the countries and areas to show"))}">'
+              f'<button type="button" class="pill" data-co="all" aria-pressed="true">{r.t(("Tout", "All"))}</button>'
+              + "".join(f'<button type="button" class="pill" data-co="{k}" aria-pressed="false">{e(r.t(lb))} <span class="ar-n">{cnt[k]}</span></button>' for k, lb in CO.TAGS if cnt[k]) + "</div>")
+    co_js = ("<script>(function(){var bs=[].slice.call(document.querySelectorAll('[data-co]')),cs=[].slice.call(document.querySelectorAll('main [data-tags]')),"
+             "ss=[].slice.call(document.querySelectorAll('[data-cosec]'));"
              "function u(){var on=bs.filter(function(b){return b.dataset.co!=='all'&&b.getAttribute('aria-pressed')==='true'}).map(function(b){return b.dataset.co});"
-             "bs[0].setAttribute('aria-pressed',on.length?'false':'true');cs.forEach(function(c){c.hidden=on.length&&on.indexOf(c.dataset.tag)<0})}"
+             "bs[0].setAttribute('aria-pressed',on.length?'false':'true');"
+             "cs.forEach(function(c){c.hidden=on.length&&!c.dataset.tags.split(' ').some(function(t){return on.indexOf(t)>-1})});"
+             "ss.forEach(function(s){s.querySelector('.co-e').hidden=[].some.call(s.querySelectorAll('[data-tags]'),function(c){return !c.hidden})});"
+             "var l=new URL(location.href);if(on.length)l.searchParams.set('pays',on.join(','));else l.searchParams.delete('pays');history.replaceState(null,'',l.pathname+l.search+l.hash)}"
              "bs.forEach(function(b){b.addEventListener('click',function(){if(b.dataset.co==='all')bs.forEach(function(o){o.setAttribute('aria-pressed','false')});"
-             "else b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');u()})})})()</script>")
-    decs = "".join(f'<article class="card co-c"><p class="eyebrow">{e(r.t(j))} · {e(r.t(d))}</p><h3>{e(r.t(n) if isinstance(n, tuple) else n)}</h3><p>{e(r.t(x))}</p><a class="co-l" href="{e(u)}"{ext}>{r.t(("Source", "Source"))}</a></article>' for j, d, n, x, u in CO.DECISIONS)
-    frise = "".join(f'<li><span class="ar-d">{y}</span><h3>{e(r.t(n))}</h3><p>{e(r.t(x))}</p></li>' for y, n, x in CO.FRISE)
+             "else b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');u()})});"
+             "var q=(new URLSearchParams(location.search).get('pays')||'').split(',');bs.forEach(function(b){if(q.indexOf(b.dataset.co)>-1)b.setAttribute('aria-pressed','true')});u()})()</script>")
     frise_src = ", ".join(f'<a href="{e(u)}"{ext}>{e(r.t(lb))}</a>' for lb, u in CO.FRISE_SRC)
     auths = "".join(f'<article class="card co-c"><p class="eyebrow">{a_[1]}</p><h3>{e(a_[0])}</h3><p class="co-w">{e(r.t(a_[2]))}</p><p>{e(r.t(a_[3]))}</p><a class="co-l" href="{e(a_[4])}"{ext}>{r.t(("Source", "Source"))}</a></article>' for a_ in CO.AUTHORS)
     o = [hd, header(r, "", alt, name)]
@@ -3698,6 +3706,8 @@ def courses_page(lang):
     <h1 class="t">{r.t(("Comprendre le droit constitutionnel, pas à pas.", "Understanding constitutional law, step by step."))}</h1>
     <p class="lead">{r.t(("Des cours courts, à lire dans l'ordre, pour comprendre comment les États s'organisent : qui fait les lois, qui gouverne, qui contrôle. Chaque notion est illustrée par des exemples tirés des fiches pays d'Archè.",
                           "Short courses, to be read in order, to understand how states are organised: who makes the laws, who governs, who holds them to account. Each idea is illustrated with examples from Archè's country profiles."))}</p>
+    <p class="co-fl">{r.t(("Afficher :", "Show:"))}</p>
+    {tagbar}
   </div>
 </div>
 <nav class="secnav" aria-label="{r.t(("Sections de la page", "Page sections"))}"><div class="wrap">{toc}</div></nav>
@@ -3706,22 +3716,23 @@ def courses_page(lang):
   <h2 class="t">{r.t(("Les cours", "The courses"))}</h2>
   <div class="callout">{r.t(("Les premiers cours sont en préparation. En attendant, les définitions essentielles sont dans ", "The first courses are being prepared. In the meantime, the key definitions are in "))}<a href="{r.url("understand")}">{r.t(("Les notions expliquées", "Key ideas explained"))}</a>.</div>
 </div></section>
-<section class="s alt" id="textes"><div class="wrap">
+<section class="s alt" id="textes" data-cosec><div class="wrap">
   <h2 class="t">{r.t(("Les textes fondamentaux", "Founding texts"))}</h2>
   <p class="intro">{r.t(("Les textes qui fondent les droits et organisent les pouvoirs, à lire dans leur version officielle.", "The texts that establish rights and organise power, to read in their official version."))}</p>
-  {tagbar}
   <div class="grid3 co-g">{texts}</div>
-  {co_js}
+  {empty}
 </div></section>
-<section class="s" id="decisions"><div class="wrap">
+<section class="s" id="decisions" data-cosec><div class="wrap">
   <h2 class="t">{r.t(("Les grandes décisions", "Landmark decisions"))}</h2>
-  <p class="intro">{r.t(("Quatre décisions de justice qui ont fixé qui contrôle le respect de la constitution, et jusqu'où.", "Four court rulings that settled who checks compliance with the constitution, and how far."))}</p>
+  <p class="intro">{r.t(("Les décisions de justice qui ont fixé le sens de la constitution : qui la contrôle, jusqu'où, et quels droits elle protège.", "The court rulings that settled what the constitution means: who enforces it, how far, and which rights it protects."))}</p>
   <div class="grid2">{decs}</div>
+  {empty}
 </div></section>
-<section class="s alt" id="constitutions"><div class="wrap">
-  <h2 class="t">{r.t(("Les constitutions de la France", "The constitutions of France"))}</h2>
-  <p class="intro">{r.t(("De 1791 à 1958, la France a connu seize textes constitutionnels. Certains n'ont duré que quelques mois, un autre n'a jamais été appliqué.", "From 1791 to 1958, France had sixteen constitutional texts. Some lasted only a few months; one was never applied."))}</p>
-  <ol class="ar-steps">{frise}</ol>
+<section class="s alt" id="constitutions" data-cosec><div class="wrap">
+  <h2 class="t">{r.t(("L'histoire constitutionnelle", "Constitutional history"))}</h2>
+  <p class="intro">{r.t(("Les textes successifs qui ont organisé chaque pays. La France a changé seize fois de texte constitutionnel depuis 1791 ; les États-Unis gardent la même Constitution depuis 1789, modifiée par 27 amendements.", "The successive texts that have organised each country. France has changed its constitutional text sixteen times since 1791; the United States has kept the same Constitution since 1789, changed by 27 amendments."))}</p>
+  {frise}
+  {empty}
   <p class="src-n">{r.t(("Sources : ", "Sources: "))}{frise_src}.</p>
 </div></section>
 <section class="s" id="auteurs"><div class="wrap">
@@ -3729,6 +3740,7 @@ def courses_page(lang):
   <p class="intro">{r.t(("Les penseurs dont les idées reviennent dans tout cours de droit constitutionnel, présentés par ce qu'ils ont proposé.", "The thinkers whose ideas come up in every constitutional law course, presented by what they proposed."))}</p>
   <div class="grid3">{auths}</div>
 </div></section>
+{co_js}
 <section class="s escld" aria-labelledby="escld-h"><div class="wrap">
   <div class="escld-b">
     <picture><source srcset="/img/escld.webp" type="image/webp"><img src="/img/escld.png" alt="{r.t(('Logo de l’ESCLD', 'ESCLD logo'))}" width="120" height="120" loading="lazy"></picture>
