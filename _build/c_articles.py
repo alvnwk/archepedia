@@ -499,6 +499,10 @@ _MG = (("Africanews, 11 mai 2026", "Africanews, 11 May 2026"), "https://www.afri
 _EE = (("Commission électorale d'Estonie", "Estonian Electoral Commission"), "https://www.valimised.ee/en")
 _FI = (("Ministère finlandais de la Justice, élections", "Finnish Ministry of Justice, elections"), "https://vaalit.fi/en/frontpage")
 
+_VOTE = {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Election_room_at_Z%C5%A0_Ohradn%C3%AD_in_Michle%2C_Prague.jpg/960px-Election_room_at_Z%C5%A0_Ohradn%C3%AD_in_Michle%2C_Prague.jpg",
+         "w": 960, "h": 720, "alt": ("Un bureau de vote installé dans une école de Prague, avec ses isoloirs et ses urnes, en mai 2019", "A polling station set up in a Prague school, with its voting booths and ballot boxes, in May 2019"),
+         "credit": "Jiří Sedláček, 2019", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Election_room_at_Z%C5%A0_Ohradn%C3%AD_in_Michle,_Prague.jpg"}
+
 ARTICLE_2027 = {
     "id": "elections-2027",
     "slug": ("elections-2027", "elections-2027"),
@@ -509,7 +513,7 @@ ARTICLE_2027 = {
               "Elections in 2027: the votes to watch around the world"),
     "summary": ("Le Nigeria ouvre l'année le 16 janvier, la France choisit son président en avril et mai, le Kenya vote en août, l'Italie et la Pologne renouvellent leur parlement à l'automne. Le point sur les grands rendez-vous de 2027, et sur ceux qui pourraient ne pas avoir lieu.",
                 "Nigeria opens the year on 16 January, France chooses its president in April and May, Kenya votes in August, and Italy and Poland elect new parliaments in the autumn. A guide to the big contests of 2027, and to those that may not take place."),
-    "photo": None,
+    "photo": _VOTE,
     "sections": [
         {"id": "en-bref", "t": ("En bref", "In brief"), "blocks": [
             ("hero",),
