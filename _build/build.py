@@ -3656,6 +3656,55 @@ def elections_pages(lang):
 
 
 # ---------------------------------------------------------------------------
+# Cours (/fr/cours/, /courses/) : page d'essai, hors menu et hors plan du site (noindex).
+# ---------------------------------------------------------------------------
+C.SLUGS.setdefault("courses", ("cours", "courses"))
+
+
+def courses_page(lang):
+    r = R(lang)
+    path = r.url("courses")
+    alt = r.other("courses")
+    name = r.t(("Cours", "Courses"))
+    title = r.t(("Cours de droit constitutionnel · Archè", "Constitutional law courses · Archè"))
+    desc = r.t(("Des cours pour comprendre le droit constitutionnel : l'État, la Constitution, la séparation des pouvoirs et les régimes politiques, illustrés par les fiches pays d'Archè.",
+                "Courses to understand constitutional law: the state, the constitution, the separation of powers and political systems, illustrated with Archè's country profiles."))
+    home = "/fr/" if lang == "fr" else "/"
+    ld = [{"@type": "CollectionPage", "url": SITE + path, "name": name, "description": desc, "inLanguage": lang, "publisher": PUBLISHER},
+          crumbs_ld([("Archè", home), (name, path)])]
+    hd = head(r, title, desc, path, alt, ld=ld).replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">', 1)
+    o = [hd, header(r, "", alt, name)]
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap">
+    <p class="crumb"><a href="{home}">Archè</a> / {e(name)}</p>
+    <h1 class="t">{r.t(("Comprendre le droit constitutionnel, pas à pas.", "Understanding constitutional law, step by step."))}</h1>
+    <p class="lead">{r.t(("Des cours courts, à lire dans l'ordre, pour comprendre comment les États s'organisent : qui fait les lois, qui gouverne, qui contrôle. Chaque notion est illustrée par des exemples tirés des fiches pays d'Archè.",
+                          "Short courses, to be read in order, to understand how states are organised: who makes the laws, who governs, who holds them to account. Each idea is illustrated with examples from Archè's country profiles."))}</p>
+  </div>
+</div>
+<main>
+<section class="s"><div class="wrap">
+  <h2 class="t">{r.t(("Les cours", "The courses"))}</h2>
+  <div class="callout">{r.t(("Les premiers cours sont en préparation. En attendant, les définitions essentielles sont dans ", "The first courses are being prepared. In the meantime, the key definitions are in "))}<a href="{r.url("understand")}">{r.t(("Les notions expliquées", "Key ideas explained"))}</a>.</div>
+</div></section>
+<section class="s escld" aria-labelledby="escld-h"><div class="wrap">
+  <div class="escld-b">
+    <picture><source srcset="/img/escld.webp" type="image/webp"><img src="/img/escld.png" alt="{r.t(('Logo de l’ESCLD', 'ESCLD logo'))}" width="120" height="120" loading="lazy"></picture>
+    <div>
+      <h2 id="escld-h">{r.t(("Aller plus loin avec l'ESCLD", "Go further with the ESCLD"))}</h2>
+      <p>{r.t(("L'European Student Council for Law and Diplomacy rassemble des étudiants et des jeunes qui souhaitent approfondir leur compréhension du droit, de la diplomatie, des relations internationales et des affaires européennes.", "The European Student Council for Law and Diplomacy brings together students and young people who want to deepen their understanding of law, diplomacy, international relations and European affairs."))}</p>
+      <a class="escld-btn" href="https://escld.eu" target="_blank" rel="noopener">{r.t(("Découvrir l'association", "Discover the association"))}</a>
+    </div>
+  </div>
+</div></section>
+</main>
+""")
+    o.append(footer(r))
+    o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
+    return path, "".join(o)
+
+
+# ---------------------------------------------------------------------------
 # Méthode et neutralité (/fr/methode/, /method/) : comment Archè choisit ses sources, vérifie, écrit et corrige.
 # ---------------------------------------------------------------------------
 C.SLUGS.setdefault("method", ("methode", "method"))
@@ -4172,6 +4221,7 @@ def main():
         write(*maps_page(lang))
         write(*legal_page(lang))
         write(*method_page(lang))
+        write(*courses_page(lang))
         write(*understand_page(lang))
         write(*articles_index_page(lang))
         for art in AR.ARTICLES:
