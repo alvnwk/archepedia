@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "76"
+V = "77"
 
 
 def norm(t):
@@ -646,6 +646,7 @@ def country_page(slug, d, lang):
   <p class="intro">{e(r.t(g['intro']))}</p>
   {cards(r, g['cards'])}
   {f'<div class="callout"><b>{r.t(("À retenir.", "Key point."))}</b> {e(r.t(g["callout"]))}</div>' if g.get('callout') else ''}
+  {pouvoirs_fig(r, slug, d)}
   {related(r, slug)}
   {src(r, g.get('src'))}
 </div></section>
@@ -821,7 +822,20 @@ def compare_page(lang):
     keys = [k for k in C.ORDER if k in C.CMP]
     home = "/fr/" if lang == "fr" else "/"
     th = "".join(f'<th data-k="{k}"><a href="{r.url(k)}">{e(r.t(C.CMP[k]["name"]))}</a></th>' for k in keys)
-    chips = "".join(f'<button type="button" class="chip" data-k="{k}" data-q="{e(norm(C.CMP[k]["name"][0] + " " + C.CMP[k]["name"][1]))}" aria-pressed="{"true" if k in C.CMP_DEFAULT else "false"}">{e(r.t(C.CMP[k]["name"]))}</button>' for k in sorted(keys, key=lambda k: r.t(C.CMP[k]["name"]).replace("É", "E")))
+    def chip(k):
+        return f'<button type="button" class="chip" data-k="{k}" data-q="{e(norm(C.CMP[k]["name"][0] + " " + C.CMP[k]["name"][1]))}" aria-pressed="{"true" if k in C.CMP_DEFAULT else "false"}">{e(r.t(C.CMP[k]["name"]))}</button>'
+    seen, chips = set(), ""
+    groups = [(g, [k for k in ks if k in C.CMP]) for g, ks in C.GROUPS]
+    groups.append((("Autres", "Others"), [k for k in keys if not any(k in ks for _, ks in groups)]))
+    for g, ks in groups:
+        ks = [k for k in ks if k not in seen]
+        if not ks:
+            continue
+        seen.update(ks)
+        ks.sort(key=lambda k: norm(r.t(C.CMP[k]["name"])))
+        op = " open" if any(k in C.CMP_DEFAULT for k in ks) else ""
+        chips += (f'<details class="chip-g"{op}><summary>{e(r.t(g))} <small>{len(ks)}</small><span class="chip-sel"></span></summary>'
+                  f'<div class="chips" role="group" aria-label="{e(r.t(g))}">{"".join(chip(k) for k in ks)}</div></details>')
     rows = ""
     for rk, rl in C.CMP_ROWS:
         cells = ""
@@ -853,7 +867,7 @@ def compare_page(lang):
   <h2 class="t">{r.t(('Côte à côte', 'Side by side'))}</h2>
   <p class="intro">{r.t(("Choisissez les pays à afficher. Faites défiler le tableau horizontalement sur téléphone. Un tiret (—) signale une information que la fiche ne résume pas encore : la fiche complète du pays la détaille souvent.", "Pick the countries to show. Scroll the table sideways on a phone. A dash (—) marks information the profile does not yet summarise: the full country profile often covers it."))}</p>
   <div class="seek"><label for="cq" class="vh">{r.t(("Filtrer la liste des pays", "Filter the list of countries"))}</label><input type="search" id="cq" autocomplete="off" placeholder="{r.t(("Filtrer les pays…", "Filter countries…"))}"></div>
-  <div class="chips" role="group" aria-label="{r.t(("Pays affichés", "Countries shown"))}">{chips}</div>
+  <div class="chip-gs">{chips}</div>
   <div class="tblw"><table class="cmp"><thead><tr><th></th>{th}</tr></thead><tbody>{rows}</tbody></table></div>
 </div></section>
 <section class="s"><div class="wrap">
@@ -865,7 +879,7 @@ def compare_page(lang):
 </main>
 """)
     o.append(footer(r))
-    o.append(f'<script src="/arche.js?v={V}"></script>\n<script>(function(){{var b=[].slice.call(document.querySelectorAll(".chip"));function u(){{var on={{}};b.forEach(function(x){{on[x.dataset.k]=x.getAttribute("aria-pressed")==="true"}});[].forEach.call(document.querySelectorAll(".cmp [data-k],.minis [data-k]"),function(c){{c.hidden=!on[c.dataset.k]}})}}b.forEach(function(x){{x.addEventListener("click",function(){{x.setAttribute("aria-pressed",x.getAttribute("aria-pressed")==="true"?"false":"true");u()}})}});var cq=document.getElementById("cq");function f(){{var v=cq.value.trim().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase();b.forEach(function(x){{x.hidden=!!v&&x.dataset.q.indexOf(v)<0&&x.getAttribute("aria-pressed")!=="true"}})}}cq.addEventListener("input",f);u()}})()</script>\n</body>\n</html>\n')
+    o.append(f'<script src="/arche.js?v={V}"></script>\n<script>(function(){{var b=[].slice.call(document.querySelectorAll(".chip"));function u(){{var on={{}};b.forEach(function(x){{on[x.dataset.k]=x.getAttribute("aria-pressed")==="true"}});[].forEach.call(document.querySelectorAll(".cmp [data-k],.minis [data-k]"),function(c){{c.hidden=!on[c.dataset.k]}});[].forEach.call(document.querySelectorAll(".chip-g"),function(g){{var n=g.querySelectorAll(".chip[aria-pressed=true]").length;g.querySelector(".chip-sel").textContent=n?" · "+n+(document.documentElement.lang==="fr"?(n>1?" choisis":" choisi"):" selected"):""}})}}b.forEach(function(x){{x.addEventListener("click",function(){{x.setAttribute("aria-pressed",x.getAttribute("aria-pressed")==="true"?"false":"true");u()}})}});var cq=document.getElementById("cq");function f(){{var v=cq.value.trim().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase();b.forEach(function(x){{x.hidden=!!v&&x.dataset.q.indexOf(v)<0&&x.getAttribute("aria-pressed")!=="true"}});[].forEach.call(document.querySelectorAll(".chip-g"),function(g){{var any=g.querySelector(".chip:not([hidden])");g.hidden=!any;if(v&&any)g.open=true}})}}cq.addEventListener("input",f);u()}})()</script>\n</body>\n</html>\n')
     return path, "".join(o)
 
 
@@ -4011,6 +4025,33 @@ def write(path, text):
     print("écrit", f.relative_to(ROOT))
 
 
+# Schéma « Qui fait quoi » de chaque fiche (modèle : fiche France)
+def _chamber_fams(slug):
+    out = {"lower": [], "upper": []}
+    for row in CAT.get(slug, {}).get("sys", []):
+        if len(row) < 3:
+            continue
+        key = "upper" if "Upper" in row[1] else "lower" if ("Lower" in row[1] or "Unicameral" in row[1]) else None
+        if key:
+            out[key] = [SC.sys_fr(ln)[2] for ln in row[2].split("\n") if ln.strip().strip("*").strip()]
+    return out
+
+
+def pouvoirs_fig(r, slug, d):
+    import c_cartes as _CC
+    import c_pouvoirs as PW
+    rg = {kk: t for t, ks in _CC.REGIME.items() for kk in ks}
+    try:
+        m = PW.model(slug, d, rg.get(slug), DIRECT_PRES, _chamber_fams(slug))
+    except Exception:
+        m = None
+    if not m:
+        return ""
+    return (f'<h3 class="sub" id="pouvoirs">{r.t(("Qui fait quoi", "Who does what"))}</h3>'
+            f'<div class="fig" role="img" aria-label="{e(PW.aria(r, m))}">{PW.svg(r, m)}</div>'
+            f'<p class="fig-n">{r.t(("Schéma simplifié : il montre qui élit, qui nomme et qui peut renverser qui. Les règles détaillées sont dans les rubriques de la fiche et leurs sources.", "Simplified diagram: it shows who elects, who appoints and who can bring down whom. The detailed rules are in the sections of this profile and their sources."))}</p>')
+
+
 # Comparer : lignes construites automatiquement à partir des fiches sans entrée écrite à la main
 _HOS = ["Guide suprême", "Roi", "Reine", "Empereur", "Émir", "Sultan", "Chef de l'État", "Chef de l'État et du Parti", "Président de l'État",
         "Président de la transition", "Président du Faso", "Président", "Présidente", "Président par intérim", "Présidente par intérim", "Coprésidents"]
@@ -4075,7 +4116,10 @@ def auto_cmp(k):
         out["upper"] = [_NA, ("", "")]
     fam = scrutin_fam(k)
     out["system"] = [(SC.FAM[fam][0], SC.FAM[fam][1]), ("", "")] if fam in SC.FAM else [_NA, ("", "")]
-    out["fall"] = [_NA, ("", "")]
+    import c_cartes as _CC
+    import c_fall as _CF
+    _rg = {kk: t for t, ks in _CC.REGIME.items() for kk in ks}
+    out["fall"] = _CF.fall(k, _rg) or [_NA, ("", "")]
     last = next((F[l] for l in ("Dernière élection", "Dernières législatives", "Dernières élections") if l in F), None)
     leg = CAT.get(k, {}).get("leg")
     def lab(f):
@@ -4099,7 +4143,8 @@ def auto_cmp(k):
 def extend_cmp():
     for k in C.ORDER:
         d = C.COUNTRIES.get(k)
-        if k in C.CMP or not d or "organisations" in d.get("region", ("", ""))[0].lower():
+        orgs = {kk for g, ks in C.GROUPS if g[0] in ("Organisations internationales", "Organisations régionales", "Institutions et organes internes") for kk in ks}
+        if k in C.CMP or not d or k in orgs or "organisations" in d.get("region", ("", ""))[0].lower():
             continue
         C.CMP[k] = auto_cmp(k)
 
