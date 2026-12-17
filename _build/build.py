@@ -4201,6 +4201,9 @@ def main():
         stub(f"/en/{en}/", f"/{en}/")
         if fr != en:
             stub(f"/{fr}/", f"/fr/{fr}/", "fr")
+    # article « Élections 2027 » retiré (doublon de la page des prochaines élections)
+    stub("/articles/elections-2027/", "/upcoming-elections/")
+    stub("/fr/articles/elections-2027/", "/fr/prochaines-elections/", "fr")
     sitemap()
 
 
