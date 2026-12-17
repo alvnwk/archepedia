@@ -6,48 +6,51 @@ les sources de vérification sont listées en bas de chaque section.
 
 _CC = "https://www.conseil-constitutionnel.fr"
 
-# (titre, date, résumé, (libellé du lien, adresse))
+# Étiquettes des textes fondamentaux (filtre de la page), dans l'ordre d'affichage.
+TAGS = [("france", ("France", "France")), ("usa", ("États-Unis", "United States")), ("germany", ("Allemagne", "Germany")), ("europe", ("Europe", "Europe"))]
+
+# (titre, date, résumé, (libellé du lien, adresse), étiquette)
 TEXTS = [
     (("Déclaration des droits de l'homme et du citoyen", "Declaration of the Rights of Man and of the Citizen"),
      ("26 août 1789", "26 August 1789"),
      ("Adoptée par l'Assemblée nationale constituante au début de la Révolution. Elle proclame des droits « naturels, inaliénables et sacrés » et fait aujourd'hui partie du bloc de constitutionnalité français.",
       "Adopted by the National Constituent Assembly at the start of the Revolution. It proclaims \"natural, inalienable and sacred\" rights and is now part of the French constitutional bloc."),
-     (("Conseil constitutionnel", "French Constitutional Council"), _CC + "/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789")),
+     (("Conseil constitutionnel", "French Constitutional Council"), _CC + "/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789"), "france"),
     (("Préambule de la Constitution de 1946", "Preamble to the 1946 Constitution"),
      ("27 octobre 1946", "27 October 1946"),
      ("Il ajoute les droits économiques et sociaux : droit de grève, liberté syndicale, égalité entre les femmes et les hommes, droit à la protection de la santé. Il reste en vigueur sous la Ve République.",
       "It adds economic and social rights: the right to strike, trade union freedom, equality between women and men, the right to health protection. It remains in force under the Fifth Republic."),
-     (("Conseil constitutionnel", "French Constitutional Council"), _CC + "/le-bloc-de-constitutionnalite/preambule-de-la-constitution-du-27-octobre-1946")),
+     (("Conseil constitutionnel", "French Constitutional Council"), _CC + "/le-bloc-de-constitutionnalite/preambule-de-la-constitution-du-27-octobre-1946"), "france"),
     (("Constitution de la Ve République", "Constitution of the Fifth Republic"),
      ("4 octobre 1958", "4 October 1958"),
      ("Approuvée par référendum le 28 septembre 1958, elle organise les pouvoirs en France : président de la République, gouvernement, Parlement, Conseil constitutionnel.",
       "Approved by referendum on 28 September 1958, it organises power in France: President of the Republic, government, Parliament, Constitutional Council."),
-     (("Conseil constitutionnel", "French Constitutional Council"), _CC + "/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur")),
+     (("Conseil constitutionnel", "French Constitutional Council"), _CC + "/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur"), "france"),
     (("Charte de l'environnement", "Charter for the Environment"),
      ("2004, intégrée en 2005", "2004, incorporated in 2005"),
      ("Ajoutée au préambule de la Constitution par une révision de 2005. Elle reconnaît le droit de vivre dans un environnement équilibré et respectueux de la santé.",
       "Added to the preamble of the Constitution by a 2005 amendment. It recognises the right to live in a balanced environment that respects health."),
-     (("Conseil constitutionnel", "French Constitutional Council"), _CC + "/le-bloc-de-constitutionnalite/charte-de-l-environnement-de-2004")),
+     (("Conseil constitutionnel", "French Constitutional Council"), _CC + "/le-bloc-de-constitutionnalite/charte-de-l-environnement-de-2004"), "france"),
     (("Constitution des États-Unis", "Constitution of the United States"),
      ("17 septembre 1787", "17 September 1787"),
      ("Signée à Philadelphie, en vigueur depuis 1789. C'est la plus ancienne constitution écrite d'un État encore appliquée aujourd'hui.",
       "Signed in Philadelphia, in force since 1789. It is the oldest written national constitution still in use today."),
-     (("Archives nationales américaines", "US National Archives"), "https://www.archives.gov/founding-docs/constitution-transcript")),
+     (("Archives nationales américaines", "US National Archives"), "https://www.archives.gov/founding-docs/constitution-transcript"), "usa"),
     (("Loi fondamentale allemande", "Basic Law for the Federal Republic of Germany"),
      ("23 mai 1949", "23 May 1949"),
      ("Elle s'ouvre sur la dignité humaine, déclarée « intangible ». Certains principes, comme le fédéralisme et la démocratie, ne peuvent pas être modifiés, même par une révision.",
       "It opens with human dignity, declared \"inviolable\". Some principles, such as federalism and democracy, cannot be changed, even by an amendment."),
-     (("Ministère fédéral de la Justice", "Federal Ministry of Justice"), "https://www.gesetze-im-internet.de/gg/")),
+     (("Ministère fédéral de la Justice", "Federal Ministry of Justice"), "https://www.gesetze-im-internet.de/gg/"), "germany"),
     (("Convention européenne des droits de l'homme", "European Convention on Human Rights"),
      ("4 novembre 1950", "4 November 1950"),
      ("Signée à Rome par les membres du Conseil de l'Europe. Toute personne peut saisir la Cour européenne des droits de l'homme, à Strasbourg, une fois les recours nationaux épuisés.",
       "Signed in Rome by the members of the Council of Europe. Anyone can apply to the European Court of Human Rights in Strasbourg once national remedies are exhausted."),
-     (("Cour européenne des droits de l'homme", "European Court of Human Rights"), "https://www.echr.coe.int/documents/d/echr/Convention_FRA")),
+     (("Cour européenne des droits de l'homme", "European Court of Human Rights"), "https://www.echr.coe.int/documents/d/echr/Convention_FRA"), "europe"),
     (("Charte des droits fondamentaux de l'Union européenne", "Charter of Fundamental Rights of the European Union"),
      ("2000, contraignante depuis 2009", "2000, binding since 2009"),
      ("Proclamée à Nice en 2000, elle a la même valeur juridique que les traités depuis l'entrée en vigueur du traité de Lisbonne, le 1er décembre 2009.",
       "Proclaimed in Nice in 2000, it has had the same legal value as the treaties since the Treaty of Lisbon entered into force on 1 December 2009."),
-     (("EUR-Lex", "EUR-Lex"), "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016P/TXT")),
+     (("EUR-Lex", "EUR-Lex"), "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016P/TXT"), "europe"),
 ]
 
 # (juridiction, date, nom, résumé, source)

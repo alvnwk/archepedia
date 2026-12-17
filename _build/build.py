@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "78"
+V = "79"
 
 
 def norm(t):
@@ -3676,7 +3676,17 @@ def courses_page(lang):
     import c_cours as CO
     ext = ' target="_blank" rel="noopener"'
     toc = "".join(f'<a href="#{a}">{e(r.t(b))}</a>' for a, b in (("cours", ("Les cours", "Courses")), ("textes", ("Textes fondamentaux", "Founding texts")), ("decisions", ("Grandes décisions", "Landmark decisions")), ("constitutions", ("Constitutions françaises", "French constitutions")), ("auteurs", ("Grands auteurs", "Key thinkers"))))
-    texts = "".join(f'<article class="card co-c"><p class="eyebrow">{e(r.t(d))}</p><h3>{e(r.t(t))}</h3><p>{e(r.t(x))}</p><a class="co-l" href="{e(u)}"{ext}>{r.t(("Lire le texte", "Read the text"))} · {e(r.t(lb))}</a></article>' for t, d, x, (lb, u) in CO.TEXTS)
+    tagn = dict(CO.TAGS)
+    texts = "".join(f'<article class="card co-c" data-tag="{g}"><p class="eyebrow">{e(r.t(d))}</p><h3>{e(r.t(t))}</h3><p>{e(r.t(x))}</p><div class="co-tg"><span class="ar-tag">{e(r.t(tagn[g]))}</span></div><a class="co-l" href="{e(u)}"{ext}>{r.t(("Lire le texte", "Read the text"))} · {e(r.t(lb))}</a></article>' for t, d, x, (lb, u), g in CO.TEXTS)
+    cnt = {k: sum(1 for x_ in CO.TEXTS if x_[4] == k) for k, _ in CO.TAGS}
+    tagbar = (f'<div class="cx-th co-f" role="group" aria-label="{r.t(("Filtrer les textes par pays", "Filter texts by country"))}">'
+              f'<button type="button" class="pill" data-co="all" aria-pressed="true">{r.t(("Tous", "All"))} <span class="ar-n">{len(CO.TEXTS)}</span></button>'
+              + "".join(f'<button type="button" class="pill" data-co="{k}" aria-pressed="false">{e(r.t(lb))} <span class="ar-n">{cnt[k]}</span></button>' for k, lb in CO.TAGS) + "</div>")
+    co_js = ("<script>(function(){var bs=[].slice.call(document.querySelectorAll('[data-co]')),cs=[].slice.call(document.querySelectorAll('#textes [data-tag]'));"
+             "function u(){var on=bs.filter(function(b){return b.dataset.co!=='all'&&b.getAttribute('aria-pressed')==='true'}).map(function(b){return b.dataset.co});"
+             "bs[0].setAttribute('aria-pressed',on.length?'false':'true');cs.forEach(function(c){c.hidden=on.length&&on.indexOf(c.dataset.tag)<0})}"
+             "bs.forEach(function(b){b.addEventListener('click',function(){if(b.dataset.co==='all')bs.forEach(function(o){o.setAttribute('aria-pressed','false')});"
+             "else b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');u()})})})()</script>")
     decs = "".join(f'<article class="card co-c"><p class="eyebrow">{e(r.t(j))} · {e(r.t(d))}</p><h3>{e(r.t(n) if isinstance(n, tuple) else n)}</h3><p>{e(r.t(x))}</p><a class="co-l" href="{e(u)}"{ext}>{r.t(("Source", "Source"))}</a></article>' for j, d, n, x, u in CO.DECISIONS)
     frise = "".join(f'<li><span class="ar-d">{y}</span><h3>{e(r.t(n))}</h3><p>{e(r.t(x))}</p></li>' for y, n, x in CO.FRISE)
     frise_src = ", ".join(f'<a href="{e(u)}"{ext}>{e(r.t(lb))}</a>' for lb, u in CO.FRISE_SRC)
@@ -3699,7 +3709,9 @@ def courses_page(lang):
 <section class="s alt" id="textes"><div class="wrap">
   <h2 class="t">{r.t(("Les textes fondamentaux", "Founding texts"))}</h2>
   <p class="intro">{r.t(("Les textes qui fondent les droits et organisent les pouvoirs, à lire dans leur version officielle.", "The texts that establish rights and organise power, to read in their official version."))}</p>
-  <div class="grid3">{texts}</div>
+  {tagbar}
+  <div class="grid3 co-g">{texts}</div>
+  {co_js}
 </div></section>
 <section class="s" id="decisions"><div class="wrap">
   <h2 class="t">{r.t(("Les grandes décisions", "Landmark decisions"))}</h2>

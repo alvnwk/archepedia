@@ -858,3 +858,4 @@ ul.cat-orgs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.cat-orgs li{disp
 .fig-n{font-size:13.5px;color:var(--soft);margin:8px 0 0}
 .co-c{display:flex;flex-direction:column}.co-c p{flex:none}.co-c .co-w{font-style:italic;color:var(--ink);margin-bottom:6px}.co-c .co-l{margin-top:auto;padding-top:12px;font-size:14px;font-weight:600;color:var(--gold)}
 .src-n{font-size:14px;color:var(--mute);margin:8px 0 0}
+.co-f{margin:0 0 18px}.co-tg{margin-top:10px}.co-c[hidden]{display:none}
