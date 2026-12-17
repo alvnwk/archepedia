@@ -195,6 +195,8 @@ COURSES = [
         "summary": ("Les trois éléments qui font un État, la souveraineté, la question de la reconnaissance, et les différentes formes d'État : unitaire, fédéral, confédération.",
                     "The three elements that make a state, sovereignty, the question of recognition, and the different forms of state: unitary, federal, confederation."),
         "time": ("10 min", "10 min"),
+        "scope": ("Ce cours porte sur la théorie générale de l'État : ses notions valent pour tous les pays, et chacune est illustrée par des exemples pris dans le monde entier, de la France aux États-Unis.",
+                  "This course covers the general theory of the state: its ideas apply to every country, and each one is illustrated with examples from around the world, from France to the United States."),
         "updated": ("17 décembre 2026", "17 December 2026"),
         "sections": [
             {"id": "objectifs", "t": ("Ce que vous allez apprendre", "What you will learn"), "blocks": [

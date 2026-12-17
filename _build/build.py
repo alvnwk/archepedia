@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "82"
+V = "83"
 
 
 def norm(t):
@@ -3832,7 +3832,8 @@ def course_page(c, lang):
   </div>
 </div>
 <nav class="secnav" aria-label="Sections"><div class="wrap">{toc}</div></nav>
-<main>
+<main class="co-pg">
+{f'<div class="wrap co-scope"><p>{_co_txt(r, c["scope"])}</p></div>' if c.get("scope") else ""}
 {"".join(secs)}</main>
 """)
     o.append(footer(r))
