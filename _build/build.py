@@ -3550,11 +3550,11 @@ def elections_page(lang):
     <p class="lead">{r.t(("Les prochaines élections nationales dans les pays présentés sur Archè : la date, les heures d'ouverture des bureaux de vote quand elles sont connues, un compte à rebours et, pour chacune, une page qui explique ce qui est en jeu et comment on vote.",
                           "The next national elections in the countries covered by Archè: the date, polling hours where known, a countdown and, for each one, a page explaining what is at stake and how the vote works."))}</p>
     <dl class="facts">{nxt}{stat(len(fixed), ("Scrutins à date fixée", "Votes with a set date"))}{stat(len(approx), ("Dates encore à préciser", "Dates still to be confirmed"), r.t((f"d'ici fin {TODAY[0] + 2}", f"by the end of {TODAY[0] + 2}")))}{stat(n_countries, ("Pays concernés", "Countries"))}</dl>
-    <div class="tools"><a class="btn" href="#fixees">{r.t(("Dates fixées", "Set dates"))}</a><a class="btn" href="#a-preciser">{r.t(("Dates à préciser", "Dates to be confirmed"))}</a><a class="btn" href="{r.url("calendar")}">{r.t(("Calendrier complet", "Full calendar"))}</a><a class="btn" href="{r.url("maps")}#elections">{r.t(("La carte des élections", "The elections map"))}</a></div>
     <div class="tools">{ics_tools(r, 1)}</div>
     {ics_note(r)}
   </div>
 </div>
+<nav class="secnav" aria-label="{r.t(("Sections de la page", "Page sections"))}"><div class="wrap"><a href="#fixees">{r.t(("Dates fixées", "Set dates"))}</a><a href="#a-preciser">{r.t(("Dates à préciser", "Dates to be confirmed"))}</a><a href="{r.url("calendar")}">{r.t(("Calendrier complet", "Full calendar"))}</a><a href="{r.url("maps")}#elections">{r.t(("La carte des élections", "The elections map"))}</a></div></nav>
 <main>
 <section class="s" id="fixees"><div class="wrap">
   <h2 class="t">{r.t(("Les scrutins à date fixée", "Votes with a set date"))}</h2>
