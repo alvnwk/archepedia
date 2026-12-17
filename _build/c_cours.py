@@ -180,3 +180,102 @@ CONSTITUTIONS = [("france", ("France", "France"), FRISE), ("usa", ("États-Unis"
 FRISE_SRC = [(("Wikipédia (anglais) : liste des amendements à la Constitution des États-Unis", "Wikipedia: list of amendments to the US Constitution"), "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States"),
              (("Conseil constitutionnel : les Constitutions de la France", "French Constitutional Council: the constitutions of France"), _CC + "/les-constitutions-dans-l-histoire"),
              (("Wikipédia (anglais) : liste des constitutions de la France", "Wikipedia: list of constitutions of France"), "https://en.wikipedia.org/wiki/List_of_constitutions_of_France")]
+
+
+# ---------------------------------------------------------------------------
+# Les cours. Blocs : ("p", texte), ("list", [textes]), ("box", titre, texte), ("quiz", [(question, réponse)]).
+# Dans les textes : <b>…</b> pour le gras, {clé:libellé} pour un lien vers une fiche ou une page d'Archè.
+# ---------------------------------------------------------------------------
+_W = "https://en.wikipedia.org/wiki/"
+COURSES = [
+    {
+        "num": 1,
+        "slug": ("l-etat", "the-state"),
+        "title": ("Qu'est-ce que l'État ?", "What is a state?"),
+        "summary": ("Les trois éléments qui font un État, la souveraineté, la question de la reconnaissance, et les différentes formes d'État : unitaire, fédéral, confédération.",
+                    "The three elements that make a state, sovereignty, the question of recognition, and the different forms of state: unitary, federal, confederation."),
+        "time": ("10 min", "10 min"),
+        "updated": ("17 décembre 2026", "17 December 2026"),
+        "sections": [
+            {"id": "objectifs", "t": ("Ce que vous allez apprendre", "What you will learn"), "blocks": [
+                ("list", [("Reconnaître les trois éléments qui font un État.", "Recognise the three elements that make a state."),
+                          ("Comprendre ce qu'est la souveraineté.", "Understand what sovereignty is."),
+                          ("Savoir pourquoi certains territoires ne sont pas reconnus comme des États par tout le monde.", "Know why some territories are not recognised as states by everyone."),
+                          ("Distinguer un État unitaire, un État fédéral et une confédération.", "Tell a unitary state, a federal state and a confederation apart.")]),
+            ]},
+            {"id": "elements", "t": ("Trois éléments pour un État", "Three elements for a state"), "blocks": [
+                ("p", ("Dans la vie courante, on confond souvent l'État avec le gouvernement, ou avec le pays. Pour les juristes, l'État est une organisation politique précise, qui réunit trois éléments.",
+                       "In everyday life, people often mix up the state with the government, or with the country. For lawyers, the state is a specific political organisation that brings together three elements.")),
+                ("list", [("<b>Une population</b> : des personnes qui vivent de façon durable sur le territoire. Elles n'ont pas besoin de partager la même langue ou la même origine : la {switzerland:Suisse} compte quatre langues nationales.",
+                           "<b>A population</b>: people who live permanently on the territory. They need not share a language or an origin: {switzerland:Switzerland} has four national languages."),
+                          ("<b>Un territoire</b> : un espace délimité par des frontières, qui comprend aussi des eaux et un espace aérien. Il peut être immense ou minuscule, comme celui du {vatican:Vatican}.",
+                           "<b>A territory</b>: an area bounded by borders, which also includes waters and airspace. It can be huge or tiny, like that of the {vatican:Vatican}."),
+                          ("<b>Un pouvoir politique organisé</b> : des institutions qui font les règles, les appliquent et rendent la justice sur ce territoire.",
+                           "<b>An organised political power</b>: institutions that make the rules, enforce them and administer justice on that territory.")]),
+                ("p", ("On appelle souvent cette définition la « théorie des trois éléments ». Elle est associée au juriste allemand Georg Jellinek (1851-1911). La convention de Montevideo, signée en 1933 par des États américains, y ajoute un quatrième critère : la capacité d'entrer en relation avec les autres États.",
+                       "This definition is often called the \"three-element theory\". It is associated with the German jurist Georg Jellinek (1851-1911). The Montevideo Convention, signed in 1933 by American states, adds a fourth criterion: the capacity to enter into relations with other states.")),
+                ("box", ("Une définition célèbre", "A famous definition"),
+                 ("En 1919, le sociologue allemand Max Weber décrit l'État comme la communauté humaine qui revendique avec succès, sur un territoire donné, le « monopole de la violence physique légitime ». Autrement dit, seul l'État peut employer la force (police, armée, prisons), et cet usage est accepté comme légitime.",
+                  "In 1919, the German sociologist Max Weber described the state as the human community that successfully claims, within a given territory, the \"monopoly of the legitimate use of physical force\". In other words, only the state may use force (police, army, prisons), and this use is accepted as legitimate.")),
+            ], "src": [(("Wikipédia (anglais) : Georg Jellinek", "Wikipedia: Georg Jellinek"), _W + "Georg_Jellinek"),
+                       (("Wikipédia (anglais) : convention de Montevideo", "Wikipedia: Montevideo Convention"), _W + "Montevideo_Convention"),
+                       (("Wikipédia (anglais) : Le Savant et le Politique (Max Weber, 1919)", "Wikipedia: Politics as a Vocation (Max Weber, 1919)"), _W + "Politics_as_a_Vocation")]},
+            {"id": "souverainete", "t": ("La souveraineté", "Sovereignty"), "blocks": [
+                ("p", ("Une région ou une commune a elle aussi une population, un territoire et des élus. Ce qui distingue l'État, c'est qu'il est <b>souverain</b> : il n'a aucun pouvoir au-dessus de lui. En 1576, le juriste français Jean Bodin la définit comme « la puissance absolue et perpétuelle d'une République ».",
+                       "A region or a municipality also has a population, a territory and elected officials. What sets the state apart is that it is <b>sovereign</b>: no power stands above it. In 1576, the French jurist Jean Bodin defined sovereignty as \"the absolute and perpetual power of a commonwealth\".")),
+                ("list", [("<b>À l'intérieur</b>, l'État a le dernier mot : il fait les lois, lève l'impôt, rend la justice et commande la police et l'armée.",
+                           "<b>Internally</b>, the state has the final say: it makes the laws, levies taxes, administers justice and commands the police and the army."),
+                          ("<b>À l'extérieur</b>, il est indépendant des autres États, et leur égal en droit, quelle que soit sa taille. La Charte des Nations unies le dit dès son article 2 : l'organisation est « fondée sur le principe de l'égalité souveraine de tous ses Membres ».",
+                           "<b>Externally</b>, it is independent of other states, and their equal in law, whatever its size. The UN Charter says so in its Article 2: the organisation \"is based on the principle of the sovereign equality of all its Members\".")]),
+                ("p", ("Un État souverain peut accepter de limiter lui-même sa liberté d'action, en signant des traités ou en entrant dans une organisation comme l'{eu:Union européenne}. Qui exerce la souveraineté au nom de l'État, le peuple ou la nation ? C'est l'objet d'un prochain cours, et d'un vieux débat entre {courses:Rousseau et Sieyès}.",
+                       "A sovereign state may choose to limit its own freedom of action, by signing treaties or joining an organisation such as the {eu:European Union}. Who exercises sovereignty on the state's behalf, the people or the nation? That is the subject of a later course, and of an old debate between {courses:Rousseau and Sieyès}.")),
+                ("box", ("Ce qui fait débat", "What is debated"),
+                 ("Les juristes ne sont pas d'accord sur un point : quand un État transfère des compétences à une organisation comme l'Union européenne, perd-il une partie de sa souveraineté, ou l'exerce-t-il autrement ? Pour les uns, la souveraineté ne se partage pas ; pour les autres, consentir à ces limites est justement un acte souverain.",
+                  "Lawyers disagree on one point: when a state transfers powers to an organisation such as the European Union, does it lose part of its sovereignty, or exercise it differently? For some, sovereignty cannot be shared; for others, consenting to such limits is itself a sovereign act.")),
+            ], "src": [(("Wikipédia (anglais) : Jean Bodin", "Wikipedia: Jean Bodin"), _W + "Jean_Bodin"),
+                       (("Wikipédia (anglais) : Charte des Nations unies", "Wikipedia: Charter of the United Nations"), _W + "Charter_of_the_United_Nations")]},
+            {"id": "reconnaissance", "t": ("Un État doit-il être reconnu ?", "Does a state need to be recognised?"), "blocks": [
+                ("p", ("Quand un nouvel État apparaît, les autres choisissent de le reconnaître ou non. Deux théories s'opposent sur le rôle de cette reconnaissance.",
+                       "When a new state appears, the others choose whether or not to recognise it. Two theories disagree on what that recognition does.")),
+                ("list", [("<b>La théorie déclarative</b> : un État existe dès qu'il réunit ses éléments ; la reconnaissance ne fait que le constater. C'est la position de la convention de Montevideo : « l'existence politique de l'État est indépendante de sa reconnaissance par les autres États ».",
+                           "<b>The declarative theory</b>: a state exists as soon as it has its elements; recognition merely acknowledges it. This is the position of the Montevideo Convention: \"the political existence of the state is independent of recognition by the other states\"."),
+                          ("<b>La théorie constitutive</b> : un État n'existe en droit international que si les autres États le reconnaissent.",
+                           "<b>The constitutive theory</b>: a state only exists in international law if other states recognise it.")]),
+                ("p", ("Les fiches d'Archè donnent des exemples concrets. Le {kosovo:Kosovo} a proclamé son indépendance le 17 février 2008 : une centaine de pays le reconnaissent, mais pas la Serbie. La {palestine:Palestine} est reconnue par une large majorité des États et siège comme État observateur à l'ONU, mais n'exerce qu'un pouvoir limité sur son territoire. {taiwan:Taïwan} a sa population, son territoire et son gouvernement, mais très peu d'États le reconnaissent officiellement. Le {western-sahara:Sahara occidental}, lui, est un territoire disputé.",
+                       "Archè's profiles give concrete examples. {kosovo:Kosovo} declared independence on 17 February 2008: about a hundred countries recognise it, but Serbia does not. {palestine:Palestine} is recognised by a large majority of states and sits as an observer state at the UN, but has only limited power over its territory. {taiwan:Taiwan} has its own population, territory and government, but very few states recognise it officially. {western-sahara:Western Sahara} is a disputed territory.")),
+                ("p", ("L'{un:Organisation des Nations unies} compte 193 États membres. Y être admis est un signe fort de reconnaissance, mais ce n'est pas une condition pour être un État.",
+                       "The {un:United Nations} has 193 member states. Being admitted is a strong sign of recognition, but it is not a condition for being a state.")),
+            ], "src": [(("Wikipédia (anglais) : État souverain (théories déclarative et constitutive)", "Wikipedia: Sovereign state (declarative and constitutive theories)"), _W + "Sovereign_state"),
+                       (("Wikipédia (anglais) : déclaration d'indépendance du Kosovo", "Wikipedia: 2008 Kosovo declaration of independence"), _W + "2008_Kosovo_declaration_of_independence"),
+                       (("Wikipédia (anglais) : États membres des Nations unies", "Wikipedia: Member states of the United Nations"), _W + "Member_states_of_the_United_Nations")]},
+            {"id": "formes", "t": ("État unitaire, État fédéral, confédération", "Unitary state, federal state, confederation"), "blocks": [
+                ("p", ("Tous les États n'organisent pas le pouvoir de la même façon sur leur territoire. On distingue trois grandes formes.",
+                       "Not every state organises power across its territory in the same way. There are three main forms.")),
+                ("list", [("<b>L'État unitaire</b> : un seul centre de décision politique, une seule constitution, un seul parlement qui vote les lois pour tout le pays. Il peut confier des tâches à des collectivités locales : la {france:France} est un État unitaire dont la Constitution précise, depuis 2003, que « son organisation est décentralisée ».",
+                           "<b>The unitary state</b>: a single centre of political decision, one constitution, one parliament that passes laws for the whole country. It may hand tasks to local authorities: {france:France} is a unitary state whose Constitution has stated since 2003 that \"its organisation is decentralised\"."),
+                          ("<b>L'État fédéral</b> : le pouvoir est partagé entre l'État fédéral et des États fédérés, qui ont leur propre constitution, leur parlement et leur gouvernement. C'est le cas des {usa:États-Unis} (50 États), de l'{germany:Allemagne} (16 Länder), de la {switzerland:Suisse} depuis 1848 malgré son nom de « Confédération », et de la {belgium:Belgique} depuis 1993.",
+                           "<b>The federal state</b>: power is shared between the federal state and member states, which have their own constitution, parliament and government. This is the case of the {usa:United States} (50 states), {germany:Germany} (16 Länder), {switzerland:Switzerland} since 1848 despite being called a \"Confederation\", and {belgium:Belgium} since 1993."),
+                          ("<b>La confédération</b> : une association d'États qui restent souverains, liés par un traité, et qui décident souvent à l'unanimité. Les États-Unis l'ont été de 1781 à 1789, avant d'adopter leur Constitution fédérale.",
+                           "<b>The confederation</b>: an association of states that remain sovereign, bound by a treaty, and that often decide unanimously. The United States was one from 1781 to 1789, before adopting its federal Constitution.")]),
+                ("p", ("Entre l'État unitaire et l'État fédéral, certains pays donnent une large autonomie à leurs régions sans les rendre souveraines : on parle parfois d'État régional, comme l'{spain:Espagne} ou l'{italy:Italie}. Quant à l'{eu:Union européenne}, les juristes discutent de sa nature : elle n'est ni un État fédéral, ni une simple organisation internationale.",
+                       "Between the unitary and the federal state, some countries give their regions wide autonomy without making them sovereign: this is sometimes called a regional state, as in {spain:Spain} or {italy:Italy}. As for the {eu:European Union}, lawyers debate its nature: it is neither a federal state nor a mere international organisation.")),
+            ], "src": [(("Wikipédia (anglais) : Constitution fédérale suisse", "Wikipedia: Swiss Federal Constitution"), _W + "Swiss_Federal_Constitution"),
+                       (("Wikipédia (anglais) : institutions de la Belgique", "Wikipedia: Politics of Belgium"), _W + "Politics_of_Belgium"),
+                       (("Wikipédia (anglais) : Articles de la Confédération", "Wikipedia: Articles of Confederation"), _W + "Articles_of_Confederation")]},
+            {"id": "retenir", "t": ("À retenir", "Key points"), "blocks": [
+                ("list", [("Un État réunit une population, un territoire et un pouvoir politique organisé.", "A state brings together a population, a territory and an organised political power."),
+                          ("Il est souverain : aucun pouvoir n'est au-dessus de lui chez lui, et il est l'égal des autres États.", "It is sovereign: no power stands above it at home, and it is the equal of other states."),
+                          ("La reconnaissance par les autres États compte en pratique, mais sa valeur juridique fait débat.", "Recognition by other states matters in practice, but its legal weight is debated."),
+                          ("Un État peut être unitaire ou fédéral ; une confédération associe des États qui restent souverains.", "A state can be unitary or federal; a confederation links states that remain sovereign.")]),
+            ]},
+            {"id": "quiz", "t": ("Testez-vous", "Test yourself"), "blocks": [
+                ("quiz", [(("Quels sont les trois éléments d'un État ?", "What are the three elements of a state?"),
+                           ("Une population, un territoire et un pouvoir politique organisé.", "A population, a territory and an organised political power.")),
+                          (("La Suisse s'appelle « Confédération suisse ». Est-elle vraiment une confédération ?", "Switzerland is called the \"Swiss Confederation\". Is it really a confederation?"),
+                           ("Non. Depuis la Constitution de 1848, c'est un État fédéral : les cantons ont leurs institutions, mais ils ne sont plus souverains.", "No. Since the 1848 Constitution it has been a federal state: the cantons have their own institutions, but they are no longer sovereign.")),
+                          (("Selon la théorie déclarative, un territoire que peu de pays reconnaissent peut-il être un État ?", "Under the declarative theory, can a territory that few countries recognise be a state?"),
+                           ("Oui, s'il réunit les éléments d'un État : la reconnaissance ne fait que constater son existence.", "Yes, if it has the elements of a state: recognition merely acknowledges its existence."))]),
+            ]},
+        ],
+    },
+]

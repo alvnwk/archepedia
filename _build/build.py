@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "81"
+V = "82"
 
 
 def norm(t):
@@ -3677,6 +3677,7 @@ def courses_page(lang):
     ext = ' target="_blank" rel="noopener"'
     toc = "".join(f'<a href="#{a}">{e(r.t(b))}</a>' for a, b in (("cours", ("Les cours", "Courses")), ("textes", ("Textes fondamentaux", "Founding texts")), ("decisions", ("Grandes décisions", "Landmark decisions")), ("constitutions", ("Histoire constitutionnelle", "Constitutional history")), ("auteurs", ("Grands auteurs", "Key thinkers"))))
     tagn = dict(CO.TAGS)
+    course_cards = "".join(f'<a class="card co-c co-cc" href="{_co_url(r, c_)}"><p class="eyebrow">{r.t(("Cours", "Course"))} {c_["num"]} · {e(r.t(c_["time"]))}</p><h3>{e(r.t(c_["title"]))}</h3><p>{e(r.t(c_["summary"]))}</p><span class="co-l">{r.t(("Lire le cours", "Read the course"))} →</span></a>' for c_ in CO.COURSES)
     chips = lambda g: "".join(f'<span class="ar-tag">{e(r.t(tagn[k]))}</span>' for k in g.split())
     texts = "".join(f'<article class="card co-c" data-tags="{g}"><p class="eyebrow">{e(r.t(d))}</p><h3>{e(r.t(t))}</h3><p>{e(r.t(x))}</p><div class="co-tg">{chips(g)}</div><a class="co-l" href="{e(u)}"{ext}>{r.t(("Lire le texte", "Read the text"))} · {e(r.t(lb))}</a></article>' for t, d, x, (lb, u), g in CO.TEXTS)
     decs = "".join(f'<article class="card co-c" data-tags="{g}"><p class="eyebrow">{e(r.t(j))} · {e(r.t(d))}</p><h3>{e(r.t(n) if isinstance(n, tuple) else n)}</h3><p>{e(r.t(x))}</p><div class="co-tg">{chips(g)}</div><a class="co-l" href="{e(u)}"{ext}>{r.t(("Source", "Source"))}</a></article>' for j, d, n, x, u, g in CO.DECISIONS)
@@ -3714,7 +3715,8 @@ def courses_page(lang):
 <main>
 <section class="s" id="cours"><div class="wrap">
   <h2 class="t">{r.t(("Les cours", "The courses"))}</h2>
-  <div class="callout">{r.t(("Les premiers cours sont en préparation. En attendant, les définitions essentielles sont dans ", "The first courses are being prepared. In the meantime, the key definitions are in "))}<a href="{r.url("understand")}">{r.t(("Les notions expliquées", "Key ideas explained"))}</a>.</div>
+  <div class="grid3">{course_cards}</div>
+  <p class="empty">{r.t(("D'autres cours sont en préparation. Les définitions essentielles sont aussi dans ", "More courses are being prepared. Key definitions are also in "))}<a href="{r.url("understand")}">{r.t(("Les notions expliquées", "Key ideas explained"))}</a>.</p>
 </div></section>
 <section class="s alt" id="textes" data-cosec><div class="wrap">
   <h2 class="t">{r.t(("Les textes fondamentaux", "Founding texts"))}</h2>
@@ -3762,6 +3764,80 @@ def courses_page(lang):
     o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
     return path, "".join(o)
 
+
+
+def _co_txt(r, t):
+    """Texte d'un cours : échappé, gras <b>, et liens {clé:libellé} vers les pages d'Archè."""
+    import re as _r
+    return _r.sub(r"\{([a-z-]+):([^}]+)\}", lambda m: f'<a href="{r.url(m.group(1)) + ("#auteurs" if m.group(1) == "courses" else "")}">{m.group(2)}</a>', _rich(r.t(t)))
+
+
+def _co_url(r, c):
+    return r.url("courses") + r.t(c["slug"]) + "/"
+
+
+def course_page(c, lang):
+    import c_cours as CO
+    r = R(lang)
+    ro = R("en" if lang == "fr" else "fr")
+    path, alt = _co_url(r, c), _co_url(ro, c)
+    home = "/fr/" if lang == "fr" else "/"
+    idx = r.url("courses")
+    name = r.t(("Cours", "Course")) + f" {c['num']}"
+    title = f"{name} : {r.t(c['title'])} · Archè"
+    desc = r.t(c["summary"])
+    secs, allsrc = [], []
+    for sec in c["sections"]:
+        src = sec.get("src", [])
+        allsrc += [x for x in src if x not in allsrc]
+        out = []
+        for b in sec["blocks"]:
+            if b[0] == "p":
+                out.append(f'<p class="ar-p">{_co_txt(r, b[1])}</p>')
+            elif b[0] == "list":
+                out.append('<ul class="ar-ul">' + "".join(f"<li>{_co_txt(r, x)}</li>" for x in b[1]) + "</ul>")
+            elif b[0] == "box":
+                out.append(f'<aside class="ar-box"><p class="eyebrow">{e(r.t(b[1]))}</p><p>{_co_txt(r, b[2])}</p></aside>')
+            elif b[0] == "quiz":
+                out.append('<div class="co-quiz">' + "".join(f'<details class="co-q"><summary><span>{i}</span>{_co_txt(r, q)}</summary><p>{_co_txt(r, a_)}</p></details>' for i, (q, a_) in enumerate(b[1], 1)) + "</div>")
+        sl = (f'<p class="src">Sources : ' + ", ".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(r.t(t))}</a>' for t, u in src) + ".</p>") if src else ""
+        secs.append(f'<section class="s" id="{sec["id"]}"><div class="wrap">\n  <h2 class="t">{e(r.t(sec["t"]))}</h2>\n  {"".join(out)}\n  {sl}\n</div></section>\n')
+    i = CO.COURSES.index(c)
+    prv = CO.COURSES[i - 1] if i > 0 else None
+    nxt = CO.COURSES[i + 1] if i + 1 < len(CO.COURSES) else None
+    nav = '<nav class="co-nav" aria-label="' + r.t(("Cours précédent et suivant", "Previous and next course")) + '">'
+    nav += (f'<a href="{_co_url(r, prv)}">← {r.t(("Cours", "Course"))} {prv["num"]} : {e(r.t(prv["title"]))}</a>' if prv else f'<a href="{idx}">← {r.t(("Tous les cours", "All courses"))}</a>')
+    nav += (f'<a href="{_co_url(r, nxt)}">{r.t(("Cours", "Course"))} {nxt["num"]} : {e(r.t(nxt["title"]))} →</a>' if nxt else f'<span>{r.t(("Le cours suivant est en préparation.", "The next course is being prepared."))}</span>')
+    nav += "</nav>"
+    srcs = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(r.t(lab))}</a></li>' for lab, u in allsrc)
+    secs.append(f"""<section class="s" id="sources"><div class="wrap">
+  <h2 class="t">Sources</h2>
+  <ul class="ar-srcl">{srcs}</ul>
+  <p class="ar-p">{r.t(("Cours rédigé par Archè à partir de sources publiques. Quand les juristes ne sont pas d'accord, les différentes positions sont présentées sans trancher.", "Course written by Archè from public sources. Where lawyers disagree, the different positions are presented without taking sides."))}</p>
+  {nav}
+</div></section>
+""")
+    toc = "".join(f'<a href="#{s_["id"]}">{e(r.t(s_["t"]))}</a>' for s_ in c["sections"]) + '<a href="#sources">Sources</a>'
+    ld = [crumbs_ld([("Archè", home), (r.t(("Cours", "Courses")), idx), (r.t(c["title"]), path)]),
+          {"@type": "LearningResource", "name": r.t(c["title"]), "description": desc, "inLanguage": lang, "url": SITE + path, "publisher": PUBLISHER, "timeRequired": "PT10M"}]
+    hd = head(r, title, desc, path, alt, ld=ld).replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">', 1)
+    o = [hd, header(r, "", alt, name)]
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap">
+    <p class="crumb"><a href="{home}">Archè</a> / <a href="{idx}">{r.t(("Cours", "Courses"))}</a></p>
+    <p class="ar-meta"><span>{name} · {r.t(("Lecture", "Reading time"))} : {e(r.t(c["time"]))}</span><span>{r.t(("Mis à jour le ", "Updated on "))}{e(r.t(c["updated"]))}</span></p>
+    <h1 class="t ar-h1">{e(r.t(c["title"]))}</h1>
+    <p class="lead">{e(desc)}</p>
+    <div class="tools"><button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
+  </div>
+</div>
+<nav class="secnav" aria-label="Sections"><div class="wrap">{toc}</div></nav>
+<main>
+{"".join(secs)}</main>
+""")
+    o.append(footer(r))
+    o.append(f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
+    return path, "".join(o)
 
 # ---------------------------------------------------------------------------
 # Méthode et neutralité (/fr/methode/, /method/) : comment Archè choisit ses sources, vérifie, écrit et corrige.
@@ -4281,6 +4357,9 @@ def main():
         write(*legal_page(lang))
         write(*method_page(lang))
         write(*courses_page(lang))
+        import c_cours as _CO
+        for _c in _CO.COURSES:
+            write(*course_page(_c, lang))
         write(*understand_page(lang))
         write(*articles_index_page(lang))
         for art in AR.ARTICLES:
