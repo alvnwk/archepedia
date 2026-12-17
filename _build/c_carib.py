@@ -367,29 +367,30 @@ TT = {
 
 DM = {
     "name": ("Dominique", "Dominica"),
-    "date": D16,
+    "date": ("17 décembre 2026", "17 December 2026"),
     "region": CAR,
-    "desc": ("La vie politique dominiquaise en clair : le Premier ministre Roosevelt Skerrit, le Parti travailliste de la Dominique, les élections anticipées du 16 décembre 2026 et les enjeux. Archè, une création Nova Civic.",
-             "Dominica politics explained: Prime Minister Roosevelt Skerrit, the Dominica Labour Party, the snap election of 16 December 2026 and the issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique dominiquaise en clair : le Premier ministre Roosevelt Skerrit, le Parti travailliste de la Dominique, sa victoire aux élections anticipées du 16 décembre 2026 et les enjeux. Archè, une création Nova Civic.",
+             "Dominica politics explained: Prime Minister Roosevelt Skerrit, the Dominica Labour Party, its win in the snap election of 16 December 2026 and the issues. Archè, a Nova Civic creation."),
     "flag": ["#006b3f", "#fcd116", "#d41c30"],
-    "lead": ("La Dominique, île volcanique des Petites Antilles, est une république parlementaire. Roosevelt Skerrit, du Parti travailliste de la Dominique, dirige le gouvernement depuis 2004. Il a convoqué des élections anticipées pour le 16 décembre 2026, plus d'un an avant l'échéance ; les résultats sont attendus. En 2022, les deux principaux partis d'opposition avaient boycotté le scrutin.",
-             "Dominica, a volcanic island in the Lesser Antilles, is a parliamentary republic. Roosevelt Skerrit of the Dominica Labour Party has led the government since 2004. He called a snap election for 16 December 2026, more than a year early; results are awaited. In 2022 the two main opposition parties boycotted the vote."),
+    "lead": ("La Dominique, île volcanique des Petites Antilles, est une république parlementaire. Roosevelt Skerrit, du Parti travailliste de la Dominique, dirige le gouvernement depuis 2004. Aux élections anticipées du 16 décembre 2026, son parti a remporté 16 des 21 sièges élus avec environ 58 % des voix. L'opposition, qui avait boycotté le scrutin de 2022, fait son retour au Parlement avec 4 sièges pour le Parti uni des travailleurs et un élu indépendant.",
+             "Dominica, a volcanic island in the Lesser Antilles, is a parliamentary republic. Roosevelt Skerrit of the Dominica Labour Party has led the government since 2004. In the snap election of 16 December 2026 his party won 16 of the 21 elected seats with about 58% of the vote. The opposition, which boycotted the 2022 vote, returns to parliament with 4 seats for the United Workers' Party and one independent."),
     "facts": [
         (("Régime", "System"), ("République parlementaire", "Parliamentary republic"), ("Constitution de 1978", "1978 constitution")),
         (("Présidente", "President"), ("Sylvanie Burton", "Sylvanie Burton"), ("Depuis 2023 ; première présidente d'origine kalinago", "Since 2023; the first Kalinago president")),
         (("Premier ministre", "Prime Minister"), ("Roosevelt Skerrit (DLP)", "Roosevelt Skerrit (DLP)"), ("Depuis le 8 janvier 2004", "Since 8 January 2004")),
-        (("Parlement", "Parliament"), ("Chambre d'assemblée (21 élus et 9 sénateurs)", "House of Assembly (21 elected and 9 senators)"), ("DLP : 19 sièges en 2022", "DLP: 19 seats in 2022")),
-        (("Élections", "Elections"), ("16 décembre 2026", "16 December 2026"), ("Législatives anticipées", "Snap general election")),
+        (("Parlement", "Parliament"), ("Chambre d'assemblée (21 élus et 9 sénateurs)", "House of Assembly (21 elected and 9 senators)"), ("DLP : 16 sièges élus sur 21", "DLP: 16 of 21 elected seats")),
+        (("Dernière élection", "Last election"), ("16 décembre 2026", "16 December 2026"), ("Législatives anticipées ; participation 80,3 %", "Snap general election; turnout 80.3%")),
         (("Capitale", "Capital"), ("Roseau", "Roseau"), ("Environ 72 000 habitants", "About 72,000 people")),
     ],
-    "sections": secs("parlement", "lexique"),
+    "sections": S,
     "agenda": {
-        "next": [{"d": ("16 décembre 2026", "16 December 2026"), "h": ("Élections législatives anticipées", "Snap general election"), "p": ("Vote annoncé le 18 novembre ; candidatures déposées le 30 novembre. Observateurs du Commonwealth et de l'OEA présents.", "Vote announced on 18 November; nominations filed on 30 November. Commonwealth and OAS observers present.")}],
-        "next_src": [("Jamaica Gleaner, 18 novembre 2026", "https://jamaica-gleaner.com/article/world-news/20261118/pm-names-december-16-date-general-election-dominica"), ("Caribbean National Weekly", "https://www.caribbeannationalweekly.com/posts/dominica-pm-roosevelt-skerrit-calls-early-general-election-for-december-16")],
+        "next": [{"d": ("Au plus tard en 2031", "By 2031"), "h": ("Élections générales", "General election"), "p": ("La législature dure au plus cinq ans à compter de la première séance.", "Parliament sits for at most five years from its first sitting.")}],
+        "next_src": [("IDEA", "https://www.idea.int/country-info/DM")],
         "news": [
+            {"d": ("16 décembre 2026", "16 December 2026"), "h": ("Skerrit reconduit, l'opposition de retour", "Skerrit returned, the opposition is back"), "p": ("Le Parti travailliste gagne 16 des 21 sièges élus (19 en 2022), avec 58,2 % des voix. Le Parti uni des travailleurs en obtient 4, dont celui de son chef Thomson Fontaine, avec 32,3 %. L'indépendant Gregor Nassief l'emporte à Mahaut. Participation : 80,3 %.", "The Labour Party wins 16 of the 21 elected seats (19 in 2022) with 58.2% of the vote. The United Workers' Party takes 4, including that of its leader Thomson Fontaine, with 32.3%. Independent Gregor Nassief wins Mahaut. Turnout: 80.3%."), "hot": True},
             {"d": ("18 novembre 2026", "18 November 2026"), "h": ("Élections anticipées convoquées", "Snap election called"), "p": ("Roosevelt Skerrit demande la dissolution du Parlement et sollicite un nouveau mandat de cinq ans.", "Roosevelt Skerrit asks for parliament to be dissolved and seeks a new five-year term."), "hot": True},
         ],
-        "src": [("Jamaica Gleaner", "https://jamaica-gleaner.com/article/world-news/20261118/pm-names-december-16-date-general-election-dominica")],
+        "src": [("Reuters, 16 décembre 2026", "https://www.reuters.com/world/americas/dominica-heads-polls-skerrit-looks-extend-22-year-premiership-2026-12-16/"), ("Bureau électoral de la Dominique", "https://results2026.electoraloffice.gov.dm/"), ("Wikipédia, élections de 2026", "https://en.wikipedia.org/wiki/2026_Dominican_general_election"), ("Jamaica Gleaner", "https://jamaica-gleaner.com/article/world-news/20261118/pm-names-december-16-date-general-election-dominica")],
     },
     "regime": {
         "intro": ("Une république parlementaire à une chambre.", "A single-chamber parliamentary republic."),
@@ -405,7 +406,7 @@ DM = {
         "intro": GOV_I,
         "people": [
             {"role": ("Premier ministre", "Prime Minister"), "name": "Roosevelt Skerrit", "photo": "Roosevelt Skerrit",
-             "text": ("Devenu Premier ministre à 31 ans en 2004, il a gagné toutes les élections depuis.", "Became prime minister at 31 in 2004 and has won every election since."),
+             "text": ("Devenu Premier ministre à 31 ans en 2004, il a gagné toutes les élections depuis, dont celle du 16 décembre 2026.", "Became prime minister at 31 in 2004 and has won every election since, including that of 16 December 2026."),
              "facts": [(("En fonction depuis", "In office since"), ("8 janvier 2004", "8 January 2004"))]},
         ],
         "src": [("Gouvernement de la Dominique", "https://www.news.gov.dm/")],
@@ -414,10 +415,21 @@ DM = {
         "intro": ("Un parti dominant.", "One dominant party."),
         "list": [
             (("Parti travailliste de la Dominique", "Dominica Labour Party"), "DLP", ("Centre gauche", "Centre-left"), ("Au pouvoir depuis 2000.", "In power since 2000.")),
-            (("Parti uni des travailleurs", "United Workers' Party"), "UWP", ("Centre droit", "Centre-right"), ("Principale opposition.", "The main opposition.")),
+            (("Parti uni des travailleurs", "United Workers' Party"), "UWP", ("Centre droit", "Centre-right"), ("Principale opposition, dirigée par Thomson Fontaine ; 4 sièges en 2026 après avoir boycotté le scrutin de 2022.", "The main opposition, led by Thomson Fontaine; 4 seats in 2026 after boycotting the 2022 vote.")),
         ],
-        "src": [("Wikipédia, élections de 2022", "https://en.wikipedia.org/wiki/2022_Dominican_general_election")],
+        "src": [("Wikipédia, élections de 2026", "https://en.wikipedia.org/wiki/2026_Dominican_general_election")],
     },
+    "elections": {
+        "intro": ("Le dernier scrutin.", "The latest vote."),
+        "list": [
+            {"k": ("Législatives anticipées, 16 décembre 2026", "Snap general election, 16 December 2026"), "h": ("Victoire du DLP", "DLP victory"), "p": ("Part des voix. Sièges : DLP 16, UWP 4, indépendant 1 (sur 21 élus). Participation : 80,3 % (30 820 votants sur 38 400 inscrits).", "Share of the vote. Seats: DLP 16, UWP 4, independent 1 (of 21 elected). Turnout: 80.3% (30,820 voters out of 38,400 registered)."),
+             "bars": [("DLP", 58.18), ("UWP", 32.29), (("Indépendants", "Independents"), 6.12), ("UPP", 3.37)], "aria": ("Voix en 2026", "Votes in 2026"),
+             "src": [("Bureau électoral", "https://results2026.electoraloffice.gov.dm/"), ("Wikipédia", "https://en.wikipedia.org/wiki/2026_Dominican_general_election")]},
+        ],
+    },
+    "parl": {"chambers": [
+        {'name': ("Chambre d'assemblée", 'House of Assembly'), 'meta': ('Élue le 16 décembre 2026', 'Elected on 16 December 2026'), 'rows': 3, 'maj': 11, 'groups': [['DLP', ('Parti travailliste de la Dominique', 'Dominica Labour Party'), 16, '#d7282f'], ['Ind.', ('Indépendant', 'Independent'), 1, '#a7a9ac'], ['UWP', ('Parti uni des travailleurs', "United Workers' Party"), 4, '#2e8b57']], 'note': ("Les 21 élus seulement ; les 9 sénateurs, nommés ou choisis par la Chambre, ne sont pas représentés ici.", 'The 21 elected members only; the 9 senators, appointed or chosen by the House, are not shown here.'), 'src': [('Wikipédia', 'https://en.wikipedia.org/wiki/2026_Dominican_general_election')]},
+    ]},
     "issues": {
         "intro": ISSUES_I,
         "list": [

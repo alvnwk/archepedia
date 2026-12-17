@@ -1,0 +1,366 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Archè//archepedia.eu//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Archè · élections
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:89261cc4377e204c8a5ccf5c960f5ef5@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Japon : Élection du gouverneur de Saga
+DESCRIPTION:Suivie le 27 décembre de celle de Miyazaki.\n\nSource et conte
+ xte : https://archepedia.eu/fr/japon/#agenda
+URL:https://archepedia.eu/fr/japon/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c198a7c489c58f49b801dec733faad88@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Serbie : Élection présidentielle
+DESCRIPTION:La Liste étudiante soutient l'universitaire Radomir Saičić \
+ ; second tour deux semaines plus tard si personne n'a la majorité.\n\nSou
+ rce et contexte : https://archepedia.eu/fr/serbie/#agenda
+URL:https://archepedia.eu/fr/serbie/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4268250e234e639dd5ca1c35a6402f26@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Nigeria : Présidentielle et élections à l'Assemblée nationale
+DESCRIPTION:18 candidats à la présidence\, dont Bola Tinubu (APC)\, Atiku
+  Abubakar (ADC)\, Peter Obi (NDC) et Sandy Onor (PDP). Pour gagner au prem
+ ier tour\, il faut arriver en tête et obtenir au moins 25 % des voix dans
+  deux tiers des États.\n\nSource et contexte : https://archepedia.eu/fr/n
+ igeria/#agenda
+URL:https://archepedia.eu/fr/nigeria/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6180ea9c4efb5b8ae4be9262c0ce496b@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Guatemala : Convocation des élections
+DESCRIPTION:Date prévue par le calendrier préliminaire du Tribunal suprê
+ me électoral.\n\nSource et contexte : https://archepedia.eu/fr/guatemala/
+ #agenda
+URL:https://archepedia.eu/fr/guatemala/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:48c1d2a9f794ad4997461f553c43c77e@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Kirghizistan : Élection présidentielle
+DESCRIPTION:Sadyr Japarov brigue un second mandat de six ans \; onze person
+ nes ont déposé une candidature\, qui doit être validée par 30 000 sign
+ atures.\n\nSource et contexte : https://archepedia.eu/fr/kirghizistan/#age
+ nda
+URL:https://archepedia.eu/fr/kirghizistan/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:178398cf55f607c8629b7418ef64340a@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Allemagne : Élection du président fédéral
+DESCRIPTION:L'Assemblée fédérale (1 260 membres : les 630 députés et a
+ utant de délégués des Länder) élit le successeur de Frank-Walter Stei
+ nmeier\, qui ne peut pas se représenter.\n\nSource et contexte : https://
+ archepedia.eu/fr/allemagne/#agenda
+URL:https://archepedia.eu/fr/allemagne/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7052190e4a6b630b6c5b2f66f7fcd6e8@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Nigeria : Élections des gouverneurs et des assemblées d'État
+DESCRIPTION:Dans la plupart des 36 États.\n\nSource et contexte : https://
+ archepedia.eu/fr/nigeria/#agenda
+URL:https://archepedia.eu/fr/nigeria/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:036b7cc77ec1668ba19831099cc3aa7c@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Cameroun : Législatives et municipales
+DESCRIPTION:Convoquées par décret du 9 novembre 2026 \; Elections Cameroo
+ n a publié les listes de candidats le 8 décembre.\n\nSource et contexte 
+ : https://archepedia.eu/fr/cameroun/#agenda
+URL:https://archepedia.eu/fr/cameroun/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea62ef846db71ecd1fe054595773e19f@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Libye : Présidentielle et législatives
+DESCRIPTION:Date retenue par la feuille de route signée en juin 2026 par l
+ es chefs de la Chambre des représentants\, du Conseil présidentiel et du
+  Haut Conseil d'État. Sa tenue dépend d'un accord sur les lois électora
+ les et sur un gouvernement unifié.\n\nSource et contexte : https://archep
+ edia.eu/fr/libye/#agenda
+URL:https://archepedia.eu/fr/libye/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bdae17049d69688424a400185687de08@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Salvador : Élections générales
+DESCRIPTION:Un seul tour depuis la réforme de 2025 \; le mandat président
+ iel en cours s'achève le 1er juin 2027 au lieu de 2029. L'élu gouvernera
+  jusqu'en 2033.\n\nSource et contexte : https://archepedia.eu/fr/salvador/
+ #agenda
+URL:https://archepedia.eu/fr/salvador/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:918632d806a03d16751e709c8b404b71@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Estonie : Élections législatives
+DESCRIPTION:Le vote en ligne ouvre plusieurs jours avant le scrutin.\n\nSou
+ rce et contexte : https://archepedia.eu/fr/estonie/#agenda
+URL:https://archepedia.eu/fr/estonie/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eae096b59d88f792b5e30610bc9ca9ac@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Finlande : Élections législatives
+DESCRIPTION:Les 200 sièges de l'Eduskunta sont renouvelés.\n\nSource et c
+ ontexte : https://archepedia.eu/fr/finlande/#agenda
+URL:https://archepedia.eu/fr/finlande/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52c8b8301014c482017774676ab7e395@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:France : Présidentielle\, premier tour
+DESCRIPTION:Emmanuel Macron ne peut pas se représenter.\n\nSource et conte
+ xte : https://archepedia.eu/fr/france/#agenda
+URL:https://archepedia.eu/fr/france/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a56d21da34dba2b98b7860b68a010b6@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:France : Présidentielle\, second tour
+DESCRIPTION:Entre les deux candidats arrivés en tête.\n\nSource et contex
+ te : https://archepedia.eu/fr/france/#agenda
+URL:https://archepedia.eu/fr/france/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c961b3dc32a774d3c73541792475bbd7@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Nigeria : Investiture présidentielle
+DESCRIPTION:Fin du premier mandat de Bola Tinubu.\n\nSource et contexte : h
+ ttps://archepedia.eu/fr/nigeria/#agenda
+URL:https://archepedia.eu/fr/nigeria/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0e70fa1c9619d94a1f613a7dc8eaadd8@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Andorre : Élections au Conseil général
+DESCRIPTION:Xavier Espot\, limité à deux mandats\, ne peut pas se représ
+ enter comme chef du gouvernement.\n\nSource et contexte : https://archeped
+ ia.eu/fr/andorre/#agenda
+URL:https://archepedia.eu/fr/andorre/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0452d276e8e5a517feae6b76368b6572@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Guatemala : Élections générales
+DESCRIPTION:Présidence\, Congrès et mairies \; second tour présidentiel 
+ le 22 août 2027. Le nouveau président entrera en fonction le 14 janvier 
+ 2028.\n\nSource et contexte : https://archepedia.eu/fr/guatemala/#agenda
+URL:https://archepedia.eu/fr/guatemala/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b947f1b62b448a57c588c29fa14a54e1@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Monténégro : Élections législatives
+DESCRIPTION:Les 81 sièges sont renouvelés.\n\nSource et contexte : https:
+ //archepedia.eu/fr/montenegro/#agenda
+URL:https://archepedia.eu/fr/montenegro/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b300b29b6c1a6e86894b1d197a7dc85f@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Haïti : Premier tour des élections générales
+DESCRIPTION:Présidentielle\, législatives et sénatoriales\, les premièr
+ es depuis 2016.\n\nSource et contexte : https://archepedia.eu/fr/haiti/#ag
+ enda
+URL:https://archepedia.eu/fr/haiti/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cf2c80293838519f4c623745aa49ad4b@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Kenya : Élections générales
+DESCRIPTION:Président\, députés\, sénateurs\, gouverneurs\, représenta
+ ntes des femmes et élus de comté. William Ruto brigue un second mandat \
+ ; l'opposition unie n'a pas encore désigné de candidat commun.\n\nSource
+  et contexte : https://archepedia.eu/fr/kenya/#agenda
+URL:https://archepedia.eu/fr/kenya/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab9ba58cbb78953536fb94539df02c6f@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Palestine : Élections présidentielle et législatives
+DESCRIPTION:Annoncées par Mahmoud Abbas \; il n'y a pas eu d'élection nat
+ ionale depuis 2006.\n\nSource et contexte : https://archepedia.eu/fr/pales
+ tine/#agenda
+URL:https://archepedia.eu/fr/palestine/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:334a4406a59bb25922641530318f888b@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:Haïti : Second tour et élections locales
+DESCRIPTION:Le nouveau président doit entrer en fonction le 7 février 202
+ 8.\n\nSource et contexte : https://archepedia.eu/fr/haiti/#agenda
+URL:https://archepedia.eu/fr/haiti/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9cd415882a599ca8d6418c3d7519e03a@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Suisse : Élections fédérales
+DESCRIPTION:Renouvellement des deux chambres.\n\nSource et contexte : https
+ ://archepedia.eu/fr/suisse/#agenda
+URL:https://archepedia.eu/fr/suisse/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0aeb8cd1d0cb6b82d87ce45c143b2580@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20280507
+DTEND;VALUE=DATE:20280508
+SUMMARY:Turquie : Présidentielle et législatives
+DESCRIPTION:Le même jour\, avec un éventuel second tour présidentiel deu
+ x semaines plus tard.\n\nSource et contexte : https://archepedia.eu/fr/tur
+ quie/#agenda
+URL:https://archepedia.eu/fr/turquie/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3383c1a3b6e647cf64375ba0a5ebda2f@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20281008
+DTEND;VALUE=DATE:20281009
+SUMMARY:Lituanie : Élections législatives
+DESCRIPTION:Premier tour \; second tour dans les circonscriptions deux sema
+ ines plus tard.\n\nSource et contexte : https://archepedia.eu/fr/lituanie/
+ #agenda
+URL:https://archepedia.eu/fr/lituanie/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7cbc18b452b48ebf6b14f23b9e09b9f@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20281107
+DTEND;VALUE=DATE:20281108
+SUMMARY:États-Unis : Élection présidentielle
+DESCRIPTION:Avec toute la Chambre et un tiers du Sénat. Le 22e amendement 
+ interdit à Donald Trump un troisième mandat.\n\nSource et contexte : htt
+ ps://archepedia.eu/fr/etats-unis/#agenda
+URL:https://archepedia.eu/fr/etats-unis/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:13d8a4ec6802e813561f796a417bbc42@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20281207
+DTEND;VALUE=DATE:20281208
+SUMMARY:Ghana : Élections générales
+DESCRIPTION:Président et députés. John Mahama\, qui a déjà fait deux m
+ andats (dont un incomplet)\, ne peut pas se représenter.\n\nSource et con
+ texte : https://archepedia.eu/fr/ghana/#agenda
+URL:https://archepedia.eu/fr/ghana/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:472b44b95c7155d3828f4646ba6f0b1b@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290325
+DTEND;VALUE=DATE:20290326
+SUMMARY:Allemagne : Élections fédérales
+DESCRIPTION:Pour élire le 22e Bundestag\, sauf dissolution anticipée.\n\n
+ Source et contexte : https://archepedia.eu/fr/allemagne/#agenda
+URL:https://archepedia.eu/fr/allemagne/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e9ec5c70dfcd080689887d3d45bf9225@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20290815
+DTEND;VALUE=DATE:20290816
+SUMMARY:Royaume-Uni : Élections générales
+DESCRIPTION:Le Premier ministre peut demander une dissolution anticipée au
+  roi à tout moment.\n\nSource et contexte : https://archepedia.eu/fr/roya
+ ume-uni/#agenda
+URL:https://archepedia.eu/fr/royaume-uni/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:852aa5b2e781f238a4b0d82b51920b74@archepedia.eu
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20300908
+DTEND;VALUE=DATE:20300909
+SUMMARY:Suède : Élections législatives
+DESCRIPTION:Riksdag\, conseils régionaux et municipaux sont élus le même
+  jour.\n\nSource et contexte : https://archepedia.eu/fr/suede/#agenda
+URL:https://archepedia.eu/fr/suede/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

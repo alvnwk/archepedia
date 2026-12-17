@@ -92,6 +92,13 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/articles/elections-2027/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/elections-2027/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/elections-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/elections-2027/"/>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/articles/eu-budget-2028-2034/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/budget-ue-2028-2034/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/eu-budget-2028-2034/"/>
@@ -566,6 +573,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/eu-budget-2028-2034/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/eu-budget-2028-2034/"/>
     <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/articles/elections-2027/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/elections-2027/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/elections-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/elections-2027/"/>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/articles/</loc>

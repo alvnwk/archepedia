@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "75"
+V = "76"
 
 
 def norm(t):
@@ -832,11 +832,13 @@ def compare_page(lang):
         rows += f"<tr><th scope=\"row\">{e(r.t(rl))}</th>{cells}</tr>"
     minis = ""
     for k in keys:
-        m = C.CMP[k]["stack"]
+        m = C.CMP[k].get("stack")
+        if not m:
+            continue
         tot = sum(n for _, n, _ in m["items"])
         s = "".join(f'<span style="flex:{n};background:{c}" title="{e(r.t(l))} {n}"></span>' for l, n, c in m["items"])
         lg = ", ".join(f"{r.t(l)} {n}" for l, n, _ in m["items"][:4])
-        minis += f'<div class="mini"><h4><a href="{r.url(k)}" style="color:inherit">{e(r.t(C.CMP[k]["name"]))}</a></h4><p>{e(r.t(m["h"]))} · {tot} {ui(r, "seats")}</p><div class="stack" role="img" aria-label="{e(lg)}">{s}</div><p>{e(lg)}…</p></div>'
+        minis += f'<div class="mini" data-k="{k}"><h4><a href="{r.url(k)}" style="color:inherit">{e(r.t(C.CMP[k]["name"]))}</a></h4><p>{e(r.t(m["h"]))} · {tot} {ui(r, "seats")}</p><div class="stack" role="img" aria-label="{e(lg)}">{s}</div><p>{e(lg)}…</p></div>'
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / {r.t(('Comparer', 'Compare'))}</p>
@@ -849,21 +851,21 @@ def compare_page(lang):
 <main>
 <section class="s"><div class="wrap">
   <h2 class="t">{r.t(('Côte à côte', 'Side by side'))}</h2>
-  <p class="intro">{r.t(("Choisissez les pays à afficher. Faites défiler le tableau horizontalement sur téléphone.", "Pick the countries to show. Scroll the table sideways on a phone."))}</p>
+  <p class="intro">{r.t(("Choisissez les pays à afficher. Faites défiler le tableau horizontalement sur téléphone. Un tiret (—) signale une information que la fiche ne résume pas encore : la fiche complète du pays la détaille souvent.", "Pick the countries to show. Scroll the table sideways on a phone. A dash (—) marks information the profile does not yet summarise: the full country profile often covers it."))}</p>
   <div class="seek"><label for="cq" class="vh">{r.t(("Filtrer la liste des pays", "Filter the list of countries"))}</label><input type="search" id="cq" autocomplete="off" placeholder="{r.t(("Filtrer les pays…", "Filter countries…"))}"></div>
   <div class="chips" role="group" aria-label="{r.t(("Pays affichés", "Countries shown"))}">{chips}</div>
   <div class="tblw"><table class="cmp"><thead><tr><th></th>{th}</tr></thead><tbody>{rows}</tbody></table></div>
 </div></section>
 <section class="s"><div class="wrap">
   <h2 class="t">{r.t(('La chambre basse en un coup d’œil', 'The lower house at a glance'))}</h2>
-  <p class="intro">{r.t(("Composition actuelle de la chambre élue directement (pour l'UE : le Parlement européen), par groupe, de gauche à droite à titre indicatif.", "Current make-up of the directly elected chamber (for the EU: the European Parliament), by group, from left to right as a rough guide."))}</p>
+  <p class="intro">{r.t(("Composition actuelle de la chambre élue directement (pour l'UE : le Parlement européen), par groupe, de gauche à droite à titre indicatif, pour les pays choisis plus haut.", "Current make-up of the directly elected chamber (for the EU: the European Parliament), by group, from left to right as a rough guide, for the countries picked above."))}</p>
   <div class="minis">{minis}</div>
   <p class="src">{r.t(("Sources : les fiches de chaque pays, où chaque chiffre est sourcé.", "Sources: each country profile, where every figure is sourced."))}</p>
 </div></section>
 </main>
 """)
     o.append(footer(r))
-    o.append(f'<script src="/arche.js?v={V}"></script>\n<script>(function(){{var b=[].slice.call(document.querySelectorAll(".chip"));function u(){{var on={{}};b.forEach(function(x){{on[x.dataset.k]=x.getAttribute("aria-pressed")==="true"}});[].forEach.call(document.querySelectorAll(".cmp [data-k]"),function(c){{c.hidden=!on[c.dataset.k]}})}}b.forEach(function(x){{x.addEventListener("click",function(){{x.setAttribute("aria-pressed",x.getAttribute("aria-pressed")==="true"?"false":"true");u()}})}});var cq=document.getElementById("cq");function f(){{var v=cq.value.trim().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase();b.forEach(function(x){{x.hidden=!!v&&x.dataset.q.indexOf(v)<0&&x.getAttribute("aria-pressed")!=="true"}})}}cq.addEventListener("input",f);u()}})()</script>\n</body>\n</html>\n')
+    o.append(f'<script src="/arche.js?v={V}"></script>\n<script>(function(){{var b=[].slice.call(document.querySelectorAll(".chip"));function u(){{var on={{}};b.forEach(function(x){{on[x.dataset.k]=x.getAttribute("aria-pressed")==="true"}});[].forEach.call(document.querySelectorAll(".cmp [data-k],.minis [data-k]"),function(c){{c.hidden=!on[c.dataset.k]}})}}b.forEach(function(x){{x.addEventListener("click",function(){{x.setAttribute("aria-pressed",x.getAttribute("aria-pressed")==="true"?"false":"true");u()}})}});var cq=document.getElementById("cq");function f(){{var v=cq.value.trim().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase();b.forEach(function(x){{x.hidden=!!v&&x.dataset.q.indexOf(v)<0&&x.getAttribute("aria-pressed")!=="true"}})}}cq.addEventListener("input",f);u()}})()</script>\n</body>\n</html>\n')
     return path, "".join(o)
 
 
@@ -1031,7 +1033,7 @@ _MONTHS = {m: i + 1 for i, m in enumerate(["january", "february", "march", "apri
 _MONTHS.update({m: i + 1 for i, m in enumerate(["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"])})
 _SEASON = {"early": (2, 0), "début": (2, 0), "spring": (4, 0), "printemps": (4, 0), "mid": (6, 30), "summer": (7, 0), "été": (7, 0), "second half": (9, 0),
            "second semestre": (9, 0), "autumn": (10, 0), "automne": (10, 0), "late": (11, 0), "fin": (11, 0)}
-_ELEC = _re.compile(r"election|élection|referendum|référendum|primar|run-off|round|tour\b|caucus|présidentielle|législatives|européennes|sénatoriales|régionales|municipales|départementales|\bpolls\b|scrutin|vote populaire|votation|popular vote", _re.I)
+_ELEC = _re.compile(r"election|élection|referendum|référendum|primar|run-off|\bround\b|\btour\b|caucus|présidentielle|législatives|européennes|sénatoriales|régionales|municipales|départementales|\bpolls\b|scrutin|vote populaire|votation|popular vote", _re.I)
 
 
 def date_key(s):
@@ -1169,6 +1171,8 @@ def calendar_page(lang):
     <h1 class="t">{r.t(('Calendrier politique', 'Political calendar'))}</h1>
     <p class="lead">{r.t((f"{len(items)} échéances à venir, dont {n_el} élections ou référendums, réunies à partir des fiches de chaque pays et organisation. Chaque date renvoie à la fiche, où elle est sourcée.", f"{len(items)} upcoming dates, including {n_el} elections or referendums, gathered from each country and organisation profile. Each date links to the profile, where it is sourced."))}</p>
     <div class="tools"><a class="btn" href="{r.url('elections')}">{r.t(("Seulement les élections nationales, avec compte à rebours", "National elections only, with countdown"))}</a><button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
+    <div class="tools">{ics_tools(r, 0)}</div>
+    {ics_note(r)}
     <p class="print-note">{ui(r, 'print_note', u=path, d=r.t(C.HOME_NEWS['updated']))}</p>
   </div>
 </div>
@@ -2022,6 +2026,24 @@ import c_scrutin as SC  # noqa: E402
 import c_membres as MB  # noqa: E402
 CAT = json.loads((HERE / "categories.json").read_text(encoding="utf-8")) if (HERE / "categories.json").exists() else {}
 CAT_DATE = ("16 décembre 2026", "16 December 2026")
+# Constitutions absentes de l'extraction automatique (noms différents dans la liste Wikipédia), relevées à la main
+for _k, _c in {
+    "netherlands": {"art": "Constitution of the Netherlands", "date": "1815-08-24", "words": "8739", "fr": {"lab": "Constitution des Pays-Bas"}},
+    "bulgaria": {"art": "Constitution of Bulgaria", "date": "1991-07-12", "words": "13641", "fr": {"lab": "Constitution de la Bulgarie"}},
+    "bosnia": {"art": "Constitution of Bosnia and Herzegovina", "date": "1995-12-14", "words": "5454", "fr": {"lab": "Constitution de la Bosnie-Herzégovine"}},
+    "congo": {"art": "Constitution of the Republic of the Congo", "date": "2015-10-25", "words": "9970", "fr": {"lab": "Constitution de la république du Congo"}},
+    "drc": {"art": "Constitution of the Democratic Republic of the Congo", "date": "2006-02-18", "words": "19285", "fr": {"lab": "Constitution de la république démocratique du Congo"}},
+    "south-korea": {"art": "Constitution of South Korea", "date": "1948-07-17", "words": "9059", "fr": {"lab": "Constitution de la Corée du Sud"}},
+    "north-korea": {"art": "Constitution of North Korea", "date": "1972-12-25", "words": "7364", "fr": {"lab": "Constitution de la Corée du Nord"}},
+    "oman": {"art": "Basic Statute of Oman", "date": "1996-11-06", "words": "7233", "fr": {"lab": "Loi fondamentale d'Oman"}},
+    "taiwan": {"art": "Constitution of the Republic of China", "date": "1947-12-25", "fr": {"lab": "Constitution de la république de Chine"}},
+    "trinidad-and-tobago": {"art": "Politics of Trinidad and Tobago", "date": "1976-03-29", "words": "32567", "fr": {"lab": "Vie politique de Trinité-et-Tobago"}},
+    "madagascar": {"art": "Constitution of Madagascar", "date": "2010-12-11", "fr": {"lab": "Constitution de Madagascar"},
+                   "note": (("En grande partie suspendue", "Largely suspended"), ("Depuis la prise du pouvoir par l'armée en octobre 2025, la Constitution n'est plus appliquée que partiellement ; un référendum sur un nouveau texte est annoncé pour 2027.", "Since the army took power in October 2025, the constitution has applied only in part; a referendum on a new text is announced for 2027."))},
+    "afghanistan": {"art": "Constitution of Afghanistan", "fr": {"lab": "Constitution de l'Afghanistan (histoire)"},
+                    "note": (("Aucune depuis 2021", "None since 2021"), ("Les talibans ont abandonné la Constitution de 2004 en prenant le pouvoir ; le pays n'a plus de constitution en vigueur.", "The Taliban set aside the 2004 constitution when they took power; the country has no constitution in force."))},
+}.items():
+    CAT.setdefault(_k, {}).setdefault("const", _c)
 _CM = [("janvier", "January"), ("février", "February"), ("mars", "March"), ("avril", "April"), ("mai", "May"), ("juin", "June"), ("juillet", "July"),
        ("août", "August"), ("septembre", "September"), ("octobre", "October"), ("novembre", "November"), ("décembre", "December")]
 
@@ -2071,6 +2093,9 @@ def constitution_section(r, slug):
     if not c:
         return ""
     cardsh = []
+    if c.get("note"):
+        nk, nt = c["note"]
+        cardsh.append((r.t(("Statut", "Status")), r.t(nk), r.t(nt)))
     if c.get("uncodified"):
         cardsh.append((r.t(("Forme", "Form")), r.t(("Pas de texte unique", "No single text")),
                        r.t(("Les règles du pouvoir viennent de plusieurs lois, de décisions de justice et de coutumes, et non d'un seul document.",
@@ -2193,6 +2218,26 @@ REF_OPT = {"Leave": ("Quitter", "Leave"), "Remain": ("Rester", "Remain"), "Yes":
            "Parliamentary": ("Régime parlementaire", "Parliamentary system")}
 
 
+# Pays sans aucun référendum national : une phrase plutôt qu'une section vide
+NOREF = {
+    "usa": (("Les États-Unis n'ont jamais organisé de référendum national : la Constitution n'en prévoit pas. Les votes sur des questions précises ont lieu dans les États et les villes, souvent le jour des élections.",
+             "The United States has never held a national referendum: the Constitution makes no provision for one. Votes on specific questions take place in states and cities, often on election day."),
+            (("Wikipédia : référendums aux États-Unis", "Wikipedia: referendums in the United States"), "https://en.wikipedia.org/wiki/Referendums_in_the_United_States")),
+    "germany": (("Aucun référendum national n'a eu lieu depuis 1949. La Loi fondamentale ne prévoit de vote populaire à l'échelle fédérale que pour redessiner les frontières des Länder (article 29) ; les référendums existent en revanche dans les Länder et les communes.",
+                 "No national referendum has been held since 1949. The Basic Law provides for a popular vote at federal level only to redraw the borders of the states (Article 29); referendums do exist in the states and municipalities."),
+                (("Loi fondamentale, article 29", "Basic Law, Article 29"), "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html#p0161")),
+    "israel": (("Israël n'a jamais organisé de référendum national. Une loi fondamentale de 2014 en impose un avant de céder un territoire sous souveraineté israélienne, sauf si 80 des 120 députés approuvent la décision.",
+                "Israel has never held a national referendum. A 2014 Basic Law requires one before ceding territory under Israeli sovereignty, unless 80 of the 120 members of the Knesset approve the decision."),
+               (("Knesset : loi fondamentale sur le référendum", "Knesset: Basic Law: Referendum"), "https://main.knesset.gov.il/en/activity/pages/basiclaws.aspx")),
+    "japan": (("Le Japon n'a jamais organisé de référendum national. La Constitution de 1947 en exige un pour toute révision, mais elle n'a jamais été modifiée.",
+               "Japan has never held a national referendum. The 1947 constitution requires one for any amendment, but it has never been amended."),
+              (("Constitution du Japon, article 96", "Constitution of Japan, Article 96"), "https://japan.kantei.go.jp/constitution_and_government_of_japan/constitution_e.html")),
+    "india": (("L'Inde n'a jamais organisé de référendum national : la Constitution n'en prévoit pas, et c'est le Parlement qui l'amende.",
+               "India has never held a national referendum: the constitution makes no provision for one, and it is Parliament that amends it."),
+              (("Wikipédia : Constitution de l'Inde", "Wikipedia: Constitution of India"), "https://en.wikipedia.org/wiki/Constitution_of_India")),
+}
+
+
 def referendums_section(r, slug):
     refs = [x for x in CAT.get(slug, {}).get("refs", []) if x.get("y")]
     if slug == "switzerland":
@@ -2205,6 +2250,14 @@ def referendums_section(r, slug):
     <div class="card"><h3>{r.t(("Référendum obligatoire", "Mandatory referendum"))}</h3><p>{r.t(("Toute modification de la Constitution et l’adhésion à certaines organisations internationales passent automatiquement par le vote du peuple et des cantons.", "Any change to the constitution and joining certain international organisations automatically go to a vote of the people and the cantons."))}</p></div>
   </div>
   <p class="src">{r.t(("Sources : ", "Sources: "))}<a href="https://www.bk.admin.ch/ch/f/pore/va/vab_2_2_4_1.html" target="_blank" rel="noopener">{r.t(("Chancellerie fédérale, liste chronologique des votations", "Federal Chancellery, chronological list of votes"))}</a>, <a href="https://www.bfs.admin.ch/bfs/fr/home/statistiques/politique/votations.html" target="_blank" rel="noopener">{r.t(("Office fédéral de la statistique", "Federal Statistical Office"))}</a>.</p>
+</div></section>
+"""
+    if not refs and slug in NOREF:
+        txt, src = NOREF[slug]
+        return f"""<section class="s" id="referendums"><div class="wrap">
+  <h2 class="t">{r.t(("Référendums", "Referendums"))}</h2>
+  <p class="intro">{r.t(txt)}</p>
+  <p class="src">{r.t(("Source : ", "Source: "))}<a href="{src[1]}" target="_blank" rel="noopener">{e(r.t(src[0]))}</a>.</p>
 </div></section>
 """
     if not refs:
@@ -2483,6 +2536,8 @@ def _first_src(k):
 
 
 def _kname(r, k):
+    if k == "world":
+        return r.t(("Monde", "World"))
     return r.t(C.COUNTRIES[k]["name"]) if k in C.COUNTRIES else "France"
 
 
@@ -2628,6 +2683,8 @@ def _art_tag_id(t):
 
 
 def _art_flag(k):
+    if k == "world":
+        return '<svg class="ar-flag" viewBox="0 0 24 24" width="20" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>'
     iso = "fr" if k == "france" else FLAG_ISO.get(k)
     return f'<img class="ar-flag" src="/img/flags/{iso}.svg" alt="" width="20" height="15">' if iso else ""
 
@@ -2797,7 +2854,7 @@ def article_page(a, lang):
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / <a href="{idx}">Articles</a></p>
-    <p class="ar-meta"><a class="ar-ctry" href="{r.url(a["country"])}">{_art_flag(a["country"])}{e(_kname(r, a["country"]))}</a><span>{r.t(("Vérifié le ", "Checked on "))}<time datetime="{iso_of(a["date"][0]) or ""}">{e(r.t(a["date"]))}</time></span></p>
+    <p class="ar-meta"><a class="ar-ctry" href="{r.url("maps") if a["country"] == "world" else r.url(a["country"])}">{_art_flag(a["country"])}{e(_kname(r, a["country"]))}</a><span>{r.t(("Vérifié le ", "Checked on "))}<time datetime="{iso_of(a["date"][0]) or ""}">{e(r.t(a["date"]))}</time></span></p>
     <h1 class="t ar-h1">{e(r.t(a["title"]))}</h1>
     <p class="lead">{e(desc)}</p>
     <p class="ar-tags">{tags}</p>
@@ -3475,6 +3532,8 @@ def elections_page(lang):
                           "The next national elections in the countries covered by Archè: the date, polling hours where known, a countdown and, for each one, a page explaining what is at stake and how the vote works."))}</p>
     <dl class="facts">{nxt}{stat(len(fixed), ("Scrutins à date fixée", "Votes with a set date"))}{stat(len(approx), ("Dates encore à préciser", "Dates still to be confirmed"), r.t((f"d'ici fin {TODAY[0] + 2}", f"by the end of {TODAY[0] + 2}")))}{stat(n_countries, ("Pays concernés", "Countries"))}</dl>
     <div class="tools"><a class="btn" href="#fixees">{r.t(("Dates fixées", "Set dates"))}</a><a class="btn" href="#a-preciser">{r.t(("Dates à préciser", "Dates to be confirmed"))}</a><a class="btn" href="{r.url("calendar")}">{r.t(("Calendrier complet", "Full calendar"))}</a><a class="btn" href="{r.url("maps")}#elections">{r.t(("La carte des élections", "The elections map"))}</a></div>
+    <div class="tools">{ics_tools(r, 1)}</div>
+    {ics_note(r)}
   </div>
 </div>
 <main>
@@ -3822,6 +3881,64 @@ def election_events(r, slug, d, path):
 
 # ---------------------------------------------------------------------------------------------
 # Flux RSS
+def ics_paths(lang):
+    return ("/fr/calendrier.ics", "/fr/elections.ics") if lang == "fr" else ("/calendar.ics", "/elections.ics")
+
+
+def ics_feed(lang):
+    """Agendas à importer ou à suivre (Apple Calendrier, Google Agenda, Outlook) : toutes les échéances datées au jour près, et les élections seules."""
+    import datetime as _dt
+    import hashlib as _hl
+    r = R(lang)
+    items = [x for x in calendar_items(r) if x["key"][2] and x["key"][1] <= 12 and x["end"][2] and x["end"][1] <= 12]
+    stamp = _dt.datetime(*TODAY).strftime("%Y%m%dT000000Z")
+    def esc(t):
+        return t.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+    def fold(line):
+        b = line.encode("utf-8")
+        out, cur = [], b""
+        for ch in line:
+            c = ch.encode("utf-8")
+            if len(cur) + len(c) > (75 if not out else 74):
+                out.append(cur)
+                cur = b""
+            cur += c
+        out.append(cur)
+        return b"\r\n ".join(out).decode("utf-8")
+    for path, only_el, name in ((ics_paths(lang)[0], False, r.t(("Archè · calendrier politique", "Archè · political calendar"))),
+                                (ics_paths(lang)[1], True, r.t(("Archè · élections", "Archè · elections")))):
+        ev = []
+        for x in items:
+            if only_el and not x["el"]:
+                continue
+            d0 = _dt.date(*x["key"])
+            d1 = _dt.date(*x["end"]) + _dt.timedelta(days=1)
+            url = SITE + r.url(x["k"]) + "#agenda"
+            uid = _hl.md5(f'{x["k"]}|{x["key"]}|{x["h"]}'.encode()).hexdigest() + "@archepedia.eu"
+            desc = (x["p"] + "\n\n" if x["p"] else "") + r.t(("Source et contexte : ", "Source and context: ")) + url
+            ev += ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{stamp}", f"DTSTART;VALUE=DATE:{d0:%Y%m%d}", f"DTEND;VALUE=DATE:{d1:%Y%m%d}",
+                   "SUMMARY:" + esc(f'{x["name"]} : {x["h"]}' if lang == "fr" else f'{x["name"]}: {x["h"]}'),
+                   "DESCRIPTION:" + esc(desc), f"URL:{url}", "TRANSP:TRANSPARENT", "END:VEVENT"]
+        lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Archè//archepedia.eu//" + lang.upper(), "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+                 "X-WR-CALNAME:" + esc(name), "X-WR-TIMEZONE:Europe/Paris", "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"] + ev + ["END:VCALENDAR"]
+        f = ROOT / path.lstrip("/")
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_bytes(("\r\n".join(fold(l) for l in lines) + "\r\n").encode("utf-8"))
+
+
+def ics_tools(r, which):
+    """Boutons : s'abonner (l'agenda se met à jour tout seul) ou télécharger le fichier."""
+    path = ics_paths(r.lang)[which]
+    host = SITE.split("//", 1)[1]
+    return (f'<a class="btn" href="webcal://{host}{path}">{r.t(("Ajouter à mon agenda", "Add to my calendar"))}</a>'
+            f'<a class="btn" href="https://calendar.google.com/calendar/render?cid=webcal://{host}{path}" target="_blank" rel="noopener">{r.t(("Google Agenda", "Google Calendar"))}</a>'
+            f'<a class="btn" href="{path}" download>{r.t(("Télécharger (.ics)", "Download (.ics)"))}</a>')
+
+
+def ics_note(r):
+    return (f'<p class="ics-n">{r.t(("« Ajouter à mon agenda » abonne votre application de calendrier (Apple, Outlook…) : les dates se mettent à jour d\'elles-mêmes. Seules les échéances fixées au jour près y figurent.", "“Add to my calendar” subscribes your calendar app (Apple, Outlook…): dates update by themselves. Only dates set to the day are included."))}</p>')
+
+
 def rss_feed(lang):
     """Flux RSS des actualités des fiches et des articles (les 60 plus récents)."""
     r = R(lang)
@@ -3894,7 +4011,101 @@ def write(path, text):
     print("écrit", f.relative_to(ROOT))
 
 
+# Comparer : lignes construites automatiquement à partir des fiches sans entrée écrite à la main
+_HOS = ["Guide suprême", "Roi", "Reine", "Empereur", "Émir", "Sultan", "Chef de l'État", "Chef de l'État et du Parti", "Président de l'État",
+        "Président de la transition", "Président du Faso", "Président", "Présidente", "Président par intérim", "Présidente par intérim", "Coprésidents"]
+_HOG = ["Premier ministre", "Première ministre", "Chef du gouvernement", "Cheffe du gouvernement", "Prince héritier et Premier ministre",
+        "Vice-président et Premier ministre", "Président du Conseil des ministres"]
+_COAL = ["Coalition", "Majorité", "Gouvernement", "Parti au pouvoir", "Parti dirigeant"]
+_NA = ("—", "—")
+
+
+def _facts(d):
+    return {f[0][0]: f for f in d.get("facts", [])}
+
+
+def _fv(f):
+    return [f[1], f[2] if len(f) > 2 and f[2] else ("", "")]
+
+
+def auto_cmp(k):
+    d = C.COUNTRIES[k]
+    F = _facts(d)
+    out = {"name": d["name"]}
+    out["regime"] = _fv(F["Régime"]) if "Régime" in F else (_fv(F["Statut"]) if "Statut" in F else [_NA, ("", "")])
+    hos = next((F[l] for l in _HOS if l in F), None)
+    if hos:
+        out["state"] = [hos[1], (hos[0][0] + (" · " + hos[2][0] if len(hos) > 2 and hos[2] and hos[2][0] else ""),
+                                 hos[0][1] + (" · " + hos[2][1] if len(hos) > 2 and hos[2] and hos[2][1] else ""))]
+    else:
+        out["state"] = [_NA, ("", "")]
+    hog = next((F[l] for l in _HOG if l in F), None)
+    if hog is None and hos is not None and hos[0][0] == "Guide suprême" and "Président" in F:
+        hog = F["Président"]
+    if hog is None:
+        for pp in (d.get("gov") or {}).get("people", []):
+            rl = pp.get("role", ("", ""))
+            if any(x in rl[0] for x in ("Premier ministre", "Première ministre", "Chef du gouvernement", "Cheffe du gouvernement")):
+                hog = (rl, (pp["name"], pp["name"]), ("", ""))
+                break
+    if hog:
+        out["gov"] = [hog[1], (hog[0][0] + (" · " + hog[2][0] if len(hog) > 2 and hog[2] and hog[2][0] else ""),
+                               hog[0][1] + (" · " + hog[2][1] if len(hog) > 2 and hog[2] and hog[2][1] else ""))]
+    elif hos:
+        out["gov"] = [("Le chef de l'État", "The head of state"), ("Pas de Premier ministre", "No prime minister")]
+    else:
+        out["gov"] = [_NA, ("", "")]
+    coal = next((F[l] for l in _COAL if l in F), None)
+    out["coalition"] = _fv(coal) if coal else [_NA, ("", "")]
+    ch = (d.get("parl") or {}).get("chambers") or []
+    def cham(c):
+        tot = sum(g[2] for g in c.get("groups", []))
+        nm = c["name"]
+        main = (f"{nm[0]}, " + f"{tot:,}".replace(",", " ") + " sièges", f"{nm[1]}, {tot:,} seats") if tot else nm
+        sub = (f"Majorité : {c['maj']}", f"Majority: {c['maj']}") if c.get("maj") else ("", "")
+        return [main, sub]
+    if ch:
+        out["lower"] = cham(ch[0])
+        out["upper"] = cham(ch[1]) if len(ch) > 1 else [("Aucune", "None"), ("Parlement à une chambre", "Single-chamber parliament")]
+    elif "Parlement" in F:
+        out["lower"] = _fv(F["Parlement"])
+        out["upper"] = [_NA, ("", "")]
+    else:
+        out["lower"] = [_NA, ("", "")]
+        out["upper"] = [_NA, ("", "")]
+    fam = scrutin_fam(k)
+    out["system"] = [(SC.FAM[fam][0], SC.FAM[fam][1]), ("", "")] if fam in SC.FAM else [_NA, ("", "")]
+    out["fall"] = [_NA, ("", "")]
+    last = next((F[l] for l in ("Dernière élection", "Dernières législatives", "Dernières élections") if l in F), None)
+    leg = CAT.get(k, {}).get("leg")
+    def lab(f):
+        sub = f[2] if len(f) > 2 and f[2] else ("", "")
+        return [f[1], (f[0][0] + (" · " + sub[0] if sub[0] else ""), f[0][1] + (" · " + sub[1] if sub[1] else ""))]
+    if last:
+        out["last"] = lab(last)
+    elif leg and leg.get("y"):
+        tn = leg.get("turnout")
+        out["last"] = [(f"Législatives, {leg['y']}", f"Legislative, {leg['y']}"),
+                       ((f"Participation : {str(round(tn, 1)).replace('.', ',')} %", f"Turnout: {round(tn, 1)}%") if tn else ("", ""))]
+    else:
+        out["last"] = [_NA, ("", "")]
+    nxt = next((f for l, f in F.items() if l.startswith("Prochain")), None)
+    out["next"] = lab(nxt) if nxt else [_NA, ("", "")]
+    if ch and ch[0].get("groups"):
+        out["stack"] = {"h": ch[0]["name"], "items": [(g[1], g[2], g[3]) for g in ch[0]["groups"]]}
+    return out
+
+
+def extend_cmp():
+    for k in C.ORDER:
+        d = C.COUNTRIES.get(k)
+        if k in C.CMP or not d or "organisations" in d.get("region", ("", ""))[0].lower():
+            continue
+        C.CMP[k] = auto_cmp(k)
+
+
 def main():
+    extend_cmp()
     for slug, d in C.COUNTRIES.items():
         for lang in ("fr", "en"):
             write(*country_page(slug, d, lang))
@@ -3918,6 +4129,7 @@ def main():
         write(*warrants_page(lang))
         write(*leaders_page(lang))
         rss_feed(lang)
+        ics_feed(lang)
         for pg in elections_pages(lang):
             write(*pg)
         (ROOT / f"search-{lang}.json").write_text(json.dumps(search_index(lang), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

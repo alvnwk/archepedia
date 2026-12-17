@@ -484,7 +484,121 @@ ARTICLE_MFF = {
               ("ep", ("La fiche Parlement européen", "The European Parliament profile")), ("calendar", ("Le calendrier politique", "The political calendar"))],
 }
 
+_NG = (("Wikipédia : élections générales nigérianes de 2027", "Wikipedia: 2027 Nigerian general election"), "https://en.wikipedia.org/wiki/2027_Nigerian_general_election")
+_KE = (("Commission électorale du Kenya (IEBC)", "Independent Electoral and Boundaries Commission (Kenya)"), "https://www.iebc.or.ke/")
+_GT = (("AGN : le Tribunal suprême électoral fixe les élections au 27 juin 2027", "AGN: the Supreme Electoral Tribunal sets the election for 27 June 2027"), "https://agn.gt/tse-anuncia-que-elecciones-generales-de-guatemala-seran-el-27-de-junio-del-2027/")
+_HT = (("Haitian Times, 29 octobre 2026", "Haitian Times, 29 October 2026"), "https://haitiantimes.com/2026/10/29/haiti-postpones-elections-july-2027-decade-without-vote/")
+_LY = (("The Arab Weekly : la feuille de route électorale libyenne", "The Arab Weekly: Libya's election roadmap"), "https://thearabweekly.com/libyas-rival-leaders-agree-roadmap-presidential-parliamentary-elections-2027")
+_DE = (("Wikipédia : élection présidentielle allemande de 2027", "Wikipedia: 2027 German presidential election"), "https://en.wikipedia.org/wiki/2027_German_presidential_election")
+_IT = (("Wikipédia : prochaines élections générales italiennes", "Wikipedia: next Italian general election"), "https://en.wikipedia.org/wiki/Next_Italian_general_election")
+_PL = (("Commission électorale nationale de Pologne", "National Electoral Commission of Poland"), "https://pkw.gov.pl/")
+_CH = (("Chancellerie fédérale suisse", "Swiss Federal Chancellery"), "https://www.bk.admin.ch/bk/fr/home.html")
+_MN = (("Commission électorale générale de Mongolie", "General Election Commission of Mongolia"), "https://www.gec.gov.mn/")
+_KG = (("Wikipédia : présidentielle kirghize de 2027", "Wikipedia: 2027 Kyrgyz presidential election"), "https://en.wikipedia.org/wiki/2027_Kyrgyz_presidential_election")
+_MG = (("Africanews, 11 mai 2026", "Africanews, 11 May 2026"), "https://www.africanews.com/2026/05/11/madagascar-presidential-election-scheduled-for-october-2027/")
+_EE = (("Commission électorale d'Estonie", "Estonian Electoral Commission"), "https://www.valimised.ee/en")
+_FI = (("Ministère finlandais de la Justice, élections", "Finnish Ministry of Justice, elections"), "https://vaalit.fi/en/frontpage")
+
+ARTICLE_2027 = {
+    "id": "elections-2027",
+    "slug": ("elections-2027", "elections-2027"),
+    "date": ("17 décembre 2026", "17 December 2026"),
+    "country": "world",
+    "tags": ["elections", "presidentielles", "legislatives", "vote", "referendum"],
+    "title": ("2027, année électorale : les scrutins nationaux à suivre dans le monde",
+              "2027, an election year: the national votes to watch around the world"),
+    "summary": ("Du Nigeria en janvier à la Suisse en octobre, en passant par la présidentielle française, le Kenya et l'Italie : les élections nationales prévues en 2027, leurs règles et les scrutins dont la tenue reste incertaine.",
+                "From Nigeria in January to Switzerland in October, by way of France's presidential election, Kenya and Italy: the national elections planned for 2027, their rules, and the votes that may not take place."),
+    "photo": None,
+    "sections": [
+        {"id": "en-bref", "t": ("En bref", "In brief"), "blocks": [
+            ("hero",),
+            ("box", ("L'essentiel", "Key points"),
+             ("En 2027, des électeurs de plusieurs dizaines de pays suivis par Archè seront appelés aux urnes pour choisir un président, un parlement ou les deux. L'année s'ouvre avec les élections générales au Nigeria, le pays le plus peuplé d'Afrique, le 16 janvier. Elle compte la présidentielle française (18 avril et 2 mai), les élections générales au Kenya (10 août) et des législatives dans plusieurs pays européens, dont la Finlande, la Pologne, la Suisse et, au plus tard en fin d'année, l'Italie. Plusieurs scrutins restent incertains : en Libye, en Haïti, dans les territoires palestiniens, à Madagascar ou au Nicaragua.",
+              "In 2027, voters in several dozen countries covered by Archè will go to the polls to choose a president, a parliament or both. The year opens with general elections in Nigeria, Africa's most populous country, on 16 January. It includes France's presidential election (18 April and 2 May), Kenya's general election (10 August) and parliamentary elections in several European countries, among them Finland, Poland, Switzerland and, by the end of the year at the latest, Italy. Several votes remain uncertain: in Libya, Haiti, the Palestinian territories, Madagascar and Nicaragua.")),
+            ("p", ("Cet article rassemble les dates publiées dans les fiches pays d'Archè au 17 décembre 2026, chacune sourcée dans sa fiche. Les dates peuvent changer : une dissolution, un report ou une crise peut avancer ou repousser un scrutin. Le calendrier politique d'Archè est mis à jour en continu.",
+                   "This article brings together the dates published in Archè's country profiles as of 17 December 2026, each sourced in its profile. Dates can change: a dissolution, a postponement or a crisis can bring a vote forward or push it back. Archè's political calendar is updated continuously.")),
+        ]},
+        {"id": "calendrier", "t": ("Le calendrier, trimestre par trimestre", "The timetable, quarter by quarter"), "blocks": [
+            ("steps", [
+                (("16 janvier", "16 January"), ("Nigeria : présidentielle et législatives", "Nigeria: presidential and parliamentary elections"),
+                 ("18 candidats à la présidence, dont le président sortant Bola Tinubu. Pour l'emporter dès le premier tour, il faut la majorité des voix et au moins 25 % des suffrages dans les deux tiers des 36 États et le territoire de la capitale fédérale. Investiture le 29 mai.",
+                  "18 presidential candidates, including the incumbent Bola Tinubu. To win in the first round, a candidate needs the most votes and at least 25% in two-thirds of the 36 states and the Federal Capital Territory. Inauguration on 29 May.")),
+                (("27 janvier", "27 January"), ("Kirghizistan : présidentielle", "Kyrgyzstan: presidential election"),
+                 ("Sadyr Japarov brigue un second mandat de six ans.", "Sadyr Japarov is seeking a second six-year term.")),
+                (("30 janvier", "30 January"), ("Allemagne : élection du président fédéral", "Germany: election of the federal president"),
+                 ("Ce n'est pas un vote populaire : l'Assemblée fédérale, qui réunit les 630 députés du Bundestag et autant de délégués des Länder, élit le successeur de Frank-Walter Steinmeier.",
+                  "This is not a popular vote: the Federal Convention, made up of the Bundestag's 630 members and as many delegates from the states, elects Frank-Walter Steinmeier's successor.")),
+                (("7 février", "7 February"), ("Cameroun : législatives et municipales", "Cameroon: parliamentary and local elections"),
+                 ("Convoquées par décret du 9 novembre 2026.", "Called by decree on 9 November 2026.")),
+                (("25 février (annoncée)", "25 February (announced)"), ("Mongolie : présidentielle anticipée", "Mongolia: early presidential election"),
+                 ("Après la démission du président Khürelsükh en novembre 2026. Le président est élu pour un mandat unique de six ans.", "After President Khürelsükh resigned in November 2026. The president is elected for a single six-year term.")),
+                (("28 février", "28 February"), ("Salvador : élections générales", "El Salvador: general elections"),
+                 ("Un seul tour depuis la réforme de 2025. Le mandat présidentiel en cours s'achève le 1er juin 2027, deux ans plus tôt que prévu à l'origine ; l'élu gouvernera jusqu'en 2033.",
+                  "A single round since the 2025 reform. The current presidential term ends on 1 June 2027, two years earlier than originally planned; the winner will govern until 2033.")),
+                (("7 mars", "7 March"), ("Estonie : législatives", "Estonia: parliamentary election"),
+                 ("Les Estoniens peuvent voter en ligne plusieurs jours avant le scrutin.", "Estonians can vote online for several days before election day.")),
+                (("18 avril", "18 April"), ("Finlande : législatives", "Finland: parliamentary election"),
+                 ("Les 200 sièges de l'Eduskunta sont renouvelés.", "All 200 seats in the Eduskunta are up for election.")),
+                (("18 avril et 2 mai", "18 April and 2 May"), ("France : présidentielle", "France: presidential election"),
+                 ("Emmanuel Macron, qui a accompli deux mandats consécutifs, ne peut pas se représenter.", "Emmanuel Macron, who has served two consecutive terms, cannot run again.")),
+                (("Juin", "June"), ("Mexique : élections intermédiaires", "Mexico: midterm elections"),
+                 ("Les 500 sièges de la Chambre des députés et 17 postes de gouverneur.", "All 500 seats in the Chamber of Deputies and 17 governorships.")),
+                (("27 juin et 22 août", "27 June and 22 August"), ("Guatemala : élections générales", "Guatemala: general elections"),
+                 ("Présidence, Congrès et mairies ; le nouveau président entrera en fonction le 14 janvier 2028.", "Presidency, Congress and mayors; the new president takes office on 14 January 2028.")),
+                (("Au plus tard le 30 juin", "By 30 June"), ("Monténégro : législatives", "Montenegro: parliamentary election"),
+                 ("Les 81 sièges sont renouvelés.", "All 81 seats are up for election.")),
+                (("10 août", "10 August"), ("Kenya : élections générales", "Kenya: general election"),
+                 ("Président, députés, sénateurs, gouverneurs et élus de comté le même jour. William Ruto brigue un second mandat.", "President, MPs, senators, governors and county officials on the same day. William Ruto is seeking a second term.")),
+                (("Au plus tard en septembre", "By September"), ("Slovaquie : législatives", "Slovakia: parliamentary election"), ("", "")),
+                (("Octobre", "October"), ("Argentine : élections générales", "Argentina: general elections"),
+                 ("Présidentielle et renouvellement partiel du Congrès.", "Presidential election and partial renewal of Congress.")),
+                (("24 octobre", "24 October"), ("Suisse : élections fédérales", "Switzerland: federal elections"),
+                 ("Renouvellement des deux chambres de l'Assemblée fédérale.", "Both chambers of the Federal Assembly are renewed.")),
+                (("Au plus tard le 11 novembre", "By 11 November"), ("Pologne : législatives", "Poland: parliamentary election"),
+                 ("Renouvellement de la Diète et du Sénat.", "The Sejm and the Senate are renewed.")),
+                (("Automne", "Autumn"), ("Slovénie : présidentielle", "Slovenia: presidential election"),
+                 ("Nataša Pirc Musar peut briguer un second mandat.", "Nataša Pirc Musar may seek a second term.")),
+                (("D'ici fin 2027", "By late 2027"), ("Italie : élections générales", "Italy: general election"),
+                 ("La législature élue en septembre 2022 arrive à son terme ; ce sera le premier scrutin avec la loi électorale de 2026.", "The parliament elected in September 2022 reaches the end of its term; it will be the first vote under the 2026 electoral law.")),
+            ]),
+        ], "src": [_NG, _KG, _DE, _MN, _EE, _FI, _GT, _KE, _CH, _PL, _IT]},
+        {"id": "a-suivre", "t": ("Les grands rendez-vous", "The big contests"), "blocks": [
+            ("p", ("<b>Nigeria.</b> Avec plus de 200 millions d'habitants, le Nigeria organise l'une des plus grandes élections du monde. Le système exige d'un candidat une large implantation territoriale : la majorité des voix ne suffit pas, il faut aussi un quart des suffrages dans au moins 24 des 36 États et la capitale fédérale. Faute de quoi, un second tour a lieu.",
+                   "<b>Nigeria.</b> With more than 200 million people, Nigeria holds one of the world's largest elections. The system requires broad territorial support: the most votes is not enough, a candidate also needs a quarter of the vote in at least 24 of the 36 states and the federal capital. Otherwise, a run-off is held.")),
+            ("p", ("<b>France.</b> Pour la première fois depuis 2017, le président sortant n'est pas candidat. Le scrutin est majoritaire à deux tours : si aucun candidat n'obtient la majorité absolue le 18 avril, les deux premiers s'affrontent le 2 mai. L'article d'Archè sur la présidentielle présente les candidats déclarés.",
+                   "<b>France.</b> For the first time since 2017, the incumbent is not running. The vote is a two-round system: if no candidate wins an absolute majority on 18 April, the top two face each other on 2 May. Archè's article on the presidential election presents the declared candidates.")),
+            ("p", ("<b>Kenya.</b> Les Kényans élisent six niveaux de responsables le même jour. Pour gagner la présidence au premier tour, il faut plus de la moitié des voix et au moins 25 % des suffrages dans 24 des 47 comtés.",
+                   "<b>Kenya.</b> Kenyans elect six levels of office on the same day. To win the presidency in the first round, a candidate needs more than half the votes and at least 25% in 24 of the 47 counties.")),
+            ("p", ("<b>Europe.</b> Les législatives en Pologne, en Italie, en Finlande, en Estonie, en Slovaquie, au Monténégro et en Suisse, ainsi que la présidentielle française, renouvelleront une partie des gouvernements qui siègent au Conseil européen.",
+                   "<b>Europe.</b> Parliamentary elections in Poland, Italy, Finland, Estonia, Slovakia, Montenegro and Switzerland, along with France's presidential vote, will renew part of the governments that sit in the European Council.")),
+        ], "src": [_NG, _KE]},
+        {"id": "incertains", "t": ("Les scrutins incertains", "The uncertain votes"), "blocks": [
+            ("list", [
+                ("<b>Libye</b> : présidentielle et législatives prévues le 17 février par une feuille de route signée en juin 2026 par les dirigeants rivaux. Le pays n'a pas tenu d'élection nationale depuis 2014.",
+                 "<b>Libya</b>: presidential and parliamentary elections set for 17 February by a roadmap signed in June 2026 by the rival leaders. The country has not held a national election since 2014."),
+                ("<b>Haïti</b> : premier tour le 18 juillet, second le 4 octobre ; ce seraient les premières élections depuis 2016. Le scrutin a déjà été reporté plusieurs fois.",
+                 "<b>Haiti</b>: first round on 18 July, run-off on 4 October; they would be the first elections since 2016. The vote has already been postponed several times."),
+                ("<b>Territoires palestiniens</b> : présidentielle et législatives annoncées pour le 11 septembre par Mahmoud Abbas. Il n'y a pas eu d'élection nationale depuis 2006.",
+                 "<b>Palestinian territories</b>: presidential and parliamentary elections announced for 11 September by Mahmoud Abbas. There has been no national election since 2006."),
+                ("<b>Madagascar</b> : un référendum constitutionnel puis une présidentielle sont annoncés par les autorités de transition, sans date officiellement fixée.",
+                 "<b>Madagascar</b>: a constitutional referendum followed by a presidential election have been announced by the transitional authorities, with no official date set."),
+                ("<b>Nicaragua</b> : des élections générales sont prévues en novembre, mais leur tenue a été mise en doute par des déclarations du pouvoir en juillet 2026.",
+                 "<b>Nicaragua</b>: general elections are due in November, but statements by the government in July 2026 have cast doubt on whether they will be held."),
+            ]),
+        ], "src": [_LY, _HT, _MG]},
+        {"id": "apres", "t": ("Pour suivre ces élections", "Following these elections"), "blocks": [
+            ("p", ("Chaque pays a sa fiche, avec le mode de scrutin, la composition actuelle du parlement et les dernières élections. La page Prochaines élections affiche un compte à rebours pour chaque scrutin national, et le calendrier politique peut être ajouté à votre agenda pour recevoir les nouvelles dates automatiquement.",
+                   "Each country has its own profile, with the voting system, the current make-up of parliament and the latest elections. The Upcoming elections page shows a countdown for each national vote, and the political calendar can be added to your own calendar so that new dates arrive automatically.")),
+            ("links",),
+        ]},
+    ],
+    "links": [("elections", ("Toutes les prochaines élections", "All upcoming elections")), ("calendar", ("Le calendrier politique", "The political calendar")),
+              ("compare", ("Comparer les pays", "Compare countries")), ("understand", ("Les notions expliquées", "Key notions explained"))],
+}
+
 ARTICLES = [
+    ARTICLE_2027,
     ARTICLE_MFF,
     {
         "id": "presidentielle-2027",

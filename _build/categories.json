@@ -743,7 +743,19 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_f%C3%A9d%C3%A9rales_belges_de_2024",
 "lab": "élections législatives fédérales belges de 2024"
 }
+},
+"refs": [
+{
+"t": "1950 Belgian monarchy referendum",
+"date": "1950-03-12",
+"yes": 57.7,
+"y": 1950,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Consultation_populaire",
+"lab": "Consultation populaire"
 }
+}
+]
 },
 "poland": {
 "sys": [
@@ -950,7 +962,65 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_su%C3%A9doises_de_2026",
 "lab": "élections législatives suédoises de 2026"
 }
+},
+"refs": [
+{
+"t": "1955 Swedish driving side referendum",
+"date": null,
+"yes": 15.8,
+"yes_text": "",
+"no_text": "Keep driving on the left",
+"y": 1955,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "1957 Swedish pensions system referendum",
+"date": null,
+"yes": 75.4,
+"yes_text": "Option 1",
+"no_text": "Option 2",
+"y": 1957,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1980 Swedish nuclear power referendum",
+"date": null,
+"yes": 32.6,
+"yes_text": "Option 1",
+"no_text": "Option 2",
+"y": 1980,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_su%C3%A9dois_de_1980",
+"lab": "Référendum suédois de 1980"
+}
+},
+{
+"t": "1994 Swedish European Union membership referendum",
+"date": null,
+"yes": 52.7,
+"y": 1994,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_su%C3%A9dois_sur_l%27adh%C3%A9sion_%C3%A0_l%27Union_europ%C3%A9enne",
+"lab": "Référendum suédois de 1994"
+}
+},
+{
+"t": "2003 Swedish euro referendum",
+"date": null,
+"yes": 42.9,
+"y": 2003,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_su%C3%A9dois_de_2003",
+"lab": "Référendum suédois de 2003"
+}
+}
+]
 },
 "austria": {
 "sys": [
@@ -1002,7 +1072,42 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_autrichiennes_de_2024",
 "lab": "élections législatives autrichiennes de 2024"
 }
+},
+"refs": [
+{
+"t": "1978 Austrian nuclear power referendum",
+"date": null,
+"yes": 49.5,
+"y": 1978,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_autrichien_de_1978_sur_le_nucl%C3%A9aire",
+"lab": "Référendum autrichien sur le nucléaire de 1978"
 }
+},
+{
+"t": "1994 Austrian European Union membership referendum",
+"date": null,
+"yes": 66.6,
+"turnout": 82.3,
+"y": 1994,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_autrichien_sur_l%27adh%C3%A9sion_%C3%A0_l%27Union_europ%C3%A9enne",
+"lab": "Référendum autrichien de 1994"
+}
+},
+{
+"t": "2013 Austrian conscription referendum",
+"date": null,
+"yes": 40.3,
+"yes_text": "Professional army",
+"no_text": "General conscription",
+"y": 2013,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_autrichien_de_2013_sur_la_conscription",
+"lab": "référendum sur la conscription en Autriche de 2013"
+}
+}
+]
 },
 "greece": {
 "sys": [
@@ -1548,7 +1653,61 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_parlementaires_roumaines_de_2024",
 "lab": "élections parlementaires roumaines de 2024"
 }
+},
+"refs": [
+{
+"t": "2007 Romanian presidential impeachment referendum",
+"date": "2007-05-19",
+"yes": 24.9,
+"turnout": 44.5,
+"y": 2007,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_r%C3%A9vocatoire_roumain_de_2007",
+"lab": "Référendum de 2007 sur la destitution du président de Roumanie"
 }
+},
+{
+"t": "2009 Romanian parliamentary reform referendum",
+"date": "2009-11-22",
+"multi": false,
+"y": 2009,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2012 Romanian presidential impeachment referendum",
+"date": null,
+"yes": 88.7,
+"turnout": 46.2,
+"y": 2012,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_r%C3%A9vocatoire_roumain_de_2012",
+"lab": "Référendum de 2012 sur la destitution du président de Roumanie"
+}
+},
+{
+"t": "2018 Romanian constitutional referendum",
+"date": "2018-09-18",
+"yes": 93.4,
+"y": 2018,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_roumain_de_2018",
+"lab": "Référendum constitutionnel roumain de 2018"
+}
+},
+{
+"t": "2019 Romanian referendum",
+"date": "2019-04-25",
+"multi": false,
+"y": 2019,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_roumain_de_2019",
+"lab": "Référendum roumain de 2019"
+}
+}
+]
 },
 "switzerland": {
 "sys": [
@@ -1626,7 +1785,30 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_norv%C3%A9giennes_de_2025",
 "lab": "élections législatives norvégiennes de 2025"
 }
+},
+"refs": [
+{
+"t": "1972 Norwegian European Communities membership referendum",
+"date": null,
+"yes": 46.5,
+"y": 1972,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_norv%C3%A9gien_sur_l%27adh%C3%A9sion_aux_Communaut%C3%A9s_europ%C3%A9ennes",
+"lab": "Référendum sur l'adhésion de la Norvège aux Communautés européennes"
 }
+},
+{
+"t": "1994 Norwegian European Union membership referendum",
+"date": null,
+"yes": 47.8,
+"turnout": 89.1,
+"y": 1994,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_norv%C3%A9gien_sur_l%27adh%C3%A9sion_%C3%A0_l%27Union_europ%C3%A9enne",
+"lab": "Référendum sur l'adhésion de la Norvège à l'Union européenne"
+}
+}
+]
 },
 "bulgaria": {
 "sys": [
@@ -1663,7 +1845,58 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_bulgares_de_2026",
 "lab": "Élections législatives bulgares de 2026"
 }
+},
+"refs": [
+{
+"t": "1946 Bulgarian republic referendum",
+"date": null,
+"yes": 95.6,
+"y": 1946,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_bulgare_de_1946",
+"lab": "Référendum républicain de la Bulgarie"
 }
+},
+{
+"t": "1971 Bulgarian constitutional referendum",
+"date": "1971-05-16",
+"yes": 99.7,
+"y": 1971,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_bulgare_de_1971",
+"lab": "Référendum constitutionnel de la Bulgarie de 1971"
+}
+},
+{
+"t": "2013 Bulgarian nuclear power referendum",
+"date": "2013-02-21",
+"yes": 61.5,
+"y": 2013,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_bulgare_de_2013",
+"lab": "Référendum sur l'énergie nucléaire de 2013 en Bulgarie"
+}
+},
+{
+"t": "2015 Bulgarian electoral code referendum",
+"date": null,
+"yes": 72.8,
+"y": 2015,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2016 Bulgarian referendum",
+"date": "2016-11-06",
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_bulgare_de_2016",
+"lab": "Référendum en Bulgarie de 2016"
+}
+}
+]
 },
 "croatia": {
 "sys": [
@@ -1789,7 +2022,31 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_chypriotes_de_2026",
 "lab": "élections législatives chypriotes de 2026"
 }
+},
+"refs": [
+{
+"t": "1950 Cypriot enosis referendum",
+"date": null,
+"yes": 95.7,
+"yes_text": "For union with Greece",
+"no_text": "",
+"turnout": 89.9,
+"y": 1950,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_de_1950_%C3%A0_Chypre",
+"lab": "Référendum de 1950 à Chypre"
 }
+},
+{
+"t": "2004 Cypriot Annan Plan referendums",
+"date": null,
+"y": 2004,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
 },
 "estonia": {
 "sys": [
@@ -1835,7 +2092,39 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_estoniennes_de_2023",
 "lab": "élections législatives estoniennes de 2023"
 }
+},
+"refs": [
+{
+"t": "1991 Estonian independence referendum",
+"date": null,
+"yes": 78.4,
+"y": 1991,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l%27ind%C3%A9pendance_de_l%27Estonie",
+"lab": "Référendum estonien de 1991"
 }
+},
+{
+"t": "1992 Estonian referendum",
+"date": null,
+"multi": false,
+"y": 1992,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_estonien_de_1992",
+"lab": "Référendum estonien de 1992"
+}
+},
+{
+"t": "2003 Estonian European Union membership referendum",
+"date": null,
+"yes": 66.8,
+"y": 2003,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_estonien_sur_l%27adh%C3%A9sion_%C3%A0_l%27Union_europ%C3%A9enne",
+"lab": "Référendum estonien de 2003"
+}
+}
+]
 },
 "latvia": {
 "sys": [
@@ -1871,7 +2160,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_lettonnes_de_2026",
 "lab": "élections législatives lettonnes de 2026"
 }
+},
+"refs": [
+{
+"t": "2007 Latvian security laws referendum",
+"date": null,
+"multi": true,
+"y": 2007,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "2008 Latvian constitutional referendum",
+"date": "2008-08-02",
+"yes": 97.0,
+"y": 2008,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_letton_du_2_ao%C3%BBt_2008",
+"lab": "Référendum letton du 2 août 2008"
+}
+},
+{
+"t": "2008 Latvian pensions law referendum",
+"date": "2008-08-23",
+"yes": 96.4,
+"y": 2008,
+"fr": {
+"url": null,
+"lab": "Référendum letton du 23 août 2008"
+}
+},
+{
+"t": "2011 Latvian parliamentary dissolution referendum",
+"date": "2011-07-23",
+"yes": 94.5,
+"y": 2011,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_letton_de_2011",
+"lab": "Référendum sur la dissolution de la Saeima de 2011"
+}
+},
+{
+"t": "2012 Latvian constitutional referendum",
+"date": "2012-02-18",
+"yes": 25.0,
+"y": 2012,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_letton_de_2012",
+"lab": "Référendum letton de 2012"
+}
+}
+]
 },
 "lithuania": {
 "sys": [
@@ -2628,7 +2969,49 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_bi%C3%A9lorusses_de_2024",
 "lab": "élections législatives biélorusses de 2024"
 }
+},
+"refs": [
+{
+"t": "1995 Belarusian referendum",
+"date": null,
+"multi": false,
+"y": 1995,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_bi%C3%A9lorusse_de_1995",
+"lab": "Référendum biélorusse de 1995"
 }
+},
+{
+"t": "1996 Belarusian referendum",
+"date": "2009-09-15",
+"multi": false,
+"y": 1996,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_bi%C3%A9lorusse_de_1996",
+"lab": "Référendum biélorusse de 1996"
+}
+},
+{
+"t": "2004 Belarusian constitutional referendum",
+"date": null,
+"yes": 88.9,
+"y": 2004,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_bi%C3%A9lorusse_de_2004",
+"lab": "Référendum biélorusse de 2004"
+}
+},
+{
+"t": "2022 Belarusian constitutional referendum",
+"date": null,
+"yes": 86.6,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_bi%C3%A9lorusse_de_2022",
+"lab": "Référendum constitutionnel biélorusse de 2022"
+}
+}
+]
 },
 "serbia": {
 "sys": [
@@ -2955,7 +3338,41 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_albanaises_de_2025",
 "lab": "élections législatives albanaises de 2025"
 }
+},
+"refs": [
+{
+"t": "1994 Albanian constitutional referendum",
+"date": "1994-11-07",
+"yes": 43.6,
+"y": 1994,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "1997 Albanian monarchy referendum",
+"date": null,
+"yes": 66.8,
+"yes_text": "Republic",
+"no_text": "Monarchy",
+"y": 1997,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_albanais_de_1997_sur_le_r%C3%A9tablissement_de_la_monarchie",
+"lab": "Référendum albanais de 1997 sur le rétablissement de la monarchie"
+}
+},
+{
+"t": "1998 Albanian constitutional referendum",
+"date": "1998-11-22",
+"yes": 93.5,
+"y": 1998,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
 },
 "kosovo": {
 "const": {
@@ -3035,7 +3452,49 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_andorranes_de_2023",
 "lab": "élections législatives andorranes de 2023"
 }
+},
+"refs": [
+{
+"t": "1977 Andorran political reform referendum",
+"date": null,
+"multi": false,
+"y": 1977,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "1978 Andorran political reform referendum",
+"date": null,
+"multi": false,
+"y": 1978,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1982 Andorran electoral system referendum",
+"date": "1982-05-28",
+"multi": false,
+"y": 1982,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1993 Andorran constitutional referendum",
+"date": null,
+"yes": 74.2,
+"y": 1993,
+"fr": {
+"url": null,
+"lab": "Référendum constitutionnel de 1993 en Andorre"
+}
+}
+]
 },
 "monaco": {
 "sys": [
@@ -3108,7 +3567,60 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_saint-marinaises_de_2024",
 "lab": "élections législatives saint-marinaises de 2024"
 }
+},
+"refs": [
+{
+"t": "2013 San Marino referendum",
+"date": "2013-10-23",
+"multi": false,
+"y": 2013,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_saint-marinais_de_2013",
+"lab": "Référendum saint-marinais de 2013"
 }
+},
+{
+"t": "2014 San Marino referendum",
+"date": null,
+"multi": false,
+"y": 2014,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_saint-marinais_de_2014",
+"lab": "Référendum saint-marinais de 2014"
+}
+},
+{
+"t": "2016 San Marino referendum",
+"date": null,
+"multi": false,
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_saint-marinais_de_2016",
+"lab": "Référendum de 2016 à Saint-Marin"
+}
+},
+{
+"t": "2019 San Marino referendum",
+"date": null,
+"multi": false,
+"y": 2019,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_saint-marinais_de_2019",
+"lab": "Référendum saint-marinais de 2019"
+}
+},
+{
+"t": "2021 San Marino abortion referendum",
+"date": null,
+"yes": 77.3,
+"turnout": 41.1,
+"y": 2021,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_saint-marinais_de_2021",
+"lab": "Référendum saint-marinais de 2021"
+}
+}
+]
 },
 "liechtenstein": {
 "sys": [
@@ -3144,7 +3656,58 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_liechtensteinoises_de_2025",
 "lab": "élections législatives liechtensteinoises de 2025"
 }
+},
+"refs": [
+{
+"t": "2019 Liechtenstein hospital referendum",
+"date": "2019-11-24",
+"yes": 56.2,
+"y": 2019,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_liechtensteinois_de_2019",
+"lab": "Référendum liechtensteinois de 2019"
 }
+},
+{
+"t": "2020 Liechtenstein referendum",
+"date": "2020-08-30",
+"y": 2020,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_liechtensteinois_de_2020",
+"lab": "référendum liechtensteinois de 2020"
+}
+},
+{
+"t": "2022 Liechtenstein referendums",
+"date": "2022-06-26",
+"multi": true,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendums_liechtensteinois_de_2022",
+"lab": "référendums liechtensteinois de 2022"
+}
+},
+{
+"t": "2023 Liechtenstein constitutional referendum",
+"date": null,
+"yes": 26.7,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_liechtensteinois_de_2023",
+"lab": "référendum constitutionnel liechtensteinois de 2023"
+}
+},
+{
+"t": "2024 Liechtenstein referendums",
+"date": null,
+"multi": true,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendums_liechtensteinois_de_2024",
+"lab": "Référendums liechtensteinois de 2024"
+}
+}
+]
 },
 "vatican": {
 "sys": [
@@ -3628,7 +4191,64 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_f%C3%A9d%C3%A9rales_mexicaines_de_2024",
 "lab": "élections fédérales mexicaines de 2024"
 }
+},
+"refs": [
+{
+"t": "1995 Mexican referendums",
+"date": null,
+"multi": false,
+"y": 1995,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "1998 Mexican Fobaproa funds referendum",
+"date": null,
+"yes": 0.9,
+"yes_text": "Government proposal",
+"no_text": "PRD proposal",
+"y": 1998,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1999 Mexican referendums",
+"date": null,
+"multi": false,
+"y": 1999,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2021 Mexican corruption trial referendum",
+"date": null,
+"yes": 98.4,
+"turnout": 7.1,
+"y": 2021,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_mexicain_de_2021",
+"lab": "Référendum mexicain de 2021"
+}
+},
+{
+"t": "2022 Mexican presidential recall referendum",
+"date": null,
+"yes": 6.6,
+"yes_text": "",
+"no_text": "Should continue as President",
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_r%C3%A9vocatoire_mexicain_de_2022",
+"lab": "Référendum révocatoire mexicain de 2022"
+}
+}
+]
 },
 "china": {
 "sys": [
@@ -3751,7 +4371,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_alg%C3%A9riennes_de_2026",
 "lab": "élections législatives algériennes de 2026"
 }
+},
+"refs": [
+{
+"t": "1989 Algerian constitutional referendum",
+"date": "1989-02-23",
+"yes": 73.4,
+"y": 1989,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_alg%C3%A9rien_de_1989",
+"lab": "Référendum constitutionnel algérien de 1989"
 }
+},
+{
+"t": "1996 Algerian constitutional referendum",
+"date": "1996-11-28",
+"yes": 84.6,
+"y": 1996,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_alg%C3%A9rien_de_1996",
+"lab": "Référendum constitutionnel algérien de 1996"
+}
+},
+{
+"t": "1999 Algerian Civil Concord referendum",
+"date": "1999-09-16",
+"yes": 98.6,
+"y": 1999,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/Concorde_civile",
+"lab": "Concorde civile (Algérie)"
+}
+},
+{
+"t": "2005 Algerian national reconciliation referendum",
+"date": "2005-09-29",
+"yes": 97.4,
+"y": 2005,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_alg%C3%A9rien_de_2005",
+"lab": "Référendum algérien de 2005"
+}
+},
+{
+"t": "2020 Algerian constitutional referendum",
+"date": null,
+"yes": 66.8,
+"y": 2020,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_alg%C3%A9rien_de_2020",
+"lab": "Référendum constitutionnel algérien de 2020"
+}
+}
+]
 },
 "morocco": {
 "sys": [
@@ -3793,7 +4465,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_marocaines_de_2026",
 "lab": "élections législatives marocaines de 2026"
 }
+},
+"refs": [
+{
+"t": "1989 Moroccan parliamentary mandate referendum",
+"date": "1989-12-01",
+"yes": 100.0,
+"y": 1989,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "1992 Moroccan constitutional referendum",
+"date": "1992-09-04",
+"yes": 100.0,
+"y": 1992,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1995 Moroccan constitutional referendum",
+"date": "1995-09-15",
+"yes": 99.6,
+"y": 1995,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1996 Moroccan constitutional referendum",
+"date": "1996-09-13",
+"yes": 99.6,
+"y": 1996,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2011 Moroccan constitutional referendum",
+"date": null,
+"yes": 98.5,
+"y": 2011,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_marocain_de_2011",
+"lab": "Référendum constitutionnel marocain de 2011"
+}
+}
+]
 },
 "madagascar": {
 "sys": [
@@ -3836,7 +4560,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_malgaches_de_2024",
 "lab": "élections législatives malgaches de 2024"
 }
+},
+"refs": [
+{
+"t": "1992 Malagasy constitutional referendum",
+"date": null,
+"yes": 72.7,
+"y": 1992,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_malgache_de_1992",
+"lab": "Référendum constitutionnel malgache de 1992"
 }
+},
+{
+"t": "1995 Malagasy constitutional referendum",
+"date": null,
+"yes": 63.6,
+"y": 1995,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_malgache_de_1995",
+"lab": "Référendum constitutionnel malgache de 1995"
+}
+},
+{
+"t": "1998 Malagasy constitutional referendum",
+"date": null,
+"yes": 51.0,
+"y": 1998,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_malgache_de_1998",
+"lab": "Référendum constitutionnel malgache de 1998"
+}
+},
+{
+"t": "2007 Malagasy constitutional referendum",
+"date": "2007-04-04",
+"yes": 75.3,
+"y": 2007,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_malgache_de_2007",
+"lab": "Référendum constitutionnel malgache de 2007"
+}
+},
+{
+"t": "2010 Malagasy constitutional referendum",
+"date": null,
+"yes": 74.2,
+"y": 2010,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_malgache_de_2010",
+"lab": "Référendum constitutionnel malgache de 2010"
+}
+}
+]
 },
 "burkina-faso": {
 "sys": [
@@ -3873,7 +4649,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_burkinab%C3%A8_de_2020",
 "lab": "élection présidentielle de 2020 au Burkina Faso"
 }
+},
+"refs": [
+{
+"t": "1958 Upper Voltan constitutional referendum",
+"date": "1958-09-28",
+"yes": 99.2,
+"y": 1958,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_de_1958_en_Haute-Volta",
+"lab": "Référendum constitutionnel de 1958 en Haute-Volta"
 }
+},
+{
+"t": "1959 Upper Voltan constitutional referendum",
+"date": "1959-03-15",
+"yes": 80.0,
+"y": 1959,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_de_1959_en_Haute-Volta",
+"lab": "Référendum constitutionnel de 1959 en Haute-Volta"
+}
+},
+{
+"t": "1970 Upper Voltan constitutional referendum",
+"date": "1970-06-14",
+"yes": 98.6,
+"y": 1970,
+"fr": {
+"url": null,
+"lab": "Référendum constitutionnel de 1970 en Haute-Volta"
+}
+},
+{
+"t": "1977 Upper Voltan constitutional referendum",
+"date": "1977-11-27",
+"yes": 98.7,
+"y": 1977,
+"fr": {
+"url": null,
+"lab": "Référendum constitutionnel de 1977 en Haute-Volta"
+}
+},
+{
+"t": "1991 Burkinabé constitutional referendum",
+"date": "1991-06-09",
+"yes": 92.8,
+"y": 1991,
+"fr": {
+"url": null,
+"lab": "Référendum constitutionnel de 1991 au Burkina Faso"
+}
+}
+]
 },
 "congo": {
 "sys": [
@@ -3916,7 +4744,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_de_2022_en_r%C3%A9publique_du_Congo",
 "lab": "élections législatives de 2022 en république du Congo"
 }
+},
+"refs": [
+{
+"t": "1973 Republic of the Congo constitutional referendum",
+"date": null,
+"multi": false,
+"y": 1973,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "1979 Republic of the Congo constitutional referendum",
+"date": null,
+"yes": 96.9,
+"y": 1979,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1992 Republic of the Congo constitutional referendum",
+"date": null,
+"yes": 96.3,
+"y": 1992,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2002 Republic of the Congo constitutional referendum",
+"date": null,
+"yes": 87.8,
+"y": 2002,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2015 Republic of the Congo constitutional referendum",
+"date": null,
+"yes": 94.3,
+"y": 2015,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_de_2015_en_r%C3%A9publique_du_Congo",
+"lab": "Référendum constitutionnel de 2015 en République du Congo"
+}
+}
+]
 },
 "senegal": {
 "sys": [
@@ -3962,7 +4842,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_s%C3%A9n%C3%A9galaises_de_2024",
 "lab": "élections législatives sénégalaises de 2024"
 }
+},
+"refs": [
+{
+"t": "1958 Senegalese constitutional referendum",
+"date": null,
+"multi": false,
+"y": 1958,
+"fr": {
+"url": null,
+"lab": "Référendum du 28 Septembre 1958"
 }
+},
+{
+"t": "1963 Senegalese prime ministerial referendum",
+"date": null,
+"yes": 99.5,
+"y": 1963,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_s%C3%A9n%C3%A9galais_de_1963",
+"lab": "Référendum de 1963"
+}
+},
+{
+"t": "1970 Senegalese prime ministerial referendum",
+"date": "1970-02-22",
+"yes": 100.0,
+"y": 1970,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_s%C3%A9n%C3%A9galais_de_1970",
+"lab": "Référendum de 1970"
+}
+},
+{
+"t": "2001 Senegalese constitutional referendum",
+"date": null,
+"yes": 94.0,
+"y": 2001,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_s%C3%A9n%C3%A9galais_de_2001",
+"lab": "Référendum de 2001"
+}
+},
+{
+"t": "2016 Senegalese constitutional referendum",
+"date": null,
+"yes": 62.6,
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_s%C3%A9n%C3%A9galais_de_2016",
+"lab": "Référendum constitutionnel sénégalais de 2016"
+}
+}
+]
 },
 "drc": {
 "sys": [
@@ -4005,7 +4937,39 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_de_2023_en_r%C3%A9publique_d%C3%A9mocratique_du_Congo",
 "lab": "élection présidentielle de 2023 en république démocratique du Congo"
 }
+},
+"refs": [
+{
+"t": "1964 Republic of the Congo (Léopoldville) constitutional referendum",
+"date": null,
+"yes": 90.8,
+"y": 1964,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_de_1964_en_r%C3%A9publique_du_Congo_(L%C3%A9opoldville)",
+"lab": "Référendum constitutionnel congolais de 1964"
 }
+},
+{
+"t": "1967 Democratic Republic of the Congo constitutional referendum",
+"date": null,
+"yes": 97.8,
+"y": 1967,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_de_1967_en_r%C3%A9publique_d%C3%A9mocratique_du_Congo",
+"lab": "Référendum constitutionnel congolais de 1967"
+}
+},
+{
+"t": "2005 Democratic Republic of the Congo constitutional referendum",
+"date": null,
+"yes": 84.3,
+"y": 2005,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_de_2005_en_r%C3%A9publique_d%C3%A9mocratique_du_Congo",
+"lab": "Référendum constitutionnel congolais de 2005"
+}
+}
+]
 },
 "iran": {
 "sys": [
@@ -4416,7 +5380,39 @@
 "url": null,
 "lab": "élections générales brésiliennes de 2026"
 }
+},
+"refs": [
+{
+"t": "1963 Brazilian constitutional referendum",
+"date": "1963-01-06",
+"yes": 18.0,
+"y": 1963,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "1993 Brazilian constitutional referendum",
+"date": "1993-04-21",
+"y": 1993,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2005 Brazilian firearms and ammunition referendum",
+"date": null,
+"yes": 36.1,
+"turnout": 78.1,
+"y": 2005,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_br%C3%A9silien_de_2005",
+"lab": "Référendum brésilien sur l'interdiction du commerce des armes et des munitions"
+}
+}
+]
 },
 "saudi-arabia": {
 "sys": [
@@ -4547,7 +5543,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_sud-cor%C3%A9ennes_de_2024",
 "lab": "élections législatives sud-coréennes de 2024"
 }
+},
+"refs": [
+{
+"t": "1969 South Korean constitutional referendum",
+"date": null,
+"yes": 67.5,
+"y": 1969,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_sud-cor%C3%A9en_de_1969",
+"lab": "Plébiscite constitutionnel de Corée du Sud de 1969"
 }
+},
+{
+"t": "1972 South Korean constitutional referendum",
+"date": null,
+"yes": 92.3,
+"y": 1972,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1975 South Korean constitutional referendum",
+"date": "1975-02-12",
+"yes": 74.4,
+"y": 1975,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1980 South Korean constitutional referendum",
+"date": null,
+"yes": 92.9,
+"y": 1980,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1987 South Korean constitutional referendum",
+"date": null,
+"yes": 94.5,
+"y": 1987,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
 },
 "argentina": {
 "sys": [
@@ -4821,7 +5869,29 @@
 "url": null,
 "lab": "élection générale soudanaise de 2015"
 }
+},
+"refs": [
+{
+"t": "1971 Sudanese presidency referendum",
+"date": null,
+"multi": false,
+"y": 1971,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "1998 Sudanese constitutional referendum",
+"date": "1998-05-27",
+"yes": 97.0,
+"y": 1998,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
 },
 "venezuela": {
 "sys": [
@@ -4867,7 +5937,52 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_v%C3%A9n%C3%A9zu%C3%A9liennes_de_2025",
 "lab": "élections législatives vénézuéliennes de 2025"
 }
+},
+"refs": [
+{
+"t": "2007 Venezuelan constitutional referendum",
+"date": null,
+"multi": false,
+"y": 2007,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "2009 Venezuelan constitutional referendum",
+"date": null,
+"yes": 54.9,
+"y": 2009,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_v%C3%A9n%C3%A9zu%C3%A9lien_de_2009",
+"lab": "Référendum constitutionnel de 2009 au Venezuela"
+}
+},
+{
+"t": "2017 Venezuelan referendum",
+"date": null,
+"turnout": 42.0,
+"y": 2017,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_v%C3%A9n%C3%A9zu%C3%A9lien_de_2017",
+"lab": "Référendum vénézuélien de 2017"
+}
+},
+{
+"t": "2020 Venezuelan referendum",
+"y": 2020
+},
+{
+"t": "2023 Venezuelan referendum",
+"date": null,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_v%C3%A9n%C3%A9zu%C3%A9lien_de_2023",
+"lab": "Référendum vénézuélien de 2023"
+}
+}
+]
 },
 "mali": {
 "sys": [
@@ -4904,7 +6019,60 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_maliennes_de_2020",
 "lab": "élections législatives maliennes de 2020"
 }
+},
+"refs": [
+{
+"t": "October 1946 French constitutional referendum in French Sudan–Niger",
+"date": null,
+"multi": false,
+"y": 1946,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "1958 French Sudan constitutional referendum",
+"date": "1958-09-28",
+"yes": 97.5,
+"y": 1958,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1974 Malian constitutional referendum",
+"date": "1974-06-02",
+"yes": 99.7,
+"y": 1974,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_malien_de_1974",
+"lab": "Référendum constitutionnel malien de 1974"
+}
+},
+{
+"t": "1992 Malian constitutional referendum",
+"date": null,
+"multi": false,
+"y": 1992,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_malien_de_1992",
+"lab": "Référendum constitutionnel malien de 1992"
+}
+},
+{
+"t": "2023 Malian constitutional referendum",
+"date": null,
+"yes": 96.9,
+"turnout": 38.2,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_malien_de_2023",
+"lab": "Référendum constitutionnel malien de 2023"
+}
+}
+]
 },
 "niger": {
 "sys": [
@@ -4941,7 +6109,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_nig%C3%A9rienne_de_2020-2021",
 "lab": "élection présidentielle nigérienne de 2020-2021"
 }
+},
+"refs": [
+{
+"t": "1992 Nigerien constitutional referendum",
+"date": null,
+"yes": 89.8,
+"y": 1992,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_nig%C3%A9rien_de_1992",
+"lab": "Référendum constitutionnel nigérien de 1992"
 }
+},
+{
+"t": "1996 Nigerien constitutional referendum",
+"date": "2012",
+"multi": false,
+"y": 1996,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1999 Nigerien constitutional referendum",
+"date": null,
+"yes": 89.6,
+"y": 1999,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2009 Nigerien constitutional referendum",
+"date": null,
+"yes": 92.5,
+"y": 2009,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2010 Nigerien constitutional referendum",
+"date": "2010-10-31",
+"yes": 90.2,
+"y": 2010,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
 },
 "afghanistan": {
 "sys": [
@@ -5100,7 +6320,60 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_tunisiennes_de_2022-2023",
 "lab": "élections législatives tunisiennes de 2022-2023"
 }
+},
+"refs": [
+{
+"t": "1945 French constitutional referendum in Tunisia",
+"date": null,
+"multi": false,
+"y": 1945,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "May 1946 French constitutional referendum in Tunisia",
+"date": null,
+"multi": false,
+"y": 1946,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "October 1946 French constitutional referendum in Tunisia",
+"date": null,
+"yes": 27.1,
+"y": 1946,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2002 Tunisian constitutional referendum",
+"date": null,
+"yes": 99.5,
+"y": 2002,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_tunisien_de_2002",
+"lab": "référendum constitutionnel tunisien de 2002"
+}
+},
+{
+"t": "2022 Tunisian constitutional referendum",
+"date": null,
+"yes": 94.6,
+"turnout": 30.5,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_tunisien_de_2022",
+"lab": "référendum constitutionnel tunisien de 2022"
+}
+}
+]
 },
 "egypt": {
 "sys": [
@@ -5146,7 +6419,62 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_%C3%A9gyptiennes_de_2025",
 "lab": "élections parlementaires égyptiennes de 2025"
 }
+},
+"refs": [
+{
+"t": "2007 Egyptian constitutional referendum",
+"date": null,
+"yes": 75.9,
+"y": 2007,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "2011 Egyptian constitutional referendum",
+"date": null,
+"yes": 77.3,
+"y": 2011,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_%C3%A9gyptien_de_2011",
+"lab": "Référendum constitutionnel égyptien de 2011"
+}
+},
+{
+"t": "2012 Egyptian constitutional referendum",
+"date": null,
+"yes": 63.8,
+"turnout": 32.9,
+"y": 2012,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_%C3%A9gyptien_de_2012",
+"lab": "Référendum constitutionnel égyptien de 2012"
+}
+},
+{
+"t": "2014 Egyptian constitutional referendum",
+"date": null,
+"yes": 98.1,
+"turnout": 38.6,
+"y": 2014,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_%C3%A9gyptien_de_2014",
+"lab": "Référendum constitutionnel égyptien de 2014"
+}
+},
+{
+"t": "2019 Egyptian constitutional referendum",
+"date": null,
+"yes": 88.8,
+"turnout": 44.3,
+"y": 2019,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_%C3%A9gyptien_de_2019",
+"lab": "Référendum constitutionnel égyptien de 2019"
+}
+}
+]
 },
 "colombia": {
 "sys": [
@@ -5194,7 +6522,60 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_colombiennes_de_2026",
 "lab": "Élections législatives colombiennes de 2026"
 }
+},
+"refs": [
+{
+"t": "May 1990 Colombian Constitutional Assembly referendum",
+"date": "1990-05-27",
+"yes": 95.8,
+"y": 1990,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "1997 Colombian referendum",
+"date": "1997-10-26",
+"yes": 91.5,
+"y": 1997,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2003 Colombian constitutional referendum",
+"date": null,
+"multi": true,
+"y": 2003,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2016 Colombian peace agreement referendum",
+"date": null,
+"yes": 49.8,
+"turnout": 37.4,
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_colombien_de_2016",
+"lab": "Référendum colombien de 2016"
+}
+},
+{
+"t": "2018 Colombian anti-corruption referendum",
+"date": null,
+"multi": true,
+"y": 2018,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_colombien_de_2018",
+"lab": "Référendum colombien de 2018"
+}
+}
+]
 },
 "chile": {
 "sys": [
@@ -5246,7 +6627,65 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_chilienne_de_2025",
 "lab": "élection présidentielle chilienne de 2025"
 }
+},
+"refs": [
+{
+"t": "1988 Chilean presidential referendum",
+"date": null,
+"yes": 44.0,
+"turnout": 97.6,
+"y": 1988,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_chilien_de_1988",
+"lab": "Référendum chilien de 1988"
 }
+},
+{
+"t": "1989 Chilean constitutional referendum",
+"date": null,
+"yes": 91.3,
+"y": 1989,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_chilien_de_1989",
+"lab": "Référendum constitutionnel chilien de 1989"
+}
+},
+{
+"t": "2020 Chilean constitutional referendum",
+"date": null,
+"multi": false,
+"y": 2020,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_chilien_de_2020",
+"lab": "référendum chilien de 2020"
+}
+},
+{
+"t": "2022 Chilean constitutional referendum",
+"date": null,
+"yes": 38.1,
+"yes_text": "Approve",
+"no_text": "Reject",
+"turnout": 85.8,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_chilien_de_2022",
+"lab": "Référendum constitutionnel chilien de 2022"
+}
+},
+{
+"t": "2023 Chilean constitutional referendum",
+"date": "2023-12-17",
+"yes": 44.2,
+"yes_text": "In favor|no_text=Against",
+"no_text": "Against",
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_chilien_de_2023",
+"lab": "référendum constitutionnel chilien de 2023"
+}
+}
+]
 },
 "peru": {
 "sys": [
@@ -5298,7 +6737,38 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_p%C3%A9ruvienne_de_2026",
 "lab": "élection présidentielle péruvienne de 2026"
 }
+},
+"refs": [
+{
+"t": "1993 Peruvian constitutional referendum",
+"date": "1993-10-31",
+"yes": 52.3,
+"y": 1993,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "2010 Peruvian FONAVI funds referendum",
+"date": "2010-10-03",
+"yes": 66.5,
+"y": 2010,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2018 Peruvian constitutional referendum",
+"date": "2018-12-09",
+"y": 2018,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_p%C3%A9ruvien_de_2018",
+"lab": "Référendum constitutionnel péruvien de 2018"
+}
+}
+]
 },
 "cuba": {
 "sys": [
@@ -5344,7 +6814,41 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_cubaines_de_2023",
 "lab": "élections législatives cubaines de 2023"
 }
+},
+"refs": [
+{
+"t": "1976 Cuban constitutional referendum",
+"date": "1976-02-15",
+"yes": 99.0,
+"y": 1976,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "2019 Cuban constitutional referendum",
+"date": null,
+"yes": 90.6,
+"turnout": 90.2,
+"y": 2019,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_cubain_de_2019",
+"lab": "Référendum constitutionnel cubain de 2019"
+}
+},
+{
+"t": "2022 Cuban Family Code referendum",
+"date": null,
+"yes": 66.8,
+"turnout": 74.1,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_cubain_de_2022",
+"lab": "Référendum cubain de 2022"
+}
+}
+]
 },
 "thailand": {
 "sys": [
@@ -5458,7 +6962,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_n%C3%A9o-z%C3%A9landaises_de_2026",
 "lab": "élections législatives néo-zélandaises de 2026"
 }
+},
+"refs": [
+{
+"t": "2011 New Zealand voting system referendum",
+"date": null,
+"y": 2011,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_n%C3%A9o-z%C3%A9landais_de_2011",
+"lab": "Référundum néo-zélandais de 2011"
 }
+},
+{
+"t": "2013 New Zealand asset sales referendum",
+"date": null,
+"yes": 32.5,
+"turnout": 45.1,
+"y": 2013,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_n%C3%A9o-z%C3%A9landais_de_2013",
+"lab": "Référendum néo-zélandais de 2013"
+}
+},
+{
+"t": "2015–2016 New Zealand flag referendums",
+"date": null,
+"multi": false,
+"y": 2015,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendums_n%C3%A9o-z%C3%A9landais_de_2015-2016",
+"lab": "Référendums néo-zélandais de 2015-2016"
+}
+},
+{
+"t": "2020 New Zealand cannabis referendum",
+"date": null,
+"yes": 48.8,
+"y": 2020,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_n%C3%A9o-z%C3%A9landais_de_2020_sur_la_l%C3%A9galisation_du_cannabis",
+"lab": "Référendum néo-zélandais de 2020 sur la légalisation du cannabis"
+}
+},
+{
+"t": "2020 New Zealand euthanasia referendum",
+"date": null,
+"yes": 65.9,
+"y": 2020,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_n%C3%A9o-z%C3%A9landais_de_2020_sur_la_l%C3%A9galisation_de_l%27euthanasie",
+"lab": "Référendum néo-zélandais de 2020 sur la légalisation de l'euthanasie"
+}
+}
+]
 },
 "kazakhstan": {
 "sys": [
@@ -5504,7 +7060,64 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_kazakhes_de_2026",
 "lab": "Élections législatives kazakhes de 2026"
 }
+},
+"refs": [
+{
+"t": "1995 Kazakh constitutional referendum",
+"date": "1995-08-30",
+"yes": 90.0,
+"turnout": 90.6,
+"y": 1995,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_kazakh_de_1995",
+"lab": "Référendum constitutionnel kazakh de 1995"
 }
+},
+{
+"t": "1995 Kazakh presidential term referendum",
+"date": null,
+"yes": 96.2,
+"turnout": 91.2,
+"y": 1995,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_pr%C3%A9sidentiel_kazakh_de_1995",
+"lab": "Référendum présidentiel kazakh de 1995"
+}
+},
+{
+"t": "2022 Kazakh constitutional referendum",
+"date": null,
+"yes": 80.5,
+"turnout": 68.1,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_kazakh_de_2022",
+"lab": "Référendum constitutionnel kazakhe de 2022"
+}
+},
+{
+"t": "2024 Kazakh nuclear power referendum",
+"date": null,
+"yes": 73.1,
+"turnout": 63.7,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_kazakh_de_2024",
+"lab": "référendum kazakh de 2024"
+}
+},
+{
+"t": "2026 Kazakh constitutional referendum",
+"date": null,
+"yes": 89.9,
+"turnout": 73.1,
+"y": 2026,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_kazakh_de_2026",
+"lab": "référendum constitutionnel kazakh de 2026"
+}
+}
+]
 },
 "uzbekistan": {
 "sys": [
@@ -5556,7 +7169,49 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_ouzb%C3%A8kes_de_2024",
 "lab": "élections législatives ouzbèkes de 2024"
 }
+},
+"refs": [
+{
+"t": "1991 Soviet Union referendum",
+"date": null,
+"yes": 77.8,
+"turnout": 80.0,
+"y": 1991,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sovi%C3%A9tique_de_1991",
+"lab": "Référendum soviétique de 1991"
 }
+},
+{
+"t": "1995 Uzbek presidential term referendum",
+"date": null,
+"yes": 99.6,
+"y": 1995,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_ouzbek_de_1995",
+"lab": "Référendum ouzbek de 1995"
+}
+},
+{
+"t": "2002 Uzbek constitutional referendum",
+"date": null,
+"y": 2002,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_ouzbek_de_2002",
+"lab": "Référendum ouzbek de 2002"
+}
+},
+{
+"t": "2023 Uzbek constitutional referendum",
+"date": null,
+"yes": 90.6,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_ouzbek_de_2023",
+"lab": "Référendum constitutionnel ouzbek de 2023"
+}
+}
+]
 },
 "turkmenistan": {
 "sys": [
@@ -5961,7 +7616,28 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_qatariennes_de_2021",
 "lab": "élections législatives qatariennes de 2021"
 }
+},
+"refs": [
+{
+"t": "2003 Qatari constitutional referendum",
+"date": null,
+"yes": 97.0,
+"y": 2003,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "2024 Qatari constitutional referendum",
+"date": null,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_qatarien_de_2024",
+"lab": "Référendum constitutionnel qatarien de 2024"
+}
+}
+]
 },
 "nigeria": {
 "sys": [
@@ -6065,7 +7741,30 @@
 "url": null,
 "lab": "élection présidentielle kényane de 2022"
 }
+},
+"refs": [
+{
+"t": "2005 Kenyan constitutional referendum",
+"date": null,
+"yes": 41.9,
+"y": 2005,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "2010 Kenyan constitutional referendum",
+"date": null,
+"yes": 68.6,
+"turnout": 70.4,
+"y": 2010,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
 },
 "philippines": {
 "sys": [
@@ -6284,7 +7983,48 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_%C3%A9quatorienne_de_2025",
 "lab": "élection présidentielle équatorienne de 2025"
 }
+},
+"refs": [
+{
+"t": "2023 Ecuadorian Yasuní National Park oil exploitation referendum",
+"date": null,
+"yes": 58.9,
+"turnout": 82.9,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_%C3%A9quatorien_d%27ao%C3%BBt_2023",
+"lab": "référendum équatorien d'août 2023"
 }
+},
+{
+"t": "2023 Ecuadorian constitutional referendum",
+"date": null,
+"multi": false,
+"y": 2023,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_%C3%A9quatorien_de_2023",
+"lab": "référendum constitutionnel équatorien de 2023"
+}
+},
+{
+"t": "2024 Ecuadorian constitutional referendum",
+"date": null,
+"multi": false,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_%C3%A9quatorien_de_2024",
+"lab": "référendum constitutionnel équatorien de 2024"
+}
+},
+{
+"t": "2025 Ecuadorian constitutional referendum",
+"y": 2025
+},
+{
+"t": "2026 Ecuadorian constitutional referendum",
+"y": 2026
+}
+]
 },
 "bolivia": {
 "sys": [
@@ -6336,7 +8076,60 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_boliviennes_de_2025",
 "lab": "élections générales boliviennes de 2025"
 }
+},
+"refs": [
+{
+"t": "1986 Bolivian referendum",
+"date": null,
+"multi": false,
+"y": 1986,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "2004 Bolivian gas referendum",
+"date": null,
+"multi": false,
+"y": 2004,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2008 Bolivian vote of confidence referendum",
+"date": null,
+"multi": false,
+"y": 2008,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2009 Bolivian constitutional referendum",
+"date": "2008",
+"multi": false,
+"y": 2009,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2016 Bolivian constitutional referendum",
+"date": "2016-02-21",
+"yes": 48.7,
+"turnout": 84.4,
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_bolivien_de_2016",
+"lab": "Référendum constitutionnel bolivien de 2016"
+}
+}
+]
 },
 "bangladesh": {
 "sys": [
@@ -6629,7 +8422,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_ivoiriennes_de_2025",
 "lab": "élections législatives ivoiriennes de 2025"
 }
+},
+"refs": [
+{
+"t": "May 1946 French constitutional referendum in Ivory Coast",
+"date": null,
+"multi": false,
+"y": 1946,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "October 1946 French constitutional referendum in Ivory Coast",
+"date": null,
+"multi": false,
+"y": 1946,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1958 Ivorian constitutional referendum",
+"date": null,
+"multi": false,
+"y": 1958,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_ivoirien_de_1958",
+"lab": "Référendum constitutionnel ivoirien de 1958"
+}
+},
+{
+"t": "2000 Ivorian constitutional referendum",
+"date": null,
+"yes": 86.5,
+"y": 2000,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_ivoirien_de_2000",
+"lab": "Référendum constitutionnel ivoirien de 2000"
+}
+},
+{
+"t": "2016 Ivorian constitutional referendum",
+"date": null,
+"yes": 93.4,
+"y": 2016,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_ivoirien_de_2016",
+"lab": "Référendum constitutionnel ivoirien de 2016"
+}
+}
+]
 },
 "ghana": {
 "sys": [
@@ -6769,7 +8614,60 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_uruguayennes_de_2024",
 "lab": "élections générales uruguayennes de 2024"
 }
+},
+"refs": [
+{
+"t": "Popular consultation to convene a referendum against decriminalization of abortion",
+"date": null,
+"multi": false,
+"y": 2013,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "2014 Uruguayan constitutional referendum",
+"date": "2014-10-26",
+"yes": 46.8,
+"y": 2014,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_uruguayen_de_2014",
+"lab": "Référendum constitutionnel uruguayen de 2014"
+}
+},
+{
+"t": "2019 Uruguayan constitutional referendum",
+"date": "2019-10-27",
+"yes": 46.8,
+"turnout": 90.1,
+"y": 2019,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_uruguayen_de_2019",
+"lab": "Référendum constitutionnel uruguayen de 2019"
+}
+},
+{
+"t": "2022 Uruguayan Law of Urgent Consideration referendum",
+"date": null,
+"yes": 49.3,
+"turnout": 85.6,
+"y": 2022,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_uruguayen_de_2022",
+"lab": "Référendum uruguayen de 2022"
+}
+},
+{
+"t": "2024 Uruguayan constitutional referendum",
+"date": null,
+"y": 2024,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_uruguayen_de_2024",
+"lab": "Référendum constitutionnel uruguayen de 2024"
+}
+}
+]
 },
 "yemen": {
 "sys": [
@@ -6806,7 +8704,29 @@
 "url": null,
 "lab": null
 }
+},
+"refs": [
+{
+"t": "1991 Yemeni constitutional referendum",
+"date": null,
+"yes": 98.5,
+"y": 1991,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "2001 Yemeni constitutional referendum",
+"date": null,
+"yes": 77.2,
+"y": 2001,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
 },
 "kuwait": {
 "sys": [
@@ -6969,7 +8889,49 @@
 "url": null,
 "lab": null
 }
+},
+"refs": [
+{
+"t": "1961 Rwandan monarchy referendum",
+"date": "1961-09-25",
+"multi": false,
+"y": 1961,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_la_monarchie_rwandaise",
+"lab": "référendum sur la monarchie rwandaise"
 }
+},
+{
+"t": "1978 Rwandan constitutional referendum",
+"date": null,
+"yes": 89.1,
+"y": 1978,
+"fr": {
+"url": null,
+"lab": "référendum constitutionnel rwandais de 1978"
+}
+},
+{
+"t": "2003 Rwandan constitutional referendum",
+"date": null,
+"yes": 93.4,
+"y": 2003,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_rwandais_de_2003",
+"lab": "référendum constitutionnel rwandais de 2003"
+}
+},
+{
+"t": "2015 Rwandan constitutional referendum",
+"date": "2015-12-18",
+"yes": 98.3,
+"y": 2015,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_rwandais_de_2015",
+"lab": "référendum constitutionnel rwandais de 2015"
+}
+}
+]
 },
 "paraguay": {
 "sys": [
@@ -7021,7 +8983,19 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_paraguayennes_de_2023",
 "lab": "élections générales paraguayennes de 2023"
 }
+},
+"refs": [
+{
+"t": "2011 Paraguayan expatriate voting referendum",
+"date": "2011-10-09",
+"yes": 78.4,
+"y": 2011,
+"fr": {
+"url": null,
+"lab": null
 }
+}
+]
 },
 "north-korea": {
 "sys": [
@@ -7088,7 +9062,19 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_mongoles_de_2024",
 "lab": "élections législatives mongoles de 2024"
 }
+},
+"refs": [
+{
+"t": "1945 Mongolian independence referendum",
+"date": "1945-10-20",
+"turnout": 98.5,
+"y": 1945,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_mongol_de_1945",
+"lab": "référendum d'indépendance de la Mongolie"
 }
+}
+]
 },
 "myanmar": {
 "sys": [
@@ -7253,7 +9239,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_parlementaires_ha%C3%AFtiennes_de_2015-2016",
 "lab": "élections générales haïtiennes de 2015-2016"
 }
+},
+"refs": [
+{
+"t": "1961 Haitian presidential referendum",
+"date": "1961-05-13",
+"multi": false,
+"y": 1961,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_ha%C3%AFtien_de_1961",
+"lab": "Référendum de 1961 à Haïti"
 }
+},
+{
+"t": "1964 Haitian constitutional referendum",
+"date": "1964-06-14",
+"yes": 99.9,
+"y": 1964,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_ha%C3%AFtien_de_1964",
+"lab": "Référendum de 1964 à Haïti"
+}
+},
+{
+"t": "1971 Haitian constitutional referendum",
+"date": "1971-01-30",
+"yes": 100.0,
+"y": 1971,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_ha%C3%AFtien_de_1971",
+"lab": "Référendum de 1971 à Haïti"
+}
+},
+{
+"t": "1985 Haitian constitutional referendum",
+"date": "1985-07-22",
+"yes": 100.0,
+"y": 1985,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_ha%C3%AFtien_de_1985",
+"lab": "Référendum de 1985 à Haïti"
+}
+},
+{
+"t": "1987 Haitian constitutional referendum",
+"date": "1987-03-29",
+"yes": 99.8,
+"y": 1987,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_ha%C3%AFtien_de_1987",
+"lab": "Référendum de 1987 à Haïti"
+}
+}
+]
 },
 "cameroon": {
 "sys": [
@@ -7305,7 +9343,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_camerounaises_de_2027",
 "lab": "Élections législatives camerounaises de 2027"
 }
+},
+"refs": [
+{
+"t": "May 1946 French constitutional referendum in Cameroon",
+"date": null,
+"multi": false,
+"y": 1946,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "October 1946 French constitutional referendum in Cameroon",
+"date": null,
+"multi": false,
+"y": 1946,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1958 Cameroonian constitutional referendum",
+"date": null,
+"multi": false,
+"y": 1958,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1960 Cameroonian constitutional referendum",
+"date": null,
+"yes": 60.0,
+"y": 1960,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_camerounais_de_1960",
+"lab": "Référendum camerounais de 1960"
+}
+},
+{
+"t": "1972 Cameroonian constitutional referendum",
+"date": "1972-05-20",
+"yes": 100.0,
+"y": 1972,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_camerounais_de_1972",
+"lab": "Référendum constitutionnel camerounais de 1972"
+}
+}
+]
 },
 "guatemala": {
 "sys": [
@@ -7425,7 +9515,29 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_b%C3%A9liziennes_de_2025",
 "lab": "élections législatives béliziennes de 2025"
 }
+},
+"refs": [
+{
+"t": "2008 Belizean constitutional referendum",
+"date": null,
+"yes": 62.7,
+"y": 2008,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_b%C3%A9lizien_de_2008",
+"lab": "Référendum constitutionnel bélizien de 2008"
 }
+},
+{
+"t": "2019 Belizean territorial dispute referendum",
+"date": "2019-05-08",
+"yes": 55.4,
+"y": 2019,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_b%C3%A9lizien_de_2019",
+"lab": "Référendum belizien de 2019"
+}
+}
+]
 },
 "honduras": {
 "sys": [
@@ -7667,7 +9779,59 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_panam%C3%A9ennes_de_2024",
 "lab": "élections législatives panaméennes de 2024"
 }
+},
+"refs": [
+{
+"t": "1977 Panamanian Torrijos–Carter Treaties referendum",
+"date": null,
+"multi": false,
+"y": 1977,
+"fr": {
+"url": null,
+"lab": null
 }
+},
+{
+"t": "1983 Panamanian constitutional referendum",
+"date": null,
+"multi": false,
+"y": 1983,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1992 Panamanian constitutional referendum",
+"date": null,
+"multi": false,
+"y": 1992,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "1998 Panamanian constitutional referendum",
+"date": "1998-08-30",
+"yes": 35.0,
+"y": 1998,
+"fr": {
+"url": null,
+"lab": null
+}
+},
+{
+"t": "2006 Panama Canal expansion referendum",
+"date": null,
+"yes": 77.8,
+"y": 2006,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l%27%C3%A9largissement_du_canal_de_Panama",
+"lab": "Référendum sur l'élargissement du canal de Panama"
+}
+}
+]
 },
 "dominican-republic": {
 "sys": [
@@ -7761,7 +9925,20 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_jama%C3%AFcaines_de_2025",
 "lab": "élections législatives jamaïcaines de 2025"
 }
+},
+"refs": [
+{
+"t": "1961 Jamaican Federation of the West Indies membership referendum",
+"date": "1961-09-19",
+"yes": 45.9,
+"turnout": 61.6,
+"y": 1961,
+"fr": {
+"url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_jama%C3%AFcain_de_1961",
+"lab": "Référendum jamaïcain de 1961"
 }
+}
+]
 },
 "bahamas": {
 "sys": [
@@ -7799,7 +9976,39 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_baham%C3%A9ennes_de_2026",
 "lab": "élections législatives bahaméennes de 2026"
 }
+},
+"refs": [
+{
+"t": "2002 Bahamian referendum",
+"date": null,
+"multi": false,
+"y": 2002,
+"fr": {
+"url": null,
+"lab": "Référendum de 2002 aux Bahamas"
 }
+},
+{
+"t": "2013 Bahamian gambling referendum",
+"date": "2013-01-28",
+"multi": false,
+"y": 2013,
+"fr": {
+"url": null,
+"lab": "Référendum sur les jeux d'argent aux Bahamas"
+}
+},
+{
+"t": "2016 Bahamian constitutional referendum",
+"date": null,
+"multi": false,
+"y": 2016,
+"fr": {
+"url": null,
+"lab": null
+}
+}
+]
 },
 "trinidad-and-tobago": {
 "sys": [
@@ -7942,7 +10151,19 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_guyaniennes_de_2025",
 "lab": "élections générales guyaniennes de 2025"
 }
+},
+"refs": [
+{
+"t": "1978 Guyanese constitutional referendum",
+"date": "1978-07-10",
+"yes": 97.9,
+"y": 1978,
+"fr": {
+"url": null,
+"lab": null
 }
+}
+]
 },
 "suriname": {
 "sys": [
@@ -7978,7 +10199,19 @@
 "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_surinamaises_de_2025",
 "lab": "élections législatives surinamaises de 2025"
 }
+},
+"refs": [
+{
+"t": "1987 Surinamese constitutional referendum",
+"date": null,
+"yes": 96.9,
+"y": 1987,
+"fr": {
+"url": null,
+"lab": null
 }
+}
+]
 },
 "greenland": {
 "navbox": "Greenlandic elections",

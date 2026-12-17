@@ -231,6 +231,21 @@ def referendum_info(title):
     return res
 
 
+def fallback_refs(nb):
+    """Référendums cités n'importe où dans la palette (sous-groupes compris), depuis 1945."""
+    r = []
+    for a, b in re.findall(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", nb):
+        a = a.strip()
+        if not re.search(r"referend|plebiscite", a, re.I) or a.startswith(("Category:", "File:", "Template:")) or re.match(r"(Referendums? in|List of)", a, re.I):
+            continue
+        if REF_SKIP.search(a):
+            continue
+        y = year_of(b, a)
+        if y and 1945 <= y <= YEAR:
+            r.append((y, a))
+    return sorted(set(r))
+
+
 def year_of(text, title):
     m = re.search(r"(1[89]\d\d|20\d\d)", text or "") or re.search(r"(1[89]\d\d|20\d\d)", title)
     return int(m.group(1)) if m else None
@@ -281,6 +296,8 @@ def main():
                     if info:
                         info["y"] = y
                         d[kind] = info
+            if not last.get("ref"):
+                last["ref"] = fallback_refs(nb)
             if last.get("ref"):
                 refs = sorted(set(last["ref"]))[-5:]
                 d["refs"] = [dict(referendum_info(a) or {"t": a}, y=y) for y, a in refs]
