@@ -2775,19 +2775,24 @@ def articles_index_page(lang):
     return path, "".join(o)
 
 
+def _rich(t):
+    """Texte échappé, en gardant seulement le gras <b>…</b> écrit dans les articles."""
+    return e(t).replace("&lt;b&gt;", "<strong>").replace("&lt;/b&gt;", "</strong>")
+
+
 def _art_blocks(r, a, blocks):
     """Blocs d'une section d'article : texte, frise, liste, encadré, photo, candidats, listes courtes."""
     out, lang = [], r.lang
     for b in blocks:
         k = b[0]
         if k == "p":
-            out.append(f'<p class="ar-p">{e(r.t(b[1]))}</p>')
+            out.append(f'<p class="ar-p">{_rich(r.t(b[1]))}</p>')
         elif k == "h3":
             out.append(f'<h3 class="sub">{e(r.t(b[1]))}</h3>')
         elif k == "box":
-            out.append(f'<aside class="ar-box"><p class="eyebrow">{e(r.t(b[1]))}</p><p>{e(r.t(b[2]))}</p></aside>')
+            out.append(f'<aside class="ar-box"><p class="eyebrow">{e(r.t(b[1]))}</p><p>{_rich(r.t(b[2]))}</p></aside>')
         elif k == "list":
-            out.append('<ul class="ar-ul">' + "".join(f"<li>{e(r.t(x))}</li>" for x in b[1]) + "</ul>")
+            out.append('<ul class="ar-ul">' + "".join(f"<li>{_rich(r.t(x))}</li>" for x in b[1]) + "</ul>")
         elif k == "steps":
             out.append('<ol class="ar-steps">' + "".join(f'<li><span class="ar-d">{e(r.t(d))}</span><h3>{e(r.t(h))}</h3><p>{e(r.t(p))}</p></li>' for d, h, p in b[1]) + "</ol>")
         elif k == "hero":
