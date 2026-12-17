@@ -856,3 +856,5 @@ ul.cat-orgs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.cat-orgs li{disp
 .ics-n{margin-top:10px;font-size:14px;color:#c9cfda;max-width:720px}
 .chip-gs{margin:0 0 18px}.chip-g{border-bottom:1px solid var(--line)}.chip-g[hidden]{display:none}.chip-g summary{cursor:pointer;padding:10px 0;font-weight:600;font-size:15px;list-style-position:inside}.chip-g summary small{color:var(--soft);font-weight:400;margin-left:4px}.chip-g .chip-sel{color:var(--gold);font-weight:500;font-size:14px}.chip-g .chips{margin:2px 0 14px}
 .fig-n{font-size:13.5px;color:var(--soft);margin:8px 0 0}
+.co-c{display:flex;flex-direction:column}.co-c p{flex:none}.co-c .co-w{font-style:italic;color:var(--ink);margin-bottom:6px}.co-c .co-l{margin-top:auto;padding-top:12px;font-size:14px;font-weight:600;color:var(--gold)}
+.src-n{font-size:14px;color:var(--mute);margin:8px 0 0}

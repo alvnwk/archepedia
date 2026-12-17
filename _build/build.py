@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "77"
+V = "78"
 
 
 def norm(t):
@@ -3673,6 +3673,14 @@ def courses_page(lang):
     ld = [{"@type": "CollectionPage", "url": SITE + path, "name": name, "description": desc, "inLanguage": lang, "publisher": PUBLISHER},
           crumbs_ld([("Archè", home), (name, path)])]
     hd = head(r, title, desc, path, alt, ld=ld).replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">', 1)
+    import c_cours as CO
+    ext = ' target="_blank" rel="noopener"'
+    toc = "".join(f'<a href="#{a}">{e(r.t(b))}</a>' for a, b in (("cours", ("Les cours", "Courses")), ("textes", ("Textes fondamentaux", "Founding texts")), ("decisions", ("Grandes décisions", "Landmark decisions")), ("constitutions", ("Constitutions françaises", "French constitutions")), ("auteurs", ("Grands auteurs", "Key thinkers"))))
+    texts = "".join(f'<article class="card co-c"><p class="eyebrow">{e(r.t(d))}</p><h3>{e(r.t(t))}</h3><p>{e(r.t(x))}</p><a class="co-l" href="{e(u)}"{ext}>{r.t(("Lire le texte", "Read the text"))} · {e(r.t(lb))}</a></article>' for t, d, x, (lb, u) in CO.TEXTS)
+    decs = "".join(f'<article class="card co-c"><p class="eyebrow">{e(r.t(j))} · {e(r.t(d))}</p><h3>{e(r.t(n) if isinstance(n, tuple) else n)}</h3><p>{e(r.t(x))}</p><a class="co-l" href="{e(u)}"{ext}>{r.t(("Source", "Source"))}</a></article>' for j, d, n, x, u in CO.DECISIONS)
+    frise = "".join(f'<li><span class="ar-d">{y}</span><h3>{e(r.t(n))}</h3><p>{e(r.t(x))}</p></li>' for y, n, x in CO.FRISE)
+    frise_src = ", ".join(f'<a href="{e(u)}"{ext}>{e(r.t(lb))}</a>' for lb, u in CO.FRISE_SRC)
+    auths = "".join(f'<article class="card co-c"><p class="eyebrow">{a_[1]}</p><h3>{e(a_[0])}</h3><p class="co-w">{e(r.t(a_[2]))}</p><p>{e(r.t(a_[3]))}</p><a class="co-l" href="{e(a_[4])}"{ext}>{r.t(("Source", "Source"))}</a></article>' for a_ in CO.AUTHORS)
     o = [hd, header(r, "", alt, name)]
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
@@ -3682,10 +3690,32 @@ def courses_page(lang):
                           "Short courses, to be read in order, to understand how states are organised: who makes the laws, who governs, who holds them to account. Each idea is illustrated with examples from Archè's country profiles."))}</p>
   </div>
 </div>
+<nav class="secnav" aria-label="{r.t(("Sections de la page", "Page sections"))}"><div class="wrap">{toc}</div></nav>
 <main>
-<section class="s"><div class="wrap">
+<section class="s" id="cours"><div class="wrap">
   <h2 class="t">{r.t(("Les cours", "The courses"))}</h2>
   <div class="callout">{r.t(("Les premiers cours sont en préparation. En attendant, les définitions essentielles sont dans ", "The first courses are being prepared. In the meantime, the key definitions are in "))}<a href="{r.url("understand")}">{r.t(("Les notions expliquées", "Key ideas explained"))}</a>.</div>
+</div></section>
+<section class="s alt" id="textes"><div class="wrap">
+  <h2 class="t">{r.t(("Les textes fondamentaux", "Founding texts"))}</h2>
+  <p class="intro">{r.t(("Les textes qui fondent les droits et organisent les pouvoirs, à lire dans leur version officielle.", "The texts that establish rights and organise power, to read in their official version."))}</p>
+  <div class="grid3">{texts}</div>
+</div></section>
+<section class="s" id="decisions"><div class="wrap">
+  <h2 class="t">{r.t(("Les grandes décisions", "Landmark decisions"))}</h2>
+  <p class="intro">{r.t(("Quatre décisions de justice qui ont fixé qui contrôle le respect de la constitution, et jusqu'où.", "Four court rulings that settled who checks compliance with the constitution, and how far."))}</p>
+  <div class="grid2">{decs}</div>
+</div></section>
+<section class="s alt" id="constitutions"><div class="wrap">
+  <h2 class="t">{r.t(("Les constitutions de la France", "The constitutions of France"))}</h2>
+  <p class="intro">{r.t(("De 1791 à 1958, la France a connu seize textes constitutionnels. Certains n'ont duré que quelques mois, un autre n'a jamais été appliqué.", "From 1791 to 1958, France had sixteen constitutional texts. Some lasted only a few months; one was never applied."))}</p>
+  <ol class="ar-steps">{frise}</ol>
+  <p class="src-n">{r.t(("Sources : ", "Sources: "))}{frise_src}.</p>
+</div></section>
+<section class="s" id="auteurs"><div class="wrap">
+  <h2 class="t">{r.t(("Les grands auteurs", "Key thinkers"))}</h2>
+  <p class="intro">{r.t(("Les penseurs dont les idées reviennent dans tout cours de droit constitutionnel, présentés par ce qu'ils ont proposé.", "The thinkers whose ideas come up in every constitutional law course, presented by what they proposed."))}</p>
+  <div class="grid3">{auths}</div>
 </div></section>
 <section class="s escld" aria-labelledby="escld-h"><div class="wrap">
   <div class="escld-b">
