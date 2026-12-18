@@ -485,7 +485,95 @@ ARTICLE_MFF = {
 }
 
 
+_EH_PHOTO = {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Atlantic_Ocean_in_Western_Sahara.jpg/960px-Atlantic_Ocean_in_Western_Sahara.jpg",
+             "w": 960, "h": 720, "alt": ("La côte atlantique près de Boujdour, au Sahara occidental", "The Atlantic coast near Boujdour, in Western Sahara"),
+             "credit": "Darymaister, 2017", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Atlantic_Ocean_in_Western_Sahara.jpg"}
+_WK = "https://en.wikipedia.org/wiki/"
+_EH_W = (("Wikipédia (anglais) : Sahara occidental", "Wikipedia: Western Sahara"), _WK + "Western_Sahara")
+_EH_WC = (("Wikipédia (anglais) : conflit du Sahara occidental", "Wikipedia: Western Sahara conflict"), _WK + "Western_Sahara_conflict")
+_EH_GM = (("Wikipédia (anglais) : Marche verte", "Wikipedia: Green March"), _WK + "Green_March")
+_EH_MA = (("Wikipédia (anglais) : accords de Madrid", "Wikipedia: Madrid Accords"), _WK + "Madrid_Accords")
+_EH_RASD = (("Wikipédia (anglais) : République arabe sahraouie démocratique", "Wikipedia: Sahrawi Arab Democratic Republic"), _WK + "Sahrawi_Arab_Democratic_Republic")
+_EH_MIN = (("Wikipédia (anglais) : MINURSO", "Wikipedia: MINURSO"), _WK + "United_Nations_Mission_for_the_Referendum_in_Western_Sahara")
+_EH_UN = (("ONU Info : fin de la MINURSO", "UN News: end of MINURSO"), "https://news.un.org/en/story/2026/11/1168717")
+_EH_UNSC = (("Nations unies, Conseil de sécurité (communiqué)", "United Nations Security Council (press release)"), "https://press.un.org/en/2026/sc16498.doc.htm")
+_EH_AJ = (("Al Jazeera, 1er novembre 2026", "Al Jazeera, 1 November 2026"), "https://aljazeera.com/news/2026/11/1/un-warns-of-security-risks-in-western-sahara-as-peacekeeping-mission-ends")
+_EH_CG = (("International Crisis Group, octobre 2025", "International Crisis Group, October 2025"), "https://www.crisisgroup.org/sites/default/files/2025-10/b096-western-sahara-window-for-diplomacy.pdf")
+_EH_NSGT = (("Nations unies : territoires non autonomes", "United Nations: non-self-governing territories"), "https://www.un.org/dppa/decolonization/en/nsgt")
+
+ARTICLE_EH = {
+    "id": "sahara-occidental",
+    "slug": ("sahara-occidental-conflit", "western-sahara-conflict"),
+    "date": ("18 décembre 2026", "18 December 2026"),
+    "country": "western-sahara",
+    "tags": ["guerre", "onu", "diplomatie", "referendum"],
+    "title": ("Sahara occidental : cinquante ans d'un conflit non réglé", "Western Sahara: fifty years of an unresolved conflict"),
+    "summary": ("Ancienne colonie espagnole, le territoire est en grande partie contrôlé par le Maroc et revendiqué par le Front Polisario. Depuis la fin de la mission de l'ONU, le 31 octobre 2026, la médiation se poursuit sans calendrier.",
+                "A former Spanish colony, the territory is largely controlled by Morocco and claimed by the Polisario Front. Since the UN mission ended on 31 October 2026, mediation has continued with no timetable."),
+    "photo": _EH_PHOTO,
+    "sections": [
+        {"id": "en-bref", "t": ("En bref", "In brief"), "blocks": [
+            ("hero",),
+            ("box", ("L'essentiel", "Key points"),
+             ("Le Sahara occidental est un territoire d'environ 600 000 habitants, sur la côte atlantique de l'Afrique du Nord. L'ONU le classe parmi les « territoires non autonomes » : son statut final n'est pas réglé. Le Maroc en contrôle et en administre environ 80 % et le considère comme ses provinces du Sud. Le Front Polisario, soutenu par l'Algérie, réclame un référendum d'autodétermination avec l'option de l'indépendance.",
+              "Western Sahara is a territory of about 600,000 people on the Atlantic coast of North Africa. The UN lists it as a \"non-self-governing territory\": its final status is unresolved. Morocco controls and administers about 80 % of it and considers it its Southern Provinces. The Polisario Front, backed by Algeria, calls for a self-determination referendum that includes the option of independence.")),
+            ("p", ("Archè présente les faits et les positions de chaque partie telles que les rapportent les Nations unies, les centres de recherche et la presse, sans prendre parti. Les noms de lieux sont donnés sous leur forme française usuelle.",
+                   "Archè sets out the facts and each party's position as reported by the United Nations, research centres and the press, without taking sides. Place names are given in their usual English form.")),
+        ], "src": [_EH_NSGT, _EH_W]},
+        {"id": "histoire", "t": ("D'une colonie espagnole à un conflit gelé", "From a Spanish colony to a frozen conflict"), "blocks": [
+            ("steps", [
+                (("1884", "1884"), ("Début de la présence espagnole", "Spanish presence begins"), ("L'Espagne s'installe sur la côte ; le territoire devient le « Sahara espagnol ».", "Spain settles on the coast; the territory becomes \"Spanish Sahara\".")),
+                (("16 octobre 1975", "16 October 1975"), ("L'avis de la Cour internationale de justice", "The International Court of Justice opinion"), ("La Cour reconnaît des liens historiques entre le territoire et le Maroc d'une part, la Mauritanie d'autre part, mais conclut qu'aucun ne constitue un lien de souveraineté territoriale.", "The Court recognises historical ties between the territory and Morocco on the one hand and Mauritania on the other, but concludes that none amounts to a tie of territorial sovereignty.")),
+                (("6 novembre 1975", "6 November 1975"), ("La Marche verte", "The Green March"), ("Environ 350 000 Marocains franchissent la frontière à l'appel du roi Hassan II.", "About 350,000 Moroccans cross the border at King Hassan II's call.")),
+                (("14 novembre 1975", "14 November 1975"), ("Les accords de Madrid", "The Madrid Accords"), ("L'Espagne transfère l'administration du territoire à une administration temporaire partagée avec le Maroc et la Mauritanie, puis se retire.", "Spain hands the administration of the territory to a temporary administration shared with Morocco and Mauritania, then withdraws.")),
+                (("27 février 1976", "27 February 1976"), ("La proclamation de la RASD", "The SADR is proclaimed"), ("Le Front Polisario proclame la République arabe sahraouie démocratique. La guerre oppose le Polisario au Maroc et à la Mauritanie.", "The Polisario Front proclaims the Sahrawi Arab Democratic Republic. War pits the Polisario against Morocco and Mauritania.")),
+                (("1979", "1979"), ("La Mauritanie se retire", "Mauritania withdraws"), ("Elle renonce à sa revendication ; le Maroc étend son contrôle.", "It drops its claim; Morocco extends its control.")),
+                (("1982", "1982"), ("La RASD entre à l'Organisation de l'unité africaine", "The SADR joins the Organisation of African Unity"), ("Le Maroc quitte l'organisation en 1984 et rejoint l'Union africaine, qui lui a succédé, en 2017.", "Morocco leaves the organisation in 1984 and joins its successor, the African Union, in 2017.")),
+                (("1991", "1991"), ("Le cessez-le-feu", "The ceasefire"), ("L'ONU obtient un cessez-le-feu et crée la MINURSO pour organiser un référendum. Faute d'accord sur la liste des votants, il n'a jamais eu lieu.", "The UN secures a ceasefire and creates MINURSO to hold a referendum. With no agreement on who may vote, it has never taken place.")),
+                (("Avril 2007", "April 2007"), ("Le plan d'autonomie marocain", "Morocco's autonomy plan"), ("Le Maroc présente à l'ONU un projet d'autonomie du territoire sous sa souveraineté.", "Morocco presents the UN with a plan for the territory's autonomy under its sovereignty.")),
+                (("Novembre et décembre 2020", "November and December 2020"), ("La fin du cessez-le-feu", "The ceasefire ends"), ("Le 13 novembre, après une opération de l'armée marocaine à Guerguerat, le Polisario déclare le cessez-le-feu rompu. Le 10 décembre, les États-Unis reconnaissent la souveraineté marocaine.", "On 13 November, after a Moroccan army operation at Guerguerat, the Polisario declares the ceasefire over. On 10 December, the United States recognises Moroccan sovereignty.")),
+            ]),
+        ], "src": [_EH_W, _EH_WC, _EH_GM, _EH_MA, _EH_RASD]},
+        {"id": "positions", "t": ("Les positions en présence", "The positions at stake"), "blocks": [
+            ("list", [("<b>Le Maroc</b> considère le territoire comme partie intégrante de son pays. Il propose une large autonomie, avec un parlement et un gouvernement régionaux, en gardant la défense, la diplomatie et les affaires religieuses. Les habitants du territoire qu'il administre votent aux élections marocaines.",
+                       "<b>Morocco</b> considers the territory an integral part of the country. It offers broad autonomy, with a regional parliament and government, while keeping defence, foreign affairs and religious affairs. Residents of the area it administers vote in Moroccan elections."),
+                      ("<b>Le Front Polisario</b> demande un référendum d'autodétermination qui inclue l'option de l'indépendance, comme le prévoyait le plan de règlement de 1991. Il contrôle la partie du territoire située à l'est du mur de défense construit par le Maroc dans les années 1980.",
+                       "<b>The Polisario Front</b> calls for a self-determination referendum that includes the option of independence, as the 1991 settlement plan provided. It controls the part of the territory east of the defensive wall Morocco built in the 1980s."),
+                      ("<b>L'Algérie</b> soutient le Front Polisario et accueille près de Tindouf les camps où vivent depuis près de cinquante ans des dizaines de milliers de réfugiés sahraouis. Ses relations diplomatiques avec le Maroc sont rompues depuis 2021.",
+                       "<b>Algeria</b> supports the Polisario Front and hosts, near Tindouf, the camps where tens of thousands of Sahrawi refugees have lived for nearly fifty years. Its diplomatic relations with Morocco have been broken off since 2021."),
+                      ("<b>Les Nations unies</b> conduisent la médiation par l'envoyé personnel du secrétaire général, Staffan de Mistura, en fonction depuis 2021.",
+                       "<b>The United Nations</b> leads mediation through the Secretary-General's Personal Envoy, Staffan de Mistura, in post since 2021.")]),
+            ("p", ("Plusieurs pays ont pris position en faveur du plan d'autonomie marocain : les États-Unis en 2020, l'Espagne en 2022, la France en 2024 et le Royaume-Uni en 2025. La RASD, elle, reste membre de l'Union africaine. En 2024, la Cour de justice de l'Union européenne a annulé des accords commerciaux entre l'UE et le Maroc appliqués au territoire sans le consentement de sa population.",
+                   "Several countries have come out in favour of Morocco's autonomy plan: the United States in 2020, Spain in 2022, France in 2024 and the United Kingdom in 2025. The SADR, for its part, remains a member of the African Union. In 2024 the Court of Justice of the European Union annulled EU-Morocco trade agreements applied to the territory without its people's consent.")),
+        ], "src": [_EH_CG, _EH_W, _EH_RASD]},
+        {"id": "onu", "t": ("2025-2026 : l'ONU change de cadre, puis se retire du terrain", "2025-2026: the UN shifts its framework, then leaves the ground"), "blocks": [
+            ("steps", [
+                (("31 octobre 2025", "31 October 2025"), ("La résolution 2797", "Resolution 2797"), ("Le Conseil de sécurité estime qu'une véritable autonomie sous souveraineté marocaine pourrait être la solution la plus réaliste, et en fait la base des négociations. Le texte est adopté par 11 voix, avec 3 abstentions.", "The Security Council says genuine autonomy under Moroccan sovereignty could be the most feasible outcome, and makes it the basis for negotiations. The text passes with 11 votes in favour and 3 abstentions.")),
+                (("Janvier et février 2026", "January and February 2026"), ("Des pourparlers sous l'égide de l'ONU", "UN-led talks"), ("Le Maroc et le Front Polisario se rencontrent, en présence de l'Algérie et de la Mauritanie. Les deux parties lisent différemment le cadre des discussions.", "Morocco and the Polisario Front meet, with Algeria and Mauritania attending. The two sides read the framework of the talks differently.")),
+                (("31 octobre 2026", "31 October 2026"), ("La fin de la MINURSO", "MINURSO ends"), ("Le Conseil de sécurité rejette deux projets de résolution concurrents, l'un américain, l'autre russe. Le mandat de la mission expire et son retrait commence. Le Maroc salue une évolution « significative » ; le Front Polisario se dit « préoccupé » ; le secrétaire général met en garde contre un risque d'escalade.", "The Security Council rejects two rival draft resolutions, one American, one Russian. The mission's mandate expires and its withdrawal begins. Morocco welcomes a \"significant development\"; the Polisario Front says it is \"concerned\"; the Secretary-General warns of a risk of escalation.")),
+            ]),
+            ("p", ("Pour la première fois depuis 1991, l'ONU n'a plus d'observateurs militaires sur place. Des affrontements de faible intensité se poursuivent le long du mur depuis 2020.",
+                   "For the first time since 1991, the UN has no military observers on the ground. Low-intensity clashes have continued along the wall since 2020.")),
+        ], "src": [_EH_UN, _EH_UNSC, _EH_AJ, _EH_MIN, _EH_W]},
+        {"id": "enjeux", "t": ("Ce qui est en jeu", "What is at stake"), "blocks": [
+            ("list", [("<b>Le statut</b> : autonomie sous souveraineté marocaine, ou référendum avec option d'indépendance. Les deux positions restent inconciliables.", "<b>Status</b>: autonomy under Moroccan sovereignty, or a referendum that includes independence. The two positions remain irreconcilable."),
+                      ("<b>La sécurité</b> : sans mission de l'ONU, personne ne surveille plus le respect d'un éventuel accord sur le terrain.", "<b>Security</b>: with no UN mission, no one monitors any arrangement on the ground any more."),
+                      ("<b>Les réfugiés</b> : les camps de Tindouf dépendent de l'aide humanitaire depuis près de cinquante ans.", "<b>Refugees</b>: the Tindouf camps have depended on humanitarian aid for nearly fifty years."),
+                      ("<b>Les ressources</b> : phosphates, pêche, énergies renouvelables.", "<b>Resources</b>: phosphates, fisheries, renewable energy."),
+                      ("<b>La région</b> : le conflit pèse sur les relations entre le Maroc et l'Algérie.", "<b>The region</b>: the conflict weighs on relations between Morocco and Algeria.")]),
+        ], "src": [_EH_CG, _EH_AJ]},
+        {"id": "apres", "t": ("Et après ?", "What comes next?"), "blocks": [
+            ("p", ("L'ONU dit poursuivre la médiation par son envoyé personnel, mais aucun calendrier de négociation n'est annoncé au 18 décembre 2026. Pour comprendre pourquoi la question de la reconnaissance d'un État fait débat chez les juristes, voir le cours d'Archè « Qu'est-ce que l'État ? ».",
+                   "The UN says it is pursuing mediation through its personal envoy, but no negotiating timetable had been announced as of 18 December 2026. To understand why the recognition of a state is debated among lawyers, see Archè's course \"What is a state?\".")),
+            ("links",),
+        ], "src": [_EH_UN]},
+    ],
+    "links": [("western-sahara", ("La fiche Sahara occidental", "The Western Sahara profile")), ("morocco", ("La fiche Maroc", "The Morocco profile")),
+              ("algeria", ("La fiche Algérie", "The Algeria profile")), ("un", ("La fiche ONU", "The UN profile")), ("courses", ("Les cours de droit constitutionnel", "Constitutional law courses"))],
+}
+
 ARTICLES = [
+    ARTICLE_EH,
     ARTICLE_MFF,
     {
         "id": "presidentielle-2027",

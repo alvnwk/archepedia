@@ -113,6 +113,13 @@
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/articles/western-sahara-conflict/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/sahara-occidental-conflit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/western-sahara-conflict/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/western-sahara-conflict/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/asean/about/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/asean/about/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/asean/about/"/>
@@ -321,6 +328,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/"/>
     <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/courses/the-constitution/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/la-constitution/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/the-constitution/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/the-constitution/"/>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/courses/the-state/</loc>
@@ -594,6 +608,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/french-presidential-election-2027/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/french-presidential-election-2027/"/>
     <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/articles/sahara-occidental-conflit/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/sahara-occidental-conflit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/western-sahara-conflict/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/western-sahara-conflict/"/>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/asean/about/</loc>
@@ -951,6 +972,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/the-state/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/the-state/"/>
     <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/cours/la-constitution/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/la-constitution/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/the-constitution/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/the-constitution/"/>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/croatie/</loc>

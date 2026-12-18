@@ -2872,7 +2872,7 @@ def article_page(a, lang):
     secs.append(f"""<section class="s" id="sources"><div class="wrap">
   <h2 class="t">Sources</h2>
   <ul class="ar-srcl">{srcs}</ul>
-  <p class="ar-p">{r.t(("Article neutre rédigé par Archè : aucun parti soutenu, aucun sondage publié. Les candidats sont présentés avec les mêmes rubriques et par ordre alphabétique.", "Neutral article written by Archè: no party backed, no polls published. Candidates are presented under the same headings and in alphabetical order."))}</p>
+  <p class="ar-p">{r.t(("Article neutre rédigé par Archè : aucun parti soutenu, aucun sondage publié.", "Neutral article written by Archè: no party backed, no polls published."))}{r.t((" Les candidats sont présentés avec les mêmes rubriques et par ordre alphabétique.", " Candidates are presented under the same headings and in alphabetical order.")) if any(b[0] == "cands" for s_ in a["sections"] for b in s_["blocks"]) else ""}</p>
   <p><a href="{idx}">{r.t(("Tous les articles", "All articles"))}</a></p>
   <p class="src">{consult}</p>
 </div></section>
@@ -3832,7 +3832,7 @@ def course_page(c, lang):
 """)
     toc = "".join(f'<a href="#{s_["id"]}">{e(r.t(s_["t"]))}</a>' for s_ in c["sections"]) + '<a href="#sources">Sources</a>'
     ld = [crumbs_ld([("Archè", home), (r.t(("Cours", "Courses")), idx), (r.t(c["title"]), path)]),
-          {"@type": "LearningResource", "name": r.t(c["title"]), "description": desc, "inLanguage": lang, "url": SITE + path, "publisher": PUBLISHER, "timeRequired": "PT10M"}]
+          {"@type": "LearningResource", "name": r.t(c["title"]), "description": desc, "inLanguage": lang, "url": SITE + path, "publisher": PUBLISHER, "timeRequired": "PT" + "".join(ch for ch in c["time"][0] if ch.isdigit()) + "M"}]
     hd = head(r, title, desc, path, alt, ld=ld)
     o = [hd, header(r, "", alt, name)]
     o.append(f"""<div class="band" id="top">
