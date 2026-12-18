@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "83"
+V = "84"
 
 
 def norm(t):
@@ -3690,8 +3690,10 @@ def courses_page(lang):
     ext = ' target="_blank" rel="noopener"'
     toc = "".join(f'<a href="#{a}">{e(r.t(b))}</a>' for a, b in (("cours", ("Les cours", "Courses")), ("textes", ("Textes fondamentaux", "Founding texts")), ("decisions", ("Grandes décisions", "Landmark decisions")), ("constitutions", ("Histoire constitutionnelle", "Constitutional history")), ("auteurs", ("Grands auteurs", "Key thinkers"))))
     tagn = dict(CO.TAGS)
-    course_cards = "".join(f'<a class="card co-c co-cc" href="{_co_url(r, c_)}"><p class="eyebrow">{r.t(("Cours", "Course"))} {c_["num"]} · {e(r.t(c_["time"]))}</p><h3>{e(r.t(c_["title"]))}</h3><p>{e(r.t(c_["summary"]))}</p><span class="co-l">{r.t(("Lire le cours", "Read the course"))}</span></a>' for c_ in CO.COURSES)
+    tagn.update(dict(CO.THEMES))
     chips = lambda g: "".join(f'<span class="ar-tag">{e(r.t(tagn[k]))}</span>' for k in g.split())
+    ctag = lambda c_: CO.COURSE_TAGS.get(c_["num"], "")
+    course_cards = "".join(f'<a class="card co-c co-cc" href="{_co_url(r, c_)}" data-tags="{ctag(c_)}"><p class="eyebrow">{r.t(("Cours", "Course"))} {c_["num"]} · {e(r.t(c_["time"]))}</p><h3>{e(r.t(c_["title"]))}</h3><p>{e(r.t(c_["summary"]))}</p><div class="co-tg">{chips(ctag(c_))}</div><span class="co-l">{r.t(("Lire le cours", "Read the course"))}</span></a>' for c_ in CO.COURSES)
     texts = "".join(f'<article class="card co-c" data-tags="{g}"><p class="eyebrow">{e(r.t(d))}</p><h3>{e(r.t(t))}</h3><p>{e(r.t(x))}</p><div class="co-tg">{chips(g)}</div><a class="co-l" href="{e(u)}"{ext}>{r.t(("Lire le texte", "Read the text"))} · {e(r.t(lb))}</a></article>' for t, d, x, (lb, u), g in CO.TEXTS)
     decs = "".join(f'<article class="card co-c" data-tags="{g}"><p class="eyebrow">{e(r.t(j))} · {e(r.t(d))}</p><h3>{e(r.t(n) if isinstance(n, tuple) else n)}</h3><p>{e(r.t(x))}</p><div class="co-tg">{chips(g)}</div><a class="co-l" href="{e(u)}"{ext}>{r.t(("Source", "Source"))}</a></article>' for j, d, n, x, u, g in CO.DECISIONS)
     frise = "".join(f'<div class="co-fr" data-tags="{g}"><h3 class="sub">{e(r.t(cn))}</h3><ol class="ar-steps">' + "".join(f'<li><span class="ar-d">{y}</span><h3>{e(r.t(n))}</h3><p>{e(r.t(x))}</p></li>' for y, n, x in items) + "</ol></div>" for g, cn, items in CO.CONSTITUTIONS)
@@ -3704,12 +3706,20 @@ def courses_page(lang):
                 f'<button type="button" class="pill" data-co="all" aria-pressed="true">{r.t(("Tous", "All"))} <span class="ar-n">{len(tags)}</span></button>'
                 + "".join(f'<button type="button" class="pill" data-co="{k}" aria-pressed="false">{e(r.t(lb))} <span class="ar-n">{cnt[k]}</span></button>' for k, lb in CO.TAGS if cnt[k]) + "</div>")
     bar_a = tagbar([x[5] for x in CO.AUTHORS])
+    cgs = [ctag(c_) for c_ in CO.COURSES]
+    cpill = lambda k, lb: f'<button type="button" class="pill" data-co="{k}" aria-pressed="false">{e(r.t(lb))} <span class="ar-n">{sum(k in g.split() for g in cgs)}</span></button>'
+    bar_co = (f'<div class="cx-th co-f" role="group" aria-label="{r.t(("Choisir les thèmes et les pays", "Choose themes and countries"))}">'
+              f'<button type="button" class="pill" data-co="all" aria-pressed="true">{r.t(("Tous", "All"))} <span class="ar-n">{len(cgs)}</span></button>'
+              + "".join(cpill(k, lb) for k, lb in CO.THEMES if any(k in g.split() for g in cgs))
+              + '<span class="co-sep" aria-hidden="true"></span>'
+              + "".join(cpill(k, lb) for k, lb in CO.TAGS if any(k in g.split() for g in cgs)) + "</div>"
+              f'<p class="co-hint">{r.t(("Les étiquettes se combinent : « France » et « Constitution » n’affichent que les cours qui portent sur les deux.", "Tags combine: \u201cFrance\u201d and \u201cConstitution\u201d only show courses that cover both."))}</p>')
     bar_t, bar_d, bar_c = tagbar([x[4] for x in CO.TEXTS]), tagbar([x[5] for x in CO.DECISIONS]), tagbar([x[0] for x in CO.CONSTITUTIONS])
     co_js = ("<script>(function(){[].forEach.call(document.querySelectorAll('[data-cosec]'),function(sec){"
              "var bs=[].slice.call(sec.querySelectorAll('[data-co]')),cs=[].slice.call(sec.querySelectorAll('[data-tags]')),em=sec.querySelector('.co-e');"
              "function u(){var on=bs.filter(function(b){return b.dataset.co!=='all'&&b.getAttribute('aria-pressed')==='true'}).map(function(b){return b.dataset.co});"
              "bs[0].setAttribute('aria-pressed',on.length?'false':'true');"
-             "cs.forEach(function(c){c.hidden=on.length&&!c.dataset.tags.split(' ').some(function(t){return on.indexOf(t)>-1})});"
+             "var and=sec.dataset.cosec==='and';cs.forEach(function(c){var g=c.dataset.tags.split(' ');c.hidden=on.length>0&&!(and?on.every(function(t){return g.indexOf(t)>-1}):on.some(function(t){return g.indexOf(t)>-1}))});"
              "em.hidden=cs.some(function(c){return !c.hidden})}"
              "bs.forEach(function(b){b.addEventListener('click',function(){if(b.dataset.co==='all')bs.forEach(function(o){o.setAttribute('aria-pressed','false')});"
              "else b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');u()})})})})()</script>")
@@ -3726,9 +3736,11 @@ def courses_page(lang):
 </div>
 <nav class="secnav" aria-label="{r.t(("Sections de la page", "Page sections"))}"><div class="wrap">{toc}</div></nav>
 <main>
-<section class="s" id="cours"><div class="wrap">
+<section class="s" id="cours" data-cosec="and"><div class="wrap">
   <h2 class="t">{r.t(("Les cours", "The courses"))}</h2>
-  <div class="grid3">{course_cards}</div>
+  {bar_co}
+  <div class="grid3 co-g">{course_cards}</div>
+  {empty}
   <p class="empty">{r.t(("D'autres cours sont en préparation. Les définitions essentielles sont aussi dans ", "More courses are being prepared. Key definitions are also in "))}<a href="{r.url("understand")}">{r.t(("Les notions expliquées", "Key ideas explained"))}</a>.</p>
 </div></section>
 <section class="s alt" id="textes" data-cosec><div class="wrap">

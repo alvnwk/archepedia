@@ -10,7 +10,17 @@ _CC = "https://www.conseil-constitutionnel.fr"
 # Sélecteur de la page : chaque élément porte une ou plusieurs étiquettes (séparées par une espace).
 # Pour ajouter un pays ou un sujet : une ligne ici, puis l'étiquette sur les éléments concernés.
 TAGS = [("france", ("France", "France")), ("usa", ("États-Unis", "United States")), ("germany", ("Allemagne", "Germany")),
-        ("india", ("Inde", "India")), ("austria", ("Autriche", "Austria")), ("switzerland", ("Suisse", "Switzerland")), ("europe", ("Europe", "Europe"))]
+        ("india", ("Inde", "India")), ("austria", ("Autriche", "Austria")), ("switzerland", ("Suisse", "Switzerland")), ("uk", ("Royaume-Uni", "United Kingdom")), ("europe", ("Europe", "Europe"))]
+
+# Thèmes des cours (sélecteur de la section « Les cours », combinable avec les pays).
+THEMES = [("etat", ("État", "State")), ("constitution", ("Constitution", "Constitution")), ("juge", ("Justice constitutionnelle", "Constitutional review")),
+          ("pouvoirs", ("Séparation des pouvoirs", "Separation of powers")), ("regimes", ("Régimes politiques", "Systems of government")),
+          ("monarchie", ("Monarchies", "Monarchies")), ("parlement", ("Parlement", "Parliament")), ("elections", ("Élections", "Elections"))]
+
+# Étiquettes de chaque cours : thèmes puis pays étudiés en détail.
+COURSE_TAGS = {1: "etat france usa germany switzerland", 2: "constitution juge france usa germany uk india", 3: "juge constitution france usa germany austria uk",
+               4: "pouvoirs juge france usa germany uk", 5: "regimes monarchie france usa germany uk switzerland", 6: "parlement france usa germany uk",
+               7: "elections parlement france usa germany uk switzerland"}
 
 # (titre, date, résumé, (libellé du lien, adresse), étiquette)
 TEXTS = [
