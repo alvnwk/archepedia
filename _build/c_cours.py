@@ -585,6 +585,13 @@ COURSES.append({
               "This course first distinguishes republics from monarchies, then classifies democratic systems of government. It draws on the United Kingdom, Germany, the United States, France and Switzerland."),
     "updated": ("18 décembre 2026", "18 December 2026"),
     "sections": [
+        {"id": "objectifs", "t": ("Ce que vous allez apprendre", "What you will learn"), "blocks": [
+            ("list", [("Savoir sur quel critère on classe les régimes politiques.", "Know the criterion used to classify systems of government."),
+                      ("Reconnaître un régime parlementaire, un régime présidentiel et un régime semi-présidentiel.", "Recognise a parliamentary, a presidential and a semi-presidential system."),
+                      ("Comprendre ce qu'est une cohabitation.", "Understand what cohabitation is."),
+                      ("Découvrir le cas particulier de la Suisse.", "Learn about the special case of Switzerland."),
+                      ("Distinguer république et monarchie, puis monarchie absolue, constitutionnelle et parlementaire.", "Tell republics from monarchies, then absolute, constitutional and parliamentary monarchies apart.")]),
+        ]},
         {"id": "monarchies", "t": ("Républiques et monarchies", "Republics and monarchies"), "blocks": [
             ("p", ("La distinction entre république et monarchie ne porte pas sur la façon dont le pouvoir est partagé, mais sur <b>la manière de désigner le chef de l'État</b>. C'est pourquoi elle ne recoupe pas les régimes présentés plus bas : le Royaume-Uni et l'Allemagne ont tous deux un régime parlementaire, mais l'un est une monarchie et l'autre une république.",
                    "The distinction between republic and monarchy is not about how power is shared, but about <b>how the head of state is chosen</b>. This is why it does not match the systems presented below: the United Kingdom and Germany both have a parliamentary system, but one is a monarchy and the other a republic.")),
@@ -615,13 +622,6 @@ COURSES.append({
                    (("Wikipédia (anglais) : Baudouin de Belgique", "Wikipedia: Baudouin of Belgium"), "https://en.wikipedia.org/wiki/Baudouin_of_Belgium"),
                    (("Wikipédia (anglais) : Henri de Luxembourg", "Wikipedia: Henri, Grand Duke of Luxembourg"), "https://en.wikipedia.org/wiki/Henri,_Grand_Duke_of_Luxembourg"),
                    (("Wikipédia (anglais) : Liechtenstein", "Wikipedia: Liechtenstein"), "https://en.wikipedia.org/wiki/Liechtenstein")]},
-        {"id": "objectifs", "t": ("Ce que vous allez apprendre", "What you will learn"), "blocks": [
-            ("list", [("Savoir sur quel critère on classe les régimes politiques.", "Know the criterion used to classify systems of government."),
-                      ("Reconnaître un régime parlementaire, un régime présidentiel et un régime semi-présidentiel.", "Recognise a parliamentary, a presidential and a semi-presidential system."),
-                      ("Comprendre ce qu'est une cohabitation.", "Understand what cohabitation is."),
-                      ("Découvrir le cas particulier de la Suisse.", "Learn about the special case of Switzerland."),
-                      ("Distinguer république et monarchie, puis monarchie absolue, constitutionnelle et parlementaire.", "Tell republics from monarchies, then absolute, constitutional and parliamentary monarchies apart.")]),
-        ]},
         {"id": "critere", "t": ("Un critère : qui peut renverser qui ?", "One criterion: who can remove whom?"), "blocks": [
             ("p", ("Le cours précédent a distingué séparation stricte et séparation souple des pouvoirs. Pour classer les régimes, les juristes regardent surtout deux questions : le Parlement peut-il renverser le gouvernement ? Et l'exécutif peut-il dissoudre le Parlement ?",
                    "The previous course distinguished strict and flexible separation of powers. To classify systems, lawyers look mainly at two questions: can parliament bring down the government? And can the executive dissolve parliament?")),
