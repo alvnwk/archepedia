@@ -96,7 +96,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/budget-ue-2028-2034/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/eu-budget-2028-2034/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/eu-budget-2028-2034/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/articles/french-presidential-election-2027/</loc>
@@ -110,7 +110,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/articles/western-sahara-conflict/</loc>
@@ -323,11 +323,18 @@
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/courses/constitutional-review/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/le-controle-de-constitutionnalite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/constitutional-review/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/constitutional-review/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/courses/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/courses/the-constitution/</loc>
@@ -341,7 +348,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/l-etat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/the-state/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/the-state/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/croatia/</loc>
@@ -593,14 +600,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/budget-ue-2028-2034/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/eu-budget-2028-2034/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/eu-budget-2028-2034/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/articles/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/articles/presidentielle-2027/</loc>
@@ -964,20 +971,27 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/cours/l-etat/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/l-etat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/the-state/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/the-state/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/cours/la-constitution/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/la-constitution/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/the-constitution/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/the-constitution/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/cours/le-controle-de-constitutionnalite/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/le-controle-de-constitutionnalite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/constitutional-review/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/constitutional-review/"/>
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
@@ -1433,7 +1447,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/modifications/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/updates/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/updates/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/moldavie/</loc>
@@ -3708,7 +3722,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/modifications/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/updates/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/updates/"/>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/uruguay/</loc>

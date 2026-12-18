@@ -3811,6 +3811,8 @@ def course_page(c, lang):
                 out.append('<ul class="ar-ul">' + "".join(f"<li>{_co_txt(r, x)}</li>" for x in b[1]) + "</ul>")
             elif b[0] == "box":
                 out.append(f'<aside class="ar-box"><p class="eyebrow">{e(r.t(b[1]))}</p><p>{_co_txt(r, b[2])}</p></aside>')
+            elif b[0] == "steps":
+                out.append('<ol class="ar-steps">' + "".join(f'<li><span class="ar-d">{e(r.t(d))}</span><h3>{e(r.t(h))}</h3><p>{_co_txt(r, x)}</p></li>' for d, h, x in b[1]) + "</ol>")
             elif b[0] == "quiz":
                 out.append('<div class="co-quiz">' + "".join(f'<details class="co-q"><summary><span>{i}</span>{_co_txt(r, q)}</summary><p>{_co_txt(r, a_)}</p></details>' for i, (q, a_) in enumerate(b[1], 1)) + "</div>")
         sl = (f'<p class="src">Sources : ' + ", ".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(r.t(t))}</a>' for t, u in src) + ".</p>") if src else ""
