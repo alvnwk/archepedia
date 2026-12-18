@@ -3782,7 +3782,7 @@ def courses_page(lang):
 def _co_txt(r, t):
     """Texte d'un cours : échappé, gras <b>, et liens {clé:libellé} vers les pages d'Archè."""
     import re as _r
-    return _r.sub(r"\{([a-z-]+):([^}]+)\}", lambda m: f'<a href="{r.url(m.group(1)) + ("#auteurs" if m.group(1) == "courses" else "")}">{m.group(2)}</a>', _rich(r.t(t)))
+    return _r.sub(r"\{([a-z-]+)(#[a-z-]+)?:([^}]+)\}", lambda m: f'<a href="{r.url(m.group(1)) + (m.group(2) or ("#auteurs" if m.group(1) == "courses" else ""))}">{m.group(3)}</a>', _rich(r.t(t)))
 
 
 def _co_url(r, c):

@@ -330,10 +330,24 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/courses/elections-and-voting-systems/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/elections-et-modes-de-scrutin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/elections-and-voting-systems/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/elections-and-voting-systems/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/courses/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/courses/parliament/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/le-parlement/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/parliament/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/parliament/"/>
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
@@ -981,6 +995,13 @@
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/cours/elections-et-modes-de-scrutin/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/elections-et-modes-de-scrutin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/elections-and-voting-systems/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/elections-and-voting-systems/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/cours/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/"/>
@@ -1013,6 +1034,13 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/le-controle-de-constitutionnalite/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/constitutional-review/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/constitutional-review/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/cours/le-parlement/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/le-parlement/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/parliament/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/parliament/"/>
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
