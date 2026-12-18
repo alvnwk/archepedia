@@ -337,10 +337,24 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/courses/systems-of-government/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/les-regimes-politiques/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/systems-of-government/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/systems-of-government/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/courses/the-constitution/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/la-constitution/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/the-constitution/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/the-constitution/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/courses/the-separation-of-powers/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/la-separation-des-pouvoirs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/the-separation-of-powers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/the-separation-of-powers/"/>
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
@@ -988,10 +1002,24 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/cours/la-separation-des-pouvoirs/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/la-separation-des-pouvoirs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/the-separation-of-powers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/the-separation-of-powers/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/cours/le-controle-de-constitutionnalite/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/le-controle-de-constitutionnalite/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/constitutional-review/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/constitutional-review/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/cours/les-regimes-politiques/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cours/les-regimes-politiques/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/courses/systems-of-government/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/courses/systems-of-government/"/>
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
