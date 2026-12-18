@@ -577,9 +577,9 @@ COURSES.append({
 COURSES.append({
     "num": 5,
     "slug": ("les-regimes-politiques", "systems-of-government"),
-    "title": ("Les régimes politiques", "Systems of government"),
-    "summary": ("Régime parlementaire, présidentiel, semi-présidentiel ou d'assemblée : comment les pouvoirs exécutif et législatif sont organisés et ce qui permet à l'un de mettre fin à l'autre.",
-                "Parliamentary, presidential, semi-presidential or assembly-based: how the executive and legislative powers are organised, and how one can bring the other to an end."),
+    "title": ("Modes d'organisation et régimes politiques", "Forms of state and systems of government"),
+    "summary": ("République et monarchie, mais aussi régime parlementaire, présidentiel, semi-présidentiel ou d'assemblée : comment les pouvoirs exécutif et législatif sont organisés et ce qui permet à l'un de mettre fin à l'autre.",
+                "Republic and monarchy, but also parliamentary, presidential, semi-presidential or assembly-based systems: how the executive and legislative powers are organised, and how one can bring the other to an end."),
     "time": ("16 min", "16 min"),
     "scope": ("Ce cours distingue d'abord républiques et monarchies, puis classe les régimes politiques démocratiques. Il s'appuie sur le Royaume-Uni, l'Allemagne, les États-Unis, la France et la Suisse.",
               "This course first distinguishes republics from monarchies, then classifies democratic systems of government. It draws on the United Kingdom, Germany, the United States, France and Switzerland."),
