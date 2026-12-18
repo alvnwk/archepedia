@@ -572,7 +572,151 @@ ARTICLE_EH = {
               ("algeria", ("La fiche Algérie", "The Algeria profile")), ("un", ("La fiche ONU", "The UN profile")), ("courses", ("Les cours de droit constitutionnel", "Constitutional law courses"))],
 }
 
+_UN_PHOTO = {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/UN_Security_Council_Nov_16_2023.jpg/960px-UN_Security_Council_Nov_16_2023.jpg",
+             "w": 960, "h": 613, "alt": ("La salle du Conseil de sécurité, au siège des Nations unies à New York", "The Security Council Chamber at United Nations Headquarters in New York"),
+             "credit": "Wikiweeki, 2023", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg"}
+_SG_W = (("Wikipédia (anglais) : sélection du secrétaire général 2026", "Wikipedia: 2026 United Nations Secretary-General selection"), _WK + "2026_United_Nations_Secretary-General_selection")
+_SG_WS = (("Wikipédia (anglais) : secrétaire général des Nations unies", "Wikipedia: Secretary-General of the United Nations"), _WK + "Secretary-General_of_the_United_Nations")
+_SG_CH = (("Charte des Nations unies, chapitre XV", "Charter of the United Nations, Chapter XV"), "https://www.un.org/en/about-us/un-charter/chapter-15")
+_SG_RES = (("Résolution 79/327 de l'Assemblée générale", "General Assembly resolution 79/327"), "https://docs.un.org/en/A/RES/79/327")
+_SG_PB = (("PassBlue, 16 décembre 2026", "PassBlue, 16 December 2026"), "https://passblue.com/2026/12/16/g20-summit-fails-to-break-deadlock-over-un-chief-selection/")
+_SG_PB2 = (("PassBlue, 11 décembre 2026", "PassBlue, 11 December 2026"), "https://passblue.com/2026/12/11/big-powers-take-the-un-secretary-general-race-to-the-g20-summit/")
+
+ARTICLE_SG = {
+    "id": "secretaire-general-onu",
+    "slug": ("succession-guterres-secretaire-general-onu", "un-secretary-general-selection-2026"),
+    "date": ("18 décembre 2026", "18 December 2026"),
+    "country": "un",
+    "tags": ["onu", "diplomatie"],
+    "title": ("Qui succédera à António Guterres ? Comment l'ONU choisit son secrétaire général", "Who will succeed António Guterres? How the UN chooses its Secretary-General"),
+    "summary": ("Le mandat d'António Guterres prend fin le 31 décembre 2026. Après onze votes indicatifs, le Conseil de sécurité n'a recommandé personne : pour la première fois depuis 1961, un intérim est envisagé.",
+                "António Guterres's term ends on 31 December 2026. After eleven straw polls, the Security Council has recommended no one: for the first time since 1961, an interim appointment is being considered."),
+    "photo": _UN_PHOTO,
+    "sections": [
+        {"id": "en-bref", "t": ("En bref", "In brief"), "blocks": [
+            ("hero",),
+            ("box", ("L'essentiel", "Key points"),
+             ("Le secrétaire général dirige l'administration des Nations unies et peut alerter le Conseil de sécurité sur toute menace contre la paix. António Guterres, ancien Premier ministre du Portugal, achève le 31 décembre 2026 son second mandat de cinq ans. Sept candidats restent en lice, mais au 18 décembre aucun n'a réuni à la fois assez de soutiens et l'absence de veto des cinq membres permanents du Conseil de sécurité.",
+              "The Secretary-General runs the United Nations administration and can alert the Security Council to any threat to peace. António Guterres, a former prime minister of Portugal, completes his second five-year term on 31 December 2026. Seven candidates remain in the race, but as of 18 December none has gathered both enough support and the absence of a veto from the Security Council's five permanent members.")),
+        ], "src": [_SG_WS, _SG_W]},
+        {"id": "regles", "t": ("Les règles du choix", "The rules of selection"), "blocks": [
+            ("p", ("L'article 97 de la Charte des Nations unies est très bref : le secrétaire général est « nommé par l'Assemblée générale sur recommandation du Conseil de sécurité ». Tout le reste vient de la pratique et de résolutions de l'Assemblée générale.",
+                   "Article 97 of the UN Charter is very short: the Secretary-General \"shall be appointed by the General Assembly upon the recommendation of the Security Council\". Everything else comes from practice and General Assembly resolutions.")),
+            ("steps", [
+                (("1", "1"), ("Les candidatures", "Nominations"), ("Seuls les États peuvent présenter un candidat, qui n'est pas forcément l'un de leurs ressortissants. Depuis la sélection de 2016, les candidatures sont publiques et les candidats sont auditionnés par les États membres. Cette année, le processus a été ouvert le 25 novembre 2025 par une lettre commune des présidents de l'Assemblée générale et du Conseil de sécurité.", "Only states can nominate a candidate, who need not be one of their nationals. Since the 2016 selection, nominations are public and candidates are questioned by member states. This year, the process was opened on 25 November 2025 by a joint letter from the presidents of the General Assembly and the Security Council.")),
+                (("2", "2"), ("Les votes indicatifs", "Straw polls"), ("Les quinze membres du Conseil de sécurité votent à huis clos pour chaque candidat : « encourager », « décourager » ou « sans opinion ». Ensuite, les bulletins des cinq membres permanents (Chine, États-Unis, France, Royaume-Uni, Russie) sont de couleur différente, ce qui révèle les menaces de veto.", "The fifteen members of the Security Council vote behind closed doors on each candidate: \"encourage\", \"discourage\" or \"no opinion\". Later, the ballots of the five permanent members (China, France, Russia, the United Kingdom and the United States) are colour-coded, revealing likely vetoes.")),
+                (("3", "3"), ("La recommandation", "The recommendation"), ("Pour être recommandé, un candidat doit obtenir au moins 9 voix sur 15, sans vote contraire d'un membre permanent.", "To be recommended, a candidate needs at least 9 votes out of 15, with no negative vote from a permanent member.")),
+                (("4", "4"), ("La nomination", "The appointment"), ("L'Assemblée générale, où siègent les 193 États membres, nomme ensuite le candidat recommandé, en général par acclamation, pour un mandat de cinq ans renouvelable.", "The General Assembly, where all 193 member states sit, then appoints the recommended candidate, usually by acclamation, for a renewable five-year term.")),
+            ]),
+            ("p", ("Une règle non écrite veut que le poste tourne entre les régions du monde. Après un Européen, l'usage favorise cette fois un candidat d'Amérique latine et des Caraïbes. Beaucoup d'États souhaitent aussi qu'une femme soit choisie : les neuf secrétaires généraux ont tous été des hommes.",
+                   "An unwritten rule has the post rotate between the world's regions. After a European, custom this time favours a candidate from Latin America and the Caribbean. Many states also want a woman to be chosen: all nine Secretaries-General have been men.")),
+        ], "src": [_SG_CH, _SG_RES, _SG_W]},
+        {"id": "candidats", "t": ("Les candidats", "The candidates"), "blocks": [
+            ("p", ("Onze candidats ont été officiellement présentés ; quatre se sont retirés, dont l'ancienne présidente chilienne Michelle Bachelet, après que le nouveau gouvernement du Chili lui a retiré son soutien. Sept restent en lice au 18 décembre 2026 :",
+                   "Eleven candidates were formally nominated; four withdrew, including former Chilean president Michelle Bachelet, after Chile's new government withdrew its support. Seven remain in the race as of 18 December 2026:")),
+            ("mini", [
+                ("Rebeca Grynspan", ("Costa Rica · secrétaire générale de la CNUCED, l'agence de l'ONU pour le commerce et le développement", "Costa Rica · Secretary-General of UNCTAD, the UN trade and development agency")),
+                ("Rafael Grossi", ("Argentine · directeur général de l'Agence internationale de l'énergie atomique", "Argentina · Director General of the International Atomic Energy Agency")),
+                ("Carolyn Rodrigues", ("Guyana · ambassadrice de son pays à l'ONU, ancienne ministre des Affaires étrangères", "Guyana · her country's ambassador to the UN, former foreign minister")),
+                ("Ivonne Baki", ("Équateur, présentée par les Tonga · ancienne ministre et ambassadrice", "Ecuador, nominated by Tonga · former minister and ambassador")),
+                ("Lana Nusseibeh", ("Émirats arabes unis · ancienne ambassadrice de son pays à l'ONU", "United Arab Emirates · former ambassador of her country to the UN")),
+                ("Feridun Sinirlioğlu", ("Turquie · secrétaire général de l'OSCE, ancien ministre des Affaires étrangères", "Türkiye · OSCE Secretary General, former foreign minister")),
+                ("Olara Otunnu", ("Ouganda · ancien ministre des Affaires étrangères et ancien haut fonctionnaire de l'ONU", "Uganda · former foreign minister and former senior UN official")),
+            ]),
+        ], "src": [_SG_W]},
+        {"id": "blocage", "t": ("Onze votes, aucun gagnant", "Eleven polls, no winner"), "blocks": [
+            ("steps", [
+                (("30 juillet 2026", "30 July 2026"), ("Premier vote indicatif", "First straw poll"), ("Le Conseil de sécurité commence ses votes à huis clos. Rebeca Grynspan et Carolyn Rodrigues arrivent en tête des premiers tours, sans dépasser 10 voix favorables.", "The Security Council begins its closed-door polls. Rebeca Grynspan and Carolyn Rodrigues lead the first rounds, without exceeding 10 encouraging votes.")),
+                (("16 octobre 2026", "16 October 2026"), ("Les menaces de veto apparaissent", "Vetoes come into view"), ("Premier vote avec des bulletins de couleur pour les membres permanents : chaque candidat reçoit au moins deux votes défavorables de leur part, une situation sans précédent.", "First poll with colour-coded ballots for the permanent members: every candidate receives at least two negative votes from them, an unprecedented situation.")),
+                (("30 novembre 2026", "30 November 2026"), ("Deux candidates se détachent", "Two candidates pull ahead"), ("Rebeca Grynspan est la seule à réunir au moins 9 voix favorables, mais les États-Unis et la Russie s'y opposent. Lana Nusseibeh n'a plus qu'un vote défavorable d'un membre permanent, celui du Royaume-Uni, mais il lui manque une voix favorable.", "Rebeca Grynspan is the only one with at least 9 encouraging votes, but the United States and Russia oppose her. Lana Nusseibeh is down to one negative vote from a permanent member, the United Kingdom, but she is one encouraging vote short.")),
+                (("16 décembre 2026", "16 December 2026"), ("Onzième vote, record historique", "Eleventh poll, a historical record"), ("Après un sommet du G20 qui n'a pas débloqué la situation, le Conseil vote une onzième fois, un record. Les résultats ne changent pas : Rebeca Grynspan reste en tête, mais sous le coup de deux vetos.", "After a G20 summit that failed to break the deadlock, the Council votes for an eleventh time, a record. The results do not change: Rebeca Grynspan stays ahead, but faces two vetoes.")),
+            ]),
+            ("p", ("D'autres débats ont pesé sur la course. Le Soudan a annoncé que, si Lana Nusseibeh était recommandée, il s'opposerait à une nomination par acclamation et demanderait un vote à bulletin secret à l'Assemblée générale. Fin octobre, la presse américaine a évoqué une candidature de l'ancien Premier ministre hongrois Viktor Orbán soutenue par les États-Unis, la Chine et la Russie ; Moscou a démenti qu'un pays le présenterait, la France s'y est dite opposée, et aucune candidature de ce type n'a été déposée.",
+                   "Other disputes weighed on the race. Sudan announced that if Lana Nusseibeh were recommended, it would object to appointment by acclamation and demand a secret ballot in the General Assembly. In late October, the US press reported a possible candidacy by former Hungarian prime minister Viktor Orbán backed by the United States, China and Russia; Moscow denied that any country would nominate him, France said it was opposed, and no such nomination has been filed.")),
+        ], "src": [_SG_W, _SG_PB2, _SG_PB]},
+        {"id": "apres", "t": ("Et après le 31 décembre ?", "What happens after 31 December?"), "blocks": [
+            ("p", ("Le 18 décembre est le dernier jour ouvré du Conseil de sécurité en 2026, et aucun nouveau vote n'est prévu. La Charte ne dit rien du cas où aucun successeur n'est nommé à temps. L'ambassadeur du Panama à l'ONU, membre du Conseil, dit ne pas voir comment sortir du blocage avec les mêmes candidats. La désignation d'un secrétaire général par intérim, choisi parmi les hauts fonctionnaires de l'ONU, est donc jugée probable. Ce serait une première depuis 1961 : après la mort de Dag Hammarskjöld dans un accident d'avion, U Thant avait d'abord été nommé secrétaire général par intérim.",
+                   "18 December is the Security Council's last working day of 2026, and no further poll is planned. The Charter says nothing about what happens if no successor is appointed in time. Panama's ambassador to the UN, a Council member, says he cannot see how the deadlock can be broken with the same candidates. An acting Secretary-General, chosen from among senior UN officials, is therefore considered likely. It would be the first time since 1961: after Dag Hammarskjöld died in a plane crash, U Thant was first appointed acting Secretary-General.")),
+            ("p", ("La course pourrait aussi s'ouvrir à de nouveaux candidats en 2027. Archè mettra cet article à jour dès que le Conseil de sécurité aura fait une recommandation.",
+                   "The race could also open up to new candidates in 2027. Archè will update this article as soon as the Security Council makes a recommendation.")),
+            ("links",),
+        ], "src": [_SG_W, _SG_PB]},
+    ],
+    "links": [("un", ("La fiche ONU", "The UN profile")), ("unsg", ("La fiche Secrétaire général", "The Secretary-General profile")),
+              ("unsc", ("La fiche Conseil de sécurité", "The Security Council profile")), ("unga", ("La fiche Assemblée générale", "The General Assembly profile"))],
+}
+
+
+_HZ_PHOTO = {"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/960px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+             "w": 960, "h": 770, "alt": ("Le détroit d'Ormuz vu par satellite : l'Iran au nord, la péninsule omanaise de Musandam au sud", "The Strait of Hormuz seen from space: Iran to the north, Oman's Musandam Peninsula to the south"),
+             "credit": "NASA, MODIS, 2018", "lic": ("domaine public", "public domain"), "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg"}
+_HZ_W = (("Wikipédia (anglais) : détroit d'Ormuz", "Wikipedia: Strait of Hormuz"), _WK + "Strait_of_Hormuz")
+_HZ_C = (("Wikipédia (anglais) : crise du détroit d'Ormuz de 2026", "Wikipedia: 2026 Strait of Hormuz crisis"), _WK + "2026_Strait_of_Hormuz_crisis")
+_HZ_WAR = (("Wikipédia (anglais) : guerre d'Iran de 2026", "Wikipedia: 2026 Iran war"), _WK + "2026_Iran_war")
+_HZ_UNCLOS = (("Convention des Nations unies sur le droit de la mer", "United Nations Convention on the Law of the Sea"), "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf")
+
+ARTICLE_HZ = {
+    "id": "detroit-d-ormuz",
+    "slug": ("detroit-d-ormuz", "strait-of-hormuz"),
+    "date": ("18 décembre 2026", "18 December 2026"),
+    "country": "iran",
+    "tags": ["guerre", "diplomatie"],
+    "title": ("Le détroit d'Ormuz : pourquoi il compte autant", "The Strait of Hormuz: why it matters so much"),
+    "summary": ("Par ce passage de 34 kilomètres de large transitait avant la guerre environ un cinquième du pétrole transporté par mer. Fermé par l'Iran depuis le 28 février 2026, il est au cœur de la crise énergétique mondiale.",
+                "About a fifth of the world's seaborne oil passed through this 34-kilometre-wide channel before the war. Closed by Iran since 28 February 2026, it is at the heart of the global energy crisis."),
+    "photo": _HZ_PHOTO,
+    "sections": [
+        {"id": "en-bref", "t": ("En bref", "In brief"), "blocks": [
+            ("hero",),
+            ("box", ("L'essentiel", "Key points"),
+             ("Le détroit d'Ormuz relie le golfe Persique à la mer d'Oman, entre l'Iran au nord et la péninsule omanaise de Musandam au sud. Depuis l'attaque américano-israélienne contre l'Iran, le 28 février 2026, l'Iran en bloque largement le passage. Les États-Unis répondent par un blocus des ports iraniens. Les négociations, conduites notamment par le Qatar, n'ont pas abouti au 18 décembre 2026.",
+              "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman, between Iran to the north and Oman's Musandam Peninsula to the south. Since the US-Israeli attack on Iran on 28 February 2026, Iran has largely blocked passage. The United States has responded with a blockade of Iranian ports. Negotiations, led in particular by Qatar, had not succeeded as of 18 December 2026.")),
+            ("p", ("Archè présente les faits et les positions de chaque partie telles que les rapportent les organismes maritimes, les gouvernements et la presse, sans prendre parti. Les bilans d'attaques sont souvent impossibles à vérifier de façon indépendante.",
+                   "Archè sets out the facts and each party's position as reported by maritime bodies, governments and the press, without taking sides. Reports of attacks often cannot be independently verified.")),
+        ], "src": [_HZ_W, _HZ_C]},
+        {"id": "pourquoi", "t": ("Un passage obligé pour l'énergie du monde", "A vital route for the world's energy"), "blocks": [
+            ("p", ("Au plus étroit, le détroit mesure 34 kilomètres de large. Les navires y circulent dans deux couloirs, un dans chaque sens. Avant la guerre, environ 20 millions de barils de pétrole y passaient chaque jour : du pétrole d'Arabie saoudite, d'Irak, des Émirats arabes unis, du Koweït et de l'Iran lui-même.",
+                   "At its narrowest, the strait is 34 kilometres wide. Ships use two lanes, one in each direction. Before the war, about 20 million barrels of oil passed through it every day: oil from Saudi Arabia, Iraq, the United Arab Emirates, Kuwait and Iran itself.")),
+            ("list", [("<b>Le pétrole</b> : environ un cinquième du pétrole transporté par mer dans le monde. En 2024, 84 % du pétrole brut qui y passait partait vers l'Asie ; la Chine y faisait transiter environ un tiers de son pétrole.", "<b>Oil</b>: about a fifth of the oil shipped by sea worldwide. In 2024, 84% of the crude passing through went to Asia; China moved about a third of its oil through it."),
+                      ("<b>Le gaz</b> : environ 20 % du gaz naturel liquéfié échangé dans le monde, en grande partie qatari. L'Europe tire 12 à 14 % de son gaz liquéfié du Qatar.", "<b>Gas</b>: about 20% of the world's liquefied natural gas trade, much of it from Qatar. Europe gets 12 to 14% of its liquefied gas from Qatar."),
+                      ("<b>Les engrais</b> : jusqu'à 30 % des engrais échangés dans le monde, ce qui fait du détroit un enjeu pour la sécurité alimentaire.", "<b>Fertiliser</b>: up to 30% of internationally traded fertiliser, which makes the strait a food-security issue too.")]),
+            ("p", ("Il existe des routes de contournement : un oléoduc saoudien vers le port de Yanbou, sur la mer Rouge, un oléoduc émirien vers Fujaïrah, sur la mer d'Oman, et un oléoduc irakien vers la Turquie. Ensemble, ils peuvent transporter environ 9 millions de barils par jour, moins de la moitié de ce qui passait par le détroit.",
+                   "There are bypass routes: a Saudi pipeline to the port of Yanbu on the Red Sea, an Emirati pipeline to Fujairah on the Gulf of Oman, and an Iraqi pipeline to Türkiye. Together they can carry about 9 million barrels a day, less than half of what used to pass through the strait.")),
+        ], "src": [_HZ_W, _HZ_C]},
+        {"id": "chronologie", "t": ("2026 : dix mois de crise", "2026: ten months of crisis"), "blocks": [
+            ("steps", [
+                (("28 février 2026", "28 February 2026"), ("Le détroit se ferme", "The strait closes"), ("Les États-Unis et Israël lancent une guerre aérienne contre l'Iran. Les Gardiens de la révolution interdisent le passage, attaquent des navires et posent des mines. Le trafic des pétroliers tombe presque à zéro.", "The United States and Israel launch an air war against Iran. The Revolutionary Guards forbid passage, attack ships and lay mines. Tanker traffic falls almost to zero.")),
+                (("Mars 2026", "March 2026"), ("Le choc pétrolier", "The oil shock"), ("Le baril de Brent dépasse 100 dollars le 8 mars, puis atteint 126 dollars au plus haut. C'est la plus forte perturbation de l'approvisionnement énergétique mondial depuis les années 1970. En avril, l'Organisation maritime internationale compte environ 2 000 navires et 20 000 marins bloqués dans le Golfe.", "Brent crude passes 100 dollars a barrel on 8 March, then peaks at 126 dollars. It is the largest disruption to world energy supply since the 1970s. In April, the International Maritime Organization counts about 2,000 ships and 20,000 seafarers stranded in the Gulf.")),
+                (("Avril et mai 2026", "April and May 2026"), ("Le double blocus", "The dual blockade"), ("Après l'échec de pourparlers à Islamabad, la marine américaine bloque les ports iraniens à partir du 13 avril. Le 5 mai, l'Iran crée une autorité chargée d'autoriser et de réglementer le passage, et envisage de faire payer un péage aux navires.", "After talks in Islamabad fail, the US Navy blockades Iranian ports from 13 April. On 5 May, Iran sets up an authority to authorise and regulate transit, and considers charging ships a toll.")),
+                (("17 juin 2026", "17 June 2026"), ("Un accord de courte durée", "A short-lived agreement"), ("Donald Trump et le président iranien Massoud Pezeshkian signent un protocole d'accord pour mettre fin à la guerre et aux blocus. Dès le 20 juin, l'Iran annonce refermer le détroit, en invoquant les frappes israéliennes au Liban ; la trêve s'effondre le 8 juillet et le blocus américain reprend.", "Donald Trump and Iranian president Masoud Pezeshkian sign a memorandum of understanding to end the war and the blockades. On 20 June, Iran says it is closing the strait again, citing Israeli strikes in Lebanon; the truce collapses on 8 July and the US blockade resumes.")),
+                (("Septembre à décembre 2026", "September to December 2026"), ("Attaques en série", "Repeated attacks"), ("Les attaques contre les navires culminent en octobre, avec une douzaine par semaine. En novembre, l'Iran se dit prêt à rouvrir le détroit si les États-Unis lèvent leurs sanctions et dégèlent ses avoirs, tandis que Washington durcit son blocus. Selon l'organisme de sécurité maritime JMIC, 17 navires ont été attaqués dans le détroit du 1er au 29 novembre.", "Attacks on ships peak in October, at about a dozen a week. In November, Iran says it is ready to reopen the strait if the United States lifts its sanctions and unfreezes its assets, while Washington tightens its blockade. According to the JMIC maritime security centre, 17 vessels were attacked in the strait between 1 and 29 November.")),
+            ]),
+            ("p", ("Les estimations du trafic varient selon les sources. Mi-octobre, l'organisme britannique UKMTO estimait le nombre de navires 70 % inférieur à l'avant-guerre ; le cabinet Kpler estimait de son côté les volumes de pétrole passant par Ormuz à environ 82 % de leur niveau d'avant-guerre, en comptant les transbordements en mer d'Oman. Depuis le début de la crise, au moins 24 marins ont été tués.",
+                   "Traffic estimates vary between sources. In mid-October, the British UKMTO estimated the number of ships to be 70% below pre-war levels; the firm Kpler estimated oil volumes passing through Hormuz at about 82% of their pre-war level, counting ship-to-ship transfers in the Gulf of Oman. At least 24 seafarers have been killed since the crisis began.")),
+        ], "src": [_HZ_C, _HZ_WAR]},
+        {"id": "droit", "t": ("Ce que dit le droit de la mer", "What the law of the sea says"), "blocks": [
+            ("p", ("La Convention des Nations unies sur le droit de la mer prévoit, dans les détroits servant à la navigation internationale, un droit de « passage en transit » que les États riverains ne peuvent pas suspendre. Elle interdit aussi de faire payer un navire pour le seul fait de passer. L'Iran a signé cette convention mais ne l'a pas ratifiée, et considère qu'elle ne l'engage pas sur ce point.",
+                   "The United Nations Convention on the Law of the Sea provides, in straits used for international navigation, a right of \"transit passage\" that coastal states may not suspend. It also forbids charging a ship merely for passing through. Iran has signed the convention but not ratified it, and considers that it is not bound on this point.")),
+            ("list", [("<b>L'Iran</b> affirme sa souveraineté sur le détroit et conditionne sa réouverture à la levée du blocus et des sanctions américaines. Il annonce qu'à partir de janvier 2027, tout navire ayant fait escale dans un port israélien sera interdit de passage pendant deux ans.", "<b>Iran</b> asserts sovereignty over the strait and makes reopening conditional on the lifting of the US blockade and sanctions. It has announced that from January 2027, any ship that has called at an Israeli port will be barred from passage for two years."),
+                      ("<b>Les États-Unis</b> défendent la liberté de navigation, escortent des navires et ont fait déminer une partie du détroit, tout en maintenant le blocus des ports iraniens.", "<b>The United States</b> defends freedom of navigation, escorts ships and has had part of the strait cleared of mines, while maintaining the blockade of Iranian ports."),
+                      ("<b>Les pays du Golfe</b> détournent une partie de leurs exportations par oléoduc ; plusieurs ont été visés par des frappes iraniennes. Le Qatar joue un rôle de médiateur, comme le Pakistan, qui a accueilli des pourparlers à Islamabad.", "<b>The Gulf states</b> are diverting part of their exports by pipeline; several have been hit by Iranian strikes. Qatar acts as a mediator, as does Pakistan, which hosted talks in Islamabad."),
+                      ("<b>Le Royaume-Uni</b> a rejeté l'idée d'un péage iranien, au nom de la liberté de navigation.", "<b>The United Kingdom</b> has rejected the idea of an Iranian toll, citing freedom of navigation.")]),
+        ], "src": [_HZ_UNCLOS, _HZ_C]},
+        {"id": "apres", "t": ("Et après ?", "What comes next?"), "blocks": [
+            ("p", ("Au 18 décembre 2026, le détroit reste en grande partie fermé et les négociations entre l'Iran et les États-Unis se poursuivent par l'intermédiaire du Qatar, sans calendrier. Pour suivre l'évolution de la situation, consultez les fiches des pays concernés, mises à jour régulièrement.",
+                   "As of 18 December 2026, the strait remains largely closed and negotiations between Iran and the United States continue through Qatar, with no timetable. To follow developments, see the profiles of the countries concerned, which are updated regularly.")),
+            ("links",),
+        ], "src": [_HZ_C]},
+    ],
+    "links": [("iran", ("La fiche Iran", "The Iran profile")), ("oman", ("La fiche Oman", "The Oman profile")), ("qatar", ("La fiche Qatar", "The Qatar profile")),
+              ("uae", ("La fiche Émirats arabes unis", "The United Arab Emirates profile")), ("saudi-arabia", ("La fiche Arabie saoudite", "The Saudi Arabia profile")),
+              ("usa", ("La fiche États-Unis", "The United States profile"))],
+}
+
+
 ARTICLES = [
+    ARTICLE_SG,
+    ARTICLE_HZ,
     ARTICLE_EH,
     ARTICLE_MFF,
     {

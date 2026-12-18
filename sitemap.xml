@@ -113,6 +113,20 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/articles/strait-of-hormuz/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/detroit-d-ormuz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/strait-of-hormuz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/strait-of-hormuz/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/articles/un-secretary-general-selection-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/succession-guterres-secretaire-general-onu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/un-secretary-general-selection-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/un-secretary-general-selection-2026/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/articles/western-sahara-conflict/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/sahara-occidental-conflit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/western-sahara-conflict/"/>
@@ -631,6 +645,13 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/articles/detroit-d-ormuz/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/detroit-d-ormuz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/strait-of-hormuz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/strait-of-hormuz/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/articles/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/"/>
@@ -649,6 +670,13 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/sahara-occidental-conflit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/western-sahara-conflict/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/western-sahara-conflict/"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/articles/succession-guterres-secretaire-general-onu/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/articles/succession-guterres-secretaire-general-onu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/articles/un-secretary-general-selection-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/articles/un-secretary-general-selection-2026/"/>
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>

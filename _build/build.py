@@ -2812,7 +2812,7 @@ def _art_blocks(r, a, blocks):
             ph = a.get("photo") or {}
             if ph.get("src"):
                 out.append(f'<figure class="ar-hero">{_art_img(r, a, "ar-hero-img", "(max-width: 900px) 100vw, 560px")}'
-                           f'<figcaption>{e(r.t(ph["alt"]))}. {ui(r, "photo")}{" : " if lang == "fr" else ": "}<a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph["credit"])}</a>, {e(ph["lic"])}, via Wikimedia Commons.</figcaption></figure>')
+                           f'<figcaption>{e(r.t(ph["alt"]))}. {ui(r, "photo")}{" : " if lang == "fr" else ": "}<a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph["credit"])}</a>, {e(r.t(ph["lic"]) if isinstance(ph["lic"], tuple) else ph["lic"])}, via Wikimedia Commons.</figcaption></figure>')
         elif k == "links":
             out.append('<div class="ar-btns">' + "".join(f'<a class="btn" href="{r.url(kk)}">{e(r.t(lab))}</a>' for kk, lab in a.get("links", [])) + "</div>")
         elif k == "mini":
@@ -2825,7 +2825,7 @@ def _art_blocks(r, a, blocks):
                 ph = AR.CAND_PHOTOS.get(c.get("photo") or "")
                 if ph:
                     fig = (f'<figure><img src="{e(ph["thumb"])}" alt="{e(c["name"])}" width="{ph["w"]}" height="{ph["h"]}" loading="lazy" decoding="async"></figure>')
-                    cr = f'<small class="cr">{ui(r, "photo")}{" : " if lang == "fr" else ": "}<a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph["artist"])}</a>, {e(ph["lic"])}</small>'
+                    cr = f'<small class="cr">{ui(r, "photo")}{" : " if lang == "fr" else ": "}<a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph["artist"])}</a>, {e(r.t(ph["lic"]) if isinstance(ph["lic"], tuple) else ph["lic"])}</small>'
                 else:
                     ini = "".join(w[0] for w in c["name"].replace("-", " ").split() if w[0].isupper())[:2]
                     fig, cr = f'<figure class="ar-ini" aria-hidden="true"><span>{e(ini)}</span></figure>', ""
