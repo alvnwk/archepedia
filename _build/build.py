@@ -1313,6 +1313,7 @@ def updates_page(lang):
            (r.t(("Calendrier politique", "Political calendar")), r.url("calendar"), [fr.url("calendar"), en.url("calendar")], "", "calendar", "", C.DATE),
            (r.t(("Comparer les pays", "Compare countries")), r.url("compare"), [fr.url("compare"), en.url("compare")], "", "compare", "", C.DATE)]
     gen.append((r.t(("Articles", "Articles")), r.url("articles"), [fr.url("articles"), en.url("articles")], "", "articles", "", AR.DATE))
+    gen.append((r.t(("Les grandes villes du monde", "Major world cities")), r.url("cities"), [fr.url("cities"), en.url("cities")], "", "cities", "", VL.CITIES_DATE))
     gen.sort(key=lambda x: norm(x[0]))
     groups.insert(0, f'<div class="grp"><h3 class="sub">{r.t(("Pages générales", "General pages"))} <span style="font-weight:400;color:var(--mute)">· {len(gen)}</span></h3>'
                      f'<div class="updl">{"".join(tile(*g) for g in gen)}</div></div>')
@@ -1320,6 +1321,11 @@ def updates_page(lang):
     if arts:
         groups.append(f'<div class="grp"><h3 class="sub">{r.t(("Articles", "Articles"))} <span style="font-weight:400;color:var(--mute)">· {len(arts)}</span></h3>'
                       f'<div class="updl">{"".join(tile(*g) for g in arts)}</div></div>')
+    vls = sorted([(r.t(c["name"]), r.url("city-" + c["id"]), [fr.url("city-" + c["id"]), en.url("city-" + c["id"])],
+                   r.t(c["region"][1]) + " · " + r.t(c["facts"][0][1]), "city-" + c["id"], "", VL.CITIES_DATE) for c in VL.CITIES], key=lambda x: norm(x[0]))
+    if vls:
+        groups.append(f'<div class="grp"><h3 class="sub">{r.t(("Villes du monde", "World cities"))} <span style="font-weight:400;color:var(--mute)">· {len(vls)}</span></h3>'
+                      f'<div class="updl">{"".join(tile(*g) for g in vls)}</div></div>')
     last = ""
     if P:
         from datetime import datetime
