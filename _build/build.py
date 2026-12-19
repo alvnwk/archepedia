@@ -211,8 +211,8 @@ def nav_groups(r):
     return [
         (("Explorer", "Explore"), [
             (home + "#pays", ("Choisir un pays", "Choose a country")),
-            (r.url("leaders"), ("Dirigeants du monde", "World leaders")),
             (r.url("compare"), ("Comparer les pays", "Compare countries")),
+            (r.url("leaders"), ("Dirigeants du monde", "World leaders")),
             (r.url("cities"), ("Les grandes villes du monde", "Major world cities")),
             (r.url("france") + "#trouver", ("Trouver mes élus (France)", "Find my representatives (France)")),
         ]),
