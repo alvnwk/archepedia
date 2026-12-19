@@ -2493,6 +2493,13 @@
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/villes-du-monde/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/villes-du-monde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-cities/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-cities/"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/yemen/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/yemen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/yemen/"/>
@@ -3856,6 +3863,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-bank/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-bank/"/>
     <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/world-cities/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/villes-du-monde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-cities/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-cities/"/>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/world-leaders/</loc>

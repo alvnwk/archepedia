@@ -869,3 +869,38 @@ ul.cat-orgs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.cat-orgs li{disp
 .co-sep{display:inline-block;width:1px;height:22px;background:var(--line);margin:0 6px;vertical-align:middle}
 .co-hint{font-size:13px;color:var(--mute);margin:-6px 0 18px}
 .co-tg .ar-tag{white-space:nowrap;display:inline-block}
+/* Globe des grandes villes */
+.gl-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px}.gl-hint{font-size:14px;color:var(--mute)}
+.gl-wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:start}
+.gl-left{position:sticky;top:84px}
+.gl-globe{aspect-ratio:1;max-width:600px;margin:0 auto;border-radius:50%}
+.gl-globe svg{display:block;width:100%;height:auto;touch-action:none;cursor:grab;outline:none}
+.gl-globe svg.drag{cursor:grabbing}.gl-globe svg:focus-visible{outline:2px solid var(--goldf);outline-offset:4px;border-radius:50%}
+.gl-sea{fill:var(--navy)}.gl-grat{fill:none;stroke:#fff;stroke-opacity:.08;stroke-width:.6}
+.gl-land{fill:#e9e4d6;transition:fill .3s var(--ease)}.gl-land.on{fill:var(--goldf)}
+.gl-bord{fill:none;stroke:var(--navy2);stroke-width:.5;stroke-opacity:.55}
+.gl-pin{cursor:pointer;outline:none}.gl-dot{fill:var(--goldf);stroke:var(--navy);stroke-width:1.6}
+.gl-halo{fill:var(--goldf);opacity:.28;transform-box:fill-box;transform-origin:center;animation:glp 2.4s var(--ease) infinite}
+.gl-pin.on .gl-dot,.gl-pin:hover .gl-dot,.gl-pin:focus-visible .gl-dot{fill:#fff}
+.gl-lab{font:600 14px var(--sans);fill:#fff;paint-order:stroke;stroke:var(--navy);stroke-width:3.5px;stroke-linejoin:round;pointer-events:none}
+@keyframes glp{0%{transform:scale(.6);opacity:.5}100%{transform:scale(1.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.gl-halo{animation:none}}
+.gl-zoom{display:flex;justify-content:center;gap:8px;margin-top:14px}
+.gl-zoom button{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;min-width:40px;height:38px;padding:0 14px;cursor:pointer}
+.gl-zoom button:hover{border-color:var(--goldf)}
+.gl-note{font-size:12.5px;color:var(--mute);text-align:center;margin:10px 0 0}
+.gl-panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 28px}
+.gl-empty p{margin:0 0 10px}.gl-soon{color:var(--mute);font-size:14px}
+.gl-card+.gl-card{margin-top:36px}
+.gl-card h2{font-size:30px;margin:4px 0 16px;line-height:1.15}.gl-loc{font-size:20px;color:var(--mute);font-weight:400;margin-left:6px}
+.gl-fig{margin:0 0 18px}.gl-fig img{display:block;width:100%;height:auto;border-radius:14px}
+.gl-fig figcaption{font-size:12.5px;color:var(--mute);margin-top:7px}
+.gl-lead{font-size:17px;line-height:1.55}
+.gl-facts{margin:18px 0 6px;border-top:1px solid var(--line)}
+.gl-facts div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.gl-facts dt{color:var(--mute)}.gl-facts dd{margin:0}
+.gl-card h3{font-size:18px;margin:24px 0 8px}.gl-card p{line-height:1.6}
+.gl-more{margin:22px 0 14px}
+.gl-src summary{cursor:pointer;font-weight:600;font-size:14.5px}.gl-src ul{margin:8px 0 0;padding-left:18px;font-size:14px}.gl-src li{margin-bottom:5px}
+@media (max-width:900px){.gl-wrap{grid-template-columns:1fr;gap:24px}.gl-left{position:static}.gl-panel{padding:20px}.gl-facts div{grid-template-columns:100px 1fr}}
+.gl-globe{overflow:hidden}.gl-eb{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
