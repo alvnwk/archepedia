@@ -46,6 +46,18 @@ CITIES = [
             (("+963 21", "+963 21"), ("indicatif téléphonique", "dialling code")),
         ],
         "blocks": [
+            ("region", ("À quelle région appartient Alep ?", "Which region does Aleppo belong to?"), [
+                ("kv", [
+                    (("Pays", "Country"), ("Syrie", "Syria")),
+                    (("Gouvernorat", "Governorate"), ("Alep (l'un des 14 gouvernorats syriens)", "Aleppo (one of Syria's 14 governorates)")),
+                    (("District", "District"), ("Mont Siméon (Jabal Semaan), dont Alep est le centre", "Mount Simeon (Jabal Semaan), of which Aleppo is the centre")),
+                    (("Grande région", "Wider region"), ("Nord de la Syrie, à 45 km de la frontière turque (poste de Bab al-Hawa)", "Northern Syria, 45 km from the Turkish border (Bab al-Hawa crossing)")),
+                ]),
+                ("p", ("Le gouvernorat d'Alep est le plus peuplé de Syrie : plus de 4,8 millions d'habitants en 2011, soit près de 23 % de la population du pays. Avec 18 482 km², il est le cinquième par la superficie, soit environ 10 % du territoire syrien.",
+                       "The Aleppo Governorate is Syria's most populous: more than 4.8 million inhabitants in 2011, almost 23% of the country's population. With 18,482 km², it is the fifth largest by area, about 10% of Syrian territory.")),
+                ("p", ("La ville s'étend sur un plateau traversé par la rivière Queiq. Au nord et à l'ouest, des terres agricoles plantées d'oliviers et de pistachiers ; à l'est, les zones sèches qui annoncent le désert de Syrie.",
+                       "The city lies on a plateau crossed by the Queiq river. To the north and west are farmlands planted with olive and pistachio trees; to the east, the dry lands leading to the Syrian Desert.")),
+            ]),
             ("gouvernance", ("Qui gouverne Alep ?", "Who governs Aleppo?"), [
                 ("p", ("Alep est le chef-lieu du gouvernorat d'Alep. Le gouverneur, nommé par le président de la République, a l'autorité suprême sur la ville et sur tout le gouvernorat. La ville elle-même est administrée au quotidien par un conseil municipal, présidé par un maire. Le premier conseil municipal date de 1868.",
                        "Aleppo is the capital of the Aleppo Governorate. The governor, appointed by the President of the Republic, has supreme authority over the city and the whole governorate. The city itself is run day to day by a city council, headed by a mayor. The first city council dates from 1868.")),
@@ -57,18 +69,6 @@ CITIES = [
                 ]),
                 ("p", ("Né en 1985 à Saraqeb (gouvernorat d'Idleb), Azzam al-Gharib est diplômé en chirurgie dentaire de l'université d'Alep. Pendant la guerre civile, il a combattu dans les rangs de l'opposition armée (Ahrar al-Cham, puis le Front du Levant, qu'il a dirigé à partir de 2023) et a été commandant adjoint du 3e corps de l'Armée nationale syrienne.",
                        "Born in 1985 in Saraqib (Idlib Governorate), Azzam al-Gharib graduated in dentistry from the University of Aleppo. During the civil war he fought with the armed opposition (Ahrar al-Sham, then the Levant Front, which he led from 2023) and was deputy commander of the Syrian National Army's Third Corps.")),
-            ]),
-            ("region", ("À quelle région appartient-elle ?", "Which region does it belong to?"), [
-                ("kv", [
-                    (("Pays", "Country"), ("Syrie", "Syria")),
-                    (("Gouvernorat", "Governorate"), ("Alep (l'un des 14 gouvernorats syriens)", "Aleppo (one of Syria's 14 governorates)")),
-                    (("District", "District"), ("Mont Siméon (Jabal Semaan), dont Alep est le centre", "Mount Simeon (Jabal Semaan), of which Aleppo is the centre")),
-                    (("Grande région", "Wider region"), ("Nord de la Syrie, à 45 km de la frontière turque (poste de Bab al-Hawa)", "Northern Syria, 45 km from the Turkish border (Bab al-Hawa crossing)")),
-                ]),
-                ("p", ("Le gouvernorat d'Alep est le plus peuplé de Syrie : plus de 4,8 millions d'habitants en 2011, soit près de 23 % de la population du pays. Avec 18 482 km², il est le cinquième par la superficie, soit environ 10 % du territoire syrien.",
-                       "The Aleppo Governorate is Syria's most populous: more than 4.8 million inhabitants in 2011, almost 23% of the country's population. With 18,482 km², it is the fifth largest by area, about 10% of Syrian territory.")),
-                ("p", ("La ville s'étend sur un plateau traversé par la rivière Queiq. Au nord et à l'ouest, des terres agricoles plantées d'oliviers et de pistachiers ; à l'est, les zones sèches qui annoncent le désert de Syrie.",
-                       "The city lies on a plateau crossed by the Queiq river. To the north and west are farmlands planted with olive and pistachio trees; to the east, the dry lands leading to the Syrian Desert.")),
             ]),
             ("celebre", ("Pourquoi Alep est connue", "What Aleppo is known for"), [
                 ("cards", [
