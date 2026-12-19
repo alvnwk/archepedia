@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "87"
+V = "88"
 
 
 def norm(t):
@@ -3999,6 +3999,34 @@ def _globe_scripts(r, cs):
             f'<script src="/js/globe-lib.js?v={V}"></script>\n<script src="/js/globe.js?v={V}"></script>\n')
 
 
+def _city_kv(r, rows):
+    return '<dl class="gl-facts">' + "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}</dd></div>" for k, v in rows) + "</dl>" if rows else ""
+
+
+def _num(r, n):
+    return f"{n:,}".replace(",", "\u202f" if r.lang == "fr" else ",")
+
+
+def _city_block(r, b):
+    k = b[0]
+    if k == "p":
+        return f"<p>{e(r.t(b[1]))}</p>"
+    if k == "kv":
+        return _city_kv(r, b[1])
+    if k == "list":
+        return '<ul class="ar-ul">' + "".join(f"<li>{e(r.t(x))}</li>" for x in b[1]) + "</ul>"
+    if k == "cards":
+        return '<div class="gl-known">' + "".join(f'<div><h3>{e(r.t(t))}</h3><p>{e(r.t(x))}</p></div>' for t, x in b[1]) + "</div>"
+    if k == "steps":
+        return '<ol class="ar-steps">' + "".join(f'<li><span class="ar-d">{e(r.t(d))}</span><h3>{e(r.t(h))}</h3><p>{e(r.t(p))}</p></li>' for d, h, p in b[1]) + "</ol>"
+    if k == "bars":
+        mx = max(v for _, v in b[2])
+        return (f'<figure class="gl-bars"><figcaption>{e(r.t(b[1]))}</figcaption>'
+                + "".join(f'<div class="gl-bar"><span class="gl-by">{y}</span><span class="gl-bt"><i style="width:{v / mx * 100:.1f}%"></i></span><span class="gl-bv">{_num(r, v)}</span></div>' for y, v in b[2])
+                + "</figure>")
+    return ""
+
+
 def city_page(c, lang):
     r = R(lang)
     key = "city-" + c["id"]
@@ -4015,6 +4043,7 @@ def city_page(c, lang):
            "containedInPlace": {"@type": "Country", "name": country}},
           crumbs_ld([("Archè", home), (gname, r.url("cities")), (name, path)])]
     o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
+    toc = "".join(f'<a href="#{sid}">{i}. {e(r.t(h))}</a>' for i, (sid, h, _) in enumerate(c.get("blocks", []), 1))
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / <a href="{r.url("cities")}">{e(gname)}</a> / {e(name)}</p>
@@ -4022,15 +4051,17 @@ def city_page(c, lang):
     <p class="lead">{e(desc)}</p>
   </div>
 </div>
+<nav class="secnav" aria-label="{r.t(('Sections de la page', 'Sections of this page'))}"><div class="wrap">{toc}</div></nav>
 <main>
 <section class="s"><div class="wrap gl-city">
 <article class="gl-art">""")
     if ph.get("src"):
         o.append(f'<figure class="gl-fig"><img src="{e(ph["src"])}" alt="{e(r.t(ph["alt"]))}" width="{ph["w"]}" height="{ph["h"]}" decoding="async">'
                  f'<figcaption>{e(r.t(ph["alt"]))}. {ui(r, "photo")}{" : " if lang == "fr" else ": "}<a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph["credit"])}</a>, {e(r.t(ph["lic"]) if isinstance(ph["lic"], tuple) else ph["lic"])}, via Wikimedia Commons.</figcaption></figure>')
-    o.append('<dl class="gl-facts">' + "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}</dd></div>" for k, v in c["facts"]) + "</dl>")
-    for h, ps in c["secs"]:
-        o.append(f"<h2>{e(r.t(h))}</h2>" + "".join(f"<p>{e(r.t(p))}</p>" for p in ps))
+    o.append('<div class="gl-stats">' + "".join(f'<div><b>{e(r.t(v))}</b><span>{e(r.t(l))}</span></div>' for v, l in c.get("stats", [])) + "</div>")
+    o.append(_city_kv(r, c.get("aka", [])))
+    for sid, h, blocks in c.get("blocks", []):
+        o.append(f'<section class="gl-sec" id="{sid}"><h2>{e(r.t(h))}</h2>' + "".join(_city_block(r, b) for b in blocks) + "</section>")
     o.append(f'<div class="gl-src"><h2>{r.t(("Sources", "Sources"))}</h2><ul>'
              + "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a></li>' for t, u in c["src"]) + "</ul>"
              + f'<p class="gl-note">{r.t(("Fiche mise à jour le ", "Profile updated on "))}{r.t(VL.CITIES_DATE)}.</p></div>')
