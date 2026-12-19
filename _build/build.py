@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "85"
+V = "86"
 
 
 def norm(t):
@@ -4031,7 +4031,7 @@ def cities_page(lang):
         <button type="button" data-zoom="out" aria-label="{r.t(("Dézoomer", "Zoom out"))}">−</button>
         <button type="button" data-zoom="reset">{r.t(("Vue d'ensemble", "Whole globe"))}</button>
       </div>
-      <p class="gl-note">{r.t(("Faites glisser pour tourner le globe, ou utilisez les flèches du clavier. Fond de carte : Natural Earth (domaine public).", "Drag to turn the globe, or use the arrow keys. Base map: Natural Earth (public domain)."))}</p>
+      <p class="gl-note">{r.t(("Faites glisser pour tourner le globe ; pincez avec deux doigts ou utilisez les boutons pour zoomer. Fond de carte : Natural Earth (domaine public).", "Drag to turn the globe; pinch with two fingers or use the buttons to zoom. Base map: Natural Earth (public domain)."))}</p>
     </div>
     <div class="gl-panel" aria-live="polite">
       <div class="gl-empty" hidden><p class="gl-eb">{r.t(("Mode d'emploi", "How it works"))}</p><p>{r.t(("Cliquez sur un point doré du globe, ou sur le nom d'une ville au-dessus, pour afficher sa fiche.", "Click a gold dot on the globe, or a city name above, to show its profile."))}</p><p class="gl-soon">{r.t(("D'autres villes seront ajoutées.", "More cities will be added."))}</p></div>

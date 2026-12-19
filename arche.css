@@ -904,3 +904,5 @@ ul.cat-orgs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.cat-orgs li{disp
 .gl-src summary{cursor:pointer;font-weight:600;font-size:14.5px}.gl-src ul{margin:8px 0 0;padding-left:18px;font-size:14px}.gl-src li{margin-bottom:5px}
 @media (max-width:900px){.gl-wrap{grid-template-columns:1fr;gap:24px}.gl-left{position:static}.gl-panel{padding:20px}.gl-facts div{grid-template-columns:100px 1fr}}
 .gl-globe{overflow:hidden}.gl-eb{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.gl-hit{fill:transparent}
+@media (max-width:900px){.gl-globe{max-width:min(86vw,520px)}}

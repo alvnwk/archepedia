@@ -21,6 +21,7 @@
 
   cities.forEach(function (c) {
     var g = el("g", { "class": "gl-pin", tabindex: "0", role: "button", "aria-label": c.name }, pinG);
+    el("circle", { r: 22, "class": "gl-hit" }, g);
     el("circle", { r: 11, "class": "gl-halo" }, g);
     el("circle", { r: 5.5, "class": "gl-dot" }, g);
     var t = el("text", { x: 10, y: -10, "class": "gl-lab" }, g); t.textContent = c.name;
@@ -35,11 +36,11 @@
     grat.setAttribute("d", path(G.geoGraticule10()));
     countries.forEach(function (o) { o.p.setAttribute("d", path(o.f) || ""); });
     if (borders) bord.setAttribute("d", path(borders) || "");
-    var centre = [-rot[0], -rot[1]];
+    var centre = [-rot[0], -rot[1]], w = svg.getBoundingClientRect().width, f = w ? Math.max(1, Math.min(1.8, 420 / w)) : 1;
     pins.forEach(function (o) {
       var ll = [o.c.lon, o.c.lat], vis = G.geoDistance(ll, centre) < Math.PI / 2 - 0.05, xy = proj(ll);
       o.g.style.display = vis ? "" : "none";
-      if (vis) o.g.setAttribute("transform", "translate(" + xy[0].toFixed(1) + "," + xy[1].toFixed(1) + ")");
+      if (vis) o.g.setAttribute("transform", "translate(" + xy[0].toFixed(1) + "," + xy[1].toFixed(1) + ") scale(" + f.toFixed(2) + ")");
       o.g.classList.toggle("on", sel === o.c.id);
     });
   }
@@ -79,26 +80,53 @@
   }
   btns.forEach(function (b) { b.addEventListener("click", function () { pick(b.dataset.cityBtn, true); }); });
 
-  /* glisser pour tourner */
-  var drag = null;
+  /* un doigt (ou la souris) : tourner ; deux doigts : pincer pour zoomer */
+  var pts = {}, g0 = null;
+  function radiusPx() { return base * zoom * svg.getBoundingClientRect().width / size; }
+  function setZoom(z) { zoom = Math.max(1, Math.min(6, z)); }
+  function gesture() {
+    var ids = Object.keys(pts), p = ids.map(function (i) { return pts[i]; });
+    var mx = 0, my = 0; p.forEach(function (q) { mx += q.x / p.length; my += q.y / p.length; });
+    var d = p.length > 1 ? Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y) : 0;
+    return { n: p.length, x: mx, y: my, d: d, r: rot.slice(), z: zoom };
+  }
   svg.addEventListener("pointerdown", function (ev) {
     if (ev.target.closest && ev.target.closest(".gl-pin")) return;
-    stop(); drag = { x: ev.clientX, y: ev.clientY, r: rot.slice() }; svg.setPointerCapture(ev.pointerId); svg.classList.add("drag");
+    stop(); pts[ev.pointerId] = { x: ev.clientX, y: ev.clientY };
+    try { svg.setPointerCapture(ev.pointerId); } catch (e) {}
+    g0 = gesture(); svg.classList.add("drag");
   });
   svg.addEventListener("pointermove", function (ev) {
-    if (!drag) return;
-    var k = 75 / (base * zoom) * (size / svg.getBoundingClientRect().width);
-    rot = [drag.r[0] + (ev.clientX - drag.x) * k * 1.6, Math.max(-80, Math.min(80, drag.r[1] - (ev.clientY - drag.y) * k * 1.6)), 0];
+    if (!pts[ev.pointerId] || !g0) return;
+    pts[ev.pointerId] = { x: ev.clientX, y: ev.clientY };
+    var g = gesture();
+    if (g.n !== g0.n) { g0 = g; return; }
+    if (g.n > 1 && g0.d > 0) setZoom(g0.z * g.d / g0.d);
+    var k = 180 / Math.PI / radiusPx();
+    rot = [g0.r[0] + (g.x - g0.x) * k, Math.max(-80, Math.min(80, g0.r[1] - (g.y - g0.y) * k)), 0];
     draw();
   });
-  function end() { drag = null; svg.classList.remove("drag"); }
+  function end(ev) {
+    delete pts[ev.pointerId];
+    g0 = Object.keys(pts).length ? gesture() : null;
+    if (!g0) svg.classList.remove("drag");
+  }
   svg.addEventListener("pointerup", end); svg.addEventListener("pointercancel", end);
+  /* pincer sur un pavé tactile ou Ctrl + molette */
+  svg.addEventListener("wheel", function (ev) {
+    if (!ev.ctrlKey) return;
+    ev.preventDefault(); stop(); setZoom(zoom * Math.exp(-ev.deltaY * 0.01)); draw();
+  }, { passive: false });
+  /* Safari (pavé tactile) */
+  var gz = 1;
+  svg.addEventListener("gesturestart", function (ev) { ev.preventDefault(); gz = zoom; });
+  svg.addEventListener("gesturechange", function (ev) { ev.preventDefault(); if (!Object.keys(pts).length) { stop(); setZoom(gz * ev.scale); draw(); } });
 
   /* zoom par boutons */
   [].slice.call(document.querySelectorAll("[data-zoom]")).forEach(function (b) {
     b.addEventListener("click", function () {
       var z = b.dataset.zoom;
-      if (z === "reset") { zoom = 1; } else { zoom = Math.max(1, Math.min(4, zoom * (z === "in" ? 1.4 : 1 / 1.4))); }
+      if (z === "reset") { zoom = 1; } else { setZoom(zoom * (z === "in" ? 1.4 : 1 / 1.4)); }
       stop(); draw();
     });
   });
