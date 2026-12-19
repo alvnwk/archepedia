@@ -4043,7 +4043,7 @@ def city_page(c, lang):
            "containedInPlace": {"@type": "Country", "name": country}},
           crumbs_ld([("Archè", home), (gname, r.url("cities")), (name, path)])]
     o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
-    toc = "".join(f'<a href="#{sid}">{i}. {e(r.t(h))}</a>' for i, (sid, h, _) in enumerate(c.get("blocks", []), 1))
+    toc = "".join(f'<a href="#{sid}">{e(r.t(h))}</a>' for sid, h, _ in c.get("blocks", []))
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / <a href="{r.url("cities")}">{e(gname)}</a> / {e(name)}</p>
