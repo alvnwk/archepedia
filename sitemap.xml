@@ -2493,17 +2493,17 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://archepedia.eu/fr/villes-du-monde/alep/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/villes-du-monde/alep/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-cities/aleppo/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-cities/aleppo/"/>
-    <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
     <loc>https://archepedia.eu/fr/villes-du-monde/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/villes-du-monde/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-cities/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-cities/"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/villes-du-monde/moyen-orient/syrie/alep/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/villes-du-monde/moyen-orient/syrie/alep/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-cities/middle-east/syria/aleppo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-cities/middle-east/syria/aleppo/"/>
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
@@ -3872,17 +3872,17 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://archepedia.eu/world-cities/aleppo/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/villes-du-monde/alep/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-cities/aleppo/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-cities/aleppo/"/>
-    <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
     <loc>https://archepedia.eu/world-cities/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/villes-du-monde/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-cities/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-cities/"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/world-cities/middle-east/syria/aleppo/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/villes-du-monde/moyen-orient/syrie/alep/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-cities/middle-east/syria/aleppo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-cities/middle-east/syria/aleppo/"/>
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>

@@ -3975,7 +3975,7 @@ def method_page(lang):
 import c_villes as VL  # noqa: E402
 C.SLUGS.setdefault("cities", ("villes-du-monde", "world-cities"))
 for _c in VL.CITIES:
-    C.SLUGS.setdefault("city-" + _c["id"], (C.SLUGS["cities"][0] + "/" + _c["slug"][0], C.SLUGS["cities"][1] + "/" + _c["slug"][1]))
+    C.SLUGS.setdefault("city-" + _c["id"], tuple("/".join((C.SLUGS["cities"][i], _c["region"][0][i], C.SLUGS[_c["country"]][i], _c["slug"][i])) for i in (0, 1)))
 
 
 def _city_ui(r):
@@ -4048,7 +4048,7 @@ def city_page(c, lang):
     toc = "".join(f'<a href="#{sid}">{e(r.t(h))}</a>' for sid, h, _ in c.get("blocks", []))
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
-    <p class="crumb"><a href="{home}">Archè</a> / <a href="{r.url("cities")}">{e(gname)}</a> / {e(name)}</p>
+    <p class="crumb"><a href="{home}">Archè</a> / <a href="{r.url("cities")}">{e(gname)}</a> / {e(r.t(c["region"][1]))} / {f'<a href="{r.url(c["country"])}">{e(country)}</a>' if c["country"] in C.COUNTRIES else e(country)} / {e(name)}</p>
     <h1 class="t">{e(name)} <span class="gl-loc" lang="ar">{e(c["local"])}</span></h1>
     <p class="lead">{e(desc)}</p>
   </div>
@@ -4578,6 +4578,9 @@ def main():
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><title>Archè</title><meta name="robots" content="noindex"><link rel="canonical" href="{SITE}{dst}"><script>location.replace("{dst}"+location.hash)</script><meta http-equiv="refresh" content="0; url={dst}"></head><body><a href="{dst}">Archè</a></body></html>\n', encoding="utf-8")
     # old addresses (French at the root, English under /en/) now point to the new ones
+    for _v in VL.CITIES:  # ancienne adresse des villes : /fr/villes-du-monde/<ville>/
+        stub("/fr/" + C.SLUGS["cities"][0] + "/" + _v["slug"][0] + "/", R("fr").url("city-" + _v["id"]), "fr")
+        stub("/" + C.SLUGS["cities"][1] + "/" + _v["slug"][1] + "/", R("en").url("city-" + _v["id"]))
     stub("/home/", "/")
     stub("/fr/home/", "/fr/", "fr")
     stub("/en/", "/")
