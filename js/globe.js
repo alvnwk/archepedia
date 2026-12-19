@@ -88,7 +88,7 @@
 
   var last = 0;
   function tick(t) {
-    if (spin && !anim) { rot[0] -= last ? (t - last) * 0.006 : 0; draw(); }
+    if (spin && !anim) { rot[0] += last ? (t - last) * 0.006 : 0; draw(); }
     last = t;
     if (spin) requestAnimationFrame(tick); else last = 0;
   }
