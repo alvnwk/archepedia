@@ -32,6 +32,7 @@
     pop.innerHTML = '<button type="button" class="gl-x" aria-label="' + esc(L.close || "Fermer") + '">×</button>'
       + (c.img ? '<img src="' + esc(c.img) + '" alt="" width="240" height="120" loading="lazy">' : "")
       + '<p class="gl-eb">' + esc(c.country) + '</p><p class="gl-pt">' + esc(c.name) + '</p><p class="gl-ps">' + esc(c.short) + '</p>'
+      + (c.warn ? '<p class="gl-warn"><span aria-hidden="true">⚠️</span> ' + esc(c.warn) + '</p>' : "")
       + '<a class="btn" href="' + esc(c.url) + '">' + esc(L.read || "Lire la fiche") + '</a>';
     pop.setAttribute("aria-label", c.name);
     pop.querySelector(".gl-x").addEventListener("click", closePop);

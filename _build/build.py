@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "88"
+V = "89"
 
 
 def norm(t):
@@ -3985,7 +3985,8 @@ def _city_ui(r):
 def _city_data(r, cs):
     return json.dumps([{"id": c["id"], "name": r.t(c["name"]), "lat": c["lat"], "lon": c["lon"], "iso": c["iso"],
                         "country": r.t(c["facts"][0][1]), "short": r.t(c["short"]), "url": r.url("city-" + c["id"]),
-                        "img": (c.get("photo") or {}).get("src", "")} for c in cs], ensure_ascii=False)
+                        "img": (c.get("photo") or {}).get("src", ""),
+                        "warn": re.sub(r"<[^>]+>", "", r.t(c["alert"]["t"])).split(".")[0] + "." if c.get("alert") else ""} for c in cs], ensure_ascii=False)
 
 
 def _globe_box(r, focus=""):
@@ -4043,6 +4044,7 @@ def city_page(c, lang):
            "containedInPlace": {"@type": "Country", "name": country}},
           crumbs_ld([("Archè", home), (gname, r.url("cities")), (name, path)])]
     o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
+    o = o[:1] + ([f'<p class="alert" role="note"><span aria-hidden="true">⚠️</span> {r.t(c["alert"]["t"])} <span class="ad">{r.t(("Avertissement vérifié le ", "Warning checked on "))}{r.t(c["alert"]["d"])}.</span></p>\n\n'] if c.get("alert") else []) + o[1:]
     toc = "".join(f'<a href="#{sid}">{e(r.t(h))}</a>' for sid, h, _ in c.get("blocks", []))
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
