@@ -52,8 +52,9 @@
     pop.style.visibility = "";
     var st = box.parentNode.getBoundingClientRect(), sv = svg.getBoundingClientRect(), k = sv.width / size, xy = proj([o.c.lon, o.c.lat]);
     var x = sv.left - st.left + xy[0] * k, y = sv.top - st.top + xy[1] * k, w = pop.offsetWidth, h = pop.offsetHeight;
-    var left = Math.max(0, Math.min(st.width - w, x - w / 2)), top = y - h - 18;
-    if (top < 0) top = y + 22;
+    var left, top;
+    if (st.width - x - 28 >= w) { left = x + 28; top = Math.max(0, Math.min(st.height - h, y - h / 2)); }
+    else { left = Math.max(0, Math.min(st.width - w, x - w / 2)); top = y - h - 18; if (top < 0) top = y + 22; }
     pop.style.left = left + "px"; pop.style.top = top + "px";
   }
   document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") closePop(); });
@@ -64,7 +65,7 @@
     el("circle", { r: 22, "class": "gl-hit" }, g);
     el("circle", { r: 11, "class": "gl-halo" }, g);
     el("circle", { r: 5.5, "class": "gl-dot" }, g);
-    var t = el("text", { x: 10, y: -10, "class": "gl-lab" }, g); t.textContent = c.name;
+    var lb = c.lab || [10, -10], t = el("text", { x: lb[0], y: lb[1], "class": "gl-lab" }, g); t.textContent = c.name;
     g.addEventListener("click", function (ev) { ev.stopPropagation(); pick(c.id, true); });
     g.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); pick(c.id, true); } });
     pins.push({ c: c, g: g });

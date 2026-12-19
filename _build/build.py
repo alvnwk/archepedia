@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "91"
+V = "93"
 
 
 def norm(t):
@@ -1012,7 +1012,7 @@ def home_page(lang):
 
 <section class="s home" id="villes"><div class="wrap">
   <h2 class="t">{r.t(('Les grandes villes du monde', 'Major world cities'))}</h2>
-  <p class="intro full">{r.t(("Un globe à faire tourner : cliquez sur une ville pour ouvrir sa page, avec son histoire et sa situation actuelle. Première ville présentée : Alep.", "A globe to spin: click a city to open its page, with its history and current situation. First city covered: Aleppo."))}</p>
+  <p class="intro full">{r.t((f"Un globe à faire tourner : cliquez sur une ville pour ouvrir sa page, avec son histoire et sa situation actuelle. {len(VL.CITIES)} villes présentées, d'Alep à Tokyo.", f"A globe to spin: click a city to open its page, with its history and current situation. {len(VL.CITIES)} cities covered, from Aleppo to Tokyo."))}</p>
   <p><a class="btn" href="{r.url("cities")}">{r.t(("Ouvrir le globe", "Open the globe"))}</a></p>
 </div></section>
 
@@ -3981,7 +3981,7 @@ def method_page(lang):
 import c_villes as VL  # noqa: E402
 C.SLUGS.setdefault("cities", ("villes-du-monde", "world-cities"))
 for _c in VL.CITIES:
-    C.SLUGS.setdefault("city-" + _c["id"], tuple("/".join((C.SLUGS["cities"][i], _c["region"][0][i], C.SLUGS[_c["country"]][i], _c["slug"][i])) for i in (0, 1)))
+    C.SLUGS.setdefault("city-" + _c["id"], tuple("/".join((C.SLUGS["cities"][i], _c["region"][0][i], C.SLUGS.get(_c["country"], (_c["country"], _c["country"]))[i], _c["slug"][i])) for i in (0, 1)))
 
 
 def _city_ui(r):
@@ -3991,7 +3991,7 @@ def _city_ui(r):
 def _city_data(r, cs):
     return json.dumps([{"id": c["id"], "name": r.t(c["name"]), "lat": c["lat"], "lon": c["lon"], "iso": c["iso"],
                         "country": r.t(c["facts"][0][1]), "short": r.t(c["short"]), "url": r.url("city-" + c["id"]),
-                        "img": (c.get("photo") or {}).get("src", ""),
+                        "img": (c.get("photo") or {}).get("src", ""), "lab": c.get("lab"),
                         "warn": re.sub(r"<[^>]+>", "", r.t(c["alert"]["t"])).split(".")[0] + "." if c.get("alert") else ""} for c in cs], ensure_ascii=False)
 
 
@@ -4045,7 +4045,7 @@ def city_page(c, lang):
     desc = r.t(c["lead"])
     home = "/fr/" if lang == "fr" else "/"
     ph = c.get("photo") or {}
-    ld = [{"@type": "City", "name": name, "url": SITE + path, "description": desc, "alternateName": c["local"],
+    ld = [{"@type": "City", "name": name, "url": SITE + path, "description": desc, "alternateName": c.get("local") or name,
            "geo": {"@type": "GeoCoordinates", "latitude": c["lat"], "longitude": c["lon"]},
            "containedInPlace": {"@type": "Country", "name": country}},
           crumbs_ld([("Archè", home), (gname, r.url("cities")), (name, path)])]
@@ -4054,8 +4054,8 @@ def city_page(c, lang):
     toc = "".join(f'<a href="#{sid}">{e(r.t(h))}</a>' for sid, h, _ in c.get("blocks", []))
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
-    <p class="crumb"><a href="{home}">Archè</a> / <a href="{r.url("cities")}">{e(gname)}</a> / {e(r.t(c["region"][1]))} / {f'<a href="{r.url(c["country"])}">{e(country)}</a>' if c["country"] in C.COUNTRIES else e(country)} / {e(name)}</p>
-    <h1 class="t">{e(name)} <span class="gl-loc" lang="ar">{e(c["local"])}</span></h1>
+    <p class="crumb"><a href="{home}">Archè</a> / <a href="{r.url("cities")}">{e(gname)}</a> / {e(r.t(c["region"][1]))} / {f'<a href="{r.url(c["country"])}">{e(country)}</a>' if (c["country"] in C.COUNTRIES or c["country"] == "france") else e(country)} / {e(name)}</p>
+    <h1 class="t">{e(name)}{f' <span class="gl-loc" lang="{c.get("local_lang", "")}">{e(c["local"])}</span>' if c.get("local") else ""}</h1>
     <p class="lead">{e(desc)}</p>
   </div>
 </div>
@@ -4078,7 +4078,7 @@ def city_page(c, lang):
   {_globe_box(r, c["id"])}
   <p class="gl-coord">{abs(c["lat"]):.2f}° {"N" if c["lat"] >= 0 else "S"}, {abs(c["lon"]):.2f}° {"E" if c["lon"] >= 0 else ("O" if lang == "fr" else "W")}</p>
   <p class="gl-btns"><a class="btn" href="{r.url("cities")}#{c["id"]}">{r.t(("Retour au globe", "Back to the globe"))}</a>""")
-    if c["country"] in C.COUNTRIES:
+    if (c["country"] in C.COUNTRIES or c["country"] == "france"):
         o.append(f' <a class="btn gl-btn2" href="{r.url(c["country"])}">{r.t(("Fiche du pays : ", "Country profile: "))}{e(country)}</a>')
     o.append("</p>\n</aside>\n</div></section>\n</main>\n")
     o.append(footer(r))
