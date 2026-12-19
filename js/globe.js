@@ -4,11 +4,10 @@
   if (!box || !dataEl || !window.AG) return;
   var G = window.AG, NS = "http://www.w3.org/2000/svg";
   var cities = JSON.parse(dataEl.textContent);
-  var cards = [].slice.call(document.querySelectorAll(".gl-card"));
-  var empty = document.querySelector(".gl-empty");
+  var focus = box.dataset.focus || "", L = JSON.parse(box.dataset.ui || "{}");
   var btns = [].slice.call(document.querySelectorAll("[data-city-btn]"));
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var size = 600, base = 290, zoom = 1, rot = [-10, -25, 0], spin = !reduce, sel = null, anim = null;
+  var size = 600, base = 290, zoom = 1, rot = [-10, -25, 0], spin = !reduce && !focus, sel = null, anim = null;
   var proj = G.geoOrthographic().translate([size / 2, size / 2]).scale(base).rotate(rot).clipAngle(90).precision(0.4);
   var path = G.geoPath(proj);
 
@@ -18,6 +17,46 @@
   var grat = el("path", { "class": "gl-grat" }, svg);
   var landG = el("g", {}, svg), bord = el("path", { "class": "gl-bord" }, svg), pinG = el("g", {}, svg);
   var countries = [], borders = null, pins = [];
+
+  /* petit encadré qui s'ouvre sur la ville choisie, avec un lien vers sa page */
+  var pop = null;
+  if (!focus) {
+    pop = document.createElement("div"); pop.className = "gl-pop"; pop.hidden = true;
+    pop.setAttribute("role", "dialog");
+    box.parentNode.appendChild(pop);
+    pop.addEventListener("pointerdown", function (ev) { ev.stopPropagation(); });
+  }
+  function esc(t) { var d = document.createElement("div"); d.textContent = t; return d.innerHTML; }
+  function openPop(c) {
+    if (!pop) return;
+    pop.innerHTML = '<button type="button" class="gl-x" aria-label="' + esc(L.close || "Fermer") + '">×</button>'
+      + (c.img ? '<img src="' + esc(c.img) + '" alt="" width="240" height="120" loading="lazy">' : "")
+      + '<p class="gl-eb">' + esc(c.country) + '</p><p class="gl-pt">' + esc(c.name) + '</p><p class="gl-ps">' + esc(c.short) + '</p>'
+      + '<a class="btn" href="' + esc(c.url) + '">' + esc(L.read || "Lire la fiche") + '</a>';
+    pop.setAttribute("aria-label", c.name);
+    pop.querySelector(".gl-x").addEventListener("click", closePop);
+    pop.hidden = false; place();
+  }
+  function closePop() {
+    if (!pop || pop.hidden) return;
+    pop.hidden = true; sel = null;
+    btns.forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+    countries.forEach(function (o) { o.p.classList.remove("on"); });
+    history.replaceState(null, "", location.pathname + location.search); draw();
+  }
+  function place() {
+    if (!pop || pop.hidden || !sel) return;
+    var o = pins.filter(function (x) { return x.c.id === sel; })[0];
+    if (!o || o.g.style.display === "none") { pop.style.visibility = "hidden"; return; }
+    pop.style.visibility = "";
+    var st = box.parentNode.getBoundingClientRect(), sv = svg.getBoundingClientRect(), k = sv.width / size, xy = proj([o.c.lon, o.c.lat]);
+    var x = sv.left - st.left + xy[0] * k, y = sv.top - st.top + xy[1] * k, w = pop.offsetWidth, h = pop.offsetHeight;
+    var left = Math.max(0, Math.min(st.width - w, x - w / 2)), top = y - h - 18;
+    if (top < 0) top = y + 22;
+    pop.style.left = left + "px"; pop.style.top = top + "px";
+  }
+  document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") closePop(); });
+  window.addEventListener("resize", place);
 
   cities.forEach(function (c) {
     var g = el("g", { "class": "gl-pin", tabindex: "0", role: "button", "aria-label": c.name }, pinG);
@@ -43,6 +82,7 @@
       if (vis) o.g.setAttribute("transform", "translate(" + xy[0].toFixed(1) + "," + xy[1].toFixed(1) + ") scale(" + f.toFixed(2) + ")");
       o.g.classList.toggle("on", sel === o.c.id);
     });
+    place();
   }
 
   var last = 0;
@@ -70,13 +110,11 @@
     var c = cities.filter(function (x) { return x.id === id; })[0];
     if (!c) return;
     stop(); sel = id;
-    cards.forEach(function (x) { x.hidden = x.id !== id; });
-    if (empty) empty.hidden = true;
     btns.forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.cityBtn === id ? "true" : "false"); });
     countries.forEach(function (o) { o.p.classList.toggle("on", String(o.f.id) === c.iso); });
-    history.replaceState(null, "", "#" + id);
-    if (move) fly(c.lon, c.lat); else draw();
-    if (move && window.innerWidth < 900) { var card = document.getElementById(id); if (card) card.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" }); }
+    if (!focus) history.replaceState(null, "", "#" + id);
+    if (move) fly(c.lon, c.lat); else { rot = [-c.lon, -Math.max(-60, Math.min(60, c.lat)), 0]; draw(); }
+    openPop(c);
   }
   btns.forEach(function (b) { b.addEventListener("click", function () { pick(b.dataset.cityBtn, true); }); });
 
@@ -94,19 +132,21 @@
     if (ev.target.closest && ev.target.closest(".gl-pin")) return;
     stop(); pts[ev.pointerId] = { x: ev.clientX, y: ev.clientY };
     try { svg.setPointerCapture(ev.pointerId); } catch (e) {}
-    g0 = gesture(); svg.classList.add("drag");
+    g0 = gesture(); g0.moved = 0; svg.classList.add("drag");
   });
   svg.addEventListener("pointermove", function (ev) {
     if (!pts[ev.pointerId] || !g0) return;
     pts[ev.pointerId] = { x: ev.clientX, y: ev.clientY };
     var g = gesture();
-    if (g.n !== g0.n) { g0 = g; return; }
+    if (g.n !== g0.n) { g.moved = 99; g0 = g; return; }
+    g0.moved = Math.max(g0.moved || 0, Math.hypot(g.x - g0.x, g.y - g0.y));
     if (g.n > 1 && g0.d > 0) setZoom(g0.z * g.d / g0.d);
     var k = 180 / Math.PI / radiusPx();
     rot = [g0.r[0] + (g.x - g0.x) * k, Math.max(-80, Math.min(80, g0.r[1] - (g.y - g0.y) * k)), 0];
     draw();
   });
   function end(ev) {
+    if (g0 && Object.keys(pts).length === 1 && (g0.moved || 0) < 5 && ev.type === "pointerup") closePop();
     delete pts[ev.pointerId];
     g0 = Object.keys(pts).length ? gesture() : null;
     if (!g0) svg.classList.remove("drag");
@@ -145,11 +185,9 @@
       countries.push({ f: f, p: el("path", { "class": "gl-land" }, landG) });
     });
     borders = G.mesh(w, w.objects.countries, function (a, b) { return a !== b; });
-    var h = location.hash.slice(1);
-    if (h && cities.some(function (c) { return c.id === h; })) pick(h, true); else draw();
+    var h = focus || location.hash.slice(1);
+    if (h && cities.some(function (c) { return c.id === h; })) pick(h, !focus); else draw();
     box.classList.add("ready");
     if (spin) requestAnimationFrame(tick);
   });
-  if (empty) empty.hidden = false;
-  cards.forEach(function (x) { x.hidden = true; });
 })();

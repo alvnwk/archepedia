@@ -10,6 +10,9 @@ CITIES = [
     {
         "id": "alep",
         "name": ("Alep", "Aleppo"),
+        "slug": ("alep", "aleppo"),
+        "short": ("Deuxième ville de Syrie et l'une des plus anciennes villes habitées sans interruption au monde.",
+                  "Syria's second city and one of the oldest continuously inhabited cities in the world."),
         "local": "حلب (Ḥalab)",
         "country": "syria",
         "iso": "760",

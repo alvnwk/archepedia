@@ -2493,6 +2493,13 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/villes-du-monde/alep/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/villes-du-monde/alep/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-cities/aleppo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-cities/aleppo/"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/villes-du-monde/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/villes-du-monde/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-cities/"/>
@@ -3862,6 +3869,13 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/banque-mondiale/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-bank/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-bank/"/>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/world-cities/aleppo/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/villes-du-monde/alep/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-cities/aleppo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-cities/aleppo/"/>
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>

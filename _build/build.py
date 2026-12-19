@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "86"
+V = "87"
 
 
 def norm(t):
@@ -1012,7 +1012,7 @@ def home_page(lang):
 
 <section class="s home" id="villes"><div class="wrap">
   <h2 class="t">{r.t(('Les grandes villes du monde', 'Major world cities'))}</h2>
-  <p class="intro full">{r.t(("Un globe à faire tourner : cliquez sur une ville pour lire sa fiche, son histoire et sa situation actuelle. Première ville présentée : Alep.", "A globe to spin: click a city to read its profile, its history and its current situation. First city covered: Aleppo."))}</p>
+  <p class="intro full">{r.t(("Un globe à faire tourner : cliquez sur une ville pour ouvrir sa page, avec son histoire et sa situation actuelle. Première ville présentée : Alep.", "A globe to spin: click a city to open its page, with its history and current situation. First city covered: Aleppo."))}</p>
   <p><a class="btn" href="{r.url("cities")}">{r.t(("Ouvrir le globe", "Open the globe"))}</a></p>
 </div></section>
 
@@ -3971,30 +3971,80 @@ def method_page(lang):
 
 
 # Les grandes villes du monde (/fr/villes-du-monde/, /world-cities/) : un globe en 3D qui tourne ;
-# un clic sur une ville ouvre sa fiche courte. Les fiches sont écrites dans la page (lisibles sans JavaScript).
+# un clic sur une ville ouvre un petit encadré qui mène à la page de la ville (/fr/villes-du-monde/alep/…).
 import c_villes as VL  # noqa: E402
 C.SLUGS.setdefault("cities", ("villes-du-monde", "world-cities"))
+for _c in VL.CITIES:
+    C.SLUGS.setdefault("city-" + _c["id"], (C.SLUGS["cities"][0] + "/" + _c["slug"][0], C.SLUGS["cities"][1] + "/" + _c["slug"][1]))
 
 
-def city_card(r, c):
-    lang = r.lang
+def _city_ui(r):
+    return json.dumps({"read": r.t(("Lire la fiche", "Read the profile")), "close": r.t(("Fermer", "Close"))}, ensure_ascii=False)
+
+
+def _city_data(r, cs):
+    return json.dumps([{"id": c["id"], "name": r.t(c["name"]), "lat": c["lat"], "lon": c["lon"], "iso": c["iso"],
+                        "country": r.t(c["facts"][0][1]), "short": r.t(c["short"]), "url": r.url("city-" + c["id"]),
+                        "img": (c.get("photo") or {}).get("src", "")} for c in cs], ensure_ascii=False)
+
+
+def _globe_box(r, focus=""):
+    f = f' data-focus="{focus}"' if focus else ""
+    return (f'<div id="globe" class="gl-globe" data-src="/js/world-110m.json?v={V}"{f} data-ui="{e(_city_ui(r))}" '
+            f'data-label="{r.t(("Globe terrestre avec les villes présentées", "Globe showing the cities covered"))}"></div>')
+
+
+def _globe_scripts(r, cs):
+    return (f'<script type="application/json" id="cities-data">{_city_data(r, cs)}</script>\n'
+            f'<script src="/js/globe-lib.js?v={V}"></script>\n<script src="/js/globe.js?v={V}"></script>\n')
+
+
+def city_page(c, lang):
+    r = R(lang)
+    key = "city-" + c["id"]
+    path, alt = r.url(key), r.other(key)
+    name = r.t(c["name"])
+    country = r.t(c["facts"][0][1])
+    gname = r.t(("Les grandes villes du monde", "Major world cities"))
+    title = r.t((f"{name} ({country}) : histoire et situation actuelle · Archè", f"{name} ({country}): history and current situation · Archè"))
+    desc = r.t(c["lead"])
+    home = "/fr/" if lang == "fr" else "/"
     ph = c.get("photo") or {}
-    o = [f'<article class="gl-card" id="{c["id"]}" aria-labelledby="{c["id"]}-h">',
-         f'<p class="gl-eb">{e(r.t(c["facts"][0][1]))}</p>',
-         f'<h2 id="{c["id"]}-h">{e(r.t(c["name"]))} <span class="gl-loc" lang="ar">{e(c["local"])}</span></h2>']
+    ld = [{"@type": "City", "name": name, "url": SITE + path, "description": desc, "alternateName": c["local"],
+           "geo": {"@type": "GeoCoordinates", "latitude": c["lat"], "longitude": c["lon"]},
+           "containedInPlace": {"@type": "Country", "name": country}},
+          crumbs_ld([("Archè", home), (gname, r.url("cities")), (name, path)])]
+    o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap">
+    <p class="crumb"><a href="{home}">Archè</a> / <a href="{r.url("cities")}">{e(gname)}</a> / {e(name)}</p>
+    <h1 class="t">{e(name)} <span class="gl-loc" lang="ar">{e(c["local"])}</span></h1>
+    <p class="lead">{e(desc)}</p>
+  </div>
+</div>
+<main>
+<section class="s"><div class="wrap gl-city">
+<article class="gl-art">""")
     if ph.get("src"):
-        o.append(f'<figure class="gl-fig"><img src="{e(ph["src"])}" alt="{e(r.t(ph["alt"]))}" width="{ph["w"]}" height="{ph["h"]}" loading="lazy" decoding="async">'
+        o.append(f'<figure class="gl-fig"><img src="{e(ph["src"])}" alt="{e(r.t(ph["alt"]))}" width="{ph["w"]}" height="{ph["h"]}" decoding="async">'
                  f'<figcaption>{e(r.t(ph["alt"]))}. {ui(r, "photo")}{" : " if lang == "fr" else ": "}<a href="{e(ph["page"])}" target="_blank" rel="noopener">{e(ph["credit"])}</a>, {e(r.t(ph["lic"]) if isinstance(ph["lic"], tuple) else ph["lic"])}, via Wikimedia Commons.</figcaption></figure>')
-    o.append(f'<p class="gl-lead">{e(r.t(c["lead"]))}</p>')
-    o.append('<dl class="gl-facts">' + "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}</dd></div>" for k, v in c["facts"][1:]) + "</dl>")
+    o.append('<dl class="gl-facts">' + "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}</dd></div>" for k, v in c["facts"]) + "</dl>")
     for h, ps in c["secs"]:
-        o.append(f"<h3>{e(r.t(h))}</h3>" + "".join(f"<p>{e(r.t(p))}</p>" for p in ps))
-    cn = C.COUNTRIES.get(c["country"], {})
-    o.append(f'<p class="gl-more"><a class="btn" href="{r.url(c["country"])}">{r.t(("Voir la fiche du pays : ", "See the country profile: "))}{e(r.t(c["facts"][0][1]))}</a></p>' if cn else "")
-    o.append(f'<details class="gl-src"><summary>{r.t(("Sources", "Sources"))}</summary><ul>'
-             + "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a></li>' for t, u in c["src"]) + "</ul></details>")
-    o.append("</article>")
-    return "".join(o)
+        o.append(f"<h2>{e(r.t(h))}</h2>" + "".join(f"<p>{e(r.t(p))}</p>" for p in ps))
+    o.append(f'<div class="gl-src"><h2>{r.t(("Sources", "Sources"))}</h2><ul>'
+             + "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a></li>' for t, u in c["src"]) + "</ul>"
+             + f'<p class="gl-note">{r.t(("Fiche mise à jour le ", "Profile updated on "))}{r.t(VL.CITIES_DATE)}.</p></div>')
+    o.append(f"""</article>
+<aside class="gl-side">
+  {_globe_box(r, c["id"])}
+  <p class="gl-coord">{abs(c["lat"]):.2f}° {"N" if c["lat"] >= 0 else "S"}, {abs(c["lon"]):.2f}° {"E" if c["lon"] >= 0 else ("O" if lang == "fr" else "W")}</p>
+  <p class="gl-btns"><a class="btn" href="{r.url("cities")}#{c["id"]}">{r.t(("Retour au globe", "Back to the globe"))}</a>""")
+    if c["country"] in C.COUNTRIES:
+        o.append(f' <a class="btn gl-btn2" href="{r.url(c["country"])}">{r.t(("Fiche du pays : ", "Country profile: "))}{e(country)}</a>')
+    o.append("</p>\n</aside>\n</div></section>\n</main>\n")
+    o.append(footer(r))
+    o.append(_globe_scripts(r, [c]) + f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
+    return path, "".join(o)
 
 
 def cities_page(lang):
@@ -4003,48 +4053,48 @@ def cities_page(lang):
     alt = r.other("cities")
     name = r.t(("Les grandes villes du monde", "Major world cities"))
     title = r.t(("Les grandes villes du monde sur un globe · Archè", "Major world cities on a globe · Archè"))
-    desc = r.t(("Un globe à faire tourner : cliquez sur une grande ville pour lire sa fiche, son histoire et sa situation actuelle, avec les sources.",
-                "A globe to spin: click a major city to read its profile, its history and its current situation, with sources."))
+    desc = r.t(("Un globe à faire tourner : cliquez sur une grande ville pour ouvrir sa fiche, son histoire et sa situation actuelle, avec les sources.",
+                "A globe to spin: click a major city to open its profile, its history and its current situation, with sources."))
     home = "/fr/" if lang == "fr" else "/"
-    data = [{"id": c["id"], "name": r.t(c["name"]), "lat": c["lat"], "lon": c["lon"], "iso": c["iso"]} for c in VL.CITIES]
     ld = [{"@type": "CollectionPage", "url": SITE + path, "name": name, "description": desc, "inLanguage": lang, "publisher": PUBLISHER,
-           "hasPart": [{"@type": "Place", "name": r.t(c["name"]), "url": SITE + path + "#" + c["id"],
-                        "geo": {"@type": "GeoCoordinates", "latitude": c["lat"], "longitude": c["lon"]}} for c in VL.CITIES]},
+           "hasPart": [{"@type": "City", "name": r.t(c["name"]), "url": SITE + r.url("city-" + c["id"])} for c in VL.CITIES]},
           crumbs_ld([("Archè", home), (name, path)])]
     o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
     btns = "".join(f'<button type="button" class="ar-tag" data-city-btn="{c["id"]}" aria-pressed="false">{e(r.t(c["name"]))}</button>' for c in VL.CITIES)
+    cards = "".join(
+        f'<a class="gl-tile" href="{r.url("city-" + c["id"])}">'
+        + (f'<img src="{e(c["photo"]["src"])}" alt="" width="{c["photo"]["w"]}" height="{c["photo"]["h"]}" loading="lazy" decoding="async">' if c.get("photo") else "")
+        + f'<span class="gl-eb">{e(r.t(c["facts"][0][1]))}</span><b>{e(r.t(c["name"]))}</b><span class="gl-ps">{e(r.t(c["short"]))}</span></a>'
+        for c in VL.CITIES)
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / {e(name)}</p>
     <h1 class="t">{e(name)}</h1>
-    <p class="lead">{r.t(("Faites tourner le globe et cliquez sur une ville pour lire sa fiche. Mise à jour le ", "Spin the globe and click a city to read its profile. Updated on "))}{r.t(VL.CITIES_DATE)}.</p>
+    <p class="lead">{r.t(("Faites tourner le globe et cliquez sur une ville pour ouvrir sa fiche. Mise à jour le ", "Spin the globe and click a city to open its profile. Updated on "))}{r.t(VL.CITIES_DATE)}.</p>
   </div>
 </div>
 <main>
 <section class="s"><div class="wrap">
   <div class="gl-tools"><span class="gl-hint">{r.t(("Villes :", "Cities:"))}</span> {btns}</div>
-  <div class="gl-wrap">
-    <div class="gl-left">
-      <div id="globe" class="gl-globe" data-src="/js/world-110m.json?v={V}" data-label="{r.t(("Globe terrestre avec les villes présentées", "Globe showing the cities covered"))}"></div>
-      <div class="gl-zoom" role="group" aria-label="{r.t(("Zoom du globe", "Globe zoom"))}">
-        <button type="button" data-zoom="in" aria-label="{r.t(("Zoomer", "Zoom in"))}">+</button>
-        <button type="button" data-zoom="out" aria-label="{r.t(("Dézoomer", "Zoom out"))}">−</button>
-        <button type="button" data-zoom="reset">{r.t(("Vue d'ensemble", "Whole globe"))}</button>
-      </div>
-      <p class="gl-note">{r.t(("Faites glisser pour tourner le globe ; pincez avec deux doigts ou utilisez les boutons pour zoomer. Fond de carte : Natural Earth (domaine public).", "Drag to turn the globe; pinch with two fingers or use the buttons to zoom. Base map: Natural Earth (public domain)."))}</p>
-    </div>
-    <div class="gl-panel" aria-live="polite">
-      <div class="gl-empty" hidden><p class="gl-eb">{r.t(("Mode d'emploi", "How it works"))}</p><p>{r.t(("Cliquez sur un point doré du globe, ou sur le nom d'une ville au-dessus, pour afficher sa fiche.", "Click a gold dot on the globe, or a city name above, to show its profile."))}</p><p class="gl-soon">{r.t(("D'autres villes seront ajoutées.", "More cities will be added."))}</p></div>
-      {''.join(city_card(r, c) for c in VL.CITIES)}
-    </div>
+  <div class="gl-stage">
+    {_globe_box(r)}
   </div>
+  <div class="gl-zoom" role="group" aria-label="{r.t(("Zoom du globe", "Globe zoom"))}">
+    <button type="button" data-zoom="in" aria-label="{r.t(("Zoomer", "Zoom in"))}">+</button>
+    <button type="button" data-zoom="out" aria-label="{r.t(("Dézoomer", "Zoom out"))}">−</button>
+    <button type="button" data-zoom="reset">{r.t(("Vue d'ensemble", "Whole globe"))}</button>
+  </div>
+  <p class="gl-note">{r.t(("Faites glisser pour tourner le globe ; pincez avec deux doigts ou utilisez les boutons pour zoomer. Fond de carte : Natural Earth (domaine public).", "Drag to turn the globe; pinch with two fingers or use the buttons to zoom. Base map: Natural Earth (public domain)."))}</p>
+</div></section>
+<section class="s"><div class="wrap">
+  <h2 class="t">{r.t(("Les villes présentées", "Cities covered"))}</h2>
+  <p class="intro full">{r.t(("Une fiche courte par ville : chiffres clés, histoire, situation actuelle et sources. D'autres villes seront ajoutées.", "A short profile for each city: key figures, history, current situation and sources. More cities will be added."))}</p>
+  <div class="gl-tiles">{cards}</div>
 </div></section>
 </main>
 """)
     o.append(footer(r))
-    o.append(f'<script type="application/json" id="cities-data">{json.dumps(data, ensure_ascii=False)}</script>\n'
-             f'<script src="/js/globe-lib.js?v={V}"></script>\n<script src="/js/globe.js?v={V}"></script>\n'
-             f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
+    o.append(_globe_scripts(r, VL.CITIES) + f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
     return path, "".join(o)
 
 
@@ -4470,6 +4520,8 @@ def main():
         write(*legal_page(lang))
         write(*method_page(lang))
         write(*cities_page(lang))
+        for _v in VL.CITIES:
+            write(*city_page(_v, lang))
         write(*courses_page(lang))
         import c_cours as _CO
         for _c in _CO.COURSES:
