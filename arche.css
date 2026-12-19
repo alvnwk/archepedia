@@ -890,7 +890,7 @@ ul.cat-orgs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.cat-orgs li{disp
 @keyframes glpop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .gl-zoom{display:flex;justify-content:center;gap:8px;margin-top:14px}
 .gl-zoom button{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;min-width:40px;height:38px;padding:0 14px;cursor:pointer}
-.gl-zoom button:hover{border-color:var(--goldf)}
+.gl-zoom button:hover{border-color:var(--goldf)}.gl-zoom button[hidden]{display:none}
 .gl-note{font-size:12.5px;color:var(--mute);text-align:center;margin:10px 0 0}
 .gl-eb{display:block;margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
 .gl-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}

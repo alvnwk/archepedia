@@ -92,7 +92,15 @@
     last = t;
     if (spin) requestAnimationFrame(tick); else last = 0;
   }
-  function stop() { spin = false; }
+  var spinBtn = document.querySelector("[data-spin]");
+  function stop() { spin = false; if (spinBtn) spinBtn.hidden = false; }
+  if (spinBtn) {
+    spinBtn.hidden = spin;
+    spinBtn.addEventListener("click", function () {
+      if (spin) return;
+      closePop(); spin = true; spinBtn.hidden = true; last = 0; requestAnimationFrame(tick);
+    });
+  }
 
   function fly(lon, lat) {
     var a = rot.slice(), b = [-lon, -Math.max(-60, Math.min(60, lat)), 0];
