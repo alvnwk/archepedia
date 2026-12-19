@@ -17,7 +17,7 @@ CITIES = [
         "local": "حلب (Ḥalab)", "local_lang": "ar",
         "country": "syria",
         "iso": "760",
-        "lat": 36.20, "lon": 37.16, "lab": [10, 20],
+        "lat": 36.20, "lon": 37.16,
         "alert": {"d": ("19 décembre 2026", "19 December 2026"),
                   "t": ("<b>Ville en sortie de guerre.</b> Sous l'autorité du gouvernement de transition depuis fin 2024, avec des affrontements dans les quartiers kurdes jusqu'en janvier 2026 et un attentat en décembre 2025 : la situation peut évoluer rapidement.",
                         "<b>A city emerging from war.</b> Under the transitional government's authority since late 2024, with clashes in the Kurdish districts until January 2026 and an attack in December 2025: the situation can change quickly.")},

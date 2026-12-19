@@ -881,7 +881,6 @@ ul.cat-orgs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.cat-orgs li{disp
 .gl-pin{cursor:pointer;outline:none}.gl-hit{fill:transparent}.gl-dot{fill:var(--goldf);stroke:var(--navy);stroke-width:1.6}
 .gl-halo{fill:var(--goldf);opacity:.28;transform-box:fill-box;transform-origin:center;animation:glp 2.4s var(--ease) infinite}
 .gl-pin.on .gl-dot,.gl-pin:hover .gl-dot,.gl-pin:focus-visible .gl-dot{fill:#fff}
-.gl-lab{font:600 14px var(--sans);fill:#fff;paint-order:stroke;stroke:var(--navy);stroke-width:3.5px;stroke-linejoin:round;pointer-events:none}
 @keyframes glp{0%{transform:scale(.6);opacity:.5}100%{transform:scale(1.6);opacity:0}}
 @media (prefers-reduced-motion:reduce){.gl-halo{animation:none}}
 .gl-pop{position:absolute;z-index:5;width:260px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 16px;box-shadow:0 14px 40px rgba(16,30,53,.22);animation:glpop .25s var(--ease)}

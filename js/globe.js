@@ -65,7 +65,6 @@
     el("circle", { r: 22, "class": "gl-hit" }, g);
     el("circle", { r: 11, "class": "gl-halo" }, g);
     el("circle", { r: 5.5, "class": "gl-dot" }, g);
-    var lb = c.lab || [10, -10], t = el("text", { x: lb[0], y: lb[1], "class": "gl-lab" }, g); t.textContent = c.name;
     g.addEventListener("click", function (ev) { ev.stopPropagation(); pick(c.id, true); });
     g.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); pick(c.id, true); } });
     pins.push({ c: c, g: g });

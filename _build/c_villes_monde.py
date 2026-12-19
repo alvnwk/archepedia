@@ -23,7 +23,7 @@ MORE = [
         "id": "paris", "name": ("Paris", "Paris"), "slug": ("paris", "paris"), "region": EU, "local": "",
         "short": ("Capitale de la France, première aire urbaine de l'Union européenne et grande ville de musées.",
                   "Capital of France, the largest metropolitan area in the European Union and a great city of museums."),
-        "country": "france", "iso": "250", "lat": 48.857, "lon": 2.352, "lab": [10, 20],
+        "country": "france", "iso": "250", "lat": 48.857, "lon": 2.352,
         "lead": ("Capitale et plus grande ville de France, Paris est située sur la Seine, au centre de la région Île-de-France. Son aire urbaine est la plus peuplée de l'Union européenne.",
                  "The capital and largest city of France, Paris lies on the Seine, in the centre of the Île-de-France region. Its metropolitan area is the most populous in the European Union."),
         "facts": [(("Pays", "Country"), ("France", "France"))],

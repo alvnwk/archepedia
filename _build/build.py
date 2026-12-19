@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "93"
+V = "94"
 
 
 def norm(t):
@@ -3991,7 +3991,7 @@ def _city_ui(r):
 def _city_data(r, cs):
     return json.dumps([{"id": c["id"], "name": r.t(c["name"]), "lat": c["lat"], "lon": c["lon"], "iso": c["iso"],
                         "country": r.t(c["facts"][0][1]), "short": r.t(c["short"]), "url": r.url("city-" + c["id"]),
-                        "img": (c.get("photo") or {}).get("src", ""), "lab": c.get("lab"),
+                        "img": (c.get("photo") or {}).get("src", ""),
                         "warn": re.sub(r"<[^>]+>", "", r.t(c["alert"]["t"])).split(".")[0] + "." if c.get("alert") else ""} for c in cs], ensure_ascii=False)
 
 
