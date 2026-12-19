@@ -925,3 +925,4 @@ ul.cat-orgs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.cat-orgs li{disp
 .gl-bv{text-align:right;font-variant-numeric:tabular-nums}.gl-by{color:var(--mute)}
 @media (max-width:900px){.gl-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.gl-known{grid-template-columns:1fr}}
 .gl-warn{font-size:13px;line-height:1.4;background:#fff4e5;border:1px solid #f0d4a8;color:#6b4a12;border-radius:10px;padding:7px 10px;margin:0 0 12px}
+.gl-city .gl-side{top:155px}.gl-sec{scroll-margin-top:145px}
