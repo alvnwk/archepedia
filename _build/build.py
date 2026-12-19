@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "90"
+V = "91"
 
 
 def norm(t):
@@ -4094,11 +4094,18 @@ def cities_page(lang):
           crumbs_ld([("Archè", home), (name, path)])]
     o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
     btns = "".join(f'<button type="button" class="ar-tag" data-city-btn="{c["id"]}" aria-pressed="false">{e(r.t(c["name"]))}</button>' for c in VL.CITIES)
-    cards = "".join(
+    def tile(c):
+        return (
         f'<a class="gl-tile" href="{r.url("city-" + c["id"])}">'
         + (f'<img src="{e(c["photo"]["src"])}" alt="" width="{c["photo"]["w"]}" height="{c["photo"]["h"]}" loading="lazy" decoding="async">' if c.get("photo") else "")
-        + f'<span class="gl-eb">{e(r.t(c["facts"][0][1]))}</span><b>{e(r.t(c["name"]))}</b><span class="gl-ps">{e(r.t(c["short"]))}</span></a>'
-        for c in VL.CITIES)
+        + f'<span class="gl-eb">{e(r.t(c["facts"][0][1]))}</span><b>{e(r.t(c["name"]))}</b><span class="gl-ps">{e(r.t(c["short"]))}</span></a>')
+    order = [g[1] for g, _ in C.GROUPS[:5]]
+    regs = sorted({c["region"][1] for c in VL.CITIES}, key=lambda g: order.index(g[1]) if g[1] in order else 99)
+    cards = ""
+    for g in regs:
+        cs = sorted([c for c in VL.CITIES if c["region"][1] == g], key=lambda c: norm(r.t(c["name"])))
+        cards += (f'<div class="grp"><h3 class="sub">{e(r.t(g))} <span style="font-weight:400;color:var(--mute)">· {len(cs)}</span></h3>'
+                  f'<div class="gl-tiles">{"".join(tile(c) for c in cs)}</div></div>')
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / {e(name)}</p>
@@ -4122,7 +4129,7 @@ def cities_page(lang):
 <section class="s"><div class="wrap">
   <h2 class="t">{r.t(("Les villes présentées", "Cities covered"))}</h2>
   <p class="intro full">{r.t(("Une fiche courte par ville : chiffres clés, histoire, situation actuelle et sources. D'autres villes seront ajoutées.", "A short profile for each city: key figures, history, current situation and sources. More cities will be added."))}</p>
-  <div class="gl-tiles">{cards}</div>
+  {cards}
 </div></section>
 </main>
 """)
