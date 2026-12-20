@@ -1,22 +1,22 @@
-"""Archè · Philippines. Vérifié le 9 décembre 2026."""
+"""Archè · Philippines. Vérifié le 20 décembre 2026."""
 from common import ISSUES_I, secs
 from c_bn import SEA
 
-D9 = ("9 décembre 2026", "9 December 2026")
+D9 = ("20 décembre 2026", "20 December 2026")
 
 PH = {
     "name": ("Philippines", "Philippines"),
     "date": D9,
     "region": SEA,
-    "desc": ("La vie politique philippine en clair : le président Ferdinand « Bongbong » Marcos Jr., le procès en destitution de la vice-présidente Sara Duterte, l'ancien président Rodrigo Duterte devant la CPI, le Congrès, les dynasties politiques et les enjeux. Archè, une création Nova Civic.",
-             "Philippine politics explained: President Ferdinand \"Bongbong\" Marcos Jr., the impeachment trial of Vice-President Sara Duterte, former president Rodrigo Duterte before the ICC, Congress, political dynasties and the issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique philippine en clair : le président Ferdinand « Bongbong » Marcos Jr., la destitution de la vice-présidente Sara Duterte en décembre 2026, l'ancien président Rodrigo Duterte devant la CPI, le Congrès, les dynasties politiques et les enjeux. Archè, une création Nova Civic.",
+             "Philippine politics explained: President Ferdinand \"Bongbong\" Marcos Jr., the removal of Vice-President Sara Duterte in December 2026, former president Rodrigo Duterte before the ICC, Congress, political dynasties and the issues. Archè, a Nova Civic creation."),
     "flag": ["#0038a8", "#0038a8", "#ffffff", "#ce1126", "#ce1126"],
-    "lead": ("Les Philippines sont une république présidentielle inspirée des États-Unis, où le président et le vice-président sont élus séparément. Alliés en 2022, les clans Marcos et Duterte se sont violemment séparés : l'ancien président Rodrigo Duterte a été arrêté en mars 2025 et remis à la Cour pénale internationale pour sa « guerre contre la drogue », et sa fille, la vice-présidente Sara Duterte, est jugée par le Sénat après sa deuxième mise en accusation. Le vote du Sénat est prévu le 17 décembre 2026 ; une condamnation l'empêcherait de se présenter à la présidentielle de 2028.",
-             "The Philippines is a presidential republic modelled on the United States, where the president and vice-president are elected separately. Allies in 2022, the Marcos and Duterte clans have split bitterly: former president Rodrigo Duterte was arrested in March 2025 and handed to the International Criminal Court over his \"war on drugs\", and his daughter, Vice-President Sara Duterte, is on trial in the Senate after her second impeachment. The Senate vote is scheduled for 17 December 2026; a conviction would bar her from running for president in 2028."),
+    "lead": ("Les Philippines sont une république présidentielle inspirée des États-Unis, où le président et le vice-président sont élus séparément. Alliés en 2022, les clans Marcos et Duterte se sont violemment séparés : l'ancien président Rodrigo Duterte a été arrêté en mars 2025 et remis à la Cour pénale internationale pour sa « guerre contre la drogue », et sa fille, la vice-présidente Sara Duterte, a été destituée par le Sénat le 17 décembre 2026, après sa deuxième mise en accusation : condamnée par 15 voix contre 4 pour enrichissement inexpliqué, elle ne pourra plus exercer aucune fonction publique, ni se présenter à la présidentielle de 2028. Le président Marcos doit désigner un nouveau vice-président parmi les membres du Congrès, qui devra le confirmer.",
+             "The Philippines is a presidential republic modelled on the United States, where the president and vice-president are elected separately. Allies in 2022, the Marcos and Duterte clans have split bitterly: former president Rodrigo Duterte was arrested in March 2025 and handed to the International Criminal Court over his \"war on drugs\", and his daughter, Vice-President Sara Duterte, was removed by the Senate on 17 December 2026 after her second impeachment: convicted by 15 votes to 4 over unexplained wealth, she is barred from any public office, including the 2028 presidential race. President Marcos must nominate a new vice-president from among the members of Congress, which must confirm the choice."),
     "facts": [
         (("Régime", "System"), ("République présidentielle", "Presidential republic"), ("Constitution de 1987", "1987 constitution")),
         (("Président", "President"), ("Ferdinand Marcos Jr.", "Ferdinand Marcos Jr."), ("Depuis le 30 juin 2022, mandat unique de six ans", "Since 30 June 2022, single six-year term")),
-        (("Vice-présidente", "Vice-President"), ("Sara Duterte", "Sara Duterte"), ("Élue en 2022 ; en procès de destitution", "Elected in 2022; facing an impeachment trial")),
+        (("Vice-président", "Vice-President"), ("Poste vacant", "Vacant"), ("Depuis la destitution de Sara Duterte, le 17 décembre 2026", "Since Sara Duterte's removal on 17 December 2026")),
         (("Parlement", "Parliament"), ("Congrès", "Congress"), ("Sénat (24) et Chambre des représentants (317)", "Senate (24) and House of Representatives (317)")),
         (("Prochaine présidentielle", "Next presidential election"), ("Mai 2028", "May 2028"), ("Marcos ne peut pas se représenter", "Marcos cannot run again")),
         (("Capitale", "Capital"), ("Manille", "Manila"), ("Environ 115 millions d'habitants", "About 115 million people")),
@@ -26,19 +26,19 @@ PH = {
     "sections": secs("parlement"),
     "agenda": {
         "next": [
-            {"d": ("16 décembre 2026", "16 December 2026"), "h": ("Plaidoiries finales", "Closing arguments"), "p": ("Accusation et défense concluent devant le Sénat constitué en tribunal.", "Prosecution and defence close before the Senate sitting as a court.")},
-            {"d": ("17 décembre 2026", "17 December 2026"), "h": ("Verdict du Sénat sur Sara Duterte", "Senate verdict on Sara Duterte"), "p": ("Date provisoire. Une condamnation exige les deux tiers des sénateurs ; la vice-présidente conteste devant la Cour suprême la façon de calculer ce seuil.", "Tentative date. A conviction requires two-thirds of senators; the vice-president is challenging at the Supreme Court how that threshold is calculated."), "hot": True},
+            {"d": ("Date à fixer", "Date to be set"), "h": ("Nomination d'un nouveau vice-président", "A new vice-president is nominated"), "p": ("Le président choisit un sénateur ou un député ; le Sénat et la Chambre doivent chacun le confirmer à la majorité de leurs membres. Marcos a annoncé un choix « dans les prochains jours ».", "The president picks a senator or House member; the Senate and the House must each confirm the choice by a majority of their members. Marcos said he would decide \"in the coming days\"."), "hot": True},
             {"d": ("Mai 2028", "May 2028"), "h": ("Élections générales", "General election"), "p": ("Président, vice-président, la moitié du Sénat et la Chambre.", "President, vice-president, half the Senate and the House.")},
         ],
-        "next_src": [("Philstar, 5 décembre 2026", "https://www.philstar.com/headlines/2026/12/05/2574799/sara-duterte-impeachment-verdict-tentatively-set-dec-17"), ("The Manila Times, 9 décembre 2026", "https://manilatimes.net/2026/12/09/news/senate-to-sc-keep-out-of-sara-impeachment-vote-dispute/2486412")],
+        "next_src": [("Philstar, 17 décembre 2026", "https://www.philstar.com/headlines/2026/12/17/2577512/marcos-name-new-vp-in-coming-days-after-dutertes-removal"), ("Wikipédia, confirmation du vice-président (2026)", "https://en.wikipedia.org/wiki/2026_Philippine_vice_presidential_confirmation")],
         "news": [
-            {"d": ("4 décembre 2026", "4 December 2026"), "h": ("Sara Duterte témoigne", "Sara Duterte testifies"), "p": ("Devant les sénateurs, elle dénonce un procès « politisé » et promet de réfuter les accusations d'enrichissement inexpliqué.", "Before the senators, she denounces a \"politicised\" trial and promises to refute accusations of unexplained wealth."), "hot": True},
+            {"d": ("17 décembre 2026", "17 December 2026"), "h": ("Sara Duterte destituée", "Sara Duterte removed from office"), "p": ("Le Sénat, constitué en tribunal, la condamne par 15 voix contre 4 pour enrichissement inexpliqué (violation de la Constitution et trahison de la confiance publique). Elle perd son poste et ne pourra plus jamais exercer de fonction publique : c'est la première vice-présidente destituée de l'histoire du pays.", "The Senate, sitting as a court, convicts her by 15 votes to 4 over unexplained wealth (culpable violation of the constitution and betrayal of public trust). She loses her office and is permanently barred from public office: the first vice-president in the country's history to be removed."), "hot": True},
+            {"d": ("4 décembre 2026", "4 December 2026"), "h": ("Sara Duterte témoigne", "Sara Duterte testifies"), "p": ("Devant les sénateurs, elle dénonce un procès « politisé » et promet de réfuter les accusations d'enrichissement inexpliqué.", "Before the senators, she denounces a \"politicised\" trial and promises to refute accusations of unexplained wealth.")},
             {"d": ("Octobre 2026", "October 2026"), "h": ("L'accusation resserre le dossier", "Prosecution narrows the case"), "p": ("Les procureurs retirent trois des quatre chefs d'accusation pour accélérer le procès.", "Prosecutors withdraw three of the four charges to speed up the trial.")},
             {"d": ("6 juillet 2026", "6 July 2026"), "h": ("Ouverture du procès", "Trial opens"), "p": ("Première vice-présidente jugée par le Sénat.", "The first vice-president tried by the Senate.")},
             {"d": ("11 mai 2026", "11 May 2026"), "h": ("Deuxième mise en accusation", "Second impeachment"), "p": ("La Chambre adopte les articles de mise en accusation par 257 voix contre 25 : trahison de la confiance publique, corruption, violation de la Constitution.", "The House adopts the articles of impeachment by 257 votes to 25: betrayal of public trust, graft, violation of the constitution.")},
             {"d": ("11 mars 2025", "11 March 2025"), "h": ("Rodrigo Duterte arrêté", "Rodrigo Duterte arrested"), "p": ("L'ancien président est remis à la CPI, à La Haye, pour crimes contre l'humanité liés à la « guerre contre la drogue ».", "The former president is handed to the ICC in The Hague for crimes against humanity linked to the \"war on drugs\".")},
         ],
-        "src": [("Al Jazeera, 4 décembre 2026", "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial"), ("Rappler", "https://www.rappler.com/philippines/sara-duterte-impeachment-vote-tentatively-december-17-2026/"),
+        "src": [("Rappler, 17 décembre 2026", "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"), ("ABS-CBN, 17 décembre 2026", "https://www.abs-cbn.com/news/nation/2026/12/17/sara-duterte-convicted-ousted-impeachment-trial-1659"), ("Al Jazeera, 4 décembre 2026", "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial"),
                 ("Wikipédia, deuxième mise en accusation", "https://en.wikipedia.org/wiki/Second_impeachment_of_Sara_Duterte")],
     },
     "regime": {
@@ -53,14 +53,14 @@ PH = {
         "src": [("Constitution de 1987 (Official Gazette)", "https://www.officialgazette.gov.ph/constitutions/1987-constitution/"), ("Wikipédia, procès de Sara Duterte", "https://en.wikipedia.org/wiki/Second_impeachment_of_Sara_Duterte")],
     },
     "gov": {
-        "intro": ("Les principales fonctions au 9 décembre 2026.", "The main offices on 9 December 2026."),
+        "intro": ("Les principales fonctions au 20 décembre 2026. La vice-présidence est vacante depuis la destitution de Sara Duterte.", "The main offices on 20 December 2026. The vice-presidency has been vacant since Sara Duterte's removal."),
         "people": [
             {"role": ("Président de la République", "President"), "name": "Ferdinand Marcos Jr.", "photo": "Ferdinand Marcos Jr.",
              "text": ("Fils de l'ancien dictateur Ferdinand Marcos, renversé en 1986, ancien sénateur.", "Son of former dictator Ferdinand Marcos, ousted in 1986, and a former senator."),
              "facts": [(("En fonction depuis", "In office since"), ("30 juin 2022", "30 June 2022"))]},
-            {"role": ("Vice-présidente", "Vice-President"), "name": "Sara Duterte", "photo": "Sara Duterte",
-             "text": ("Ancienne maire de Davao, fille de Rodrigo Duterte ; ministre de l'Éducation jusqu'en 2024, avant sa rupture avec Marcos.", "Former mayor of Davao and daughter of Rodrigo Duterte; education secretary until 2024, before her break with Marcos."),
-             "facts": [(("En fonction depuis", "In office since"), ("30 juin 2022", "30 June 2022"))]},
+            {"role": ("Vice-présidente jusqu'au 17 décembre 2026", "Vice-President until 17 December 2026"), "name": "Sara Duterte", "photo": "Sara Duterte",
+             "text": ("Ancienne maire de Davao, fille de Rodrigo Duterte ; ministre de l'Éducation jusqu'en 2024, avant sa rupture avec Marcos. Destituée par le Sénat et déclarée inéligible à vie.", "Former mayor of Davao and daughter of Rodrigo Duterte; education secretary until 2024, before her break with Marcos. Removed by the Senate and barred from office for life."),
+             "facts": [(("Mandat", "Term"), ("30 juin 2022 - 17 décembre 2026", "30 June 2022 - 17 December 2026"))]},
         ],
         "table": {"h": ("Les présidents depuis 1986", "Presidents since 1986"), "head": [("Nom", "Name"), ("Période", "Period")],
                   "rows": [["Corazon Aquino", "1986 - 1992"], ["Fidel Ramos", "1992 - 1998"], ["Joseph Estrada", "1998 - 2001"], ["Gloria Macapagal Arroyo", "2001 - 2010"],
@@ -93,7 +93,7 @@ PH = {
     "issues": {
         "intro": ISSUES_I,
         "list": [
-            (("La rivalité Marcos-Duterte", "The Marcos-Duterte rivalry"), ("Elle domine la vie politique jusqu'à 2028 ; le verdict du Sénat décidera si Sara Duterte peut se présenter.", "It dominates politics until 2028; the Senate verdict will decide whether Sara Duterte can run.")),
+            (("La rivalité Marcos-Duterte", "The Marcos-Duterte rivalry"), ("Elle domine la vie politique jusqu'à 2028 ; destituée et inéligible à vie, Sara Duterte ne peut plus se présenter.", "It dominates politics until 2028; removed and barred for life, Sara Duterte can no longer run.")),
             (("La « guerre contre la drogue »", "The \"war on drugs\""), ("Plus de 6 000 morts selon la police, bien davantage selon les ONG ; procès de Rodrigo Duterte à la CPI.", "More than 6,000 dead according to the police, far more according to NGOs; Rodrigo Duterte's trial at the ICC.")),
             (("La mer de Chine méridionale", "The South China Sea"), ("Incidents répétés avec les garde-côtes chinois ; Manille s'appuie sur la sentence arbitrale de 2016.", "Repeated incidents with the Chinese coast guard; Manila relies on the 2016 arbitral award.")),
             (("La corruption", "Corruption"), ("Le scandale des fonds de lutte contre les inondations a provoqué des manifestations en 2025.", "The flood-control funds scandal sparked protests in 2025.")),
@@ -111,7 +111,7 @@ PH = {
         ("2016", ("Élection de Rodrigo Duterte ; sentence arbitrale sur la mer de Chine.", "Rodrigo Duterte elected; South China Sea arbitral award.")),
         ("2022", ("Retour des Marcos au pouvoir.", "The Marcos family returns to power.")),
         ("2025", ("Arrestation de Rodrigo Duterte.", "Rodrigo Duterte arrested.")),
-        ("2026", ("Procès en destitution de Sara Duterte.", "Sara Duterte's impeachment trial.")),
+        ("2026", ("Destitution de la vice-présidente Sara Duterte.", "Vice-President Sara Duterte removed from office.")),
     ],
     "lexicon": [
         (("People Power", "People Power"), ("Soulèvements pacifiques de 1986 et 2001 qui ont renversé deux présidents.", "The peaceful uprisings of 1986 and 2001 that toppled two presidents.")),

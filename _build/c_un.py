@@ -1,6 +1,6 @@
-"""Archè · Organisation des Nations unies / United Nations. Vérifié le 6 décembre 2026."""
+"""Archè · Organisation des Nations unies / United Nations. Vérifié le 20 décembre 2026."""
 from common import D6, ISSUES_I
-D14 = ("14 décembre 2026", "14 December 2026")
+D14 = ("20 décembre 2026", "20 December 2026")
 
 ORG = ("Organisations internationales", "International organisations")
 AF, AP, EE, LA, WE = "#2f9e44", "#e8590c", "#1971c2", "#f2b705", "#6741d9"
@@ -30,14 +30,15 @@ UN = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Le Conseil de sécurité doit recommander un candidat", "The Security Council must recommend a candidate"), "p": ("Après dix votes indicatifs, aucun candidat n'échappe encore à une menace de veto. L'Assemblée générale nomme ensuite le candidat recommandé.", "After ten straw polls, no candidate is yet free of a possible veto. The General Assembly then appoints the recommended candidate."), "hot": True},
+            {"d": ("21 décembre 2026", "21 December 2026"), "h": ("Vote sur une Secrétaire générale intérimaire", "Vote on a caretaker Secretary-General"), "p": ("Faute d'accord après onze votes indicatifs, le Conseil de sécurité doit voter sur un projet de résolution désignant Catherine Pollard (Guyana), secrétaire générale adjointe, comme Secrétaire générale intérimaire ; selon des diplomates, pour environ deux mois. Une première depuis 1961.", "With no agreement after eleven straw polls, the Security Council is due to vote on a draft resolution naming Catherine Pollard (Guyana), an under-secretary-general, as caretaker Secretary-General; according to diplomats, for about two months. A first since 1961."), "hot": True},
             {"d": ("31 décembre 2026", "31 December 2026"), "h": ("Fin du mandat d'António Guterres", "António Guterres's term ends"), "p": ("Après deux mandats de cinq ans, le maximum fixé par l'usage.", "After two five-year terms, the customary maximum.")},
-            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Nouveau Secrétaire général et nouveaux membres du Conseil", "New Secretary-General and new Council members"), "p": ("L'Autriche, le Kirghizistan, le Portugal, Trinité-et-Tobago et le Zimbabwe entrent au Conseil de sécurité pour 2027-2028.", "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago and Zimbabwe join the Security Council for 2027-2028.")},
+            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Nouveaux membres du Conseil de sécurité", "New Security Council members"), "p": ("L'Autriche, le Kirghizistan, le Portugal, Trinité-et-Tobago et le Zimbabwe entrent au Conseil de sécurité pour 2027-2028.", "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago and Zimbabwe join the Security Council for 2027-2028.")},
             {"d": ("Juin 2027", "June 2027"), "h": ("Élection au Conseil pour 2028-2029", "Council election for 2028-2029"), "p": ("L'Assemblée générale renouvelle chaque année la moitié des dix sièges non permanents.", "Each year the General Assembly renews half of the ten non-permanent seats.")},
             {"d": ("Septembre 2027", "September 2027"), "h": ("82e session de l'Assemblée générale", "82nd session of the General Assembly"), "p": ("Avec le débat général, où les chefs d'État et de gouvernement se succèdent à la tribune.", "With the general debate, where heads of state and government take the podium in turn.")},
         ],
-        "next_src": [("Wikipédia, sélection du Secrétaire général 2026", "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection"), ("Conseil de sécurité", "https://main.un.org/securitycouncil/fr")],
+        "next_src": [("NBC News, 19 décembre 2026", "https://www.nbcnews.com/world/latin-america/un-security-council-set-pick-caretaker-leader-agree-new-secretary-gene-rcna615455"), ("PassBlue, 16 décembre 2026", "https://passblue.com/2026/12/16/g20-summit-fails-to-break-deadlock-over-un-chief-selection/"), ("Wikipédia, sélection du Secrétaire général 2026", "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection"), ("Conseil de sécurité", "https://main.un.org/securitycouncil/fr")],
         "news": [
+            {"d": ("16 décembre 2026", "16 December 2026"), "h": ("Onzième vote indicatif : toujours l'impasse", "Eleventh straw poll: still deadlocked"), "p": ("Rebeca Grynspan reste en tête, mais chaque candidat garde au moins un découragement d'un membre permanent. Le Conseil ne prévoit plus d'autre vote avant la fin de l'année.", "Rebeca Grynspan still leads, but every candidate keeps at least one discouragement from a permanent member. The Council plans no further poll before the end of the year."), "hot": True},
             {"d": ("30 novembre 2026", "30 November 2026"), "h": ("Dixième vote indicatif : Rebeca Grynspan en tête", "Tenth straw poll: Rebeca Grynspan leads"), "p": ("La Costaricienne recueille 11 encouragements sur 15, mais deux membres permanents la découragent. María Fernanda Espinosa se retire le 1er décembre.", "The Costa Rican wins 11 encouragements out of 15, but two permanent members discourage her. María Fernanda Espinosa withdraws on 1 December.")},
             {"d": ("8 septembre 2026", "8 September 2026"), "h": ("Khalilur Rahman préside l'Assemblée", "Khalilur Rahman chairs the Assembly"), "p": ("Le ministre bangladais des Affaires étrangères ouvre la 81e session, après l'Allemande Annalena Baerbock.", "Bangladesh's foreign minister opens the 81st session, after Germany's Annalena Baerbock.")},
             {"d": ("3 juin 2026", "3 June 2026"), "h": ("Cinq nouveaux membres élus au Conseil", "Five new Council members elected"), "p": ("Pour les deux sièges du groupe occidental, l'Autriche et le Portugal l'emportent face à l'Allemagne.", "For the two Western group seats, Austria and Portugal win against Germany.")},
@@ -63,7 +64,7 @@ UN = {
         "src": [("Charte des Nations unies", "https://www.un.org/fr/about-us/un-charter/full-text"), ("Organes principaux", "https://www.un.org/fr/about-us/main-bodies")],
     },
     "gov": {
-        "intro": ("Les principaux responsables au 14 décembre 2026, et la course à la succession d'António Guterres.", "The main office-holders on 14 December 2026, and the race to succeed António Guterres."),
+        "intro": ("Les principaux responsables au 20 décembre 2026, et la course à la succession d'António Guterres, toujours bloquée.", "The main office-holders on 20 December 2026, and the still-deadlocked race to succeed António Guterres."),
         "people": [
             {"role": ("Secrétaire général", "Secretary-General"), "name": "António Guterres", "photo": "António Guterres",
              "text": ("Ancien Premier ministre socialiste du Portugal (1995-2002) et Haut-Commissaire pour les réfugiés (2005-2015). Il achève son second mandat.", "Former Socialist Prime Minister of Portugal (1995-2002) and High Commissioner for Refugees (2005-2015). He is finishing his second term."),

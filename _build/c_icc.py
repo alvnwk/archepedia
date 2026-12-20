@@ -1,7 +1,7 @@
-"""Archè · Cour pénale internationale / International Criminal Court. Vérifié le 6 décembre 2026."""
+"""Archè · Cour pénale internationale / International Criminal Court. Vérifié le 20 décembre 2026."""
 from common import D6, ISSUES_I
 from c_un import ORG, AF, AP, EE, LA, WE
-D14 = ("14 décembre 2026", "14 December 2026")
+D14 = ("20 décembre 2026", "20 December 2026")
 
 ICC = {
     "name": ("Cour pénale internationale", "International Criminal Court"),
@@ -28,19 +28,19 @@ ICC = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("Jusqu'au 7 décembre 2026", "Until 7 December 2026"), "h": ("25e session de l'Assemblée des États parties", "25th session of the Assembly of States Parties"), "p": ("À New York, les États élisent six juges pour neuf ans et adoptent le budget 2027.", "In New York, states elect six judges for nine years and adopt the 2027 budget."), "hot": True},
             {"d": ("11 mars 2027", "11 March 2027"), "h": ("Six nouveaux juges", "Six new judges"), "p": ("Ils remplacent les juges élus en 2017. Les juges élisent ensuite une nouvelle présidence.", "They replace the judges elected in 2017. The judges then elect a new presidency.")},
             {"d": ("Juin 2027", "June 2027"), "h": ("Retraits du Niger, du Burkina Faso et du Mali", "Niger, Burkina Faso and Mali leave"), "p": ("Un retrait prend effet un an après sa notification et n'arrête pas les enquêtes en cours.", "A withdrawal takes effect one year after notification and does not stop ongoing investigations.")},
             {"d": ("Juillet à novembre 2027", "July to November 2027"), "h": ("Départs du Venezuela, du Tchad, de Nauru et du Tadjikistan", "Venezuela, Chad, Nauru and Tajikistan leave"), "p": ("La Cour tomberait alors à 118 États parties, sauf nouvelles adhésions ou revirements.", "The Court would then fall to 118 states parties, barring new accessions or reversals.")},
         ],
         "next_src": [("CPI, Assemblée des États parties", "https://asp.icc-cpi.int/fr"), ("Wikipédia, États parties", "https://en.wikipedia.org/wiki/States_parties_to_the_Rome_Statute")],
         "news": [
+            {"d": ("1er décembre 2026", "1 December 2026"), "h": ("Six juges élus", "Six judges elected"), "p": ("L'Assemblée des États parties élit au premier tour, le 30 novembre, Mette Lyster Knudsen (Danemark), Ana Peyró Llopis (Espagne), Yoshimitsu Yamauchi (Japon), Guénaël Mettraux (Suisse) et Veronic Wright (Gambie), puis Njoki Susanna Ndung'u (Kenya) au quatrième tour. Ils entreront en fonction le 11 mars 2027 pour neuf ans.", "On 30 November the Assembly of States Parties elects Mette Lyster Knudsen (Denmark), Ana Peyró Llopis (Spain), Yoshimitsu Yamauchi (Japan), Guénaël Mettraux (Switzerland) and Veronic Wright (Gambia) in the first ballot, then Njoki Susanna Ndung'u (Kenya) in the fourth. They take office on 11 March 2027 for nine years."), "hot": True},
             {"d": ("20 novembre 2026", "20 November 2026"), "h": ("Le Tadjikistan annonce son retrait", "Tajikistan announces its withdrawal"), "p": ("Pendant une visite de Vladimir Poutine, visé par un mandat d'arrêt de la Cour depuis 2023.", "During a visit by Vladimir Putin, subject to a Court arrest warrant since 2023.")},
             {"d": ("Juillet 2026", "July 2026"), "h": ("Campagne américaine contre la Cour", "US campaign against the Court"), "p": ("Washington encourage les États à quitter la CPI. Le Venezuela, le Tchad puis Nauru notifient leur retrait.", "Washington urges states to leave the ICC. Venezuela, Chad and then Nauru notify their withdrawal.")},
             {"d": ("24 juillet 2026", "24 July 2026"), "h": ("Le procureur révoqué", "The Prosecutor is removed"), "p": ("82 des 125 États votent la révocation de Karim Khan, en retrait depuis mai 2025 après des accusations d'inconduite sexuelle. Une première dans l'histoire de la Cour.", "82 of the 125 states vote to remove Karim Khan, who had stepped aside in May 2025 after allegations of sexual misconduct. A first in the Court's history.")},
             {"d": ("29 mai 2026", "29 May 2026"), "h": ("La Hongrie renonce à partir", "Hungary reverses its exit"), "p": ("Le nouveau gouvernement de Péter Magyar annule le retrait décidé en 2025 par Viktor Orbán, quelques jours avant qu'il ne prenne effet.", "Péter Magyar's new government cancels the withdrawal decided by Viktor Orbán in 2025, days before it would have taken effect.")},
         ],
-        "src": [("Wikipédia, États parties et retraits", "https://en.wikipedia.org/wiki/States_parties_to_the_Rome_Statute"), ("Wikipédia, Karim Khan", "https://en.wikipedia.org/wiki/Karim_Ahmad_Khan")],
+        "src": [("AEP, résultats de l'élection des juges 2026", "https://asp.icc-cpi.int/elections/judges/2026/Results"), ("Wikipédia, élection des juges 2026", "https://en.wikipedia.org/wiki/2026_International_Criminal_Court_judges_election"), ("Wikipédia, États parties et retraits", "https://en.wikipedia.org/wiki/States_parties_to_the_Rome_Statute"), ("Wikipédia, Karim Khan", "https://en.wikipedia.org/wiki/Karim_Ahmad_Khan")],
     },
     "regime": {
         "intro": ("Une cour créée par un traité, que chaque État est libre de rejoindre ou de quitter. Elle juge des personnes, y compris des chefs d'État en exercice.", "A court created by a treaty that each state is free to join or leave. It tries individuals, including sitting heads of state."),

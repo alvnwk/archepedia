@@ -1,14 +1,14 @@
-"""Archè · les organes principaux de l'ONU. Vérifié le 12 décembre 2026.
+"""Archè · les organes principaux de l'ONU. Vérifié le 20 décembre 2026.
 
 Assemblée générale, Conseil de sécurité, Secrétariat, Conseil économique et social : une fiche chacun,
 au même format que les institutions de l'UE (c_euinst.py). La Cour internationale de justice a sa propre fiche (c_icj.py).
 Leurs échéances figurent déjà dans la fiche ONU : elles ne sont pas reprises dans le calendrier (no_cal).
-Les faits de 2026 reprennent ceux de c_un.py (vérifiée le 6 décembre), mis à jour au 12 décembre.
+Les faits de 2026 reprennent ceux de c_un.py (vérifiée le 6 décembre), mis à jour au 20 décembre.
 """
 from common import ISSUES_I
 from c_un import AF, AP, EE, LA, WE
 
-D12 = ("12 décembre 2026", "12 December 2026")
+D12 = ("20 décembre 2026", "20 December 2026")
 UNI = ("Organes de l'ONU", "UN organs")
 FLAG = ["#009edb", "#ffffff", "#009edb"]
 CHARTER = ("Charte des Nations unies", "https://www.un.org/fr/about-us/un-charter/full-text")
@@ -43,7 +43,7 @@ UNGA = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Nomination du Secrétaire général", "Appointment of the Secretary-General"), "p": ("L'Assemblée nomme le candidat que lui recommande le Conseil de sécurité ; au 12 décembre, le Conseil n'a pas encore tranché.", "The Assembly appoints the candidate recommended by the Security Council; as of 12 December, the Council has not yet decided."), "hot": True},
+            {"d": ("Date à fixer", "Date to be set"), "h": ("Nomination du Secrétaire général", "Appointment of the Secretary-General"), "p": ("L'Assemblée nomme le candidat que lui recommande le Conseil de sécurité. Faute d'accord au Conseil, une Secrétaire générale intérimaire doit assurer la transition à partir du 1er janvier 2027.", "The Assembly appoints the candidate recommended by the Security Council. With the Council deadlocked, a caretaker Secretary-General is to bridge the gap from 1 January 2027.")},
             {"d": ("Décembre 2026", "December 2026"), "h": ("Vote du budget 2027", "Vote on the 2027 budget"), "p": ("Dans un contexte de crise financière et de réduction des effectifs (réforme ONU80).", "Amid a financial crisis and staff cuts (UN80 reform).")},
             {"d": ("Juin 2027", "June 2027"), "h": ("Élections au Conseil de sécurité", "Security Council elections"), "p": ("Cinq membres non permanents pour 2028-2029, et le président de la 82e session.", "Five non-permanent members for 2028-2029, and the President of the 82nd session.")},
         ],
@@ -171,12 +171,13 @@ UNSC = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Recommander un Secrétaire général", "Recommending a Secretary-General"), "p": ("Après dix votes indicatifs, Rebeca Grynspan (Costa Rica) reste en tête mais deux membres permanents la découragent. Le mandat d'António Guterres s'achève le 31 décembre.", "After ten straw polls, Rebeca Grynspan (Costa Rica) still leads but two permanent members discourage her. António Guterres's term ends on 31 December."), "hot": True},
+            {"d": ("21 décembre 2026", "21 December 2026"), "h": ("Vote sur une Secrétaire générale intérimaire", "Vote on a caretaker Secretary-General"), "p": ("Faute d'accord après onze votes indicatifs, le Conseil de sécurité doit voter sur un projet de résolution désignant Catherine Pollard (Guyana), secrétaire générale adjointe, comme Secrétaire générale intérimaire ; selon des diplomates, pour environ deux mois. Une première depuis 1961.", "With no agreement after eleven straw polls, the Security Council is due to vote on a draft resolution naming Catherine Pollard (Guyana), an under-secretary-general, as caretaker Secretary-General; according to diplomats, for about two months. A first since 1961."), "hot": True},
             {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Cinq nouveaux membres", "Five new members"), "p": ("L'Autriche, le Kirghizistan, le Portugal, Trinité-et-Tobago et le Zimbabwe remplacent le Danemark, la Grèce, le Pakistan, le Panama et la Somalie.", "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago and Zimbabwe replace Denmark, Greece, Pakistan, Panama and Somalia.")},
         ],
-        "next_src": [WPSG, ("Conseil de sécurité, membres", "https://main.un.org/securitycouncil/fr/content/current-members")],
+        "next_src": [("NBC News, 19 décembre 2026", "https://www.nbcnews.com/world/latin-america/un-security-council-set-pick-caretaker-leader-agree-new-secretary-gene-rcna615455"), ("PassBlue, 16 décembre 2026", "https://passblue.com/2026/12/16/g20-summit-fails-to-break-deadlock-over-un-chief-selection/"), WPSG, ("Conseil de sécurité, membres", "https://main.un.org/securitycouncil/fr/content/current-members")],
         "news": [
-            {"d": ("30 novembre 2026", "30 November 2026"), "h": ("Dixième vote indicatif", "Tenth straw poll"), "p": ("Rebeca Grynspan obtient 11 encouragements sur 15, Lana Nusseibeh (Émirats) et Carolyn Rodrigues (Guyana) 8, Rafael Grossi (Argentine) 7 ; aucun candidat n'échappe à un découragement d'un membre permanent.", "Rebeca Grynspan gets 11 encouragements out of 15, Lana Nusseibeh (UAE) and Carolyn Rodrigues (Guyana) 8, Rafael Grossi (Argentina) 7; no candidate escapes a discouragement from a permanent member."), "hot": True},
+            {"d": ("16 décembre 2026", "16 December 2026"), "h": ("Onzième vote indicatif : toujours l'impasse", "Eleventh straw poll: still deadlocked"), "p": ("Rebeca Grynspan reste en tête, mais chaque candidat garde au moins un découragement d'un membre permanent. Le Conseil ne prévoit plus d'autre vote avant la fin de l'année.", "Rebeca Grynspan still leads, but every candidate keeps at least one discouragement from a permanent member. The Council plans no further poll before the end of the year."), "hot": True},
+            {"d": ("30 novembre 2026", "30 November 2026"), "h": ("Dixième vote indicatif", "Tenth straw poll"), "p": ("Rebeca Grynspan obtient 11 encouragements sur 15, Lana Nusseibeh (Émirats) et Carolyn Rodrigues (Guyana) 8, Rafael Grossi (Argentine) 7 ; aucun candidat n'échappe à un découragement d'un membre permanent.", "Rebeca Grynspan gets 11 encouragements out of 15, Lana Nusseibeh (UAE) and Carolyn Rodrigues (Guyana) 8, Rafael Grossi (Argentina) 7; no candidate escapes a discouragement from a permanent member.")},
             {"d": ("3 juin 2026", "3 June 2026"), "h": ("Élection des membres pour 2027-2028", "Members elected for 2027-2028"), "p": ("L'Assemblée générale élit cinq pays ; l'Allemagne, candidate, est battue.", "The General Assembly elects five countries; Germany, a candidate, is defeated.")},
         ],
         "src": [("Al-Monitor, vote indicatif", "https://www.al-monitor.com/originals/2026/11/grynspan-leads-latest-straw-poll-un-chief-uaes-nusseibeh-makes-gains"), WPSG],
@@ -291,8 +292,8 @@ UNSG = {
     "desc": ("Le Secrétariat de l'ONU en clair : le Secrétaire général António Guterres, sa succession en 2026, les votes indicatifs, Rebeca Grynspan en tête, l'administration et la réforme ONU80. Archè, une création Nova Civic.",
              "The UN Secretariat explained: Secretary-General António Guterres, his succession in 2026, the straw polls, Rebeca Grynspan in the lead, the administration and the UN80 reform. Archè, a Nova Civic creation."),
     "flag": FLAG,
-    "lead": ("L'administration de l'ONU, dirigée par le Secrétaire général, « plus haut fonctionnaire » de l'organisation et sa voix dans le monde. António Guterres achève son second mandat le 31 décembre 2026. Au 12 décembre, le Conseil de sécurité n'a toujours pas recommandé de successeur ; Rebeca Grynspan, du Costa Rica, est en tête.",
-             "The UN's administration, led by the Secretary-General, the organisation's \"chief administrative officer\" and its voice in the world. António Guterres's second term ends on 31 December 2026. As of 12 December, the Security Council has still not recommended a successor; Rebeca Grynspan, of Costa Rica, leads."),
+    "lead": ("L'administration de l'ONU, dirigée par le Secrétaire général, « plus haut fonctionnaire » de l'organisation et sa voix dans le monde. António Guterres achève son second mandat le 31 décembre 2026. Au 20 décembre, après onze votes indicatifs sans accord, le Conseil de sécurité s'apprête à désigner une Secrétaire générale intérimaire, Catherine Pollard ; Rebeca Grynspan, du Costa Rica, reste en tête de la course.",
+             "The UN's administration, led by the Secretary-General, the organisation's \"chief administrative officer\" and its voice in the world. António Guterres's second term ends on 31 December 2026. As of 20 December, after eleven straw polls without agreement, the Security Council is preparing to name a caretaker Secretary-General, Catherine Pollard; Rebeca Grynspan, of Costa Rica, still leads the race."),
     "facts": [
         (("Nature", "Nature"), ("Organe principal de l'ONU", "Principal UN organ"), ("L'administration de l'organisation", "The organisation's administration")),
         (("Secrétaire général", "Secretary-General"), ("António Guterres", "António Guterres"), ("Depuis 2017, mandat jusqu'au 31 décembre 2026", "Since 2017, term ends 31 December 2026")),
@@ -308,17 +309,19 @@ UNSG = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Recommandation du Conseil, puis nomination", "Council recommendation, then appointment"), "p": ("Le Conseil de sécurité doit s'accorder sur un nom, que l'Assemblée générale nomme ensuite.", "The Security Council must agree on a name, which the General Assembly then appoints."), "hot": True},
+            {"d": ("21 décembre 2026", "21 December 2026"), "h": ("Vote sur un intérim", "Vote on a caretaker"), "p": ("Le Conseil de sécurité doit voter sur la désignation de Catherine Pollard comme Secrétaire générale intérimaire, faute d'accord sur un successeur ; la course continue ensuite.", "The Security Council is due to vote on naming Catherine Pollard as caretaker Secretary-General, as there is no agreement on a successor; the race then continues."), "hot": True},
             {"d": ("31 décembre 2026", "31 December 2026"), "h": ("Fin du mandat d'António Guterres", "End of António Guterres's term"), "p": ("Dix ans à la tête de l'organisation.", "Ten years at the head of the organisation.")},
-            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Un nouveau Secrétaire général", "A new Secretary-General"), "p": ("Le dixième depuis 1946, si le Conseil parvient à un accord à temps.", "The tenth since 1946, if the Council reaches agreement in time.")},
+            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Une Secrétaire générale intérimaire", "A caretaker Secretary-General"), "p": ("Sauf accord de dernière minute, Catherine Pollard (Guyana) assurerait l'intérim, sans pouvoir être ensuite nommée Secrétaire générale, selon le projet de résolution publié le 19 décembre.", "Barring a last-minute deal, Catherine Pollard (Guyana) would act as caretaker and could not then be appointed Secretary-General, under the draft resolution published on 19 December.")},
         ],
         "next_src": [WPSG],
         "news": [
+            {"d": ("19 décembre 2026", "19 December 2026"), "h": ("Vers un intérim", "Towards a caretaker"), "p": ("Le Conseil de sécurité publie un projet de résolution désignant Catherine Pollard, secrétaire générale adjointe, comme Secrétaire générale intérimaire ; vote prévu le 21 décembre.", "The Security Council publishes a draft resolution naming Catherine Pollard, an under-secretary-general, as caretaker Secretary-General; a vote is planned for 21 December."), "hot": True},
+            {"d": ("16 décembre 2026", "16 December 2026"), "h": ("Onzième vote indicatif : toujours l'impasse", "Eleventh straw poll: still deadlocked"), "p": ("Rebeca Grynspan reste en tête, mais chaque candidat garde au moins un découragement d'un membre permanent. Le Conseil ne prévoit plus d'autre vote avant la fin de l'année.", "Rebeca Grynspan still leads, but every candidate keeps at least one discouragement from a permanent member. The Council plans no further poll before the end of the year.")},
             {"d": ("Décembre 2026", "December 2026"), "h": ("L'inquiétude monte", "Concern grows"), "p": ("Rebeca Grynspan évoque une inquiétude croissante de voir le Conseil échouer à s'accorder avant la fin de l'année.", "Rebeca Grynspan speaks of growing concern that the Council will fail to agree before the end of the year.")},
-            {"d": ("30 novembre 2026", "30 November 2026"), "h": ("Dixième vote indicatif", "Tenth straw poll"), "p": ("Rebeca Grynspan obtient 11 encouragements, mais deux membres permanents la découragent.", "Rebeca Grynspan gets 11 encouragements, but two permanent members discourage her."), "hot": True},
+            {"d": ("30 novembre 2026", "30 November 2026"), "h": ("Dixième vote indicatif", "Tenth straw poll"), "p": ("Rebeca Grynspan obtient 11 encouragements, mais deux membres permanents la découragent.", "Rebeca Grynspan gets 11 encouragements, but two permanent members discourage her.")},
             {"d": ("2025-2026", "2025-2026"), "h": ("Réforme ONU80", "UN80 reform"), "p": ("Face à la crise financière, António Guterres propose fusions d'agences, déménagements et suppressions de postes.", "Facing the financial crisis, António Guterres proposes agency mergers, relocations and job cuts.")},
         ],
-        "src": [("Jewish Insider, entretien avec Rebeca Grynspan", "https://jewishinsider.com/2026/12/rebeca-grynspan-un-security-council-elect-secretary-general/"), ("Nations unies, ONU80", "https://www.un.org/un80-initiative/fr")],
+        "src": [("NBC News, 19 décembre 2026", "https://www.nbcnews.com/world/latin-america/un-security-council-set-pick-caretaker-leader-agree-new-secretary-gene-rcna615455"), ("PassBlue, 16 décembre 2026", "https://passblue.com/2026/12/16/g20-summit-fails-to-break-deadlock-over-un-chief-selection/"), ("Jewish Insider, entretien avec Rebeca Grynspan", "https://jewishinsider.com/2026/12/rebeca-grynspan-un-security-council-elect-secretary-general/"), ("Nations unies, ONU80", "https://www.un.org/un80-initiative/fr")],
     },
     "regime": {
         "intro": ("Une administration internationale indépendante des États, avec à sa tête une figure à la fois diplomatique et gestionnaire.", "An international civil service independent of states, headed by a figure who is both diplomat and manager."),
@@ -332,7 +335,7 @@ UNSG = {
         "src": [CHARTER, ("Secrétaire général de l'ONU", "https://www.un.org/sg/fr")],
     },
     "gov": {
-        "intro": ("Les responsables au 12 décembre 2026.", "The leaders on 12 December 2026."),
+        "intro": ("Les responsables au 20 décembre 2026.", "The leaders on 20 December 2026."),
         "people": [
             {"role": ("Secrétaire général", "Secretary-General"), "name": "António Guterres", "photo": "António Guterres",
              "text": ("Ancien Premier ministre du Portugal et ancien Haut-Commissaire pour les réfugiés. Son second mandat a été marqué par l'Ukraine, Gaza et la crise financière.", "Former Prime Minister of Portugal and former High Commissioner for Refugees. His second term was marked by Ukraine, Gaza and the financial crisis."),

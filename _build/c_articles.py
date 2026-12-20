@@ -580,12 +580,14 @@ _SG_WS = (("Wikipédia (anglais) : secrétaire général des Nations unies", "Wi
 _SG_CH = (("Charte des Nations unies, chapitre XV", "Charter of the United Nations, Chapter XV"), "https://www.un.org/en/about-us/un-charter/chapter-15")
 _SG_RES = (("Résolution 79/327 de l'Assemblée générale", "General Assembly resolution 79/327"), "https://docs.un.org/en/A/RES/79/327")
 _SG_PB = (("PassBlue, 16 décembre 2026", "PassBlue, 16 December 2026"), "https://passblue.com/2026/12/16/g20-summit-fails-to-break-deadlock-over-un-chief-selection/")
+_SG_NBC = (("NBC News, 19 décembre 2026", "NBC News, 19 December 2026"), "https://www.nbcnews.com/world/latin-america/un-security-council-set-pick-caretaker-leader-agree-new-secretary-gene-rcna615455")
+_SG_PB3 = (("PassBlue, 18 décembre 2026", "PassBlue, 18 December 2026"), "https://passblue.com/2026/12/18/un-dec-18-tributes-to-guterres-4-nepali-peacekeepers-killed-acting-secgen-lots-more/")
 _SG_PB2 = (("PassBlue, 11 décembre 2026", "PassBlue, 11 December 2026"), "https://passblue.com/2026/12/11/big-powers-take-the-un-secretary-general-race-to-the-g20-summit/")
 
 ARTICLE_SG = {
     "id": "secretaire-general-onu",
     "slug": ("succession-guterres-secretaire-general-onu", "un-secretary-general-selection-2026"),
-    "date": ("18 décembre 2026", "18 December 2026"),
+    "date": ("20 décembre 2026", "20 December 2026"),
     "country": "un",
     "tags": ["onu", "diplomatie"],
     "title": ("Qui succédera à António Guterres ? Comment l'ONU choisit son secrétaire général", "Who will succeed António Guterres? How the UN chooses its Secretary-General"),
@@ -637,10 +639,12 @@ ARTICLE_SG = {
         {"id": "apres", "t": ("Et après le 31 décembre ?", "What happens after 31 December?"), "blocks": [
             ("p", ("Le 18 décembre est le dernier jour ouvré du Conseil de sécurité en 2026, et aucun nouveau vote n'est prévu. La Charte ne dit rien du cas où aucun successeur n'est nommé à temps. L'ambassadeur du Panama à l'ONU, membre du Conseil, dit ne pas voir comment sortir du blocage avec les mêmes candidats. La désignation d'un secrétaire général par intérim, choisi parmi les hauts fonctionnaires de l'ONU, est donc jugée probable. Ce serait une première depuis 1961 : après la mort de Dag Hammarskjöld dans un accident d'avion, U Thant avait d'abord été nommé secrétaire général par intérim.",
                    "18 December is the Security Council's last working day of 2026, and no further poll is planned. The Charter says nothing about what happens if no successor is appointed in time. Panama's ambassador to the UN, a Council member, says he cannot see how the deadlock can be broken with the same candidates. An acting Secretary-General, chosen from among senior UN officials, is therefore considered likely. It would be the first time since 1961: after Dag Hammarskjöld died in a plane crash, U Thant was first appointed acting Secretary-General.")),
-            ("p", ("La course pourrait aussi s'ouvrir à de nouveaux candidats en 2027. Archè mettra cet article à jour dès que le Conseil de sécurité aura fait une recommandation.",
-                   "The race could also open up to new candidates in 2027. Archè will update this article as soon as the Security Council makes a recommendation.")),
+            ("p", ("Mise à jour du 20 décembre. Selon des diplomates, les cinq membres permanents se sont entendus le 17 décembre sur le nom de Catherine Pollard (Guyana), l'une des secrétaires générales adjointes de l'ONU, pour un intérim d'environ deux mois. Le 19 décembre, le Conseil a publié un projet de résolution qui la désigne comme secrétaire générale intérimaire et précise que, contrairement à U Thant en 1961, elle ne pourra pas ensuite être nommée secrétaire générale. Les dix membres élus du Conseil consultent leurs gouvernements avant un vote prévu le 21 décembre.",
+                   "Update of 20 December. According to diplomats, the five permanent members agreed on 17 December on Catherine Pollard (Guyana), one of the UN's under-secretaries-general, for an interim of about two months. On 19 December, the Council published a draft resolution naming her caretaker Secretary-General and stating that, unlike U Thant in 1961, she could not then be appointed Secretary-General. The ten elected Council members are consulting their governments ahead of a vote planned for 21 December.")),
+            ("p", ("La course pourrait aussi s'ouvrir à de nouveaux candidats en 2027. Archè mettra cet article à jour après le vote du 21 décembre, puis dès que le Conseil de sécurité aura fait une recommandation.",
+                   "The race could also open up to new candidates in 2027. Archè will update this article after the 21 December vote, and again as soon as the Security Council makes a recommendation.")),
             ("links",),
-        ], "src": [_SG_W, _SG_PB]},
+        ], "src": [_SG_W, _SG_NBC, _SG_PB3, _SG_PB]},
     ],
     "links": [("un", ("La fiche ONU", "The UN profile")), ("unsg", ("La fiche Secrétaire général", "The Secretary-General profile")),
               ("unsc", ("La fiche Conseil de sécurité", "The Security Council profile")), ("unga", ("La fiche Assemblée générale", "The General Assembly profile"))],

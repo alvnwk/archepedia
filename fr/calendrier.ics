@@ -44,6 +44,22 @@ URL:https://archepedia.eu/fr/japon/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ef411cbc46cf7135014b01ab39170f60@archepedia.eu
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Organisation des Nations unies : Vote sur une Secrétaire général
+ e intérimaire
+DESCRIPTION:Faute d'accord après onze votes indicatifs\, le Conseil de sé
+ curité doit voter sur un projet de résolution désignant Catherine Polla
+ rd (Guyana)\, secrétaire générale adjointe\, comme Secrétaire généra
+ le intérimaire \; selon des diplomates\, pour environ deux mois. Une prem
+ ière depuis 1961.\n\nSource et contexte : https://archepedia.eu/fr/onu/#a
+ genda
+URL:https://archepedia.eu/fr/onu/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e6236dd0ec87229a560aba7e8bc2b74d@archepedia.eu
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261222
@@ -184,12 +200,12 @@ URL:https://archepedia.eu/fr/g7/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:aba8ac70312cd57478da355abfce5807@archepedia.eu
+UID:813791866dfc63a80b940431e54f5b65@archepedia.eu
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Organisation des Nations unies : Nouveau Secrétaire général et n
- ouveaux membres du Conseil
+SUMMARY:Organisation des Nations unies : Nouveaux membres du Conseil de sé
+ curité
 DESCRIPTION:L'Autriche\, le Kirghizistan\, le Portugal\, Trinité-et-Tobago
   et le Zimbabwe entrent au Conseil de sécurité pour 2027-2028.\n\nSource
   et contexte : https://archepedia.eu/fr/onu/#agenda

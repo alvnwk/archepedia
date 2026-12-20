@@ -43,6 +43,20 @@ URL:https://archepedia.eu/japan/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f4ebf0ac12a97360786e0857800bf187@archepedia.eu
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:United Nations: Vote on a caretaker Secretary-General
+DESCRIPTION:With no agreement after eleven straw polls\, the Security Counc
+ il is due to vote on a draft resolution naming Catherine Pollard (Guyana)\
+ , an under-secretary-general\, as caretaker Secretary-General\; according 
+ to diplomats\, for about two months. A first since 1961.\n\nSource and con
+ text: https://archepedia.eu/united-nations/#agenda
+URL:https://archepedia.eu/united-nations/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:8cf96efe8a5526ec9b3214492dedba3f@archepedia.eu
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261222
@@ -204,11 +218,11 @@ URL:https://archepedia.eu/switzerland/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:1d7bac55f19cfc67906aae96203b96ee@archepedia.eu
+UID:206caed03be94742e20aef86c910d5c5@archepedia.eu
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:United Nations: New Secretary-General and new Council members
+SUMMARY:United Nations: New Security Council members
 DESCRIPTION:Austria\, Kyrgyzstan\, Portugal\, Trinidad and Tobago and Zimba
  bwe join the Security Council for 2027-2028.\n\nSource and context: https:
  //archepedia.eu/united-nations/#agenda
