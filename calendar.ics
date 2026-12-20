@@ -80,6 +80,20 @@ URL:https://archepedia.eu/spain/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:13e296646dbdd2b89e5a262badb185aa@archepedia.eu
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:France: The budget before the Constitutional Council
+DESCRIPTION:Sébastien Lecornu said he would himself refer the state budget
+  to the Constitutional Council\; right-wing and centrist senators also wan
+ t to challenge several measures. The Council normally has a month to rule\
+ , eight days if urgent\; the laws are then promulgated.\n\nSource and cont
+ ext: https://archepedia.eu/france/#agenda
+URL:https://archepedia.eu/france/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:29fc4f7977e8e665d454f49e6f8fe3fc@archepedia.eu
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261225

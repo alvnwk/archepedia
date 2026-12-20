@@ -95,6 +95,21 @@ URL:https://archepedia.eu/fr/coree-du-nord/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dae65ee3b20a8c0110f420e30a26d8ad@archepedia.eu
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:France : Le budget devant le Conseil constitutionnel
+DESCRIPTION:Sébastien Lecornu a annoncé qu'il saisirait lui-même le Cons
+ eil constitutionnel sur le budget de l'État \; des sénateurs de droite e
+ t du centre veulent aussi contester plusieurs mesures. Le Conseil a en pri
+ ncipe un mois pour statuer\, huit jours en cas d'urgence \; les lois sont 
+ promulguées ensuite.\n\nSource et contexte : https://archepedia.eu/fr/fra
+ nce/#agenda
+URL:https://archepedia.eu/fr/france/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:b3d19ecffec6d547b7b229742f83a824@archepedia.eu
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261226

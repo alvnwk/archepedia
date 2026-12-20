@@ -366,7 +366,7 @@ GROUPS = [
 HOME_NEWS = {
     "updated": ("20 décembre 2026", "20 December 2026"),
     "recent": [("philippines", "Sara Duterte removed from office"), ("g20", "Doral Declaration adopted"), ("drc", "Review of the Washington agreements"), ("commission", "No third term for von der Leyen"), ("spain", "Carles Puigdemont returns"), ("thailand", "Anutin survives the censure vote"),
-               ("indonesia", "Andi Amran Sulaiman becomes vice-president"), ("france", "A fourth 49.3, on spending"),
+               ("indonesia", "Andi Amran Sulaiman becomes vice-president"), ("france", "2027 budgets definitively adopted"),
                ("cyprus", "New York meeting: new crossing points"), ("israel", "Gadi Eisenkot sworn in as Prime Minister")],
     "next": [("serbia", "Presidential election"),
              ("unsc", "Vote on a caretaker Secretary-General"), ("un", "New Security Council members"), ("usa", "The 120th Congress is sworn in"),
