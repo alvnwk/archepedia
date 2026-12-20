@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "96"
+V = "97"
 
 
 def norm(t):
@@ -1295,6 +1295,11 @@ def updates_page(lang):
 
     about_note = r.t(("À propos : histoire et rôle réel", "About: history and real role"))
     groups = []
+
+    def grp(gid, label, n, inner):
+        """Un groupe de la page, repéré par une ancre pour le menu des sections."""
+        return (gid, label, f'<div class="grp upd-g" id="{gid}"><h3 class="sub">{e(label)} <span style="font-weight:400;color:var(--mute)">· {n}</span></h3>'
+                            f'<div class="updl">{inner}</div></div>')
     for gname, keys in C.GROUPS:
         items = []
         for k in keys:
@@ -1307,25 +1312,21 @@ def updates_page(lang):
             if k in C.ABOUT:
                 items.append((dname(k) + " 2", tile(dname(k), about_url(r, k), [about_url(fr, k), about_url(en, k)], about_note, k + "-about", tag=tg, vd=C.ABOUT[k].get("date", C.DATE))))
         items.sort(key=lambda x: norm(x[0]))
-        groups.append(f'<div class="grp"><h3 class="sub">{e(r.t(gname))} <span style="font-weight:400;color:var(--mute)">· {len(items)}</span></h3>'
-                      f'<div class="updl">{"".join(t for _, t in items)}</div></div>')
+        groups.append(grp("g-" + norm(gname[0]).replace(" ", "-").replace("'", "-"), r.t(gname), len(items), "".join(t for _, t in items)))
     gen = [(r.t(("Accueil", "Home")), home, ["/fr/", "/"], "", "home"),
            (r.t(("Calendrier politique", "Political calendar")), r.url("calendar"), [fr.url("calendar"), en.url("calendar")], "", "calendar", "", C.DATE),
            (r.t(("Comparer les pays", "Compare countries")), r.url("compare"), [fr.url("compare"), en.url("compare")], "", "compare", "", C.DATE)]
     gen.append((r.t(("Articles", "Articles")), r.url("articles"), [fr.url("articles"), en.url("articles")], "", "articles", "", AR.DATE))
     gen.append((r.t(("Les grandes villes du monde", "Major world cities")), r.url("cities"), [fr.url("cities"), en.url("cities")], "", "cities", "", VL.CITIES_DATE))
     gen.sort(key=lambda x: norm(x[0]))
-    groups.insert(0, f'<div class="grp"><h3 class="sub">{r.t(("Pages générales", "General pages"))} <span style="font-weight:400;color:var(--mute)">· {len(gen)}</span></h3>'
-                     f'<div class="updl">{"".join(tile(*g) for g in gen)}</div></div>')
+    groups.insert(0, grp("g-generales", r.t(("Pages générales", "General pages")), len(gen), "".join(tile(*g) for g in gen)))
     arts = sorted([(r.t(x["title"]), _art_url(r, x), [_art_url(fr, x), _art_url(en, x)], "", "article-" + x["id"], "", x.get("date")) for x in AR.ARTICLES], key=lambda x: norm(x[0]))
     if arts:
-        groups.append(f'<div class="grp"><h3 class="sub">{r.t(("Articles", "Articles"))} <span style="font-weight:400;color:var(--mute)">· {len(arts)}</span></h3>'
-                      f'<div class="updl">{"".join(tile(*g) for g in arts)}</div></div>')
+        groups.append(grp("g-articles", r.t(("Articles", "Articles")), len(arts), "".join(tile(*g) for g in arts)))
     vls = sorted([(r.t(c["name"]), r.url("city-" + c["id"]), [fr.url("city-" + c["id"]), en.url("city-" + c["id"])],
                    r.t(c["region"][1]) + " · " + r.t(c["facts"][0][1]), "city-" + c["id"], "", VL.CITIES_DATE) for c in VL.CITIES], key=lambda x: norm(x[0]))
     if vls:
-        groups.append(f'<div class="grp"><h3 class="sub">{r.t(("Villes du monde", "World cities"))} <span style="font-weight:400;color:var(--mute)">· {len(vls)}</span></h3>'
-                      f'<div class="updl">{"".join(tile(*g) for g in vls)}</div></div>')
+        groups.append(grp("g-villes", r.t(("Villes du monde", "World cities")), len(vls), "".join(tile(*g) for g in vls)))
     last = ""
     if P:
         from datetime import datetime
@@ -1345,9 +1346,10 @@ def updates_page(lang):
     <dl class="facts"><div><dt>{r.t(('Dernière modification du site', 'Latest change to the site'))}</dt><dd id="upd-last">{e(last) or '—'}</dd></div></dl>
   </div>
 </div>
+<nav class="secnav" aria-label="{r.t(("Catégories de la page", "Page categories"))}"><div class="wrap">{"".join(f'<a href="#{gid}">{e(label)}</a>' for gid, label, _ in groups)}</div></nav>
 <main>
 <section class="s"><div class="wrap">
-  {''.join(groups)}
+  {''.join(h for _, _, h in groups)}
   <p class="src">{r.t(("Source : l'historique des modifications du site. Une simple mise à jour technique des feuilles de style ne compte pas comme une modification.", "Source: the site's change history. A purely technical stylesheet update does not count as a change."))}</p>
 </div></section>
 </main>
