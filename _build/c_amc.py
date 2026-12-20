@@ -382,7 +382,8 @@ NI = {
              "Nicaragua has been led by Daniel Ortega since 2007, and his wife Rosario Murillo has officially shared power with him since the 2025 constitutional reform, which created a co-presidency. The Sandinista Front controls every institution. Since the crackdown on the 2018 protests, hundreds of opponents have been jailed, expelled or stripped of their citizenship. Elections planned for 2026 were pushed back to 2027, and Daniel Ortega said in July 2026 that there would be \"no more elections\", without spelling out what he meant."),
     "facts": [
         (("Régime", "System"), ("Pouvoir d'un parti dominant", "Dominant-party rule"), ("Constitution réformée en 2025", "Constitution amended in 2025")),
-        (("Coprésidents", "Co-presidents"), ("Daniel Ortega et Rosario Murillo (FSLN)", "Daniel Ortega and Rosario Murillo (FSLN)"), ("Coprésidence depuis le 18 février 2025", "Co-presidency since 18 February 2025")),
+        (("Coprésident", "Co-President"), ("Daniel Ortega (FSLN)", "Daniel Ortega (FSLN)"), ("Président depuis 2007, coprésident depuis le 18 février 2025", "President since 2007, co-president since 18 February 2025")),
+        (("Coprésidente", "Co-President"), ("Rosario Murillo (FSLN)", "Rosario Murillo (FSLN)"), ("Coprésidente depuis le 18 février 2025", "Co-president since 18 February 2025")),
         (("Parlement", "Parliament"), ("Assemblée nationale (91)", "National Assembly (91)"), ("FSLN : 75 sièges en 2021", "FSLN: 75 seats in 2021")),
         (("Prochaines élections", "Next elections"), ("Incertaines", "Uncertain"), ("Prévues en novembre 2027 après la réforme de 2025", "Scheduled for November 2027 after the 2025 reform")),
         (("Capitale", "Capital"), ("Managua", "Managua"), ("Environ 7 millions d'habitants", "About 7 million people")),

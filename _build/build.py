@@ -3233,10 +3233,10 @@ def legal_sections():
 # donc toujours à jour avec les fiches. Seuls quelques cas particuliers sont réglés ici.
 # ---------------------------------------------------------------------------
 C.SLUGS.setdefault("leaders", ("dirigeants-du-monde", "world-leaders"))
-_LKEY = re.compile(r"^(Chef|Cheffe|Chefs|Président|Présidente|Premier ministre|Première ministre|Roi|Reine|Sultan|Empereur|Émir|Guide suprême|Taoiseach|Chancelier|Secrétaire général|Premier secrétaire|Gouvernement|Gouvernorat|Présidence|Vice-président et Premier|Prince héritier)")
+_LKEY = re.compile(r"^(Coprésident|Chef|Cheffe|Chefs|Président|Présidente|Premier ministre|Première ministre|Roi|Reine|Sultan|Empereur|Émir|Guide suprême|Taoiseach|Chancelier|Secrétaire général|Premier secrétaire|Gouvernement|Gouvernorat|Présidence|Vice-président et Premier|Prince héritier)")
 _LNOT = re.compile(r"(Vice-président$|Vice-présidente|Vice-présidence|opposition|renversé|Ancien|forces|depuis 2016|Chambre|Assemblée|Parlement)")
 _LDROP = {"switzerland": {"Gouvernement"}, "south-africa": {"Gouvernement"}, "brunei": {"Premier ministre"}}
-_LFEM = re.compile(r"^(Cheffe|Présidente|Première|Reine)")
+_LFEM = re.compile(r"^(Coprésidente|Cheffe|Présidente|Première|Reine)")
 _LPRE = re.compile(r"^(Le roi |La reine |Le prince |Le grand-duc |Le pape |Capitaine |Colonel |Général |Sœur |Sultan )")
 
 
@@ -4455,7 +4455,7 @@ def pouvoirs_fig(r, slug, d):
 
 # Comparer : lignes construites automatiquement à partir des fiches sans entrée écrite à la main
 _HOS = ["Guide suprême", "Roi", "Reine", "Empereur", "Émir", "Sultan", "Chef de l'État", "Chef de l'État et du Parti", "Président de l'État",
-        "Président de la transition", "Président du Faso", "Président", "Présidente", "Président par intérim", "Présidente par intérim", "Coprésidents"]
+        "Président de la transition", "Président du Faso", "Président", "Présidente", "Président par intérim", "Présidente par intérim", "Coprésidents", "Coprésident", "Coprésidente"]
 _HOG = ["Premier ministre", "Première ministre", "Chef du gouvernement", "Cheffe du gouvernement", "Prince héritier et Premier ministre",
         "Vice-président et Premier ministre", "Président du Conseil des ministres"]
 _COAL = ["Coalition", "Majorité", "Gouvernement", "Parti au pouvoir", "Parti dirigeant"]

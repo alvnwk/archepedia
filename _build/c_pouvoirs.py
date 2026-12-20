@@ -9,7 +9,7 @@ from html import escape as _esc
 
 ELECTED = {"prop", "un", "deux", "mixte", "alt", "prime"}
 HOS_LABELS = ["Guide suprême", "Roi", "Reine", "Empereur", "Émir", "Sultan", "Chef de l'État", "Chef de l'État et du Parti", "Président de l'État",
-              "Président de la transition", "Président du Faso", "Président", "Présidente", "Président par intérim", "Présidente par intérim", "Coprésidents"]
+              "Président de la transition", "Président du Faso", "Président", "Présidente", "Président par intérim", "Présidente par intérim", "Coprésidents", "Coprésident", "Coprésidente"]
 HOG_LABELS = ["Premier ministre", "Première ministre", "Chef du gouvernement", "Cheffe du gouvernement", "Prince héritier et Premier ministre",
               "Vice-président et Premier ministre", "Président du Conseil des ministres"]
 # Pas de schéma : régimes militaires ou de transition, cas trop particuliers pour un modèle commun

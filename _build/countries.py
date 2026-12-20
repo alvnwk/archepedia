@@ -611,7 +611,7 @@ HOME = {
              "For each country: the system in plain words, the people in power, the make-up of parliament, the parties, elections and current issues. Neutral, dated and sourced."),
     "facts": [
         (("Le nom", "The name"), ("ἀρχή, arkhè", "ἀρχή, arkhè"), ("En grec : le commencement, et le pouvoir", "Greek for the beginning, and power")),
-        (("Fiches disponibles", "Profiles available"), ("109 pays, 13 organisations internationales, 6 organisations régionales, 4 institutions de l'UE et 4 organes de l'ONU", "109 countries, 13 international organisations, 6 regional organisations, 4 EU institutions and 4 UN organs"), ("Chaque fiche porte sa date de vérification", "Each profile shows when it was checked")),
+        (("Fiches disponibles", "Profiles available"), ("{n} pays, 13 organisations internationales, 6 organisations régionales, 4 institutions de l'UE et 4 organes de l'ONU", "{n} countries, 13 international organisations, 6 regional organisations, 4 EU institutions and 4 UN organs"), ("Chaque fiche porte sa date de vérification", "Each profile shows when it was checked")),
         (("Principe", "Principle"), ("Aucune prise de position", "No side-taking"), ("Des faits, des dates et des sources", "Facts, dates and sources")),
     ],
     "countries_i": ("Toute l'Europe est en ligne, avec les grands pays des autres continents, les principales organisations internationales et régionales, et les institutions de l'Union européenne. Cherchez un pays par son nom, en français ou en anglais, ou ouvrez la liste complète. Chaque fiche est vérifiée avant d'être publiée.", "All of Europe is online, along with the major countries of other continents, the main international and regional organisations, and the institutions of the European Union. Search for a country by name, in English or French, or open the full list. Each profile is checked before publication."),
@@ -670,3 +670,10 @@ def _reverify():
             if _k in ALERTS:
                 ALERTS[_k]["d"] = D20
 _reverify()
+
+
+def _home_count():
+    n = sum(len(ks) for _g, ks in GROUPS[:5]) - (1 if any("western-sahara" in ks for _g, ks in GROUPS[:5]) else 0)
+    f = HOME["facts"][1]
+    HOME["facts"][1] = (f[0], (f[1][0].replace("{n}", str(n)), f[1][1].replace("{n}", str(n))), f[2])
+_home_count()
