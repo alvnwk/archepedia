@@ -30,11 +30,12 @@ SY = {
         ],
         "next_src": [("House of Commons Library", "https://commonslibrary.parliament.uk/")],
         "news": [
+            {"d": ("16 décembre 2026", "16 December 2026"), "h": ("Quatre Casques bleus tués", "Four UN peacekeepers killed"), "p": ("Un obus israélien frappe un poste de l'ONU près du mont Hermon : quatre Casques bleus népalais sont tués et 15 blessés. Israël affirme que l'obus a dévié de sa trajectoire.", "An Israeli shell hits a UN post near Mount Hermon: four Nepalese peacekeepers are killed and 15 wounded. Israel says the shell veered off course."), "hot": True},
             {"d": ("8 décembre 2026", "8 December 2026"), "h": ("Deux ans après la chute d'Assad", "Two years since Assad's fall"), "p": ("Anniversaire de la prise de Damas par les rebelles.", "Anniversary of the rebels taking Damascus.")},
             {"d": ("6 décembre 2026", "6 December 2026"), "h": ("Intégration des forces kurdes « avancée »", "Kurdish forces' integration \"advanced\""), "p": ("Au Forum de Doha, les autorités affirment que l'intégration des Forces démocratiques syriennes (FDS) dans l'État est à un stade avancé.", "At the Doha Forum, the authorities say the integration of the Syrian Democratic Forces (SDF) into the state is at an advanced stage.")},
             {"d": ("12 juillet 2026", "12 July 2026"), "h": ("Première séance de l'Assemblée du peuple", "People's Assembly first sits"), "p": ("Deux tiers des membres sont désignés par des collèges électoraux, un tiers par le président.", "Two thirds of the members are chosen by electoral colleges, one third by the president.")},
         ],
-        "src": [("Arab News, décembre 2026", "https://www.arabnews.com/"), ("Enab Baladi", "https://english.enabbaladi.net/"), ("Al Jazeera", "https://www.aljazeera.com/where/syria/")],
+        "src": [("Ynet, 16 décembre 2026", "https://www.ynetnews.com/article/hyej11xez7g"), ("Arab News, décembre 2026", "https://www.arabnews.com/"), ("Enab Baladi", "https://english.enabbaladi.net/"), ("Al Jazeera", "https://www.aljazeera.com/where/syria/")],
     },
     "regime": {
         "intro": ("Un pouvoir de transition très centralisé.", "A highly centralised transitional authority."),

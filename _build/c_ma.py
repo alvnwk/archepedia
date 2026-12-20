@@ -31,6 +31,7 @@ MA = {
         ],
         "next_src": [("Wikipédia, politique du Maroc", "https://en.wikipedia.org/wiki/Politics_of_Morocco")],
         "news": [
+            {"d": ("14 décembre 2026", "14 December 2026"), "h": ("Premier ambassadeur en Israël", "First ambassador to Israel"), "p": ("Le roi Mohammed VI nomme la diplomate Zineb Bentahila, première ambassadrice du Maroc en Israël, six ans après la normalisation des relations.", "King Mohammed VI appoints diplomat Zineb Bentahila as Morocco's first ambassador to Israel, six years after relations were normalised.")},
             {"d": ("24 novembre 2026", "24 November 2026"), "h": ("La CAN 2025 rendue au Sénégal", "AFCON 2025 title restored to Senegal"), "p": ("Le Tribunal arbitral du sport annule la décision qui avait attribué au Maroc la victoire en finale.", "The Court of Arbitration for Sport overturns the decision that had awarded Morocco the final.")},
             {"d": ("16 octobre 2026", "16 October 2026"), "h": ("Le gouvernement El Mansouri nommé", "El Mansouri government appointed"), "p": ("32 membres issus de quatre partis : PAM, Istiqlal, USFP et PPS. Nasser Bourita reste aux Affaires étrangères.", "32 members from four parties: PAM, Istiqlal, USFP and PPS. Nasser Bourita stays at Foreign Affairs.")},
             {"d": ("29 septembre 2026", "29 September 2026"), "h": ("Première femme cheffe du gouvernement", "First woman head of government"), "p": ("Le roi nomme Fatima Ezzahra El Mansouri, maire de Marrakech et dirigeante du PAM.", "The king appoints Fatima Ezzahra El Mansouri, mayor of Marrakesh and PAM leader.")},
@@ -38,7 +39,7 @@ MA = {
             {"d": ("30 juillet 2026", "30 July 2026"), "h": ("Drame migratoire à Ceuta", "Migrant tragedy at Ceuta"), "p": ("Au moins 72 migrants meurent lors d'une tentative de passage massif vers l'enclave espagnole.", "At least 72 migrants die in a mass attempt to cross into the Spanish enclave.")},
             {"d": ("10 avril 2026", "10 April 2026"), "h": ("Le Mali soutient le plan d'autonomie", "Mali backs the autonomy plan"), "p": ("Le Mali retire sa reconnaissance de la République sahraouie et soutient la proposition marocaine pour le Sahara occidental.", "Mali withdraws recognition of the Sahrawi Republic and supports Morocco's proposal for Western Sahara.")},
         ],
-        "src": [("Wikipédia, 2026 au Maroc", "https://en.wikipedia.org/wiki/2026_in_Morocco")],
+        "src": [("Reuters, 14 décembre 2026", "https://www.reuters.com/world/middle-east/moroccos-king-appoints-envoy-israel-2026-12-14/"), ("Wikipédia, 2026 au Maroc", "https://en.wikipedia.org/wiki/2026_in_Morocco")],
     },
     "regime": {
         "intro": ("La Constitution de 2011, adoptée après les manifestations du « Mouvement du 20 février », a renforcé le rôle du chef du gouvernement, mais le roi reste au centre du système.", "The 2011 constitution, adopted after the \"20 February Movement\" protests, strengthened the head of government's role, but the king remains at the centre of the system."),

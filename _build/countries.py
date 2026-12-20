@@ -391,8 +391,8 @@ ALERTS = {
                "<b>Region at war.</b> Hit by Iranian strikes in 2026, notably on the Al-Ahmadi refinery; the regional conflict continues.")},
     "bahrain": {"d": AD12, "t": ("<b>Région en guerre.</b> Visé par des frappes iraniennes en 2026 ; le pays abrite la Ve flotte américaine et le conflit régional se poursuit.",
                 "<b>Region at war.</b> Hit by Iranian strikes in 2026; the country hosts the US Fifth Fleet and the regional conflict continues.")},
-    "paraguay": {"d": AD12, "t": ("<b>Crise politique.</b> Le président Santiago Peña a été destitué le 6 novembre 2026 après la faillite de la banque Ueno ; son successeur Pedro Alliana gouverne depuis un mois.",
-                 "<b>Political crisis.</b> President Santiago Peña was removed on 6 November 2026 after the Ueno bank collapse; his successor Pedro Alliana has governed for a month.")},
+    "paraguay": {"d": AD12, "t": ("<b>Crise politique.</b> Le président Santiago Peña a été destitué le 6 novembre 2026 après la faillite de la banque Ueno ; son successeur Pedro Alliana gouverne depuis cette date.",
+                 "<b>Political crisis.</b> President Santiago Peña was removed on 6 November 2026 after the Ueno bank collapse; his successor Pedro Alliana has governed since then.")},
     "kyrgyzstan": {"d": AD16, "t": ("<b>Présidentielle le 27 janvier 2027.</b> Sadyr Japarov brigue un second mandat ; la liste des candidats enregistrés reste à publier.", "<b>Presidential election on 27 January 2027.</b> Sadyr Japarov is seeking a second term; the list of registered candidates has yet to be published.")},
     "western-sahara": {"d": AD16, "t": ("<b>Territoire au statut non réglé.</b> Revendiqué par le Maroc et le Front Polisario ; la mission de l'ONU a pris fin le 31 octobre 2026. Archè présente les positions sans trancher.",
                  "<b>Territory with unresolved status.</b> Claimed by Morocco and the Polisario Front; the UN mission ended on 31 October 2026. Archè presents the positions without taking sides.")},
@@ -653,3 +653,20 @@ for _k in list(_H.NEW) + list(_H.NOPARL):
     if not any(s[0] == "parlement" for s in _s):
         _i = [s[0] for s in _s].index("gouvernent") + 1
         _s.insert(_i, ("parlement", ("Parlement", "Parliament")))
+
+
+# Revérification du 20 décembre 2026 (fiches signalées « en retard » ou « à vérifier » par l'espace Archè du SaaS) :
+# dirigeants comparés à Wikidata, échéances passées relues, actualité depuis la vérification précédente
+# (portail « Current events » de Wikipédia, 8 au 20 décembre) ajoutée aux fiches ; bandeaux relus.
+D20 = ("20 décembre 2026", "20 December 2026")
+REVERIFIED_20 = ['aes', 'aes-about', 'afghanistan', 'african-union', 'african-union-about', 'albania', 'algeria', 'andorra', 'arab-league', 'arab-league-about', 'argentina', 'armenia', 'asean', 'asean-about', 'australia', 'austria', 'azerbaijan', 'bahrain', 'bangladesh', 'belarus', 'belgium', 'bolivia', 'bosnia', 'brazil', 'brunei', 'bulgaria', 'burkina-faso', 'canada', 'chile', 'china', 'coe', 'colombia', 'commission', 'commission-about', 'congo', 'council', 'council-about', 'croatia', 'cuba', 'cyprus', 'czechia', 'denmark', 'ecowas', 'ecowas-about', 'ecuador', 'egypt', 'ep', 'ep-about', 'estonia', 'ethiopia', 'eu', 'euco', 'euco-about', 'finland', 'g7', 'georgia', 'germany', 'ghana', 'greece', 'hungary', 'icc-about', 'iceland', 'icj', 'icj-about', 'imf', 'india', 'indonesia', 'iran', 'iraq', 'ireland', 'israel', 'italy', 'ivory-coast', 'japan', 'jordan', 'kazakhstan', 'kenya', 'kosovo', 'kuwait', 'latvia', 'lebanon', 'liechtenstein', 'lithuania', 'luxembourg', 'madagascar', 'malaysia', 'mali', 'malta', 'mercosur', 'mercosur-about', 'mexico', 'moldova', 'monaco', 'mongolia', 'montenegro', 'morocco', 'nato', 'nato-about', 'netherlands', 'new-zealand', 'niger', 'nigeria', 'north-korea', 'north-macedonia', 'oecd', 'oman', 'osce', 'pakistan', 'palestine', 'paraguay', 'peru', 'poland', 'portugal', 'qatar', 'romania', 'russia', 'rwanda', 'san-marino', 'saudi-arabia', 'senegal', 'serbia', 'singapore', 'slovakia', 'slovenia', 'south-africa', 'spain', 'sudan', 'sweden', 'switzerland', 'syria', 'taiwan', 'thailand', 'tunisia', 'turkey', 'uae', 'uk', 'ukraine', 'un-about', 'uruguay', 'usa', 'vatican', 'venezuela', 'vietnam', 'wb', 'wto', 'yemen']
+def _reverify():
+    from c_about import ABOUT as _AB
+    for _k in REVERIFIED_20:
+        if _k.endswith("-about"):
+            _AB[_k[:-6]]["date"] = D20
+        else:
+            COUNTRIES[_k]["date"] = D20
+            if _k in ALERTS:
+                ALERTS[_k]["d"] = D20
+_reverify()

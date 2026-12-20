@@ -29,11 +29,12 @@ UA = {
         ],
         "next_src": [("Verkhovna Rada", "https://www.rada.gov.ua/en")],
         "news": [
+            {"d": ("15 décembre 2026", "15 December 2026"), "h": ("Plus grand échange de prisonniers de la guerre", "Largest prisoner exchange of the war"), "p": ("À Gomel, en Biélorussie, 500 prisonniers de guerre sont échangés : première étape d'un échange de 3 404 prisonniers au total. Le même jour, un missile balistique russe tue sept personnes à Kyiv.", "In Gomel, Belarus, 500 prisoners of war are exchanged: the first stage of an exchange involving 3,404 prisoners in all. The same day, a Russian ballistic missile kills seven people in Kyiv."), "hot": True},
             {"d": ("16 juillet 2026", "16 July 2026"), "h": ("Gouvernement Koretsky", "Koretskyi government"), "p": ("La Rada investit Serhiy Koretsky, qui succède à Ioulia Svyrydenko. Denys Shmyhal reste premier vice-Premier ministre, chargé de l'Énergie.", "The Rada approves Serhii Koretskyi, who succeeds Yulia Svyrydenko. Denys Shmyhal stays as first deputy PM in charge of energy.")},
             {"d": ("17 juillet 2025", "17 July 2025"), "h": ("Ioulia Svyrydenko Première ministre", "Yulia Svyrydenko becomes PM"), "p": ("Elle remplace Denys Shmyhal, en poste depuis 2020.", "She replaces Denys Shmyhal, in office since 2020.")},
             {"d": ("Depuis 2022", "Since 2022"), "h": ("Une guerre qui dure", "A lasting war"), "p": ("Combats sur le front de l'Est et frappes russes sur les villes et le réseau électrique.", "Fighting on the eastern front and Russian strikes on cities and the power grid.")},
         ],
-        "src": [("Wikipédia, gouvernement Koretsky", "https://en.wikipedia.org/wiki/Koretskyi_Government")],
+        "src": [("AP, 15 décembre 2026", "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"), ("Wikipédia, gouvernement Koretsky", "https://en.wikipedia.org/wiki/Koretskyi_Government")],
     },
     "regime": {
         "intro": ("La Constitution de 1996 partage le pouvoir entre un président élu au suffrage direct et un gouvernement responsable devant la Rada.", "The 1996 Constitution splits power between a directly elected president and a government answerable to the Rada."),

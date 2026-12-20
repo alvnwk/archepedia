@@ -31,10 +31,12 @@ SA = {
         ],
         "next_src": [("FIFA", "https://www.fifa.com/")],
         "news": [
+            {"d": ("18 et 19 décembre 2026", "18 and 19 December 2026"), "h": ("Attaques houthies sur des centrales du Jazan", "Houthi attacks on Jazan power stations"), "p": ("Les Houthis frappent des installations électriques de la province de Jazan ; l'Arabie saoudite répond par des frappes aériennes sur Sanaa, qui font sept morts selon les premiers bilans.", "The Houthis strike power facilities in Jazan province; Saudi Arabia responds with air strikes on Sanaa, which kill seven people according to early reports."), "hot": True},
+            {"d": ("9 décembre 2026", "9 December 2026"), "h": ("Un missile houthi frappe Riyad", "A Houthi missile hits Riyadh"), "p": ("Un missile tiré par les Houthis endommage la tour Kingdom Centre, dans le centre de la capitale, et fait 13 blessés.", "A missile fired by the Houthis damages the Kingdom Centre tower in central Riyadh and injures 13 people."), "hot": True},
             {"d": ("17 novembre 2026", "17 November 2026"), "h": ("Le prince héritier préside le Conseil des ministres", "The crown prince chairs the cabinet"), "p": ("Comme habituellement, c'est Mohammed ben Salmane qui dirige les réunions du gouvernement.", "As usual, Mohammed bin Salman leads government meetings.")},
             {"d": ("Janvier 2026", "January 2026"), "h": ("Examens médicaux du roi", "The king's medical tests"), "p": ("Le roi Salmane, 90 ans, a passé des examens à l'hôpital, selon la cour royale. Sa santé fait l'objet d'une attention constante.", "King Salman, 90, underwent hospital tests, according to the royal court. His health is closely watched.")},
         ],
-        "src": [("Al-Monitor, janvier 2026", "https://www.al-monitor.com/"), ("Agence de presse saoudienne", "https://www.spa.gov.sa/")],
+        "src": [("Al Jazeera, 19 décembre 2026", "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"), ("Reuters, 8 décembre 2026", "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"), ("Al-Monitor, janvier 2026", "https://www.al-monitor.com/"), ("Agence de presse saoudienne", "https://www.spa.gov.sa/")],
     },
     "regime": {
         "intro": ("Le roi concentre tous les pouvoirs ; la succession est réglée au sein de la famille Al Saoud.", "The king holds all powers; succession is settled within the Al Saud family."),

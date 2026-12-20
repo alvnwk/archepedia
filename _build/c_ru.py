@@ -30,12 +30,13 @@ RU = {
         ],
         "next_src": [("Constitution de la Fédération de Russie", "http://www.constitution.ru/en/10003000-01.htm")],
         "news": [
+            {"d": ("15 décembre 2026", "15 December 2026"), "h": ("Échange massif de prisonniers avec l'Ukraine", "Mass prisoner exchange with Ukraine"), "p": ("Première étape, à Gomel en Biélorussie, du plus grand échange de prisonniers de la guerre : 3 404 au total, dont 500 ce jour-là.", "First stage, in Gomel, Belarus, of the war's largest prisoner exchange: 3,404 in all, 500 of them that day."), "hot": True},
             {"d": ("Octobre 2026", "October 2026"), "h": ("Viatcheslav Volodine reconduit", "Vyacheslav Volodin re-elected"), "p": ("La nouvelle Douma, la 9e, reconduit son président, en poste depuis 2016.", "The new, 9th Duma re-elects its chairman, in office since 2016.")},
             {"d": ("18 au 20 septembre 2026", "18 to 20 September 2026"), "h": ("Élections à la Douma", "Duma election"), "p": ("Russie unie obtient 349 sièges sur 450 et conserve sa majorité constitutionnelle. Le vote a aussi été organisé dans les territoires ukrainiens occupés, ce que l'Ukraine et de nombreux pays jugent illégal.", "United Russia wins 349 of 450 seats and keeps its constitutional majority. Voting was also held in the occupied Ukrainian territories, which Ukraine and many countries consider illegal.")},
             {"d": ("10 août 2026", "10 August 2026"), "h": ("Iabloko exclu du scrutin", "Yabloko barred from the ballot"), "p": ("La Cour suprême interdit au parti libéral et opposé à la guerre de présenter des listes.", "The Supreme Court bars the liberal, anti-war party from fielding party lists.")},
             {"d": ("6 août 2026", "6 August 2026"), "h": ("Pas d'observateurs de l'OSCE", "No OSCE observers"), "p": ("L'OSCE regrette de ne pas avoir été invitée, un « manquement grave » aux engagements de la Russie selon l'organisation.", "The OSCE regrets not being invited, which it calls a “serious breach” of Russia's commitments.")},
         ],
-        "src": [("Wikipédia, élections législatives de 2026", "https://en.wikipedia.org/wiki/2026_Russian_legislative_election"), ("Douma d'État", "http://duma.gov.ru/en/")],
+        "src": [("AP, 15 décembre 2026", "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"), ("Wikipédia, élections législatives de 2026", "https://en.wikipedia.org/wiki/2026_Russian_legislative_election"), ("Douma d'État", "http://duma.gov.ru/en/")],
     },
     "regime": {
         "intro": ("La Constitution de 1993, adoptée après la crise entre Boris Eltsine et le Parlement, organise un pouvoir présidentiel fort ; la révision de 2020 l'a encore renforcé.",
