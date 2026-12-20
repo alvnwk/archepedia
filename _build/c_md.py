@@ -29,11 +29,12 @@ MD = {
         ],
         "next_src": [("Commission électorale centrale", "https://a.cec.md/en")],
         "news": [
+            {"d": ("13 décembre 2026", "13 December 2026"), "h": ("« Présidentielle » en Transnistrie", "Transnistria \"presidential election\""), "p": ("La région séparatiste, non reconnue, vote entre deux candidats autorisés. Selon les résultats préliminaires, le vice-premier ministre local Vitali Neagu est élu.", "The unrecognised breakaway region votes between two approved candidates. According to preliminary results, local deputy prime minister Vitali Neagu is elected."), "hot": True},
             {"d": ("22 juillet 2026", "22 July 2026"), "h": ("Gouvernement Tofan", "Tofan government"), "p": ("Le Parlement investit Vasile Tofan après la démission d'Alexandru Munteanu, Premier ministre depuis novembre 2025.", "Parliament approves Vasile Tofan after the resignation of Alexandru Munteanu, prime minister since November 2025.")},
             {"d": ("28 septembre 2025", "28 September 2025"), "h": ("Le PAS garde la majorité", "PAS keeps its majority"), "p": ("50,2 % des voix et 55 sièges, malgré une campagne marquée par l'ingérence russe.", "50.2% of the vote and 55 seats, despite a campaign marked by Russian interference.")},
             {"d": ("3 novembre 2024", "3 November 2024"), "h": ("Maia Sandu réélue", "Maia Sandu re-elected"), "p": ("55,3 % au second tour, grâce au vote de la diaspora.", "55.3% in the run-off, helped by the diaspora vote.")},
         ],
-        "src": [("Wikipédia, cabinet Munteanu", "https://en.wikipedia.org/wiki/Munteanu_Cabinet")],
+        "src": [("Reuters, 14 décembre 2026", "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/"), ("Wikipédia, cabinet Munteanu", "https://en.wikipedia.org/wiki/Munteanu_Cabinet")],
     },
     "regime": {
         "intro": ("La Moldavie est une république parlementaire, mais la présidente, élue au suffrage direct depuis 2016, pèse lourd en politique étrangère.", "Moldova is a parliamentary republic, but the president, directly elected since 2016, carries real weight in foreign policy."),

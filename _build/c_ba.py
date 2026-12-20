@@ -29,11 +29,12 @@ BA = {
         ],
         "next_src": [("Commission électorale centrale", "https://www.izbori.ba/")],
         "news": [
+            {"d": ("16 décembre 2026", "16 December 2026"), "h": ("Igor Dodik Premier ministre de la Republika Srpska", "Igor Dodik becomes Prime Minister of Republika Srpska"), "p": ("L'Assemblée nationale de l'entité serbe l'élit par 56 voix contre 13 (3 abstentions). Il succède à Savo Minić, devenu président de la Republika Srpska après les élections générales.", "The Serb entity's National Assembly elects him by 56 votes to 13 (3 abstentions). He succeeds Savo Minić, who became President of Republika Srpska after the general election."), "hot": True},
             {"d": ("4 octobre 2026", "4 October 2026"), "h": ("Élections générales", "General election"), "p": ("Participation record à la baisse (43,4 %). Darijana Filipović (HDZ BiH) est élue membre croate de la présidence.", "Record-low turnout (43.4%). Darijana Filipović (HDZ BiH) is elected Croat member of the presidency.")},
             {"d": ("1er juillet 2026", "1 July 2026"), "h": ("Nouveau Haut représentant par intérim", "New acting High Representative"), "p": ("Louis Crishock assure l'intérim après le départ de Christian Schmidt.", "Louis Crishock takes over on an acting basis after Christian Schmidt's departure.")},
             {"d": ("2025", "2025"), "h": ("Crise en Republika Srpska", "Crisis in Republika Srpska"), "p": ("Milorad Dodik, condamné, perd la présidence de l'entité serbe ; une présidentielle anticipée y est organisée.", "Milorad Dodik, convicted, loses the presidency of the Serb entity; an early election is held there.")},
         ],
-        "src": [("Wikipédia, élections générales bosniennes de 2026", "https://en.wikipedia.org/wiki/2026_Bosnian_general_election")],
+        "src": [("AP, 16 décembre 2026", "https://apnews.com/article/bosnia-elect-prime-minister-dodik-serb-entity-487a6e6e78e87d1f121db618170d1aac"), ("Wikipédia, élections générales bosniennes de 2026", "https://en.wikipedia.org/wiki/2026_Bosnian_general_election")],
     },
     "regime": {
         "intro": ("Les accords de Dayton ont arrêté la guerre de 1992-1995 en partageant le pouvoir entre les trois « peuples constitutifs ».", "The Dayton Agreement ended the 1992-1995 war by sharing power between the three \"constituent peoples\"."),
@@ -70,7 +71,7 @@ BA = {
             ("Marinko Čavara", ("Président de la Chambre des représentants", "Chair of the House of Representatives"), "HDZ BiH"),
             ("Louis Crishock", ("Haut représentant par intérim", "Acting High Representative"), ""),
             ("Savo Minić", ("Président de la Republika Srpska", "President of Republika Srpska"), "SNSD"),
-            ("Anđelka Kuzmić", ("Première ministre par intérim de la Republika Srpska", "Acting Prime Minister of Republika Srpska"), "SNSD"),
+            ("Igor Dodik", ("Premier ministre de la Republika Srpska depuis le 16 décembre 2026", "Prime Minister of Republika Srpska since 16 December 2026"), ""),
         ],
         "table": {"h": ("Présidents du Conseil des ministres depuis 2012", "Chairs of the Council of Ministers since 2012"), "head": [("Président", "Chair"), ("Parti", "Party"), ("Période", "Period")],
                   "rows": [["Vjekoslav Bevanda", "HDZ BiH", "2012 - 2015"], ["Denis Zvizdić", "SDA", "2015 - 2019"], ["Zoran Tegeltija", "SNSD", "2019 - 2023"], ["Borjana Krišto", "HDZ BiH", ("depuis 2023", "since 2023")]]},

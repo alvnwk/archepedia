@@ -393,8 +393,6 @@ ALERTS = {
                 "<b>Region at war.</b> Hit by Iranian strikes in 2026; the country hosts the US Fifth Fleet and the regional conflict continues.")},
     "paraguay": {"d": AD12, "t": ("<b>Crise politique.</b> Le président Santiago Peña a été destitué le 6 novembre 2026 après la faillite de la banque Ueno ; son successeur Pedro Alliana gouverne depuis un mois.",
                  "<b>Political crisis.</b> President Santiago Peña was removed on 6 November 2026 after the Ueno bank collapse; his successor Pedro Alliana has governed for a month.")},
-    "dominica": {"d": AD16, "t": ("<b>Jour d'élection.</b> Les Dominiquais votent le 16 décembre 2026 ; cette fiche sera mise à jour avec les résultats.",
-                 "<b>Election day.</b> Dominicans vote on 16 December 2026; this profile will be updated with the results.")},
     "kyrgyzstan": {"d": AD16, "t": ("<b>Présidentielle le 27 janvier 2027.</b> Sadyr Japarov brigue un second mandat ; la liste des candidats enregistrés reste à publier.", "<b>Presidential election on 27 January 2027.</b> Sadyr Japarov is seeking a second term; the list of registered candidates has yet to be published.")},
     "western-sahara": {"d": AD16, "t": ("<b>Territoire au statut non réglé.</b> Revendiqué par le Maroc et le Front Polisario ; la mission de l'ONU a pris fin le 31 octobre 2026. Archè présente les positions sans trancher.",
                  "<b>Territory with unresolved status.</b> Claimed by Morocco and the Polisario Front; the UN mission ended on 31 October 2026. Archè presents the positions without taking sides.")},
