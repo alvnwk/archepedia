@@ -4439,6 +4439,9 @@ def _chamber_fams(slug):
 
 
 def pouvoirs_fig(r, slug, d):
+    if slug in ("eu", "un"):
+        import c_orgfig
+        return c_orgfig.fig(r, slug)
     import c_cartes as _CC
     import c_pouvoirs as PW
     rg = {kk: t for t, ks in _CC.REGIME.items() for kk in ks}
