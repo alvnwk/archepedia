@@ -244,7 +244,7 @@ def menu_html(r):
 def footer(r, extra_links=""):
     nova = ui(r, "nova")
     ventures = NOVA + ("/fr/ventures.html" if r.lang == "fr" else "/ventures.html")
-    arche_nova = NOVA + ("/fr/arche.html" if r.lang == "fr" else "/arche/")
+    arche_nova = NOVA + ("/fr/stoicism/arche/" if r.lang == "fr" else "/stoicism/arche/")
     nova_legal = NOVA + ("/fr/mentions-legales.html" if r.lang == "fr" else "/legal-notice.html")
     cols = []
     for g, links in nav_groups(r):
