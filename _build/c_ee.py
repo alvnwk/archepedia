@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 EE = {
     "name": ("Estonie", "Estonia"),
     "date": D14,
-    "desc": ("La vie politique estonienne en clair : république parlementaire, présidente Ülle Madise, gouvernement minoritaire de Kristen Michal, Riigikogu, élections de mars 2027, vote en ligne, partis et enjeux. Archè, une création Nova Civic.",
-             "Estonian politics explained: parliamentary republic, President Ülle Madise, Kristen Michal's minority government, the Riigikogu, the March 2027 election, online voting, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique estonienne en clair : république parlementaire, présidente Ülle Madise, gouvernement minoritaire de Kristen Michal, Riigikogu, élections de mars 2027, vote en ligne, partis et enjeux. Archè, une création Stoicism.",
+             "Estonian politics explained: parliamentary republic, President Ülle Madise, Kristen Michal's minority government, the Riigikogu, the March 2027 election, online voting, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#0072ce", "#1a1a1a", "#f3efe6"],
     "lead": ("Une république parlementaire pionnière du numérique, où l'on vote en ligne depuis 2005. Le libéral Kristen Michal dirige depuis 2024 un gouvernement du Parti de la réforme et d'Estonie 200, minoritaire depuis 2025. La juriste Ülle Madise est présidente depuis octobre 2026 ; les législatives ont lieu le 7 mars 2027.",
              "A parliamentary republic and digital pioneer, where people have voted online since 2005. Liberal Kristen Michal has led a Reform Party and Estonia 200 government since 2024, a minority one since 2025. Jurist Ülle Madise has been president since October 2026; the general election is on 7 March 2027."),

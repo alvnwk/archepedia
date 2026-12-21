@@ -3,8 +3,8 @@
 RU = {
     "name": ("Russie", "Russia"),
     "region": ("Europe et Asie", "Europe and Asia"),
-    "desc": ("La vie politique russe en clair : fédération à présidence dominante, Vladimir Putin, gouvernement Michoustine, Douma d'État élue en septembre 2026, Conseil de la Fédération, partis et enjeux. Archè, une création Nova Civic.",
-             "Russian politics explained: a federation with a dominant presidency, Vladimir Putin, the Mishustin government, the State Duma elected in September 2026, the Federation Council, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique russe en clair : fédération à présidence dominante, Vladimir Putin, gouvernement Michoustine, Douma d'État élue en septembre 2026, Conseil de la Fédération, partis et enjeux. Archè, une création Stoicism.",
+             "Russian politics explained: a federation with a dominant presidency, Vladimir Putin, the Mishustin government, the State Duma elected in September 2026, the Federation Council, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#f3efe6", "#0039a6", "#d52b1e"],
     "lead": ("Une république fédérale où la Constitution donne au président des pouvoirs très étendus : il nomme le gouvernement, dirige la politique étrangère et la défense. Vladimir Putin dirige le pays depuis 2000, comme président ou Premier ministre. Les élections de septembre 2026 ont renforcé Russie unie à la Douma ; l'OSCE n'a pas été invitée à les observer, et le principal parti d'opposition autorisé, Iabloko, en a été exclu.",
              "A federal republic whose Constitution gives the president very broad powers: he appoints the government and directs foreign and defence policy. Vladimir Putin has led the country since 2000, as president or prime minister. The September 2026 election strengthened United Russia in the Duma; the OSCE was not invited to observe it, and the main permitted opposition party, Yabloko, was excluded."),

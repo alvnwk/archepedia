@@ -8,9 +8,9 @@ FRANCE = {'interactive': True,
  'region': ('Europe', 'Europe'),
  'flag': ['#2b4fa3', '#f3efe6', '#d23b3b'],
  'desc': ('La vie politique française en détail : prochaines échéances, actualité, Ve République, gouvernement, Assemblée nationale et Sénat, partis, résultats électoraux, présidentielle 2027. '
-          'Archè, une création Nova Civic.',
+          'Archè, une création Stoicism.',
           'French politics in detail: upcoming dates, latest news, the Fifth Republic, the government, the National Assembly and the Senate, parties, election results, the 2027 presidential '
-          'election. Archè, a Nova Civic creation.'),
+          'election. Archè, a Stoicism creation.'),
  'lead': ("Une république semi-présidentielle : un président élu directement par les Français, un gouvernement responsable devant les députés. Depuis 2024, aucune majorité à l'Assemblée nationale, "
           'et une présidentielle ouverte en avril 2027.',
           'A semi-presidential republic: a president elected directly by the people, and a government answerable to the members of the National Assembly. Since 2024 no camp has held a majority in '

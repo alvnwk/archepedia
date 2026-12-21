@@ -2,8 +2,8 @@
 
 ES = {
     "name": ("Espagne", "Spain"),
-    "desc": ("La vie politique espagnole en clair : monarchie parlementaire, élections générales du 29 novembre 2026, investiture à venir, Congrès et Sénat, partis et autonomies. Archè, une création Nova Civic.",
-             "Spanish politics explained: parliamentary monarchy, the 29 November 2026 general election, the coming investiture vote, Congress and Senate, parties and the autonomous communities. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique espagnole en clair : monarchie parlementaire, élections générales du 29 novembre 2026, investiture à venir, Congrès et Sénat, partis et autonomies. Archè, une création Stoicism.",
+             "Spanish politics explained: parliamentary monarchy, the 29 November 2026 general election, the coming investiture vote, Congress and Senate, parties and the autonomous communities. Archè, a Stoicism creation."),
     "flag": ["#aa151b", "#f1bf00", "#aa151b"],
     "lead": ("Une monarchie parlementaire très décentralisée : le roi est le chef de l'État, le président du gouvernement doit obtenir l'investiture du Congrès. Après les élections anticipées du 29 novembre 2026, le Parti populaire arrive en tête et la droite détient la majorité absolue ; Pedro Sánchez expédie les affaires courantes.",
              "A highly decentralised parliamentary monarchy: the King is head of state, the Prime Minister needs an investiture vote in Congress. After the snap election of 29 November 2026, the People's Party came first and the right holds an absolute majority; Pedro Sánchez remains in office as caretaker."),

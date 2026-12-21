@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "france" / "elus.js"
-UA = {"User-Agent": "ArcheNovaCivic/1.0 (+https://archepedia.eu/)"}
+UA = {"User-Agent": "ArcheStoicism/1.0 (+https://archepedia.eu/)"}
 AN_CSV = "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_csv_opendata/liste_deputes_libre_office.csv"
 AN_AMO = "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_mandats_actifs_organes/AMO10_deputes_actifs_mandats_actifs_organes.json.zip"
 SE_CSV = "https://data.senat.fr/data/senateurs/ODSEN_GENERAL.csv"

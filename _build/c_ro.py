@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 RO = {
     "name": ("Roumanie", "Romania"),
     "date": D14,
-    "desc": ("La vie politique roumaine en clair : république semi-présidentielle, président Nicușor Dan, crise politique de 2026, gouvernement de Luca Niculescu, Chambre des députés et Sénat, partis et enjeux. Archè, une création Nova Civic.",
-             "Romanian politics explained: semi-presidential republic, President Nicușor Dan, the 2026 political crisis, Luca Niculescu's government, the Chamber of Deputies and the Senate, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique roumaine en clair : république semi-présidentielle, président Nicușor Dan, crise politique de 2026, gouvernement de Luca Niculescu, Chambre des députés et Sénat, partis et enjeux. Archè, une création Stoicism.",
+             "Romanian politics explained: semi-presidential republic, President Nicușor Dan, the 2026 political crisis, Luca Niculescu's government, the Chamber of Deputies and the Senate, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#002b7f", "#fcd116", "#ce1126"],
     "lead": ("Une république semi-présidentielle sortie d'une longue crise. Après l'annulation de la présidentielle de 2024 et l'élection du centriste Nicușor Dan en mai 2025, le gouvernement d'Ilie Bolojan est tombé en avril 2026. Six mois plus tard, le diplomate Luca Niculescu a formé un gouvernement composé surtout de sociaux-démocrates, soutenu par les libéraux et la minorité hongroise.",
              "A semi-presidential republic emerging from a long crisis. After the 2024 presidential election was annulled and centrist Nicușor Dan was elected in May 2025, Ilie Bolojan's government fell in April 2026. Six months later, diplomat Luca Niculescu formed a government made up mostly of Social Democrats, supported by the Liberals and the Hungarian minority."),

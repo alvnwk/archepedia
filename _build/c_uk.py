@@ -2,8 +2,8 @@
 
 UK = {
     "name": ("Royaume-Uni", "United Kingdom"),
-    "desc": ("La vie politique britannique en clair : monarchie parlementaire, Premier ministre Andy Burnham, Chambre des communes et Chambre des lords, partis, élections de 2024 et de mai 2026. Archè, une création Nova Civic.",
-             "British politics explained: parliamentary monarchy, Prime Minister Andy Burnham, the House of Commons and House of Lords, parties, the 2024 and May 2026 elections. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique britannique en clair : monarchie parlementaire, Premier ministre Andy Burnham, Chambre des communes et Chambre des lords, partis, élections de 2024 et de mai 2026. Archè, une création Stoicism.",
+             "British politics explained: parliamentary monarchy, Prime Minister Andy Burnham, the House of Commons and House of Lords, parties, the 2024 and May 2026 elections. Archè, a Stoicism creation."),
     "flag": ["#012169", "#ffffff", "#c8102e"],
     "lead": ("Une monarchie parlementaire sans constitution écrite en un seul texte : le roi règne, le Premier ministre gouverne tant qu'il a la confiance des Communes. Depuis juillet 2026, Andy Burnham a succédé à Keir Starmer à la tête d'un gouvernement travailliste à très large majorité.",
              "A parliamentary monarchy without a single written constitution: the King reigns, the Prime Minister governs as long as he keeps the confidence of the Commons. Since July 2026 Andy Burnham has succeeded Keir Starmer at the head of a Labour government with a very large majority."),

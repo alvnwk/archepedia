@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 SI = {
     "name": ("Slovénie", "Slovenia"),
     "date": D14,
-    "desc": ("La vie politique slovène en clair : république parlementaire, quatrième gouvernement de Janez Janša, présidente Nataša Pirc Musar, Assemblée nationale et Conseil national, élections de mars 2026, partis et enjeux. Archè, une création Nova Civic.",
-             "Slovenian politics explained: parliamentary republic, Janez Janša's fourth government, President Nataša Pirc Musar, the National Assembly and the National Council, the March 2026 election, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique slovène en clair : république parlementaire, quatrième gouvernement de Janez Janša, présidente Nataša Pirc Musar, Assemblée nationale et Conseil national, élections de mars 2026, partis et enjeux. Archè, une création Stoicism.",
+             "Slovenian politics explained: parliamentary republic, Janez Janša's fourth government, President Nataša Pirc Musar, the National Assembly and the National Council, the March 2026 election, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#f3efe6", "#005da4", "#ed1c24"],
     "lead": ("Une république parlementaire où la droite est revenue au pouvoir en 2026. Aux législatives du 22 mars, le Mouvement Liberté du Premier ministre Robert Golob est resté premier d'un siège, mais n'a pas trouvé de majorité. Janez Janša, chef du Parti démocratique slovène, a formé en mai son quatrième gouvernement avec le centre droit.",
              "A parliamentary republic where the right returned to power in 2026. In the 22 March election, Prime Minister Robert Golob's Freedom Movement stayed first by one seat but could not find a majority. Janez Janša, leader of the Slovenian Democratic Party, formed his fourth government with the centre-right in May."),

@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 SE = {
     "name": ("Suède", "Sweden"),
     "date": D14,
-    "desc": ("La vie politique suédoise en clair : monarchie parlementaire, élections du 13 septembre 2026, nouveau gouvernement minoritaire d'Ulf Kristersson avec le Centre, Riksdag, partis et enjeux. Archè, une création Nova Civic.",
-             "Swedish politics explained: parliamentary monarchy, the 13 September 2026 election, Ulf Kristersson's new minority government with the Centre Party, the Riksdag, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique suédoise en clair : monarchie parlementaire, élections du 13 septembre 2026, nouveau gouvernement minoritaire d'Ulf Kristersson avec le Centre, Riksdag, partis et enjeux. Archè, une création Stoicism.",
+             "Swedish politics explained: parliamentary monarchy, the 13 September 2026 election, Ulf Kristersson's new minority government with the Centre Party, the Riksdag, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#006aa7", "#fecc02"],
     "lead": ("Une monarchie parlementaire où le roi n'a plus aucun pouvoir politique et où les gouvernements sont presque toujours minoritaires. Les élections du 13 septembre 2026 n'ont donné de majorité à aucun bloc. Après près de trois mois de négociations, Ulf Kristersson a formé le 4 décembre 2026 un nouveau gouvernement de centre droit avec le Parti du centre, grâce à l'abstention des Démocrates de Suède.",
              "A parliamentary monarchy where the king has no political power left and governments are almost always minority ones. The 13 September 2026 election gave no bloc a majority. After nearly three months of talks, Ulf Kristersson formed a new centre-right government with the Centre Party on 4 December 2026, thanks to the Sweden Democrats' abstention."),

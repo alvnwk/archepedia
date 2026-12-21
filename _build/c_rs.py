@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 RS = {
     "name": ("Serbie", "Serbia"),
     "date": D14,
-    "desc": ("La vie politique serbe en clair : république parlementaire en transition, victoire de la Liste étudiante aux législatives du 25 octobre 2026, président par intérim Aleksandar Čupić, présidentielle du 27 décembre, partis et enjeux. Archè, une création Nova Civic.",
-             "Serbian politics explained: a parliamentary republic in transition, the Student List's win in the 25 October 2026 election, acting President Aleksandar Čupić, the 27 December presidential election, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique serbe en clair : république parlementaire en transition, victoire de la Liste étudiante aux législatives du 25 octobre 2026, président par intérim Aleksandar Čupić, présidentielle du 27 décembre, partis et enjeux. Archè, une création Stoicism.",
+             "Serbian politics explained: a parliamentary republic in transition, the Student List's win in the 25 October 2026 election, acting President Aleksandar Čupić, the 27 December presidential election, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#c6363c", "#0c4076", "#f3efe6"],
     "lead": ("La Serbie vit un basculement historique. Né de la colère après l'effondrement de l'auvent de la gare de Novi Sad en novembre 2024, le mouvement étudiant a remporté les législatives anticipées du 25 octobre 2026 avec 53,7 % des voix, mettant fin à quatorze ans de pouvoir du Parti progressiste serbe. Aleksandar Vučić, qui avait démissionné de la présidence pour mener la campagne, a reconnu sa défaite.",
              "Serbia is living through a historic shift. Born of anger after the collapse of the Novi Sad station canopy in November 2024, the student movement won the snap election of 25 October 2026 with 53.7% of the vote, ending fourteen years in power for the Serbian Progressive Party. Aleksandar Vučić, who had resigned the presidency to lead the campaign, conceded defeat."),

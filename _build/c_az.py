@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 AZ = {
     "name": ("Azerbaïdjan", "Azerbaijan"),
     "date": D14,
-    "desc": ("La vie politique azerbaïdjanaise en clair : un régime présidentiel autoritaire, Ilham Aliyev au pouvoir depuis 2003, Assemblée nationale (Milli Majlis), élections de 2024, Haut-Karabagh et paix avec l'Arménie. Archè, une création Nova Civic.",
-             "Azerbaijani politics explained: an authoritarian presidential regime, Ilham Aliyev in power since 2003, the National Assembly (Milli Majlis), the 2024 elections, Nagorno-Karabakh and peace with Armenia. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique azerbaïdjanaise en clair : un régime présidentiel autoritaire, Ilham Aliyev au pouvoir depuis 2003, Assemblée nationale (Milli Majlis), élections de 2024, Haut-Karabagh et paix avec l'Arménie. Archè, une création Stoicism.",
+             "Azerbaijani politics explained: an authoritarian presidential regime, Ilham Aliyev in power since 2003, the National Assembly (Milli Majlis), the 2024 elections, Nagorno-Karabakh and peace with Armenia. Archè, a Stoicism creation."),
     "flag": ["#00b5e2", "#ef3340", "#509e2f"],
     "lead": ("Ilham Aliyev a succédé à son père Heydar en 2003 et dirige depuis un régime où l'opposition est marginalisée et la presse indépendante réprimée. Sa femme Mehriban est première vice-présidente. En 2023, l'armée a repris le Haut-Karabagh, provoquant l'exode de ses habitants arméniens. Depuis août 2025, Bakou négocie un accord de paix avec Erevan.",
              "Ilham Aliyev succeeded his father Heydar in 2003 and has since led a regime where the opposition is sidelined and the independent press repressed. His wife Mehriban is first vice-president. In 2023, the army retook Nagorno-Karabakh, causing the exodus of its Armenian inhabitants. Since August 2025, Baku has been negotiating a peace deal with Yerevan."),

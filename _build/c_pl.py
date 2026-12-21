@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 PL = {
     "name": ("Pologne", "Poland"),
     "date": D14,
-    "desc": ("La vie politique polonaise en clair : république parlementaire, cohabitation entre le président Karol Nawrocki et le gouvernement de Donald Tusk, Diète et Sénat, scissions de 2026, élections de 2027. Archè, une création Nova Civic.",
-             "Polish politics explained: a parliamentary republic, cohabitation between President Karol Nawrocki and Donald Tusk's government, the Sejm and Senate, the 2026 splits, the 2027 election. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique polonaise en clair : république parlementaire, cohabitation entre le président Karol Nawrocki et le gouvernement de Donald Tusk, Diète et Sénat, scissions de 2026, élections de 2027. Archè, une création Stoicism.",
+             "Polish politics explained: a parliamentary republic, cohabitation between President Karol Nawrocki and Donald Tusk's government, the Sejm and Senate, the 2026 splits, the 2027 election. Archè, a Stoicism creation."),
     "flag": ["#f3efe6", "#dc143c"],
     "lead": ("Une république parlementaire où le président, élu au suffrage direct, dispose d'un veto que le gouvernement ne peut pas lever seul. Depuis août 2025, le président Karol Nawrocki, soutenu par le PiS, cohabite avec la coalition pro-européenne de Donald Tusk. Les deux grands blocs se préparent aux législatives de l'automne 2027, alors que chacun a connu une scission en 2026.",
              "A parliamentary republic where the directly elected president holds a veto the government cannot override on its own. Since August 2025, President Karol Nawrocki, backed by PiS, has shared power with Donald Tusk's pro-European coalition. Both main blocs are preparing for the autumn 2027 election, each having suffered a split in 2026."),

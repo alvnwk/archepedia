@@ -3,8 +3,8 @@
 US = {
     "name": ("États-Unis", "United States"),
     "region": ("Amérique du Nord", "North America"),
-    "desc": ("La vie politique américaine en clair : république fédérale présidentielle, Donald Trump, Congrès, Cour suprême, élections de mi-mandat de novembre 2026, présidentielle 2028. Archè, une création Nova Civic.",
-             "US politics explained: a federal presidential republic, Donald Trump, Congress, the Supreme Court, the November 2026 midterms, the 2028 presidential election. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique américaine en clair : république fédérale présidentielle, Donald Trump, Congrès, Cour suprême, élections de mi-mandat de novembre 2026, présidentielle 2028. Archè, une création Stoicism.",
+             "US politics explained: a federal presidential republic, Donald Trump, Congress, the Supreme Court, the November 2026 midterms, the 2028 presidential election. Archè, a Stoicism creation."),
     "flag": ["#b22234", "#f3efe6", "#3c3b6e"],
     "lead": ("Une république fédérale présidentielle fondée sur une stricte séparation des pouvoirs : le président gouverne, le Congrès vote les lois et le budget, la Cour suprême tranche. Aux élections de mi-mandat du 3 novembre 2026, les démocrates ont remporté la Chambre et le Sénat : à partir du 3 janvier 2027, Donald Trump gouvernera face à un Congrès d'opposition.",
              "A federal presidential republic built on a strict separation of powers: the president governs, Congress passes laws and the budget, the Supreme Court rules. In the midterm elections of 3 November 2026, the Democrats won both the House and the Senate: from 3 January 2027, Donald Trump will govern facing an opposition Congress."),

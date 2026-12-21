@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 GR = {
     "name": ("Grèce", "Greece"),
     "date": D14,
-    "desc": ("La vie politique grecque en clair : république parlementaire, gouvernement Mitsotakis, Parlement hellénique, prime au vainqueur, recomposition de la gauche, élections de 2027. Archè, une création Nova Civic.",
-             "Greek politics explained: a parliamentary republic, the Mitsotakis government, the Hellenic Parliament, the winner's bonus, a reshaped left, the 2027 election. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique grecque en clair : république parlementaire, gouvernement Mitsotakis, Parlement hellénique, prime au vainqueur, recomposition de la gauche, élections de 2027. Archè, une création Stoicism.",
+             "Greek politics explained: a parliamentary republic, the Mitsotakis government, the Hellenic Parliament, the winner's bonus, a reshaped left, the 2027 election. Archè, a Stoicism creation."),
     "flag": ["#0d5eaf", "#f3efe6", "#0d5eaf"],
     "lead": ("Une république parlementaire où un mode de scrutin avec prime au vainqueur permet souvent à un seul parti de gouverner. Kyriakos Mitsotakis (Nouvelle Démocratie) dirige le pays depuis 2019 avec une majorité absolue. Face à lui, une opposition éclatée : le PASOK est le premier parti d'opposition et Alexis Tsipras a fondé un nouveau parti en 2026. Les prochaines élections doivent avoir lieu au plus tard en juillet 2027.",
              "A parliamentary republic where a voting system with a winner's bonus often lets a single party govern. Kyriakos Mitsotakis (New Democracy) has led the country since 2019 with an absolute majority. He faces a fragmented opposition: PASOK is the main opposition party and Alexis Tsipras founded a new party in 2026. The next election is due by July 2027."),

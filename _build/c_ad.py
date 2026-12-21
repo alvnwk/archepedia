@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 AD = {
     "name": ("Andorre", "Andorra"),
     "date": D14,
-    "desc": ("La vie politique andorrane en clair : une coprincipauté parlementaire avec deux coprinces, le président français et l'évêque d'Urgell, chef du gouvernement Xavier Espot, Conseil général de 28 membres, élections de 2023 et 2027. Archè, une création Nova Civic.",
-             "Andorran politics explained: a parliamentary co-principality with two co-princes, the French president and the Bishop of Urgell, Head of Government Xavier Espot, the 28-member General Council, the 2023 and 2027 elections. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique andorrane en clair : une coprincipauté parlementaire avec deux coprinces, le président français et l'évêque d'Urgell, chef du gouvernement Xavier Espot, Conseil général de 28 membres, élections de 2023 et 2027. Archè, une création Stoicism.",
+             "Andorran politics explained: a parliamentary co-principality with two co-princes, the French president and the Bishop of Urgell, Head of Government Xavier Espot, the 28-member General Council, the 2023 and 2027 elections. Archè, a Stoicism creation."),
     "flag": ["#10069f", "#fedf00", "#d50032"],
     "lead": ("Andorre a deux chefs d'État qui n'y vivent pas : le président de la République française et l'évêque espagnol d'Urgell. Depuis la Constitution de 1993, le pouvoir réel appartient au Conseil général et au gouvernement. Xavier Espot dirige le pays depuis 2019 ; limité à deux mandats, il ne pourra pas se représenter aux élections prévues au plus tard en juin 2027.",
              "Andorra has two heads of state who do not live there: the President of the French Republic and the Spanish Bishop of Urgell. Since the 1993 Constitution, real power lies with the General Council and the government. Xavier Espot has led the country since 2019; limited to two terms, he cannot run again in the election due by June 2027."),

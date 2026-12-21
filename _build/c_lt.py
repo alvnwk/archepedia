@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 LT = {
     "name": ("Lituanie", "Lithuania"),
     "date": D14,
-    "desc": ("La vie politique lituanienne en clair : république semi-présidentielle, président Gitanas Nausėda, gouvernement de Mindaugas Sinkevičius, Seimas, trois Premiers ministres en deux ans, partis et enjeux. Archè, une création Nova Civic.",
-             "Lithuanian politics explained: semi-presidential republic, President Gitanas Nausėda, Mindaugas Sinkevičius's government, the Seimas, three prime ministers in two years, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique lituanienne en clair : république semi-présidentielle, président Gitanas Nausėda, gouvernement de Mindaugas Sinkevičius, Seimas, trois Premiers ministres en deux ans, partis et enjeux. Archè, une création Stoicism.",
+             "Lithuanian politics explained: semi-presidential republic, President Gitanas Nausėda, Mindaugas Sinkevičius's government, the Seimas, three prime ministers in two years, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#fdb913", "#006a44", "#c1272d"],
     "lead": ("Une république semi-présidentielle où le président, élu au suffrage direct, conduit la politique étrangère. Les sociaux-démocrates ont gagné les législatives de 2024, mais leur législature est agitée : Mindaugas Sinkevičius, en poste depuis juillet 2026, est déjà leur troisième Premier ministre, après la rupture avec le parti populiste Aube du Niémen.",
              "A semi-presidential republic where the directly elected president leads foreign policy. The Social Democrats won the 2024 election, but their term has been turbulent: Mindaugas Sinkevičius, in office since July 2026, is already their third prime minister, after the break with the populist Dawn of Nemunas party."),

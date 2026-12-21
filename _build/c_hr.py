@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 HR = {
     "name": ("Croatie", "Croatia"),
     "date": D14,
-    "desc": ("La vie politique croate en clair : république parlementaire, Premier ministre Andrej Plenković, président Zoran Milanović, Sabor, coalition HDZ-Mouvement patriotique, partis et enjeux. Archè, une création Nova Civic.",
-             "Croatian politics explained: parliamentary republic, Prime Minister Andrej Plenković, President Zoran Milanović, the Sabor, the HDZ-Homeland Movement coalition, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique croate en clair : république parlementaire, Premier ministre Andrej Plenković, président Zoran Milanović, Sabor, coalition HDZ-Mouvement patriotique, partis et enjeux. Archè, une création Stoicism.",
+             "Croatian politics explained: parliamentary republic, Prime Minister Andrej Plenković, President Zoran Milanović, the Sabor, the HDZ-Homeland Movement coalition, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#ff0000", "#f3efe6", "#171796"],
     "lead": ("Une république parlementaire dominée par l'Union démocratique croate (HDZ), au pouvoir pendant la plus grande partie de l'histoire du pays. Andrej Plenković, Premier ministre depuis 2016, gouverne depuis 2024 avec la droite nationaliste du Mouvement patriotique. Le président social-démocrate Zoran Milanović, réélu en 2025, est son principal adversaire.",
              "A parliamentary republic dominated by the Croatian Democratic Union (HDZ), in power for most of the country's history. Andrej Plenković, prime minister since 2016, has governed since 2024 with the nationalist right-wing Homeland Movement. Social Democratic President Zoran Milanović, re-elected in 2025, is his main adversary."),

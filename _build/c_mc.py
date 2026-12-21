@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 MC = {
     "name": ("Monaco", "Monaco"),
     "date": D14,
-    "desc": ("La vie politique monégasque en clair : monarchie constitutionnelle, prince Albert II, ministre d'État Christophe Mirmand, Conseil national de 24 élus, élections de 2023 et 2028. Archè, une création Nova Civic.",
-             "Monegasque politics explained: constitutional monarchy, Prince Albert II, Minister of State Christophe Mirmand, the 24-member National Council, the 2023 and 2028 elections. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique monégasque en clair : monarchie constitutionnelle, prince Albert II, ministre d'État Christophe Mirmand, Conseil national de 24 élus, élections de 2023 et 2028. Archè, une création Stoicism.",
+             "Monegasque politics explained: constitutional monarchy, Prince Albert II, Minister of State Christophe Mirmand, the 24-member National Council, the 2023 and 2028 elections. Archè, a Stoicism creation."),
     "flag": ["#ce1126", "#ce1126", "#f3efe6"],
     "lead": ("Deuxième plus petit État du monde, Monaco est une monarchie où le prince détient l'essentiel du pouvoir exécutif. Le gouvernement est dirigé par un ministre d'État nommé par le prince, souvent un haut fonctionnaire français. Le Conseil national, élu par les seuls Monégasques, vote le budget et les lois ; depuis 2023, tous ses sièges sont occupés par une seule liste.",
              "The world's second-smallest state, Monaco is a monarchy where the prince holds most executive power. The government is led by a Minister of State appointed by the prince, often a senior French civil servant. The National Council, elected by Monegasque citizens only, votes on the budget and laws; since 2023 all its seats have been held by a single list."),

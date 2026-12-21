@@ -5,7 +5,7 @@ seule la partie anglaise est publiée ici."""
 FRANCE_EN = {
     "interactive": True,
     "name": ("France", "France"),
-    "desc": ("", "French politics explained: upcoming dates, the Fifth Republic, the government, National Assembly and Senate (find your deputy, key votes), parties, election results and the 2027 presidential race. Archè, a Nova Civic creation."),
+    "desc": ("", "French politics explained: upcoming dates, the Fifth Republic, the government, National Assembly and Senate (find your deputy, key votes), parties, election results and the 2027 presidential race. Archè, a Stoicism creation."),
     "flag": ["#2b4fa3", "#f3efe6", "#d23b3b"],
     "lead": ("", "A semi-presidential republic: a president elected directly by the people, a government answerable to the National Assembly. Since 2024 no group has held a majority in the Assembly, and the April 2027 presidential election is wide open."),
     "facts": [

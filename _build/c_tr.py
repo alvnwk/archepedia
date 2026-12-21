@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 TR = {
     "name": ("Turquie", "Türkiye"),
     "date": D14,
-    "desc": ("La vie politique turque en clair : régime présidentiel, président Recep Tayyip Erdoğan, Grande Assemblée nationale de 600 sièges, scission du CHP et nouveau parti d'Özgür Özel, élections de 2023 et 2028, partis et enjeux. Archè, une création Nova Civic.",
-             "Turkish politics explained: presidential system, President Recep Tayyip Erdoğan, the 600-seat Grand National Assembly, the CHP split and Özgür Özel's new party, the 2023 and 2028 elections, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique turque en clair : régime présidentiel, président Recep Tayyip Erdoğan, Grande Assemblée nationale de 600 sièges, scission du CHP et nouveau parti d'Özgür Özel, élections de 2023 et 2028, partis et enjeux. Archè, une création Stoicism.",
+             "Turkish politics explained: presidential system, President Recep Tayyip Erdoğan, the 600-seat Grand National Assembly, the CHP split and Özgür Özel's new party, the 2023 and 2028 elections, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#e30a17", "#e30a17", "#f3efe6"],
     "lead": ("Recep Tayyip Erdoğan domine la vie politique turque depuis 2003, d'abord comme Premier ministre puis comme président. Depuis la réforme de 2017, le président concentre le pouvoir exécutif et le poste de Premier ministre a disparu. En 2026, la justice a écarté Özgür Özel de la tête du CHP, principal parti d'opposition ; il a fondé le Nouveau Parti, devenu le premier groupe d'opposition au Parlement.",
              "Recep Tayyip Erdoğan has dominated Turkish politics since 2003, first as prime minister and then as president. Since the 2017 reform, the president holds executive power and the post of prime minister has been abolished. In 2026, the courts removed Özgür Özel as leader of the CHP, the main opposition party; he founded the New Party, now the largest opposition group in parliament."),

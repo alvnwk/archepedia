@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 LV = {
     "name": ("Lettonie", "Latvia"),
     "date": D14,
-    "desc": ("La vie politique lettone en clair : république parlementaire, président Edgars Rinkēvičs, victoire de la Liste unie, deuxième gouvernement d'Andris Kulbergs, Saeima, élections du 3 octobre 2026, partis et enjeux. Archè, une création Nova Civic.",
-             "Latvian politics explained: parliamentary republic, President Edgars Rinkēvičs, the United List's victory, Andris Kulbergs's second government, the Saeima, the 3 October 2026 election, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique lettone en clair : république parlementaire, président Edgars Rinkēvičs, victoire de la Liste unie, deuxième gouvernement d'Andris Kulbergs, Saeima, élections du 3 octobre 2026, partis et enjeux. Archè, une création Stoicism.",
+             "Latvian politics explained: parliamentary republic, President Edgars Rinkēvičs, the United List's victory, Andris Kulbergs's second government, the Saeima, the 3 October 2026 election, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#9e3039", "#f3efe6", "#9e3039"],
     "lead": ("Une république parlementaire bousculée en 2026. La Première ministre Evika Siliņa a démissionné en mai après une crise liée à des drones tombés sur le territoire letton ; l'homme d'affaires Andris Kulbergs lui a succédé. Le 3 octobre, sa Liste unie a remporté les élections avec 35,8 % et il gouverne depuis novembre avec l'Alliance nationale. C'est le premier gouvernement sans Nouvelle Unité depuis 2010.",
              "A parliamentary republic shaken up in 2026. Prime Minister Evika Siliņa resigned in May after a crisis over drones falling on Latvian territory; businessman Andris Kulbergs succeeded her. On 3 October, his United List won the election with 35.8% and he has governed since November with the National Alliance. It is the first government without New Unity since 2010."),

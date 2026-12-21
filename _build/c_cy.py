@@ -4,8 +4,8 @@ from common import D6, SECTIONS, ISSUES_I
 CY = {
     "name": ("Chypre", "Cyprus"),
     "date": ('12 décembre 2026', '12 December 2026'),
-    "desc": ("La vie politique chypriote en clair : république présidentielle, président Nikos Christodoulides, île divisée, Chambre des représentants, législatives de mai 2026, partis et enjeux. Archè, une création Nova Civic.",
-             "Cypriot politics explained: presidential republic, President Nikos Christodoulides, a divided island, the House of Representatives, the May 2026 parliamentary election, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique chypriote en clair : république présidentielle, président Nikos Christodoulides, île divisée, Chambre des représentants, législatives de mai 2026, partis et enjeux. Archè, une création Stoicism.",
+             "Cypriot politics explained: presidential republic, President Nikos Christodoulides, a divided island, the House of Representatives, the May 2026 parliamentary election, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#f3efe6", "#d57800", "#f3efe6"],
     "lead": ("La seule république présidentielle de l'Union européenne : le président, élu au suffrage direct, est à la fois chef de l'État et du gouvernement. L'île est divisée depuis 1974 ; le Nord, contrôlé par la Turquie, échappe au gouvernement de Nicosie. Aux législatives du 24 mai 2026, la droite (DISY) reste en tête et l'extrême droite (ELAM) progresse.",
              "The European Union's only presidential republic: the directly elected president is both head of state and head of government. The island has been divided since 1974; the north, controlled by Turkey, is outside the Nicosia government's control. In the 24 May 2026 parliamentary election, the right (DISY) stayed first and the far right (ELAM) gained ground."),

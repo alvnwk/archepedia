@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 GE = {
     "name": ("Géorgie", "Georgia"),
     "date": D14,
-    "desc": ("La vie politique géorgienne en clair : république parlementaire, président Mikheïl Kavelachvili, Premier ministre Irakli Kobakhidze, Rêve géorgien, élections contestées de 2024, boycott de l'opposition, candidature à l'UE gelée. Archè, une création Nova Civic.",
-             "Georgian politics explained: parliamentary republic, President Mikheil Kavelashvili, Prime Minister Irakli Kobakhidze, Georgian Dream, the disputed 2024 election, the opposition boycott, the frozen EU bid. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique géorgienne en clair : république parlementaire, président Mikheïl Kavelachvili, Premier ministre Irakli Kobakhidze, Rêve géorgien, élections contestées de 2024, boycott de l'opposition, candidature à l'UE gelée. Archè, une création Stoicism.",
+             "Georgian politics explained: parliamentary republic, President Mikheil Kavelashvili, Prime Minister Irakli Kobakhidze, Georgian Dream, the disputed 2024 election, the opposition boycott, the frozen EU bid. Archè, a Stoicism creation."),
     "flag": ["#f3efe6", "#ff0000", "#f3efe6"],
     "lead": ("Le Rêve géorgien gouverne la Géorgie depuis 2012. Ses législatives d'octobre 2024, qu'il a remportées avec 54 %, ont été contestées par l'opposition et critiquées par les observateurs européens. Après l'annonce du gel des négociations avec l'UE, des manifestations quotidiennes ont éclaté ; l'opposition boycotte le Parlement, où 49 sièges restent vacants.",
              "Georgian Dream has governed Georgia since 2012. Its October 2024 election win, with 54%, was disputed by the opposition and criticised by European observers. After it announced a freeze on EU talks, daily protests broke out; the opposition boycotts parliament, where 49 seats remain vacant."),

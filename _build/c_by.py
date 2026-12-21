@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 BY = {
     "name": ("Biélorussie", "Belarus"),
     "date": D14,
-    "desc": ("La vie politique biélorusse en clair : un régime autoritaire présidentiel, Alexandre Loukachenko au pouvoir depuis 1994, Premier ministre Alexandre Tourtchine, Assemblée nationale, élections non reconnues, opposition en exil. Archè, une création Nova Civic.",
-             "Belarusian politics explained: an authoritarian presidential regime, Alexander Lukashenko in power since 1994, Prime Minister Alexander Turchin, the National Assembly, unrecognised elections, the opposition in exile. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique biélorusse en clair : un régime autoritaire présidentiel, Alexandre Loukachenko au pouvoir depuis 1994, Premier ministre Alexandre Tourtchine, Assemblée nationale, élections non reconnues, opposition en exil. Archè, une création Stoicism.",
+             "Belarusian politics explained: an authoritarian presidential regime, Alexander Lukashenko in power since 1994, Prime Minister Alexander Turchin, the National Assembly, unrecognised elections, the opposition in exile. Archè, a Stoicism creation."),
     "flag": ["#c8313e", "#c8313e", "#4aa657"],
     "lead": ("Alexandre Loukachenko dirige la Biélorussie depuis 1994, ce qui fait de lui le plus ancien dirigeant d'Europe. Aucune élection n'y est jugée libre par les observateurs internationaux. Après la présidentielle contestée de 2020 et la répression qui a suivi, l'opposition vit en exil, et le pays est devenu un allié militaire étroit de la Russie.",
              "Alexander Lukashenko has ruled Belarus since 1994, making him Europe's longest-serving leader. No election there is judged free by international observers. After the disputed 2020 presidential election and the crackdown that followed, the opposition lives in exile, and the country has become a close military ally of Russia."),

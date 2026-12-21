@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 LU = {
     "name": ("Luxembourg", "Luxembourg"),
     "date": D14,
-    "desc": ("La vie politique luxembourgeoise en clair : monarchie constitutionnelle, grand-duc Guillaume, gouvernement Frieden-Bettel, Chambre des députés, Conseil d'État, partis et enjeux. Archè, une création Nova Civic.",
-             "Luxembourg politics explained: constitutional monarchy, Grand Duke Guillaume, the Frieden-Bettel government, the Chamber of Deputies, the Council of State, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique luxembourgeoise en clair : monarchie constitutionnelle, grand-duc Guillaume, gouvernement Frieden-Bettel, Chambre des députés, Conseil d'État, partis et enjeux. Archè, une création Stoicism.",
+             "Luxembourg politics explained: constitutional monarchy, Grand Duke Guillaume, the Frieden-Bettel government, the Chamber of Deputies, the Council of State, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#ed2939", "#f3efe6", "#00a1de"],
     "lead": ("Le dernier grand-duché du monde, une démocratie parlementaire où près de la moitié des habitants sont étrangers et ne votent pas aux législatives. Depuis 2023, le chrétien-social Luc Frieden gouverne avec les libéraux de Xavier Bettel. Le grand-duc Guillaume a succédé à son père Henri en octobre 2025.",
              "The world's last grand duchy, a parliamentary democracy where nearly half of residents are foreign nationals who cannot vote in general elections. Since 2023, Christian Social Luc Frieden has governed with Xavier Bettel's Liberals. Grand Duke Guillaume succeeded his father Henri in October 2025."),

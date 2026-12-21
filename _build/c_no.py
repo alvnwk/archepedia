@@ -5,8 +5,8 @@ D14 = ("16 décembre 2026", "16 December 2026")
 NO = {
     "name": ("Norvège", "Norway"),
     "date": D14,
-    "desc": ("La vie politique norvégienne en clair : monarchie parlementaire, roi Haakon VIII, gouvernement travailliste de Jonas Gahr Støre, Storting, élections de 2025, partis, pétrole et relations avec l'UE. Archè, une création Nova Civic.",
-             "Norwegian politics explained: parliamentary monarchy, King Haakon VIII, Jonas Gahr Støre's Labour government, the Storting, the 2025 election, parties, oil and relations with the EU. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique norvégienne en clair : monarchie parlementaire, roi Haakon VIII, gouvernement travailliste de Jonas Gahr Støre, Storting, élections de 2025, partis, pétrole et relations avec l'UE. Archè, une création Stoicism.",
+             "Norwegian politics explained: parliamentary monarchy, King Haakon VIII, Jonas Gahr Støre's Labour government, the Storting, the 2025 election, parties, oil and relations with the EU. Archè, a Stoicism creation."),
     "flag": ["#ba0c2f", "#f3efe6", "#00205b"],
     "lead": ("Une monarchie parlementaire riche de son pétrole, restée hors de l'Union européenne. Réélu en septembre 2025, le travailliste Jonas Gahr Støre gouverne seul, en minorité, avec le soutien au cas par cas de quatre partis de gauche et du centre. Le Parti du progrès, à droite, est devenu la deuxième force du pays.",
              "A parliamentary monarchy made wealthy by oil, which has stayed outside the European Union. Re-elected in September 2025, Labour's Jonas Gahr Støre governs alone, as a minority, with case-by-case support from four left and centre parties. The right-wing Progress Party has become the country's second force."),

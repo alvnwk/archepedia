@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 DK = {
     "name": ("Danemark", "Denmark"),
     "date": D14,
-    "desc": ("La vie politique danoise en clair : monarchie parlementaire, élections du 24 mars 2026, troisième gouvernement de Mette Frederiksen, Folketing, Groenland et îles Féroé, partis et enjeux. Archè, une création Nova Civic.",
-             "Danish politics explained: parliamentary monarchy, the 24 March 2026 election, Mette Frederiksen's third government, the Folketing, Greenland and the Faroe Islands, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique danoise en clair : monarchie parlementaire, élections du 24 mars 2026, troisième gouvernement de Mette Frederiksen, Folketing, Groenland et îles Féroé, partis et enjeux. Archè, une création Stoicism.",
+             "Danish politics explained: parliamentary monarchy, the 24 March 2026 election, Mette Frederiksen's third government, the Folketing, Greenland and the Faroe Islands, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#c8102e", "#f3efe6", "#c8102e"],
     "lead": ("Une monarchie parlementaire où les gouvernements sont souvent minoritaires et négocient au cas par cas avec les autres partis. Après les élections du 24 mars 2026 et 69 jours de négociations, un record, la sociale-démocrate Mette Frederiksen dirige depuis juin un gouvernement de centre gauche à quatre partis, soutenu par la gauche radicale et les élus de l'Atlantique Nord.",
              "A parliamentary monarchy where governments are often minority ones that negotiate case by case with other parties. After the 24 March 2026 election and a record 69 days of talks, Social Democrat Mette Frederiksen has led a four-party centre-left government since June, supported by the radical left and the North Atlantic members."),

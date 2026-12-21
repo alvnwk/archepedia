@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 HU = {
     "name": ("Hongrie", "Hungary"),
     "date": D14,
-    "desc": ("La vie politique hongroise en clair : république parlementaire, fin de l'ère Orbán, gouvernement de Péter Magyar et du parti Tisza, Assemblée nationale, élections du 12 avril 2026, partis et enjeux. Archè, une création Nova Civic.",
-             "Hungarian politics explained: parliamentary republic, the end of the Orbán era, Péter Magyar's Tisza government, the National Assembly, the 12 April 2026 election, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique hongroise en clair : république parlementaire, fin de l'ère Orbán, gouvernement de Péter Magyar et du parti Tisza, Assemblée nationale, élections du 12 avril 2026, partis et enjeux. Archè, une création Stoicism.",
+             "Hungarian politics explained: parliamentary republic, the end of the Orbán era, Péter Magyar's Tisza government, the National Assembly, the 12 April 2026 election, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#ce2939", "#f3efe6", "#477050"],
     "lead": ("Une république parlementaire qui a changé de cap en 2026. Le 12 avril, le parti Tisza de Péter Magyar, ancien membre du Fidesz, a battu Viktor Orbán au pouvoir depuis 2010 et obtenu à lui seul les deux tiers des sièges, assez pour réviser la Loi fondamentale. Le nouveau gouvernement, pro-européen, veut rétablir l'État de droit et débloquer les fonds de l'UE.",
              "A parliamentary republic that changed course in 2026. On 12 April, the Tisza party of Péter Magyar, a former Fidesz member, defeated Viktor Orbán, in power since 2010, and won two thirds of the seats on its own, enough to amend the Fundamental Law. The new pro-European government wants to restore the rule of law and unlock EU funds."),

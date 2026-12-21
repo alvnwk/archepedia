@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 AM = {
     "name": ("Arménie", "Armenia"),
     "date": D14,
-    "desc": ("La vie politique arménienne en clair : république parlementaire, Premier ministre Nikol Pachinian, président Vahagn Khatchatourian, Assemblée nationale, législatives du 7 juin 2026, paix avec l'Azerbaïdjan et éloignement de la Russie. Archè, une création Nova Civic.",
-             "Armenian politics explained: parliamentary republic, Prime Minister Nikol Pashinyan, President Vahagn Khachaturyan, the National Assembly, the 7 June 2026 election, peace with Azerbaijan and the shift away from Russia. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique arménienne en clair : république parlementaire, Premier ministre Nikol Pachinian, président Vahagn Khatchatourian, Assemblée nationale, législatives du 7 juin 2026, paix avec l'Azerbaïdjan et éloignement de la Russie. Archè, une création Stoicism.",
+             "Armenian politics explained: parliamentary republic, Prime Minister Nikol Pashinyan, President Vahagn Khachaturyan, the National Assembly, the 7 June 2026 election, peace with Azerbaijan and the shift away from Russia. Archè, a Stoicism creation."),
     "flag": ["#d90012", "#0033a0", "#f2a800"],
     "lead": ("Arrivé au pouvoir par la « révolution de velours » de 2018, Nikol Pachinian a remporté un troisième scrutin législatif le 7 juin 2026, face au parti pro-russe Arménie forte du milliardaire Samvel Karapetian. Après la perte du Haut-Karabagh en 2023, il mise sur un accord de paix avec l'Azerbaïdjan et sur un rapprochement avec l'Union européenne.",
              "Brought to power by the 2018 \"Velvet Revolution\", Nikol Pashinyan won a third parliamentary election on 7 June 2026, against billionaire Samvel Karapetyan's pro-Russian Strong Armenia. After losing Nagorno-Karabakh in 2023, he is betting on a peace deal with Azerbaijan and closer ties with the European Union."),

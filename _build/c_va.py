@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 VA = {
     "name": ("Vatican", "Vatican City"),
     "date": D14,
-    "desc": ("La vie politique du Vatican en clair : une monarchie absolue élective, le pape Léon XIV, le Saint-Siège, la Commission pontificale, le collège des cardinaux et le conclave. Archè, une création Nova Civic.",
-             "Vatican politics explained: an elective absolute monarchy, Pope Leo XIV, the Holy See, the Pontifical Commission, the College of Cardinals and the conclave. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique du Vatican en clair : une monarchie absolue élective, le pape Léon XIV, le Saint-Siège, la Commission pontificale, le collège des cardinaux et le conclave. Archè, une création Stoicism.",
+             "Vatican politics explained: an elective absolute monarchy, Pope Leo XIV, the Holy See, the Pontifical Commission, the College of Cardinals and the conclave. Archè, a Stoicism creation."),
     "flag": ["#ffe000", "#f3efe6", "#f3efe6"],
     "lead": ("Le plus petit État du monde est une monarchie absolue élective : le pape y détient tous les pouvoirs, législatif, exécutif et judiciaire. Il est élu à vie par les cardinaux de moins de 80 ans réunis en conclave. Le 8 mai 2025, l'Américain Robert Francis Prevost est devenu le pape Léon XIV, après la mort du pape François.",
              "The world's smallest state is an elective absolute monarchy: the pope holds all legislative, executive and judicial power. He is elected for life by the cardinals under 80 gathered in a conclave. On 8 May 2025, American Robert Francis Prevost became Pope Leo XIV, after the death of Pope Francis."),

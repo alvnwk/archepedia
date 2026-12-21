@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 AT = {
     "name": ("Autriche", "Austria"),
     "date": D14,
-    "desc": ("La vie politique autrichienne en clair : république fédérale, président Alexander Van der Bellen, gouvernement Stocker (ÖVP, SPÖ, NEOS), Conseil national dominé en sièges par le FPÖ, partis et enjeux. Archè, une création Nova Civic.",
-             "Austrian politics explained: a federal republic, President Alexander Van der Bellen, the Stocker government (ÖVP, SPÖ, NEOS), a National Council where the FPÖ is the largest party, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique autrichienne en clair : république fédérale, président Alexander Van der Bellen, gouvernement Stocker (ÖVP, SPÖ, NEOS), Conseil national dominé en sièges par le FPÖ, partis et enjeux. Archè, une création Stoicism.",
+             "Austrian politics explained: a federal republic, President Alexander Van der Bellen, the Stocker government (ÖVP, SPÖ, NEOS), a National Council where the FPÖ is the largest party, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#c8102e", "#f3efe6", "#c8102e"],
     "lead": ("Une république fédérale de neuf Länder, avec un président élu au suffrage direct mais au rôle surtout arbitral. Le FPÖ, droite radicale, est arrivé en tête des législatives de 2024 pour la première fois, mais n'a pas trouvé de partenaire : depuis mars 2025, le conservateur Christian Stocker dirige la première coalition à trois partis depuis 1949.",
              "A federal republic of nine Länder, with a directly elected president whose role is mainly that of arbiter. The radical-right FPÖ came first in a general election for the first time in 2024 but found no partner: since March 2025, conservative Christian Stocker has led the first three-party coalition since 1949."),

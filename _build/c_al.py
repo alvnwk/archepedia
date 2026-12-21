@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 AL = {
     "name": ("Albanie", "Albania"),
     "date": D14,
-    "desc": ("La vie politique albanaise en clair : république parlementaire, président Bajram Begaj, Premier ministre Edi Rama et son quatrième gouvernement, Parlement de 140 sièges, élections de 2025, partis et adhésion à l'UE. Archè, une création Nova Civic.",
-             "Albanian politics explained: parliamentary republic, President Bajram Begaj, Prime Minister Edi Rama and his fourth government, the 140-seat parliament, the 2025 election, parties and EU membership. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique albanaise en clair : république parlementaire, président Bajram Begaj, Premier ministre Edi Rama et son quatrième gouvernement, Parlement de 140 sièges, élections de 2025, partis et adhésion à l'UE. Archè, une création Stoicism.",
+             "Albanian politics explained: parliamentary republic, President Bajram Begaj, Prime Minister Edi Rama and his fourth government, the 140-seat parliament, the 2025 election, parties and EU membership. Archè, a Stoicism creation."),
     "flag": ["#e41e20", "#e41e20", "#1a1a1a"],
     "lead": ("Edi Rama gouverne l'Albanie depuis 2013. En mai 2025, son Parti socialiste a remporté un quatrième mandat consécutif avec une majorité absolue, face au Parti démocrate de Sali Berisha. Le gouvernement vise une adhésion à l'Union européenne d'ici 2030 et a même nommé une « ministre » virtuelle fondée sur l'intelligence artificielle.",
              "Edi Rama has governed Albania since 2013. In May 2025, his Socialist Party won a fourth consecutive term with an absolute majority, against Sali Berisha's Democratic Party. The government is aiming for EU membership by 2030 and has even appointed a virtual \"minister\" based on artificial intelligence."),

@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 UA = {
     "name": ("Ukraine", "Ukraine"),
     "date": D14,
-    "desc": ("La vie politique ukrainienne en clair : république semi-présidentielle en guerre, président Volodymyr Zelensky, Premier ministre Serhiy Koretsky, Verkhovna Rada, loi martiale, partis et enjeux. Archè, une création Nova Civic.",
-             "Ukrainian politics explained: a semi-presidential republic at war, President Volodymyr Zelenskyy, Prime Minister Serhii Koretskyi, the Verkhovna Rada, martial law, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique ukrainienne en clair : république semi-présidentielle en guerre, président Volodymyr Zelensky, Premier ministre Serhiy Koretsky, Verkhovna Rada, loi martiale, partis et enjeux. Archè, une création Stoicism.",
+             "Ukrainian politics explained: a semi-presidential republic at war, President Volodymyr Zelenskyy, Prime Minister Serhii Koretskyi, the Verkhovna Rada, martial law, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#0057b7", "#0057b7", "#ffd700"],
     "lead": ("Depuis l'invasion russe à grande échelle du 24 février 2022, l'Ukraine vit sous la loi martiale : aucune élection ne peut avoir lieu tant qu'elle dure. Le président Volodymyr Zelensky, élu en 2019, reste en fonction. En juillet 2026, il a nommé un nouveau Premier ministre, Serhiy Koretsky, ancien patron de Naftogaz.",
              "Since Russia's full-scale invasion on 24 February 2022, Ukraine has lived under martial law: no election can be held while it lasts. President Volodymyr Zelenskyy, elected in 2019, remains in office. In July 2026 he appointed a new prime minister, Serhii Koretskyi, former head of Naftogaz."),

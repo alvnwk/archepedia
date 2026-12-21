@@ -20,8 +20,8 @@ def M(name, orient, desc):
 
 BRICS = {
     "name": ("BRICS", "BRICS"), "date": D21, "region": ORG, "own_titles": True,
-    "desc": ("Les BRICS en clair : le groupe du Brésil, de la Russie, de l'Inde, de la Chine et de l'Afrique du Sud, élargi depuis 2024, la présidence indienne de 2026 et le sommet de New Delhi. Archè, une création Nova Civic.",
-             "BRICS explained: the group of Brazil, Russia, India, China and South Africa, enlarged since 2024, India's 2026 chairship and the New Delhi summit. Archè, a Nova Civic creation."),
+    "desc": ("Les BRICS en clair : le groupe du Brésil, de la Russie, de l'Inde, de la Chine et de l'Afrique du Sud, élargi depuis 2024, la présidence indienne de 2026 et le sommet de New Delhi. Archè, une création Stoicism.",
+             "BRICS explained: the group of Brazil, Russia, India, China and South Africa, enlarged since 2024, India's 2026 chairship and the New Delhi summit. Archè, a Stoicism creation."),
     "flag": ["#1f4e8c", "#d4a017", "#2e7d32"],
     "lead": ("Né d'un acronyme d'économiste en 2001, le groupe réunit depuis 2009 de grandes économies émergentes. Il s'est élargi en 2024 et 2025 à l'Égypte, l'Éthiopie, l'Iran, les Émirats arabes unis et l'Indonésie. Ce n'est pas une organisation avec un traité ou un secrétariat : les dirigeants se réunissent chaque année et décident par consensus. L'Inde l'a présidé en 2026 ; la Chine prendra le relais en 2027.",
              "Born of an economist's acronym in 2001, the group has brought together large emerging economies since 2009. It expanded in 2024 and 2025 to Egypt, Ethiopia, Iran, the United Arab Emirates and Indonesia. It is not an organisation with a treaty or a secretariat: leaders meet every year and decide by consensus. India chaired it in 2026; China takes over in 2027."),
@@ -92,8 +92,8 @@ BRICS = {
 
 OIF = {
     "name": ("Francophonie (OIF)", "Francophonie (OIF)"), "date": D21, "region": ORG, "own_titles": True,
-    "desc": ("L'Organisation internationale de la Francophonie en clair : 93 États et gouvernements, la secrétaire générale Louise Mushikiwabo, le sommet de Phnom Penh de 2026 et le départ du Mali, du Niger et du Burkina Faso. Archè, une création Nova Civic.",
-             "The International Organisation of La Francophonie explained: 93 states and governments, Secretary-General Louise Mushikiwabo, the 2026 Phnom Penh summit and the departure of Mali, Niger and Burkina Faso. Archè, a Nova Civic creation."),
+    "desc": ("L'Organisation internationale de la Francophonie en clair : 93 États et gouvernements, la secrétaire générale Louise Mushikiwabo, le sommet de Phnom Penh de 2026 et le départ du Mali, du Niger et du Burkina Faso. Archè, une création Stoicism.",
+             "The International Organisation of La Francophonie explained: 93 states and governments, Secretary-General Louise Mushikiwabo, the 2026 Phnom Penh summit and the departure of Mali, Niger and Burkina Faso. Archè, a Stoicism creation."),
     "flag": ["#0055a4", "#f6c900", "#e30613"],
     "lead": ("Née à Niamey en 1970 sous le nom d'Agence de coopération culturelle et technique, l'OIF rassemble des États et des gouvernements qui ont le français en partage, à des degrés très divers. Elle agit pour la langue française, l'éducation, la démocratie et la coopération. En novembre 2026, au sommet de Phnom Penh, l'élection de la secrétaire générale a été reportée d'un an ; Louise Mushikiwabo reste en fonctions d'ici là.",
              "Founded in Niamey in 1970 as the Agency for Cultural and Technical Cooperation, the OIF brings together states and governments that share French, to very different degrees. It works for the French language, education, democracy and cooperation. In November 2026, at the Phnom Penh summit, the election of the Secretary-General was postponed by a year; Louise Mushikiwabo stays in office until then."),
@@ -149,8 +149,8 @@ OIF = {
 
 COMMONWEALTH = {
     "name": ("Commonwealth", "Commonwealth"), "date": D21, "region": ORG, "own_titles": True,
-    "desc": ("Le Commonwealth en clair : 56 pays, le roi Charles III à sa tête, la secrétaire générale Shirley Botchwey et le sommet d'Antigua-et-Barbuda de novembre 2026. Archè, une création Nova Civic.",
-             "The Commonwealth explained: 56 countries, King Charles III as its head, Secretary-General Shirley Botchwey and the Antigua and Barbuda summit of November 2026. Archè, a Nova Civic creation."),
+    "desc": ("Le Commonwealth en clair : 56 pays, le roi Charles III à sa tête, la secrétaire générale Shirley Botchwey et le sommet d'Antigua-et-Barbuda de novembre 2026. Archè, une création Stoicism.",
+             "The Commonwealth explained: 56 countries, King Charles III as its head, Secretary-General Shirley Botchwey and the Antigua and Barbuda summit of November 2026. Archè, a Stoicism creation."),
     "flag": ["#1f3c88", "#d4a017", "#ffffff"],
     "lead": ("Héritier de l'Empire britannique, le Commonwealth est une association volontaire de 56 pays, en majorité d'anciennes colonies britanniques, mais pas seulement : le Mozambique, le Rwanda, le Gabon et le Togo l'ont rejoint. Le roi Charles III en est le chef symbolique ; la plupart des membres sont des républiques. Son sommet s'est tenu en novembre 2026 à Antigua-et-Barbuda, dont le Premier ministre préside désormais l'organisation.",
              "Heir to the British Empire, the Commonwealth is a voluntary association of 56 countries, mostly former British colonies but not only: Mozambique, Rwanda, Gabon and Togo have joined. King Charles III is its symbolic head; most members are republics. Its summit was held in November 2026 in Antigua and Barbuda, whose Prime Minister now chairs the organisation."),
@@ -209,8 +209,8 @@ COMMONWEALTH = {
 
 SCO = {
     "name": ("Organisation de coopération de Shanghai", "Shanghai Cooperation Organisation"), "date": D21, "region": ORG, "own_titles": True,
-    "desc": ("L'Organisation de coopération de Shanghai en clair : dix membres dont la Chine, la Russie et l'Inde, le sommet de Bichkek de 2026 et la présidence pakistanaise. Archè, une création Nova Civic.",
-             "The Shanghai Cooperation Organisation explained: ten members including China, Russia and India, the 2026 Bishkek summit and Pakistan's chairship. Archè, a Nova Civic creation."),
+    "desc": ("L'Organisation de coopération de Shanghai en clair : dix membres dont la Chine, la Russie et l'Inde, le sommet de Bichkek de 2026 et la présidence pakistanaise. Archè, une création Stoicism.",
+             "The Shanghai Cooperation Organisation explained: ten members including China, Russia and India, the 2026 Bishkek summit and Pakistan's chairship. Archè, a Stoicism creation."),
     "flag": ["#1f5fa8", "#ffffff", "#7fb3e0"],
     "lead": ("Fondée en 2001 par la Chine, la Russie et quatre pays d'Asie centrale, l'OCS traite de sécurité, de lutte contre le terrorisme et d'économie. Elle s'est élargie à l'Inde et au Pakistan en 2017, à l'Iran en 2023 et à la Biélorussie en 2024. Au sommet de Bichkek, qui marquait ses 25 ans, le Kirghizistan a passé la présidence au Pakistan, qui accueillera le sommet de 2027.",
              "Founded in 2001 by China, Russia and four Central Asian countries, the SCO deals with security, counter-terrorism and the economy. It expanded to India and Pakistan in 2017, Iran in 2023 and Belarus in 2024. At the Bishkek summit, which marked its 25th anniversary, Kyrgyzstan passed the chair to Pakistan, which will host the 2027 summit."),
@@ -265,8 +265,8 @@ SCO = {
 
 OPEC = {
     "name": ("OPEP", "OPEC"), "date": D21, "region": ORG, "own_titles": True,
-    "desc": ("L'OPEP en clair : onze pays producteurs de pétrole, l'OPEP+, le départ des Émirats arabes unis en 2026 et les effets de la guerre en Iran. Archè, une création Nova Civic.",
-             "OPEC explained: eleven oil-producing countries, OPEC+, the United Arab Emirates' departure in 2026 and the effects of the war in Iran. Archè, a Nova Civic creation."),
+    "desc": ("L'OPEP en clair : onze pays producteurs de pétrole, l'OPEP+, le départ des Émirats arabes unis en 2026 et les effets de la guerre en Iran. Archè, une création Stoicism.",
+             "OPEC explained: eleven oil-producing countries, OPEC+, the United Arab Emirates' departure in 2026 and the effects of the war in Iran. Archè, a Stoicism creation."),
     "flag": ["#1d5d9b", "#ffffff", "#0b3d6e"],
     "lead": ("Créée à Bagdad en 1960, l'Organisation des pays exportateurs de pétrole coordonne la production de ses membres pour peser sur les prix. Depuis 2016, elle s'allie à d'autres producteurs, dont la Russie, au sein de l'OPEP+. En 2026, la guerre en Iran et la crise du détroit d'Ormuz l'ont bouleversée : les Émirats arabes unis l'ont quittée le 1er mai.",
              "Founded in Baghdad in 1960, the Organization of the Petroleum Exporting Countries coordinates its members' output to influence prices. Since 2016, it has partnered with other producers, including Russia, in OPEC+. In 2026, the war in Iran and the Strait of Hormuz crisis shook it: the United Arab Emirates left on 1 May."),
@@ -320,8 +320,8 @@ OPEC = {
 
 GCC = {
     "name": ("Conseil de coopération du Golfe", "Gulf Cooperation Council"), "date": D21, "region": REG, "own_titles": True,
-    "desc": ("Le Conseil de coopération du Golfe en clair : six monarchies de la péninsule Arabique, leur secrétariat à Riyad et les effets de la guerre en Iran de 2026. Archè, une création Nova Civic.",
-             "The Gulf Cooperation Council explained: six monarchies of the Arabian Peninsula, their secretariat in Riyadh and the effects of the 2026 war in Iran. Archè, a Nova Civic creation."),
+    "desc": ("Le Conseil de coopération du Golfe en clair : six monarchies de la péninsule Arabique, leur secrétariat à Riyad et les effets de la guerre en Iran de 2026. Archè, une création Stoicism.",
+             "The Gulf Cooperation Council explained: six monarchies of the Arabian Peninsula, their secretariat in Riyadh and the effects of the 2026 war in Iran. Archè, a Stoicism creation."),
     "flag": ["#00732f", "#ffffff", "#c8102e"],
     "lead": ("Fondé en 1981 à Abou Dhabi, au début de la guerre entre l'Irak et l'Iran, le CCG réunit six monarchies du Golfe : l'Arabie saoudite, Bahreïn, les Émirats arabes unis, le Koweït, Oman et le Qatar. Il coordonne leur économie et leur sécurité. Divisé par le blocus du Qatar de 2017 à 2021, il est mis à l'épreuve en 2026 par la guerre en Iran, qui a visé plusieurs de ses membres.",
              "Founded in Abu Dhabi in 1981, at the start of the Iran–Iraq war, the GCC brings together six Gulf monarchies: Saudi Arabia, Bahrain, the United Arab Emirates, Kuwait, Oman and Qatar. It coordinates their economies and security. Divided by the blockade of Qatar from 2017 to 2021, it is being tested in 2026 by the war in Iran, which targeted several of its members."),
@@ -367,8 +367,8 @@ GCC = {
 
 OAS = {
     "name": ("Organisation des États américains", "Organization of American States"), "date": D21, "region": REG, "own_titles": True,
-    "desc": ("L'Organisation des États américains en clair : les pays des Amériques, le secrétaire général Albert Ramdin, la Charte démocratique et le financement américain en question. Archè, une création Nova Civic.",
-             "The Organization of American States explained: the countries of the Americas, Secretary General Albert Ramdin, the Democratic Charter and questions over US funding. Archè, a Nova Civic creation."),
+    "desc": ("L'Organisation des États américains en clair : les pays des Amériques, le secrétaire général Albert Ramdin, la Charte démocratique et le financement américain en question. Archè, une création Stoicism.",
+             "The Organization of American States explained: the countries of the Americas, Secretary General Albert Ramdin, the Democratic Charter and questions over US funding. Archè, a Stoicism creation."),
     "flag": ["#1f3c88", "#ffffff", "#d4a017"],
     "lead": ("Fondée en 1948 à Bogotá, l'OEA est la plus ancienne organisation régionale du monde. Elle réunit les pays des Amériques autour de la démocratie, des droits humains, de la sécurité et du développement, et observe de nombreuses élections. Son secrétaire général, le Surinamais Albert Ramdin, est en fonctions depuis mai 2025. Le Nicaragua l'a quittée en 2023, et le financement américain, le premier de l'organisation, est incertain.",
              "Founded in Bogotá in 1948, the OAS is the world's oldest regional organisation. It brings together the countries of the Americas around democracy, human rights, security and development, and observes many elections. Its Secretary General, Surinamese Albert Ramdin, has been in office since May 2025. Nicaragua left in 2023, and US funding, the organisation's largest, is uncertain."),
@@ -413,8 +413,8 @@ OAS = {
 
 CARICOM = {
     "name": ("CARICOM", "CARICOM"), "date": D21, "region": REG, "own_titles": True,
-    "desc": ("La Communauté caribéenne en clair : quinze membres, le marché unique, la présidence tournante et la crise en Haïti. Archè, une création Nova Civic.",
-             "The Caribbean Community explained: fifteen members, the single market, the rotating chair and the crisis in Haiti. Archè, a Nova Civic creation."),
+    "desc": ("La Communauté caribéenne en clair : quinze membres, le marché unique, la présidence tournante et la crise en Haïti. Archè, une création Stoicism.",
+             "The Caribbean Community explained: fifteen members, the single market, the rotating chair and the crisis in Haiti. Archè, a Stoicism creation."),
     "flag": ["#00aeef", "#ffd100", "#007a3d"],
     "lead": ("Créée en 1973 par le traité de Chaguaramas, la Communauté caribéenne réunit quinze membres, dont quatorze États et un territoire britannique, Montserrat. Elle construit un marché et une économie uniques, coordonne la politique étrangère de ses membres et parle d'une seule voix sur le climat et les réparations. La présidence tourne tous les six mois entre les chefs de gouvernement.",
              "Created in 1973 by the Treaty of Chaguaramas, the Caribbean Community brings together fifteen members, fourteen states and one British territory, Montserrat. It is building a single market and economy, coordinates its members' foreign policy and speaks with one voice on climate and reparations. The chair rotates every six months between heads of government."),
@@ -456,8 +456,8 @@ CARICOM = {
 
 SADC = {
     "name": ("SADC (Afrique australe)", "SADC (Southern Africa)"), "date": D21, "region": REG, "own_titles": True,
-    "desc": ("La Communauté de développement de l'Afrique australe en clair : seize pays, le secrétariat de Gaborone, la zone de libre-échange et les crises à Madagascar et en RD Congo. Archè, une création Nova Civic.",
-             "The Southern African Development Community explained: sixteen countries, the Gaborone secretariat, the free trade area and the crises in Madagascar and the DR Congo. Archè, a Nova Civic creation."),
+    "desc": ("La Communauté de développement de l'Afrique australe en clair : seize pays, le secrétariat de Gaborone, la zone de libre-échange et les crises à Madagascar et en RD Congo. Archè, une création Stoicism.",
+             "The Southern African Development Community explained: sixteen countries, the Gaborone secretariat, the free trade area and the crises in Madagascar and the DR Congo. Archè, a Stoicism creation."),
     "flag": ["#1f4e8c", "#ffffff", "#2e7d32"],
     "lead": ("Héritière d'une conférence créée en 1980 par les pays voisins de l'Afrique du Sud de l'apartheid, la SADC est devenue en 1992 une communauté de développement. Elle réunit seize pays, de la RD Congo à l'Afrique du Sud, autour d'une zone de libre-échange et d'une coopération en matière de paix et de sécurité. Selon Wikipédia, l'Afrique du Sud assure la présidence du sommet.",
              "Heir to a conference created in 1980 by apartheid South Africa's neighbours, SADC became a development community in 1992. It brings together sixteen countries, from the DR Congo to South Africa, around a free trade area and cooperation on peace and security. According to Wikipedia, South Africa holds the summit chair."),
@@ -497,8 +497,8 @@ SADC = {
 
 EAC = {
     "name": ("Communauté d'Afrique de l'Est", "East African Community"), "date": D21, "region": REG, "own_titles": True,
-    "desc": ("La Communauté d'Afrique de l'Est en clair : huit pays de la Somalie à la RD Congo, le siège d'Arusha, l'union douanière et les difficultés budgétaires. Archè, une création Nova Civic.",
-             "The East African Community explained: eight countries from Somalia to the DR Congo, its Arusha headquarters, the customs union and budget difficulties. Archè, a Nova Civic creation."),
+    "desc": ("La Communauté d'Afrique de l'Est en clair : huit pays de la Somalie à la RD Congo, le siège d'Arusha, l'union douanière et les difficultés budgétaires. Archè, une création Stoicism.",
+             "The East African Community explained: eight countries from Somalia to the DR Congo, its Arusha headquarters, the customs union and budget difficulties. Archè, a Stoicism creation."),
     "flag": ["#2b78c5", "#ffffff", "#2e7d32"],
     "lead": ("Créée une première fois en 1967 puis dissoute en 1977, la Communauté d'Afrique de l'Est a été refondée en 2000 par le Kenya, l'Ouganda et la Tanzanie. Elle compte aujourd'hui huit membres, dont la RD Congo depuis 2022 et la Somalie depuis 2024. Elle a une union douanière et un marché commun, et vise à terme une monnaie unique. Ses moyens sont limités : son assemblée législative ne siège plus depuis juillet 2025, faute de budget.",
              "First created in 1967 and dissolved in 1977, the East African Community was re-founded in 2000 by Kenya, Uganda and Tanzania. It now has eight members, including the DR Congo since 2022 and Somalia since 2024. It has a customs union and a common market, and eventually aims for a single currency. Its means are limited: its legislative assembly has not sat since July 2025, for lack of budget."),

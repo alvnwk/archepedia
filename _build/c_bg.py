@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 BG = {
     "name": ("Bulgarie", "Bulgaria"),
     "date": D14,
-    "desc": ("La vie politique bulgare en clair : république parlementaire, fin de cinq ans de crise, gouvernement de Rumen Radev, présidente Iliana Iotova, Assemblée nationale, élections de 2026, partis et enjeux. Archè, une création Nova Civic.",
-             "Bulgarian politics explained: parliamentary republic, the end of a five-year crisis, Rumen Radev's government, President Iliana Iotova, the National Assembly, the 2026 elections, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique bulgare en clair : république parlementaire, fin de cinq ans de crise, gouvernement de Rumen Radev, présidente Iliana Iotova, Assemblée nationale, élections de 2026, partis et enjeux. Archè, une création Stoicism.",
+             "Bulgarian politics explained: parliamentary republic, the end of a five-year crisis, Rumen Radev's government, President Iliana Iotova, the National Assembly, the 2026 elections, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#f3efe6", "#00966e", "#d62612"],
     "lead": ("Une république parlementaire sortie en 2026 de cinq ans d'instabilité et de sept élections anticipées. L'ancien président Rumen Radev a démissionné en janvier pour fonder Bulgarie progressiste, qui a remporté la majorité absolue le 19 avril. Il gouverne seul depuis mai ; sa vice-présidente Iliana Iotova, devenue présidente, a été élue pour cinq ans le 1er novembre.",
              "A parliamentary republic that emerged in 2026 from five years of instability and seven snap elections. Former president Rumen Radev resigned in January to found Progressive Bulgaria, which won an absolute majority on 19 April. He has governed alone since May; his vice-president Iliana Iotova, who became president, was elected for five years on 1 November."),

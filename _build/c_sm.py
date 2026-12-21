@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 SM = {
     "name": ("Saint-Marin", "San Marino"),
     "date": D14,
-    "desc": ("La vie politique saint-marinaise en clair : la plus ancienne république du monde, deux capitaines-régents qui changent tous les six mois, Grand Conseil général de 60 membres, élections de 2024, partis et enjeux. Archè, une création Nova Civic.",
-             "San Marino politics explained: the world's oldest republic, two Captains Regent who change every six months, the 60-member Great and General Council, the 2024 election, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique saint-marinaise en clair : la plus ancienne république du monde, deux capitaines-régents qui changent tous les six mois, Grand Conseil général de 60 membres, élections de 2024, partis et enjeux. Archè, une création Stoicism.",
+             "San Marino politics explained: the world's oldest republic, two Captains Regent who change every six months, the 60-member Great and General Council, the 2024 election, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#f3efe6", "#5eb6e4", "#5eb6e4"],
     "lead": ("Enclavée en Italie, Saint-Marin revendique le titre de plus ancienne république du monde, fondée selon la tradition en 301. Elle a deux chefs d'État à la fois, les capitaines-régents, élus pour six mois seulement. Depuis 2024, une coalition menée par la Démocratie chrétienne gouverne, et le pays attend l'entrée en vigueur de son accord d'association avec l'Union européenne.",
              "Surrounded by Italy, San Marino claims to be the world's oldest republic, founded by tradition in 301. It has two heads of state at once, the Captains Regent, elected for just six months. Since 2024, a coalition led by the Christian Democrats has governed, and the country awaits the entry into force of its association agreement with the European Union."),

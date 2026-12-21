@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 SK = {
     "name": ("Slovaquie", "Slovakia"),
     "date": D14,
-    "desc": ("La vie politique slovaque en clair : république parlementaire, quatrième gouvernement de Robert Fico, président Peter Pellegrini, Conseil national, élections de 2027, partis et enjeux. Archè, une création Nova Civic.",
-             "Slovak politics explained: parliamentary republic, Robert Fico's fourth government, President Peter Pellegrini, the National Council, the 2027 election, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique slovaque en clair : république parlementaire, quatrième gouvernement de Robert Fico, président Peter Pellegrini, Conseil national, élections de 2027, partis et enjeux. Archè, une création Stoicism.",
+             "Slovak politics explained: parliamentary republic, Robert Fico's fourth government, President Peter Pellegrini, the National Council, the 2027 election, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#f3efe6", "#0b4ea2", "#ee1c25"],
     "lead": ("Une république parlementaire gouvernée depuis 2023 par Robert Fico, revenu au pouvoir pour la quatrième fois avec la gauche nationaliste et l'extrême droite. Victime d'une tentative d'assassinat en mai 2024, il mène une politique critique de l'aide à l'Ukraine et des institutions européennes. Les prochaines législatives doivent avoir lieu d'ici septembre 2027.",
              "A parliamentary republic governed since 2023 by Robert Fico, back in power for the fourth time with the nationalist left and the far right. Survivor of an assassination attempt in May 2024, he pursues a policy critical of aid to Ukraine and of EU institutions. The next general election is due by September 2027."),

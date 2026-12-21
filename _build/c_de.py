@@ -2,8 +2,8 @@
 
 DE = {
     "name": ("Allemagne", "Germany"),
-    "desc": ("La vie politique allemande en clair : Loi fondamentale, chancelier Merz, Bundestag et Bundesrat, partis, élections de 2025 et régionales de 2026, élection présidentielle de janvier 2027. Archè, une création Nova Civic.",
-             "German politics explained: the Basic Law, Chancellor Merz, the Bundestag and Bundesrat, parties, the 2025 election and 2026 state elections, the January 2027 presidential election. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique allemande en clair : Loi fondamentale, chancelier Merz, Bundestag et Bundesrat, partis, élections de 2025 et régionales de 2026, élection présidentielle de janvier 2027. Archè, une création Stoicism.",
+             "German politics explained: the Basic Law, Chancellor Merz, the Bundestag and Bundesrat, parties, the 2025 election and 2026 state elections, the January 2027 presidential election. Archè, a Stoicism creation."),
     "flag": ["#111111", "#d0262d", "#f2c200"],
     "lead": ("Une république fédérale parlementaire : le chancelier, élu par les députés, détient l'essentiel du pouvoir ; les seize Länder ont leurs propres parlements et gouvernements. Depuis mai 2025, une « grande coalition » CDU/CSU et SPD gouverne, face à une AfD qui progresse.",
              "A federal parliamentary republic: the Chancellor, elected by MPs, holds most of the power; the sixteen Länder have their own parliaments and governments. Since May 2025 a CDU/CSU and SPD “grand coalition” has governed, facing a rising AfD."),

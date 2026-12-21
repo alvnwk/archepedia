@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 IS = {
     "name": ("Islande", "Iceland"),
     "date": D14,
-    "desc": ("La vie politique islandaise en clair : république parlementaire, présidente Halla Tómasdóttir, Première ministre Kristrún Frostadóttir, Althing, élections de 2024, référendum européen de 2026, partis et enjeux. Archè, une création Nova Civic.",
-             "Icelandic politics explained: parliamentary republic, President Halla Tómasdóttir, Prime Minister Kristrún Frostadóttir, the Althing, the 2024 election, the 2026 EU referendum, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique islandaise en clair : république parlementaire, présidente Halla Tómasdóttir, Première ministre Kristrún Frostadóttir, Althing, élections de 2024, référendum européen de 2026, partis et enjeux. Archè, une création Stoicism.",
+             "Icelandic politics explained: parliamentary republic, President Halla Tómasdóttir, Prime Minister Kristrún Frostadóttir, the Althing, the 2024 election, the 2026 EU referendum, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#02529c", "#f3efe6", "#dc1e35"],
     "lead": ("L'Althing, fondé en 930, se présente comme le plus ancien parlement du monde encore en activité. Depuis décembre 2024, une coalition de trois partis menée par la sociale-démocrate Kristrún Frostadóttir gouverne l'île. Le 29 août 2026, les Islandais ont refusé par référendum de rouvrir les négociations d'adhésion à l'Union européenne.",
              "The Althing, founded in 930, describes itself as the oldest parliament in the world still in operation. Since December 2024, a three-party coalition led by Social Democrat Kristrún Frostadóttir has governed the island. On 29 August 2026, Icelanders voted in a referendum against reopening EU accession talks."),

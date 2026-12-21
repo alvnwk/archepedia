@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 LI = {
     "name": ("Liechtenstein", "Liechtenstein"),
     "date": D14,
-    "desc": ("La vie politique du Liechtenstein en clair : monarchie constitutionnelle où le prince garde de vrais pouvoirs, prince Hans-Adam II et régent Alois, Première ministre Brigitte Haas, Landtag de 25 sièges, élections de 2025. Archè, une création Nova Civic.",
-             "Liechtenstein politics explained: a constitutional monarchy where the prince keeps real powers, Prince Hans-Adam II and Regent Alois, Prime Minister Brigitte Haas, the 25-seat Landtag, the 2025 election. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique du Liechtenstein en clair : monarchie constitutionnelle où le prince garde de vrais pouvoirs, prince Hans-Adam II et régent Alois, Première ministre Brigitte Haas, Landtag de 25 sièges, élections de 2025. Archè, une création Stoicism.",
+             "Liechtenstein politics explained: a constitutional monarchy where the prince keeps real powers, Prince Hans-Adam II and Regent Alois, Prime Minister Brigitte Haas, the 25-seat Landtag, the 2025 election. Archè, a Stoicism creation."),
     "flag": ["#002b7f", "#002b7f", "#ce1126"],
     "lead": ("Entre la Suisse et l'Autriche, le Liechtenstein combine monarchie et démocratie directe. Le prince peut opposer son veto aux lois et dissoudre le Parlement, mais les citoyens votent souvent par référendum. Depuis avril 2025, Brigitte Haas est la première femme à diriger le gouvernement, à la tête d'une coalition des deux partis historiques.",
              "Between Switzerland and Austria, Liechtenstein combines monarchy with direct democracy. The prince can veto laws and dissolve parliament, but citizens often vote in referendums. Since April 2025, Brigitte Haas has been the first woman to lead the government, at the head of a coalition of the two historic parties."),

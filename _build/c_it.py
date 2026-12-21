@@ -2,8 +2,8 @@
 
 IT = {
     "name": ("Italie", "Italy"),
-    "desc": ("La vie politique italienne en clair : république parlementaire, gouvernement Meloni, Chambre et Sénat, nouvelle loi électorale de 2026, référendum sur la justice, élections de 2027. Archè, une création Nova Civic.",
-             "Italian politics explained: parliamentary republic, the Meloni government, Chamber and Senate, the new 2026 electoral law, the justice referendum, the 2027 election. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique italienne en clair : république parlementaire, gouvernement Meloni, Chambre et Sénat, nouvelle loi électorale de 2026, référendum sur la justice, élections de 2027. Archè, une création Stoicism.",
+             "Italian politics explained: parliamentary republic, the Meloni government, Chamber and Senate, the new 2026 electoral law, the justice referendum, the 2027 election. Archè, a Stoicism creation."),
     "flag": ["#009246", "#f1f2f1", "#ce2b37"],
     "lead": ("Une république parlementaire au bicamérisme parfait : le gouvernement doit avoir la confiance des deux chambres. Giorgia Meloni dirige depuis 2022 une coalition de droite devenue en 2026 le gouvernement le plus long de l'histoire républicaine ; les prochaines élections doivent avoir lieu en 2027, avec une nouvelle loi électorale.",
              "A parliamentary republic with perfectly equal chambers: the government needs the confidence of both. Since 2022 Giorgia Meloni has led a right-wing coalition that in 2026 became the longest-serving government in the Republic's history; the next election is due in 2027, under a new electoral law."),

@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 IE = {
     "name": ("Irlande", "Ireland"),
     "date": D14,
-    "desc": ("La vie politique irlandaise en clair : république parlementaire, présidente Catherine Connolly, Taoiseach Micheál Martin, rotation avec Simon Harris, Dáil et Seanad, vote unique transférable, partis et enjeux. Archè, une création Nova Civic.",
-             "Irish politics explained: parliamentary republic, President Catherine Connolly, Taoiseach Micheál Martin, the rotation with Simon Harris, the Dáil and Seanad, the single transferable vote, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique irlandaise en clair : république parlementaire, présidente Catherine Connolly, Taoiseach Micheál Martin, rotation avec Simon Harris, Dáil et Seanad, vote unique transférable, partis et enjeux. Archè, une création Stoicism.",
+             "Irish politics explained: parliamentary republic, President Catherine Connolly, Taoiseach Micheál Martin, the rotation with Simon Harris, the Dáil and Seanad, the single transferable vote, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#169b62", "#f3efe6", "#ff883e"],
     "lead": ("Une république parlementaire dominée depuis un siècle par deux partis issus de la guerre civile, Fianna Fáil et Fine Gael, qui gouvernent désormais ensemble. Depuis janvier 2025, Micheál Martin est Taoiseach (chef du gouvernement) ; il doit céder la place à Simon Harris en novembre 2027. Sinn Féin mène l'opposition.",
              "A parliamentary republic dominated for a century by two parties born of the civil war, Fianna Fáil and Fine Gael, which now govern together. Since January 2025, Micheál Martin has been Taoiseach (head of government); he is due to hand over to Simon Harris in November 2027. Sinn Féin leads the opposition."),

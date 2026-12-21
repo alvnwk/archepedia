@@ -4,8 +4,8 @@ from common import D6, SECTIONS, ISSUES_I
 CH = {
     "name": ("Suisse", "Switzerland"),
     "date": ('12 décembre 2026', '12 December 2026'),
-    "desc": ("La vie politique suisse en clair : État fédéral, Conseil fédéral à sept, formule magique, démocratie directe, Conseil national et Conseil des États, élection du 9 décembre 2026, partis et enjeux. Archè, une création Nova Civic.",
-             "Swiss politics explained: federal state, the seven-member Federal Council, the magic formula, direct democracy, the National Council and the Council of States, the 9 December 2026 election, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique suisse en clair : État fédéral, Conseil fédéral à sept, formule magique, démocratie directe, Conseil national et Conseil des États, élection du 9 décembre 2026, partis et enjeux. Archè, une création Stoicism.",
+             "Swiss politics explained: federal state, the seven-member Federal Council, the magic formula, direct democracy, the National Council and the Council of States, the 9 December 2026 election, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#d52b1e", "#f3efe6", "#d52b1e"],
     "lead": ("Un État fédéral de 26 cantons sans chef d'État unique : le pays est dirigé par un collège de sept conseillers fédéraux issus des quatre grands partis, selon la « formule magique ». Les citoyens votent plusieurs fois par an sur des initiatives et des référendums. Le 9 décembre 2026, le Parlement élit le successeur de Guy Parmelin, président de la Confédération, qui quitte le gouvernement fin 2026.",
              "A federal state of 26 cantons with no single head of state: the country is run by a college of seven federal councillors from the four largest parties, under the “magic formula”. Citizens vote several times a year on initiatives and referendums. On 9 December 2026, parliament elects a successor to Guy Parmelin, President of the Confederation, who leaves the government at the end of 2026."),

@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 MK = {
     "name": ("Macédoine du Nord", "North Macedonia"),
     "date": D14,
-    "desc": ("La vie politique nord-macédonienne en clair : république parlementaire, présidente Gordana Siljanovska-Davkova, Premier ministre Hristijan Mickoski, Assemblée de 120 sièges, élections de 2024, partis, différends avec la Bulgarie et la Grèce. Archè, une création Nova Civic.",
-             "North Macedonian politics explained: parliamentary republic, President Gordana Siljanovska-Davkova, Prime Minister Hristijan Mickoski, the 120-seat Assembly, the 2024 elections, parties, disputes with Bulgaria and Greece. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique nord-macédonienne en clair : république parlementaire, présidente Gordana Siljanovska-Davkova, Premier ministre Hristijan Mickoski, Assemblée de 120 sièges, élections de 2024, partis, différends avec la Bulgarie et la Grèce. Archè, une création Stoicism.",
+             "North Macedonian politics explained: parliamentary republic, President Gordana Siljanovska-Davkova, Prime Minister Hristijan Mickoski, the 120-seat Assembly, the 2024 elections, parties, disputes with Bulgaria and Greece. Archè, a Stoicism creation."),
     "flag": ["#d20000", "#ffe600", "#d20000"],
     "lead": ("Candidate à l'Union européenne depuis 2005, la Macédoine du Nord a même changé de nom en 2019 pour lever le veto grec. Depuis 2024, la droite du VMRO-DPMNE gouverne avec des partis albanais, et refuse de modifier la Constitution pour y inscrire la minorité bulgare, condition posée par Sofia pour débloquer les négociations.",
              "An EU candidate since 2005, North Macedonia even changed its name in 2019 to lift Greece's veto. Since 2024, the right-wing VMRO-DPMNE has governed with Albanian parties, and refuses to amend the Constitution to include the Bulgarian minority, the condition set by Sofia to unblock negotiations."),

@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 BA = {
     "name": ("Bosnie-Herzégovine", "Bosnia and Herzegovina"),
     "date": D14,
-    "desc": ("La vie politique bosnienne en clair : un État fédéral né des accords de Dayton, présidence collégiale à trois membres, deux entités, Haut représentant, élections générales du 4 octobre 2026, partis et enjeux. Archè, une création Nova Civic.",
-             "Bosnian politics explained: a federal state born of the Dayton Agreement, a three-member collective presidency, two entities, the High Representative, the 4 October 2026 general election, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique bosnienne en clair : un État fédéral né des accords de Dayton, présidence collégiale à trois membres, deux entités, Haut représentant, élections générales du 4 octobre 2026, partis et enjeux. Archè, une création Stoicism.",
+             "Bosnian politics explained: a federal state born of the Dayton Agreement, a three-member collective presidency, two entities, the High Representative, the 4 October 2026 general election, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#002395", "#fecb00", "#f3efe6"],
     "lead": ("La Bosnie-Herzégovine a l'un des systèmes politiques les plus complexes du monde. Hérité des accords de paix de Dayton en 1995, il partage le pouvoir entre Bosniaques, Serbes et Croates, deux entités et dix cantons, sous la surveillance d'un Haut représentant international. Les élections générales du 4 octobre 2026 ont réélu deux des trois membres de la présidence collégiale.",
              "Bosnia and Herzegovina has one of the most complex political systems in the world. Inherited from the 1995 Dayton peace agreement, it shares power between Bosniaks, Serbs and Croats, two entities and ten cantons, under the supervision of an international High Representative. The general election of 4 October 2026 re-elected two of the three members of the collective presidency."),

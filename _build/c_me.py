@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 ME = {
     "name": ("Monténégro", "Montenegro"),
     "date": D14,
-    "desc": ("La vie politique monténégrine en clair : république parlementaire, président Jakov Milatović, Premier ministre Milojko Spajić, Parlement de 81 sièges, élections de 2023, partis et adhésion à l'UE. Archè, une création Nova Civic.",
-             "Montenegrin politics explained: parliamentary republic, President Jakov Milatović, Prime Minister Milojko Spajić, the 81-seat parliament, the 2023 election, parties and EU membership. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique monténégrine en clair : république parlementaire, président Jakov Milatović, Premier ministre Milojko Spajić, Parlement de 81 sièges, élections de 2023, partis et adhésion à l'UE. Archè, une création Stoicism.",
+             "Montenegrin politics explained: parliamentary republic, President Jakov Milatović, Prime Minister Milojko Spajić, the 81-seat parliament, the 2023 election, parties and EU membership. Archè, a Stoicism creation."),
     "flag": ["#c40308", "#d3ae3b", "#c40308"],
     "lead": ("Indépendant depuis 2006, le Monténégro est le pays le plus avancé dans les négociations d'adhésion à l'Union européenne. Après trente ans de domination du parti de Milo Đukanović, le mouvement Europe maintenant ! de Milojko Spajić a pris la tête d'une large coalition en 2023, allant des libéraux pro-européens aux partis pro-serbes.",
              "Independent since 2006, Montenegro is the country furthest ahead in EU accession talks. After thirty years of dominance by Milo Đukanović's party, Milojko Spajić's Europe Now! movement took the helm of a broad coalition in 2023, ranging from pro-European liberals to pro-Serbian parties."),

@@ -1,4 +1,4 @@
-/* Archè : hémicycles interactifs et utilitaires communs. Une création Nova Civic.
+/* Archè : hémicycles interactifs et utilitaires communs. Une création Stoicism.
    Arche.hemi(el, {groups:[[abrév, nom, sièges, couleur]], rows, members?, legend?}) dessine un hémicycle.
    - members : {abrév: [{n, l, p, url, sex, born, id}]}, dans l'ordre des sièges du groupe.
    - Renvoie un objet avec paint(mode, vote?) et highlight(fonction|null). */

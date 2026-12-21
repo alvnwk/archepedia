@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 MT = {
     "name": ("Malte", "Malta"),
     "date": D14,
-    "desc": ("La vie politique maltaise en clair : république parlementaire, Premier ministre Robert Abela, bipartisme travaillistes-nationalistes, Chambre des représentants, élections du 30 mai 2026, partis et enjeux. Archè, une création Nova Civic.",
-             "Maltese politics explained: parliamentary republic, Prime Minister Robert Abela, the Labour-Nationalist two-party system, the House of Representatives, the 30 May 2026 election, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique maltaise en clair : république parlementaire, Premier ministre Robert Abela, bipartisme travaillistes-nationalistes, Chambre des représentants, élections du 30 mai 2026, partis et enjeux. Archè, une création Stoicism.",
+             "Maltese politics explained: parliamentary republic, Prime Minister Robert Abela, the Labour-Nationalist two-party system, the House of Representatives, the 30 May 2026 election, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#f3efe6", "#f3efe6", "#cf142b"],
     "lead": ("Le plus petit État de l'Union européenne, et l'un des systèmes bipartisans les plus purs du monde : seuls les travaillistes et les nationalistes siègent au Parlement. Le 30 mai 2026, le Parti travailliste de Robert Abela a remporté un quatrième mandat consécutif, une première, avec 51,8 % des voix.",
              "The smallest state in the European Union, and one of the purest two-party systems in the world: only Labour and the Nationalists sit in parliament. On 30 May 2026, Robert Abela's Labour Party won a fourth consecutive term, a first, with 51.8% of the vote."),

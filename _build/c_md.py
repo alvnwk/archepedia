@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 MD = {
     "name": ("Moldavie", "Moldova"),
     "date": D14,
-    "desc": ("La vie politique moldave en clair : république parlementaire, présidente Maia Sandu, Premier ministre Vasile Tofan, majorité du PAS, Parlement de 101 sièges, élections de 2025, Transnistrie et adhésion à l'UE. Archè, une création Nova Civic.",
-             "Moldovan politics explained: parliamentary republic, President Maia Sandu, Prime Minister Vasile Tofan, the PAS majority, the 101-seat parliament, the 2025 election, Transnistria and EU membership. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique moldave en clair : république parlementaire, présidente Maia Sandu, Premier ministre Vasile Tofan, majorité du PAS, Parlement de 101 sièges, élections de 2025, Transnistrie et adhésion à l'UE. Archè, une création Stoicism.",
+             "Moldovan politics explained: parliamentary republic, President Maia Sandu, Prime Minister Vasile Tofan, the PAS majority, the 101-seat parliament, the 2025 election, Transnistria and EU membership. Archè, a Stoicism creation."),
     "flag": ["#0046ae", "#ffd200", "#cc092f"],
     "lead": ("Coincée entre la Roumanie et l'Ukraine, la Moldavie a choisi la voie européenne. Le Parti Action et Solidarité (PAS) de la présidente Maia Sandu a conservé sa majorité absolue aux législatives de septembre 2025. Depuis juillet 2026, le gouvernement est dirigé par l'homme d'affaires Vasile Tofan.",
              "Squeezed between Romania and Ukraine, Moldova has chosen the European path. President Maia Sandu's Party of Action and Solidarity (PAS) kept its absolute majority in the September 2025 election. Since July 2026, the government has been led by businessman Vasile Tofan."),

@@ -4,8 +4,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 
 NL = {
     "name": ("Pays-Bas", "Netherlands"),
-    "desc": ("La vie politique néerlandaise en clair : monarchie parlementaire, gouvernement minoritaire de Rob Jetten, Seconde et Première Chambre, partis, élections de 2025 et enjeux. Archè, une création Nova Civic.",
-             "Dutch politics explained: parliamentary monarchy, Rob Jetten's minority government, the House of Representatives and the Senate, parties, the 2025 election and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique néerlandaise en clair : monarchie parlementaire, gouvernement minoritaire de Rob Jetten, Seconde et Première Chambre, partis, élections de 2025 et enjeux. Archè, une création Stoicism.",
+             "Dutch politics explained: parliamentary monarchy, Rob Jetten's minority government, the House of Representatives and the Senate, parties, the 2025 election and issues. Archè, a Stoicism creation."),
     "flag": ["#ae1c28", "#f3efe6", "#21468b"],
     "lead": ("Une monarchie parlementaire où aucun parti n'approche jamais la majorité : les gouvernements naissent de longues négociations entre partis. Depuis février 2026, Rob Jetten (D66) dirige un gouvernement minoritaire avec le VVD et le CDA, qui ne dispose que de 66 sièges sur 150 et doit trouver des voix au cas par cas.",
              "A parliamentary monarchy where no party ever comes close to a majority: governments are born of long negotiations between parties. Since February 2026, Rob Jetten (D66) has led a minority government with the VVD and the CDA, which holds only 66 of 150 seats and must find votes case by case."),

@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 CZ = {
     "name": ("Tchéquie", "Czechia"),
     "date": D14,
-    "desc": ("La vie politique tchèque en clair : république parlementaire, président Petr Pavel, troisième gouvernement d'Andrej Babiš, Chambre des députés et Sénat, élections de 2025, partis et enjeux. Archè, une création Nova Civic.",
-             "Czech politics explained: parliamentary republic, President Petr Pavel, Andrej Babiš's third government, the Chamber of Deputies and the Senate, the 2025 election, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique tchèque en clair : république parlementaire, président Petr Pavel, troisième gouvernement d'Andrej Babiš, Chambre des députés et Sénat, élections de 2025, partis et enjeux. Archè, une création Stoicism.",
+             "Czech politics explained: parliamentary republic, President Petr Pavel, Andrej Babiš's third government, the Chamber of Deputies and the Senate, the 2025 election, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#f3efe6", "#d7141a", "#11457e"],
     "lead": ("Une république parlementaire où le président, élu au suffrage direct, nomme le gouvernement. Vainqueur des élections d'octobre 2025, le milliardaire populiste Andrej Babiš est revenu au pouvoir en décembre 2025 avec deux partis eurosceptiques, le SPD et les Automobilistes. Le président Petr Pavel, ancien général de l'OTAN, fait contrepoids.",
              "A parliamentary republic where the directly elected president appoints the government. After winning the October 2025 election, populist billionaire Andrej Babiš returned to power in December 2025 with two Eurosceptic parties, the SPD and the Motorists. President Petr Pavel, a former NATO general, acts as a counterweight."),

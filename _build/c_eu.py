@@ -3,8 +3,8 @@
 EU = {
     "name": ("Union européenne", "European Union"),
     "region": ("Institutions", "Institutions"),
-    "desc": ("L'Union européenne en clair : qui décide entre la Commission, le Conseil européen, le Conseil et le Parlement, qui les dirige, la composition du Parlement européen et les grands dossiers de 2027. Archè, une création Nova Civic.",
-             "The European Union explained: who decides between the Commission, the European Council, the Council and Parliament, who leads them, the make-up of the European Parliament and the big files for 2027. Archè, a Nova Civic creation."),
+    "desc": ("L'Union européenne en clair : qui décide entre la Commission, le Conseil européen, le Conseil et le Parlement, qui les dirige, la composition du Parlement européen et les grands dossiers de 2027. Archè, une création Stoicism.",
+             "The European Union explained: who decides between the Commission, the European Council, the Council and Parliament, who leads them, the make-up of the European Parliament and the big files for 2027. Archè, a Stoicism creation."),
     "flag": ["#003399", "#ffcc00", "#003399"],
     "lead": ("Ni un État ni une simple organisation internationale : 27 pays qui ont mis en commun une partie de leur souveraineté. Les lois européennes sont proposées par la Commission et adoptées ensemble par le Parlement, élu par les citoyens, et le Conseil, qui représente les gouvernements.",
              "Neither a state nor a mere international organisation: 27 countries that pool part of their sovereignty. EU laws are proposed by the Commission and adopted jointly by Parliament, elected by citizens, and the Council, representing governments."),

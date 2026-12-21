@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 FI = {
     "name": ("Finlande", "Finland"),
     "date": D14,
-    "desc": ("La vie politique finlandaise en clair : république parlementaire, président Alexander Stubb, gouvernement de Petteri Orpo, Eduskunta, élections d'avril 2027, partis et enjeux. Archè, une création Nova Civic.",
-             "Finnish politics explained: parliamentary republic, President Alexander Stubb, Petteri Orpo's government, the Eduskunta, the April 2027 election, parties and issues. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique finlandaise en clair : république parlementaire, président Alexander Stubb, gouvernement de Petteri Orpo, Eduskunta, élections d'avril 2027, partis et enjeux. Archè, une création Stoicism.",
+             "Finnish politics explained: parliamentary republic, President Alexander Stubb, Petteri Orpo's government, the Eduskunta, the April 2027 election, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#f3efe6", "#002f6c", "#f3efe6"],
     "lead": ("Une république parlementaire où le président, élu au suffrage direct, conduit la politique étrangère avec le gouvernement. Depuis 2023, le conservateur Petteri Orpo dirige une coalition de droite avec les Vrais Finlandais ; les prochaines élections législatives ont lieu le 18 avril 2027.",
              "A parliamentary republic where the directly elected president leads foreign policy together with the government. Since 2023, conservative Petteri Orpo has led a right-wing coalition with the Finns Party; the next general election is on 18 April 2027."),

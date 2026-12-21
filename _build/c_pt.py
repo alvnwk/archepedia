@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 PT = {
     "name": ("Portugal", "Portugal"),
     "date": D14,
-    "desc": ("La vie politique portugaise en clair : république semi-présidentielle, président António José Seguro, gouvernement minoritaire de Luís Montenegro, Assemblée de la République, montée de Chega. Archè, une création Nova Civic.",
-             "Portuguese politics explained: a semi-presidential republic, President António José Seguro, Luís Montenegro's minority government, the Assembly of the Republic, the rise of Chega. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique portugaise en clair : république semi-présidentielle, président António José Seguro, gouvernement minoritaire de Luís Montenegro, Assemblée de la République, montée de Chega. Archè, une création Stoicism.",
+             "Portuguese politics explained: a semi-presidential republic, President António José Seguro, Luís Montenegro's minority government, the Assembly of the Republic, the rise of Chega. Archè, a Stoicism creation."),
     "flag": ["#046a38", "#da291c"],
     "lead": ("Une république semi-présidentielle où le président, élu au suffrage direct, peut dissoudre le Parlement. Après trois élections législatives en trois ans, Luís Montenegro (PSD) dirige un gouvernement minoritaire de centre droit. Le socialiste António José Seguro est devenu président en mars 2026, après avoir battu au second tour André Ventura, chef du parti de droite radicale Chega, devenu deuxième force du Parlement.",
              "A semi-presidential republic where the directly elected president can dissolve Parliament. After three general elections in three years, Luís Montenegro (PSD) leads a centre-right minority government. Socialist António José Seguro became president in March 2026 after defeating André Ventura, leader of the radical-right Chega, now the second force in Parliament, in the runoff."),

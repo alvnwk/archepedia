@@ -102,7 +102,7 @@ UI = {
     "print_note": ("Version imprimée de archepedia.eu{u}, vérifiée le {d}. La vie politique change vite : consultez la version en ligne pour les dernières informations.",
                    "Printed from archepedia.eu{u}, checked on {d}. Politics moves fast: see the online version for the latest information."),
     "all": ("Tous les pays", "All countries"),
-    "ft": ("Archè, une création Nova Civic, le pôle droit et diplomatie de Nova Corporate.", "Archè, a Nova Civic creation, the law and diplomacy arm of Nova Corporate."),
+    "ft": ("Archè, une création Stoicism, le pôle droit et diplomatie de Nova Corporate.", "Archè, a Stoicism creation, the law and diplomacy arm of Nova Corporate."),
     "projects": ("Projets", "Ventures"), "home": ("Accueil", "Home"), "top": ("Haut de page", "Back to top"),
     "seats": ("sièges", "seats"),
     "maj": ("Majorité absolue : {n} sièges.", "Absolute majority: {n} seats."),
@@ -161,7 +161,7 @@ def head(r, title, desc, path, alt_path, og=None, ld=None):
 """
 
 
-PUBLISHER = {"@type": "Organization", "name": "Nova Civic · Nova Corporate", "url": NOVA, "email": "contact@archepedia.eu"}
+PUBLISHER = {"@type": "Organization", "name": "Stoicism · Nova Corporate", "url": NOVA, "email": "contact@archepedia.eu"}
 
 
 def jsonld(ld):
@@ -190,7 +190,7 @@ def header(r, crumbs_current, alt_path, here_label):
     olang = "en" if r.lang == "fr" else "fr"
     cur = f'\n    <a href="./" aria-current="page">{e(here_label)}</a>' if here_label else ""
     return f"""<header class="hd">
-  <a class="hd-brand" href="{home}" aria-label="{r.t(('Archè, accueil', 'Archè, home'))}">{ARCHE_MARK}<span>Archè <i>/ Nova Civic</i></span></a>
+  <a class="hd-brand" href="{home}" aria-label="{r.t(('Archè, accueil', 'Archè, home'))}">{ARCHE_MARK}<span>Archè <i>/ Stoicism</i></span></a>
   <nav class="hd-nav" aria-label="Archè">{cur}
     <a href="{alt_path}" class="lang" hreflang="{olang}" lang="{olang}" data-lang="{olang}">{other}</a>
 {menu_html(r)}
@@ -949,9 +949,9 @@ def home_page(lang):
     r = R(lang)
     path = "/fr/" if lang == "fr" else "/"
     alt = "/" if lang == "fr" else "/fr/"
-    title = r.t(("Archè : la vie politique de chaque pays, expliquée · Nova Civic", "Archè: every country's politics, explained · Nova Civic"))
-    desc = r.t(("Archè explique la vie politique de chaque pays : régime, institutions, partis, élections et enjeux, avec des sources officielles. Une création Nova Civic.",
-                "Archè explains each country's politics: system, institutions, parties, elections and issues, with official sources. A Nova Civic creation."))
+    title = r.t(("Archè : la vie politique de chaque pays, expliquée · Stoicism", "Archè: every country's politics, explained · Stoicism"))
+    desc = r.t(("Archè explique la vie politique de chaque pays : régime, institutions, partis, élections et enjeux, avec des sources officielles. Une création Stoicism.",
+                "Archè explains each country's politics: system, institutions, parties, elections and issues, with official sources. A Stoicism creation."))
     o = [head(r, title, desc, path, alt, ld=[
         {"@type": "WebSite", "@id": SITE + path + "#site", "name": "Archè", "alternateName": "Archepedia", "url": SITE + path, "description": desc, "inLanguage": lang, "publisher": PUBLISHER},
         {"@type": "Organization", "name": "Archè", "url": SITE + "/", "logo": SITE + "/img/favicon.svg", "parentOrganization": PUBLISHER, "email": "contact@archepedia.eu"}])]
@@ -983,7 +983,7 @@ def home_page(lang):
     feats = cards(r, C.HOME["features"])
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
-    <p class="logo"><span class="brand">{ARCHE_MARK}<b>Arch<em>è</em></b></span> {r.t(('une création Nova Civic', 'a Nova Civic creation'))}</p>
+    <p class="logo"><span class="brand">{ARCHE_MARK}<b>Arch<em>è</em></b></span> {r.t(('une création Stoicism', 'a Stoicism creation'))}</p>
     <h1 class="t">{r.t(('Comprendre qui gouverne, et comment.', 'Understand who governs, and how.'))}</h1>
     <p class="lead">{r.t(C.HOME['lead'])}</p>
     <p class="lead">{r.t(("Nous vérifions au moins une fois par semaine qu'aucune information ne soit dépassée. Pour savoir ce qui a changé, reportez-vous à la page des ", "We check at least once a week that no information is out of date. To see what has changed, look at the "))}<a href="{r.url('updates')}">{r.t(("dernières modifications", "latest changes"))}</a>{r.t((" ou au bandeau en haut de chaque fiche.", " page or the banner at the top of each profile."))}</p>
@@ -3147,7 +3147,7 @@ def _ext(href, txt):
     return f'<a href="{href}" target="_blank" rel="noopener">{txt}</a>'
 
 
-LEGAL_FACTS = {"editeur": [(("Dénomination", "Name"), ("Nova Corporate, pôle Nova Civic", "Nova Corporate, Nova Civic division")),
+LEGAL_FACTS = {"editeur": [(("Dénomination", "Name"), ("Nova Corporate, pôle Stoicism", "Nova Corporate, Stoicism division")),
                             (("Directeur de la publication", "Publication director"), ("Alvin Nowakowski", "Alvin Nowakowski")),
                             (("E-mail", "Email"), (MAIL_A, MAIL_A))],
                "hebergement": [(("Hébergeur", "Host"), ("GitHub, Inc. (GitHub Pages)", "GitHub, Inc. (GitHub Pages)")),
@@ -3170,8 +3170,8 @@ def legal_sections():
     nova = _ext("https://novacorporate.eu", "novacorporate.eu")
     return [
         ("editeur", ("Éditeur", "Publisher"), [
-            (f"Archè, consultable à l'adresse archepedia.eu, est un site d'information sur la vie politique des pays et des grandes organisations internationales. Il est édité par <b>Nova Corporate</b>, au sein de son pôle Nova Civic ({nova}).",
-             f"Archè, available at archepedia.eu, is an information site about the political life of countries and major international organisations. It is published by <b>Nova Corporate</b>, through its Nova Civic division ({nova})."),
+            (f"Archè, consultable à l'adresse archepedia.eu, est un site d'information sur la vie politique des pays et des grandes organisations internationales. Il est édité par <b>Nova Corporate</b>, au sein de son pôle Stoicism ({nova}).",
+             f"Archè, available at archepedia.eu, is an information site about the political life of countries and major international organisations. It is published by <b>Nova Corporate</b>, through its Stoicism division ({nova})."),
         ]),
         ("hebergement", ("Hébergement", "Hosting"), [
             (f"Le site est hébergé par GitHub, Inc., via le service GitHub Pages ({_ext('https://github.com', 'github.com')}).",

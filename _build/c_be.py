@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 BE = {
     "name": ("Belgique", "Belgium"),
     "date": D14,
-    "desc": ("La vie politique belge en clair : État fédéral, monarchie parlementaire, gouvernement De Wever (coalition Arizona), Chambre et Sénat, régions et communautés, partis flamands et francophones. Archè, une création Nova Civic.",
-             "Belgian politics explained: a federal state and parliamentary monarchy, the De Wever government (Arizona coalition), Chamber and Senate, regions and communities, Flemish and French-speaking parties. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique belge en clair : État fédéral, monarchie parlementaire, gouvernement De Wever (coalition Arizona), Chambre et Sénat, régions et communautés, partis flamands et francophones. Archè, une création Stoicism.",
+             "Belgian politics explained: a federal state and parliamentary monarchy, the De Wever government (Arizona coalition), Chamber and Senate, regions and communities, Flemish and French-speaking parties. Archè, a Stoicism creation."),
     "flag": ["#1a1a1a", "#fdda24", "#ef3340"],
     "lead": ("Une monarchie parlementaire devenue en 1993 un État fédéral, où presque tout se négocie entre Flamands et francophones. Il n'existe plus de grands partis nationaux : chaque communauté a les siens. Depuis février 2025, le nationaliste flamand Bart De Wever dirige une coalition de cinq partis surnommée « Arizona » ; faute d'accord sur le budget, son gouvernement a démissionné le 12 décembre 2026 et expédie les affaires courantes.",
              "A parliamentary monarchy that became a federal state in 1993, where almost everything is negotiated between Flemings and French speakers. There are no longer any large national parties: each community has its own. Since February 2025, Flemish nationalist Bart De Wever has led a five-party coalition nicknamed “Arizona”; unable to agree a budget, his government resigned on 12 December 2026 and now acts as caretaker."),

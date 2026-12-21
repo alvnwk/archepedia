@@ -5,8 +5,8 @@ D14 = ("14 décembre 2026", "14 December 2026")
 XK = {
     "name": ("Kosovo", "Kosovo"),
     "date": D14,
-    "desc": ("La vie politique du Kosovo en clair : république parlementaire, présidente Justina Shiroka Pula, Premier ministre Albin Kurti, Assemblée de 120 sièges, élections anticipées du 7 juin 2026, partis, minorités et relations avec la Serbie. Archè, une création Nova Civic.",
-             "Kosovo politics explained: parliamentary republic, President Justina Shiroka Pula, Prime Minister Albin Kurti, the 120-seat Assembly, the 7 June 2026 snap election, parties, minorities and relations with Serbia. Archè, a Nova Civic creation."),
+    "desc": ("La vie politique du Kosovo en clair : république parlementaire, présidente Justina Shiroka Pula, Premier ministre Albin Kurti, Assemblée de 120 sièges, élections anticipées du 7 juin 2026, partis, minorités et relations avec la Serbie. Archè, une création Stoicism.",
+             "Kosovo politics explained: parliamentary republic, President Justina Shiroka Pula, Prime Minister Albin Kurti, the 120-seat Assembly, the 7 June 2026 snap election, parties, minorities and relations with Serbia. Archè, a Stoicism creation."),
     "flag": ["#244aa5", "#d0a650", "#f3efe6"],
     "lead": ("Le Kosovo a proclamé son indépendance de la Serbie en 2008. Une centaine de pays le reconnaissent, mais ni la Serbie, ni la Russie, ni la Chine, ni cinq pays de l'Union européenne. Après plus d'un an de blocage institutionnel, le Vetëvendosje d'Albin Kurti a remporté les élections anticipées de juin 2026 avec 47 % des voix, et une nouvelle présidente a été élue en octobre.",
              "Kosovo declared independence from Serbia in 2008. Around a hundred countries recognise it, but not Serbia, Russia, China or five EU member states. After more than a year of institutional deadlock, Albin Kurti's Vetëvendosje won the June 2026 snap election with 47% of the vote, and a new president was elected in October."),
