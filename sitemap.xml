@@ -89,7 +89,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/mandats-d-arret/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/arrest-warrants/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/arrest-warrants/"/>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/articles/eu-budget-2028-2034/</loc>
@@ -239,6 +239,13 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/brics/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/brics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/brics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/brics/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/brunei/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/brunei/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/brunei/"/>
@@ -288,6 +295,13 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/caricom/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/caricom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/caricom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/caricom/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/chile/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/chili/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/chile/"/>
@@ -309,11 +323,18 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/commonwealth/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/commonwealth/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/commonwealth/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/commonwealth/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/compare/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/comparer/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/compare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/compare/"/>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/congo/</loc>
@@ -461,6 +482,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/drc/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/drc/"/>
     <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/east-african-community/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/communaute-afrique-est/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/east-african-community/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/east-african-community/"/>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/east-timor/</loc>
@@ -827,6 +855,13 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/brics/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/brics/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/brics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/brics/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/brunei/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/brunei/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/brunei/"/>
@@ -876,11 +911,25 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/caricom/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/caricom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/caricom/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/caricom/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/cartes/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cartes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/maps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/maps/"/>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/ccg/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/ccg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/gcc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/gcc/"/>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/cedeao/about/</loc>
@@ -939,18 +988,32 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/commonwealth/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/commonwealth/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/commonwealth/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/commonwealth/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/communaute-afrique-est/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/communaute-afrique-est/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/east-african-community/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/east-african-community/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/comparer/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/comparer/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/compare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/compare/"/>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/comprendre/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/comprendre/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/understand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/understand/"/>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/congo/</loc>
@@ -1139,7 +1202,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/dirigeants-du-monde/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-leaders/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-leaders/"/>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/dominique/</loc>
@@ -1223,6 +1286,13 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/france/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/france/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/france/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/francophonie/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/francophonie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/francophonie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/francophonie/"/>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
@@ -1531,7 +1601,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/mandats-d-arret/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/arrest-warrants/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/arrest-warrants/"/>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/maroc/</loc>
@@ -1580,7 +1650,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/modifications/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/updates/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/updates/"/>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/moldavie/</loc>
@@ -1660,6 +1730,20 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/ocs/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/ocs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/sco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/sco/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/oea/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/oea/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/oas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/oas/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/oman/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/oman/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/oman/"/>
@@ -1686,6 +1770,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/united-nations/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/united-nations/"/>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/opep/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/opep/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/opec/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/opec/"/>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/osce/</loc>
@@ -1986,7 +2077,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/prochaines-elections/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/upcoming-elections/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/upcoming-elections/"/>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/prochaines-elections/indonesie/</loc>
@@ -2360,6 +2451,13 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/fr/sadc/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/sadc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/sadc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/sadc/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/fr/sahara-occidental/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/sahara-occidental/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/western-sahara/"/>
@@ -2696,6 +2794,13 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/francophonie/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/francophonie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/francophonie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/francophonie/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/g20/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/g20/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/g20/"/>
@@ -2708,6 +2813,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/g7/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/g7/"/>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/gcc/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/ccg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/gcc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/gcc/"/>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/georgia/</loc>
@@ -3036,7 +3148,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/cartes/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/maps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/maps/"/>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/mercosur/about/</loc>
@@ -3186,6 +3298,13 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/oas/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/oea/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/oas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/oas/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/oecd/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/ocde/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/oecd/"/>
@@ -3198,6 +3317,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/oman/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/oman/"/>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/opec/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/opep/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/opec/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/opec/"/>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/osce/</loc>
@@ -3298,6 +3424,13 @@
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/sadc/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/sadc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/sadc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/sadc/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/saint-lucia/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/sainte-lucie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/saint-lucia/"/>
@@ -3317,6 +3450,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/saudi-arabia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/saudi-arabia/"/>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/sco/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/ocs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/sco/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/sco/"/>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/senegal/</loc>
@@ -3498,7 +3638,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/comprendre/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/understand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/understand/"/>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/united-arab-emirates/</loc>
@@ -3743,7 +3883,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/prochaines-elections/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/upcoming-elections/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/upcoming-elections/"/>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/upcoming-elections/indonesia/</loc>
@@ -4051,7 +4191,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/modifications/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/updates/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/updates/"/>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/uruguay/</loc>
@@ -4198,7 +4338,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/dirigeants-du-monde/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/world-leaders/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/world-leaders/"/>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/wto/</loc>
