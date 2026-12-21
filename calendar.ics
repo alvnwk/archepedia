@@ -270,6 +270,18 @@ URL:https://archepedia.eu/guatemala/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:668bc7bbfe6a5ca5ee4d89b9cae541e6@archepedia.eu
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Sri Lanka: Guest of honour in India
+DESCRIPTION:President Dissanayake is invited as chief guest at India's Repu
+ blic Day in New Delhi.\n\nSource and context: https://archepedia.eu/sri-la
+ nka/#agenda
+URL:https://archepedia.eu/sri-lanka/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ae97f3bdf0bccdd0864d5b23f9d03c1f@archepedia.eu
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270127
@@ -491,6 +503,18 @@ DESCRIPTION:Xavier Espot\, limited to two terms\, cannot run again as head
  of government.\n\nSource and context: https://archepedia.eu/andorra/#agend
  a
 URL:https://archepedia.eu/andorra/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea48369e9910f479df8ddc95bf7ec11b@archepedia.eu
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Cambodia: Commune elections
+DESCRIPTION:Election of the 1\,652 commune chiefs and councils\, who will t
+ hen elect senators\; the first vote since the conflict with Thailand.\n\nS
+ ource and context: https://archepedia.eu/cambodia/#agenda
+URL:https://archepedia.eu/cambodia/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

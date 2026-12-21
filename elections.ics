@@ -186,6 +186,18 @@ URL:https://archepedia.eu/andorra/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ea48369e9910f479df8ddc95bf7ec11b@archepedia.eu
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Cambodia: Commune elections
+DESCRIPTION:Election of the 1\,652 commune chiefs and councils\, who will t
+ hen elect senators\; the first vote since the conflict with Thailand.\n\nS
+ ource and context: https://archepedia.eu/cambodia/#agenda
+URL:https://archepedia.eu/cambodia/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:9a2c1f0d1bb38589b9fd0aa58d6816c0@archepedia.eu
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270627

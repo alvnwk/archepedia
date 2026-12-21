@@ -278,6 +278,18 @@ URL:https://archepedia.eu/fr/guatemala/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:626b88bf60b756b15a7fb8436a6a0edd@archepedia.eu
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Sri Lanka : Invité d'honneur en Inde
+DESCRIPTION:Le président Dissanayake est invité comme hôte principal de 
+ la fête de la République indienne à New Delhi.\n\nSource et contexte : 
+ https://archepedia.eu/fr/sri-lanka/#agenda
+URL:https://archepedia.eu/fr/sri-lanka/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:48c1d2a9f794ad4997461f553c43c77e@archepedia.eu
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270127
@@ -504,6 +516,19 @@ DESCRIPTION:Xavier Espot\, limité à deux mandats\, ne peut pas se représ
  enter comme chef du gouvernement.\n\nSource et contexte : https://archeped
  ia.eu/fr/andorre/#agenda
 URL:https://archepedia.eu/fr/andorre/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbc6323b513d41b7fea38a6595de636c@archepedia.eu
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Cambodge : Élections communales
+DESCRIPTION:Élection des 1 652 chefs de commune et conseils communaux\, qu
+ i éliront ensuite les sénateurs \; premier scrutin depuis le conflit ave
+ c la Thaïlande.\n\nSource et contexte : https://archepedia.eu/fr/cambodge
+ /#agenda
+URL:https://archepedia.eu/fr/cambodge/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

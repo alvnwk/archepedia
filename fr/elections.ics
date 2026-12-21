@@ -189,6 +189,19 @@ URL:https://archepedia.eu/fr/andorre/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dbc6323b513d41b7fea38a6595de636c@archepedia.eu
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Cambodge : Élections communales
+DESCRIPTION:Élection des 1 652 chefs de commune et conseils communaux\, qu
+ i éliront ensuite les sénateurs \; premier scrutin depuis le conflit ave
+ c la Thaïlande.\n\nSource et contexte : https://archepedia.eu/fr/cambodge
+ /#agenda
+URL:https://archepedia.eu/fr/cambodge/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:0452d276e8e5a517feae6b76368b6572@archepedia.eu
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270627
