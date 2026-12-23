@@ -32,6 +32,19 @@ URL:https://archepedia.eu/fr/espagne/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:767cb59655fdcadb9ac0d9657979d6a0@archepedia.eu
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Organisation des Nations unies : L'Assemblée générale se prononc
+ e sur l'intérim
+DESCRIPTION:Saisie de la recommandation du Conseil de sécurité\, l'Assemb
+ lée devait en débattre le 22 décembre et voter au plus tard le 24\, sel
+ on PassBlue.\n\nSource et contexte : https://archepedia.eu/fr/onu/#agenda
+URL:https://archepedia.eu/fr/onu/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:6be3fd3ff8556f37a3c5b421302923c2@archepedia.eu
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261225
@@ -161,6 +174,20 @@ DESCRIPTION:Le pays qui préside fixe les priorités\, invite qui il veut e
  t accueille le sommet des dirigeants.\n\nSource et contexte : https://arch
  epedia.eu/fr/g7/#agenda
 URL:https://archepedia.eu/fr/g7/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d21e026f45a628304e778ff925655864@archepedia.eu
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Organisation des Nations unies : Catherine Pollard\, Secrétaire g
+ énérale intérimaire
+DESCRIPTION:Si l'Assemblée l'approuve\, la Guyanienne assure l'intérim pe
+ ndant deux mois. La résolution du Conseil prévoit qu'elle ne pourra pas 
+ devenir Secrétaire générale.\n\nSource et contexte : https://archepedia
+ .eu/fr/onu/#agenda
+URL:https://archepedia.eu/fr/onu/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -306,11 +333,11 @@ DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Cour internationale de justice : Renouvellement d'un tiers de la Co
  ur
-DESCRIPTION:Les mandats de cinq juges expirent le 5 février 2027 \; leurs 
- successeurs\, élus par l'Assemblée générale et le Conseil de sécurit
- é\, entrent en fonction le lendemain. Les juges élisent ensuite leur pr
- ésident.\n\nSource et contexte : https://archepedia.eu/fr/cour-internatio
- nale-de-justice/#agenda
+DESCRIPTION:Dapo Akande (Royaume-Uni)\, François Alabrune (France) et Rena
+  Lee (Singapour) remplacent Ronny Abraham\, Dalveer Bhandari et Leonardo B
+ rant \; Mahmoud Hmoud et Phoebe Okowa entament un nouveau mandat. Les juge
+ s élisent ensuite leur président.\n\nSource et contexte : https://archep
+ edia.eu/fr/cour-internationale-de-justice/#agenda
 URL:https://archepedia.eu/fr/cour-internationale-de-justice/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -323,6 +350,20 @@ SUMMARY:Nigeria : Élections des gouverneurs et des assemblées d'État
 DESCRIPTION:Dans la plupart des 36 États.\n\nSource et contexte : https://
  archepedia.eu/fr/nigeria/#agenda
 URL:https://archepedia.eu/fr/nigeria/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70b4fc14a33c5e829996491b700a9b13@archepedia.eu
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Organisation des Nations unies : Cinq juges entrent à la Cour inte
+ rnationale de justice
+DESCRIPTION:Élus le 3 novembre 2026 pour neuf ans : Dapo Akande (Royaume-U
+ ni)\, François Alabrune (France)\, Rena Lee (Singapour)\, et les sortants
+  Mahmoud Hmoud (Jordanie) et Phoebe Okowa (Kenya).\n\nSource et contexte :
+  https://archepedia.eu/fr/onu/#agenda
+URL:https://archepedia.eu/fr/onu/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -349,6 +390,19 @@ DESCRIPTION:Date retenue par la feuille de route signée en juin 2026 par l
  les et sur un gouvernement unifié.\n\nSource et contexte : https://archep
  edia.eu/fr/libye/#agenda
 URL:https://archepedia.eu/fr/libye/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c2f8ae8f0cda03e96b6cb547fff6b231@archepedia.eu
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Organisation des Nations unies : Fin de l'intérim prévu
+DESCRIPTION:D'ici là\, le Conseil de sécurité doit s'accorder sur un Sec
+ rétaire général. Les sept candidatures restent valables en 2027\, et d'
+ autres noms circulent.\n\nSource et contexte : https://archepedia.eu/fr/on
+ u/#agenda
+URL:https://archepedia.eu/fr/onu/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

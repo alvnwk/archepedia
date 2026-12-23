@@ -1,8 +1,8 @@
-"""Archè · Cour internationale de justice / International Court of Justice. Vérifié le 12 décembre 2026."""
+"""Archè · Cour internationale de justice / International Court of Justice. Vérifié le 23 décembre 2026."""
 from common import ISSUES_I
 from c_un import ORG, AF, AP, EE, LA, WE
 
-D12 = ("12 décembre 2026", "12 December 2026")
+D12 = ("23 décembre 2026", "23 December 2026")
 
 ICJ = {
     "name": ("Cour internationale de justice", "International Court of Justice"),
@@ -29,16 +29,17 @@ ICJ = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("6 février 2027", "6 February 2027"), "h": ("Renouvellement d'un tiers de la Cour", "A third of the Court renewed"), "p": ("Les mandats de cinq juges expirent le 5 février 2027 ; leurs successeurs, élus par l'Assemblée générale et le Conseil de sécurité, entrent en fonction le lendemain. Les juges élisent ensuite leur président.", "Five judges' terms expire on 5 February 2027; their successors, elected by the General Assembly and the Security Council, take office the next day. The judges then elect their President.")},
+            {"d": ("6 février 2027", "6 February 2027"), "h": ("Renouvellement d'un tiers de la Cour", "A third of the Court renewed"), "p": ("Dapo Akande (Royaume-Uni), François Alabrune (France) et Rena Lee (Singapour) remplacent Ronny Abraham, Dalveer Bhandari et Leonardo Brant ; Mahmoud Hmoud et Phoebe Okowa entament un nouveau mandat. Les juges élisent ensuite leur président.", "Dapo Akande (United Kingdom), François Alabrune (France) and Rena Lee (Singapore) replace Ronny Abraham, Dalveer Bhandari and Leonardo Brant; Mahmoud Hmoud and Phoebe Okowa begin a new term. The judges then elect their President.")},
         ],
-        "next_src": [("CIJ, membres de la Cour", "https://www.icj-cij.org/current-members")],
+        "next_src": [("CIJ, membres de la Cour", "https://www.icj-cij.org/current-members"), ("Wikipédia, élection à la CIJ 2026", "https://en.wikipedia.org/wiki/2026_International_Court_of_Justice_judges_election")],
         "news": [
             {"d": ("19 novembre 2026", "19 November 2026"), "h": ("Le Myanmar responsable d'un génocide", "Myanmar responsible for genocide"), "p": ("Par 9 voix contre 6, la Cour juge que les opérations de l'armée birmane de 2017 contre les Rohingyas constituaient un génocide. Elle ordonne au Myanmar de punir les responsables, d'organiser restitution et réparations.", "By 9 votes to 6, the Court finds that the Myanmar army's 2017 operations against the Rohingya amounted to genocide. It orders Myanmar to punish those responsible and to provide restitution and reparations."), "hot": True},
+            {"d": ("3 novembre 2026", "3 November 2026"), "h": ("Cinq juges élus", "Five judges elected"), "p": ("Après trois tours à l'Assemblée générale et au Conseil de sécurité, Dapo Akande, François Alabrune, Mahmoud Hmoud, Rena Lee et Phoebe Okowa sont élus pour neuf ans. Le Royaume-Uni retrouve un juge ; l'Inde et le Brésil perdent le leur.", "After three rounds in the General Assembly and the Security Council, Dapo Akande, François Alabrune, Mahmoud Hmoud, Rena Lee and Phoebe Okowa are elected for nine years. The United Kingdom regains a judge; India and Brazil lose theirs.")},
             {"d": ("21 mai 2026", "21 May 2026"), "h": ("Avis sur le droit de grève", "Opinion on the right to strike"), "p": ("À la demande de l'Organisation internationale du travail, la Cour estime que le droit de grève est protégé par la convention n° 87.", "At the request of the International Labour Organization, the Court finds that the right to strike is protected by Convention No. 87.")},
             {"d": ("22 octobre 2025", "22 October 2025"), "h": ("Avis sur les obligations d'Israël envers l'ONU", "Opinion on Israel's obligations towards the UN"), "p": ("La Cour rappelle qu'Israël, puissance occupante, doit faciliter l'aide humanitaire des Nations unies, dont l'UNRWA, dans les territoires palestiniens.", "The Court recalls that Israel, as occupying power, must facilitate UN humanitarian aid, including UNRWA, in the Palestinian territories.")},
             {"d": ("23 juillet 2025", "23 July 2025"), "h": ("Avis historique sur le climat", "Landmark climate opinion"), "p": ("À l'unanimité, la Cour juge que les États ont l'obligation juridique de protéger le système climatique ; y manquer peut engager leur responsabilité.", "Unanimously, the Court finds that states have a legal obligation to protect the climate system; failing to do so can engage their responsibility.")},
         ],
-        "src": [("ONU Info, arrêt Myanmar", "https://media.un.org/unifeed/en/asset/d369/d3691296"), ("Wikipédia, affaire du génocide des Rohingyas", "https://en.wikipedia.org/wiki/Rohingya_genocide_case"), ("CIJ, communiqué du 21 mai 2026", "https://www.icj-cij.org/sites/default/files/case-related/191/191-20260521-pre-01-00-en.pdf")],
+        "src": [("Wikipédia, élection à la CIJ 2026", "https://en.wikipedia.org/wiki/2026_International_Court_of_Justice_judges_election"), ("ONU Info, arrêt Myanmar", "https://media.un.org/unifeed/en/asset/d369/d3691296"), ("Wikipédia, affaire du génocide des Rohingyas", "https://en.wikipedia.org/wiki/Rohingya_genocide_case"), ("CIJ, communiqué du 21 mai 2026", "https://www.icj-cij.org/sites/default/files/case-related/191/191-20260521-pre-01-00-en.pdf")],
     },
     "regime": {
         "intro": ("Une cour d'États, au cœur de la Charte des Nations unies, mais qui ne peut juger que les pays qui ont accepté sa compétence.", "A court of states, at the heart of the UN Charter, but one that can only try countries that have accepted its jurisdiction."),
@@ -54,7 +55,7 @@ ICJ = {
         "src": [("Statut de la CIJ", "https://www.icj-cij.org/fr/statut"), ("CIJ, la Cour", "https://www.icj-cij.org/fr/la-cour")],
     },
     "gov": {
-        "intro": ("Les responsables de la Cour au 12 décembre 2026.", "The Court's leaders on 12 December 2026."),
+        "intro": ("Les responsables de la Cour au 23 décembre 2026. La composition change le 6 février 2027.", "The Court's leaders on 23 December 2026. Membership changes on 6 February 2027."),
         "people": [
             {"role": ("Président de la Cour", "President of the Court"), "name": "Iwasawa Yuji", "photo": "Yuji Iwasawa",
              "text": ("Professeur de droit international à Tokyo, ancien président du Comité des droits de l'homme de l'ONU, juge depuis 2018. Élu président après le départ de Nawaf Salam, devenu Premier ministre du Liban.", "Professor of international law in Tokyo, former chair of the UN Human Rights Committee, a judge since 2018. Elected President after Nawaf Salam left to become Prime Minister of Lebanon."),
@@ -104,6 +105,8 @@ ICJ = {
         "list": [
             {"k": ("Tous les trois ans", "Every three years"), "h": ("Cinq sièges renouvelés", "Five seats renewed"), "p": ("Un candidat doit obtenir la majorité absolue à la fois à l'Assemblée générale et au Conseil de sécurité, sans veto. Les tours se répètent jusqu'à ce que les deux organes s'accordent.", "A candidate needs an absolute majority in both the General Assembly and the Security Council, with no veto. Rounds are repeated until both organs agree."),
              "src": [("Statut de la CIJ, articles 4 à 12", "https://www.icj-cij.org/fr/statut")]},
+            {"k": ("Élection du 3 novembre 2026", "Election of 3 November 2026"), "h": ("Trois tours de scrutin", "Three rounds of voting"), "p": ("Dapo Akande (Royaume-Uni), François Alabrune (France), Mahmoud Hmoud (Jordanie), Rena Lee (Singapour) et Phoebe Okowa (Kenya) sont élus, pour un mandat à partir du 6 février 2027. Le groupe occidental retrouve un cinquième siège, au détriment de l'Amérique latine.", "Dapo Akande (United Kingdom), François Alabrune (France), Mahmoud Hmoud (Jordan), Rena Lee (Singapore) and Phoebe Okowa (Kenya) are elected, for a term from 6 February 2027. The Western group regains a fifth seat, at the expense of Latin America."),
+             "src": [("Wikipédia, élection à la CIJ 2026", "https://en.wikipedia.org/wiki/2026_International_Court_of_Justice_judges_election")]},
             {"k": ("Sièges vacants", "Vacancies"), "h": ("Élections partielles", "By-elections"), "p": ("Un juge qui part est remplacé pour la fin de son mandat : ce fut le cas en 2025 après le départ de Nawaf Salam, remplacé par Mahmoud Hmoud.", "A departing judge is replaced for the rest of the term: this happened in 2025 after Nawaf Salam left, replaced by Mahmoud Hmoud."),
              "src": [("CIJ, membres actuels", "https://www.icj-cij.org/current-members")]},
         ],
@@ -133,7 +136,7 @@ ICJ = {
         ("2007", ("Bosnie c. Serbie : Srebrenica qualifié de génocide, la Serbie jugée coupable de ne pas l'avoir empêché.", "Bosnia v. Serbia: Srebrenica ruled a genocide, Serbia found to have failed to prevent it.")),
         ("2024", ("Avis sur l'occupation israélienne ; mesures dans Afrique du Sud c. Israël.", "Opinion on the Israeli occupation; measures in South Africa v. Israel.")),
         ("2025", ("Avis historique sur le climat.", "Landmark climate opinion.")),
-        ("2026", ("Le Myanmar reconnu responsable d'un génocide.", "Myanmar found responsible for genocide.")),
+        ("2026", ("Le Myanmar reconnu responsable d'un génocide ; cinq juges élus, dont un Britannique.", "Myanmar found responsible for genocide; five judges elected, including a Briton.")),
     ],
     "lexicon": [
         (("Arrêt", "Judgment"), ("Décision définitive et obligatoire dans une affaire entre États.", "A final, binding decision in a case between states.")),
@@ -146,6 +149,7 @@ ICJ = {
         (("Cour internationale de justice, site officiel", "International Court of Justice, official site"), "https://www.icj-cij.org/fr"),
         (("Statut de la Cour", "Statute of the Court"), "https://www.icj-cij.org/fr/statut"),
         (("CIJ, membres actuels", "ICJ, current members"), "https://www.icj-cij.org/current-members"),
+        (("Wikipédia : élection à la CIJ 2026", "Wikipedia: 2026 ICJ election"), "https://en.wikipedia.org/wiki/2026_International_Court_of_Justice_judges_election"),
         (("Wikipédia : affaire du génocide des Rohingyas", "Wikipedia: Rohingya genocide case"), "https://en.wikipedia.org/wiki/Rohingya_genocide_case"),
         (("Just Security, Gambie c. Myanmar", "Just Security, The Gambia v. Myanmar"), "https://justsecurity.org/166036/collection-gambia-myanmar-icj"),
     ],

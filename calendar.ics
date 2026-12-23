@@ -32,6 +32,19 @@ URL:https://archepedia.eu/spain/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:018092606df6730140379924d86f5dd9@archepedia.eu
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:United Nations: The General Assembly decides on the caretaker
+DESCRIPTION:Seized of the Security Council's recommendation\, the Assembly 
+ was due to debate it on 22 December and vote by the 24th at the latest\, a
+ ccording to PassBlue.\n\nSource and context: https://archepedia.eu/united-
+ nations/#agenda
+URL:https://archepedia.eu/united-nations/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:13e296646dbdd2b89e5a262badb185aa@archepedia.eu
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261225
@@ -184,6 +197,19 @@ URL:https://archepedia.eu/switzerland/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a16c3d3bab039cb75a86fb85ece91ebe@archepedia.eu
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:United Nations: Catherine Pollard\, caretaker Secretary-General
+DESCRIPTION:If the Assembly approves\, the Guyanese official serves as care
+ taker for two months. The Council's resolution provides that she cannot be
+ come Secretary-General.\n\nSource and context: https://archepedia.eu/unite
+ d-nations/#agenda
+URL:https://archepedia.eu/united-nations/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:206caed03be94742e20aef86c910d5c5@archepedia.eu
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -298,10 +324,11 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:International Court of Justice: A third of the Court renewed
-DESCRIPTION:Five judges' terms expire on 5 February 2027\; their successors
- \, elected by the General Assembly and the Security Council\, take office 
- the next day. The judges then elect their President.\n\nSource and context
- : https://archepedia.eu/international-court-of-justice/#agenda
+DESCRIPTION:Dapo Akande (United Kingdom)\, François Alabrune (France) and 
+ Rena Lee (Singapore) replace Ronny Abraham\, Dalveer Bhandari and Leonardo
+  Brant\; Mahmoud Hmoud and Phoebe Okowa begin a new term. The judges then 
+ elect their President.\n\nSource and context: https://archepedia.eu/intern
+ ational-court-of-justice/#agenda
 URL:https://archepedia.eu/international-court-of-justice/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -314,6 +341,19 @@ SUMMARY:Nigeria: Governorship and state assembly elections
 DESCRIPTION:In most of the 36 states.\n\nSource and context: https://archep
  edia.eu/nigeria/#agenda
 URL:https://archepedia.eu/nigeria/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c8d40b2b010926e5f37947b1c4b217cb@archepedia.eu
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:United Nations: Five judges join the International Court of Justice
+DESCRIPTION:Elected on 3 November 2026 for nine years: Dapo Akande (United 
+ Kingdom)\, François Alabrune (France)\, Rena Lee (Singapore)\, and the in
+ cumbents Mahmoud Hmoud (Jordan) and Phoebe Okowa (Kenya).\n\nSource and co
+ ntext: https://archepedia.eu/united-nations/#agenda
+URL:https://archepedia.eu/united-nations/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -352,6 +392,18 @@ DESCRIPTION:A single round since the 2025 reform\; the current presidential
   term ends on 1 June 2027 instead of 2029. The winner will serve until 203
  3.\n\nSource and context: https://archepedia.eu/el-salvador/#agenda
 URL:https://archepedia.eu/el-salvador/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b30fc96f730d4ae16ff6f9034f11a23@archepedia.eu
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:United Nations: Planned end of the caretaker period
+DESCRIPTION:By then\, the Security Council must agree on a Secretary-Genera
+ l. The seven nominations remain valid in 2027\, and other names are circul
+ ating.\n\nSource and context: https://archepedia.eu/united-nations/#agenda
+URL:https://archepedia.eu/united-nations/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
