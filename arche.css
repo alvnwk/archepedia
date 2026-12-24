@@ -1010,3 +1010,4 @@ html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){anim
 .ca-grid figcaption span{display:block}
 .ca-grid figcaption[data-c=both] b{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:6px 0 0}
 .ca-grid figcaption[data-c=both] b:first-child{margin-top:0}
+.ca-go{display:inline-block;margin-top:6px;font-size:13.5px;font-weight:600;color:var(--gold);text-underline-offset:3px}

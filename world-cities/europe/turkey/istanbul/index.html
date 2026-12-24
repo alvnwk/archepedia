@@ -78,7 +78,7 @@ function card(c){return '<b>'+c.n+' · '+n(c.a)+' km²</b>'+(c.s?'<small>'+c.s+'
 function times(x){return (x<10?x.toFixed(1):Math.round(x).toString()).replace('.',fr?',':'.')}
 function cmp(a,b,word){var k=a/b;if(k<1.1&&k>1/1.1)return null;return k>=1?[A.n,times(k)]:[B.n,times(1/k)]}
 b.querySelector('[data-c=me]').innerHTML=card(A);
-b.querySelector('[data-c=other]').innerHTML=card(B);
+b.querySelector('[data-c=other]').innerHTML=card(B)+'<a class="ca-go" href="'+B.u+'">'+(fr?'Lire la page '+(/^Le /.test(B.n)?'du '+B.n.slice(3):/^[AEIOUÉÈÊ]/.test(B.n)?'d\''+B.n:'de '+B.n):'Read the page on '+B.n)+'</a>';
 var L1=cmp(A.a,B.a),L2=A.p&&B.p?cmp(A.p,B.p):0,L3=A.p&&B.p?cmp(A.p/A.a,B.p/B.a):0,h=[],t;
 t=L1?(fr?L1[0]+' est environ '+L1[1]+' fois plus étendue.':L1[0]+' covers about '+L1[1]+' times the area.'):(fr?'Superficies comparables.':'Similar areas.');
 h.push('<b>'+(fr?'Superficie':'Area')+'</b><span>'+t+'</span>');

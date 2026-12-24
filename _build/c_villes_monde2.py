@@ -624,7 +624,18 @@ MORE2 = [
 ]
 
 # Photos : ajoutées quand c_villes_photos.PH et _PHOTOS2 les connaissent.
-_PHOTOS2 = {}
+_PHOTOS2 = {
+    'berlin': (('Berlin vue depuis la colonne de la Victoire (2012)', 'Berlin seen from the Victory Column (2012)'), 'Thomas Wolf, www.foto-tw.de', 'CC BY-SA 3.0'),
+    'moscou': (('La place Rouge et la cathédrale Saint-Basile', "Red Square and St Basil's Cathedral"), 'U.S. Department of State', ('domaine public', 'public domain')),
+    'washington': (('Vue aérienne de la Maison-Blanche et du centre', 'Aerial view of the White House and downtown'), 'Carol M. Highsmith', ('domaine public', 'public domain')),
+    'mexico': (('Mexico vue du ciel (2018)', 'Mexico City from the air (2018)'), 'Gobierno CDMX', ('domaine public (CC0)', 'public domain (CC0)')),
+    'buenos-aires': (('La place du Congrès vue du ciel (2025)', 'Congress Square from the air (2025)'), 'ProtoplasmaKid', 'CC BY-SA 4.0'),
+    'delhi': (('Les remparts du Fort-Rouge (2016)', 'The walls of the Red Fort (2016)'), 'A.Savin', 'Licence Art Libre'),
+    'seoul': (('Le palais Deoksugung en automne (2017)', 'Deoksugung Palace in autumn (2017)'), '라성민', 'CC BY-SA 3.0'),
+    'teheran': (('Le nord de Téhéran vu de la tour Milad', 'North Tehran seen from Milad Tower'), 'Amir Pashaei', 'CC BY-SA 4.0'),
+    'kinshasa': (("Kinshasa vue d'un hôtel du centre (2019)", 'Kinshasa seen from a hotel in the centre (2019)'), 'Garcia-Pavilion', 'CC BY-SA 4.0'),
+    'sydney': (('Sydney, sa rade et son opéra (2006)', 'Sydney, its harbour and opera house (2006)'), 'W. Bulach', 'CC BY-SA 4.0'),
+}
 from c_villes_monde import P  # noqa: E402
 from c_villes_photos import PH as _PH  # noqa: E402
 for _c in MORE2:

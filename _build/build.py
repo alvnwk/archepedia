@@ -4071,7 +4071,7 @@ function card(c){return '<b>'+c.n+' · '+n(c.a)+' km²</b>'+(c.s?'<small>'+c.s+'
 function times(x){return (x<10?x.toFixed(1):Math.round(x).toString()).replace('.',fr?',':'.')}
 function cmp(a,b,word){var k=a/b;if(k<1.1&&k>1/1.1)return null;return k>=1?[A.n,times(k)]:[B.n,times(1/k)]}
 b.querySelector('[data-c=me]').innerHTML=card(A);
-b.querySelector('[data-c=other]').innerHTML=card(B);
+b.querySelector('[data-c=other]').innerHTML=card(B)+'<a class="ca-go" href="'+B.u+'">'+(fr?'Lire la page '+(/^Le /.test(B.n)?'du '+B.n.slice(3):/^[AEIOUÉÈÊ]/.test(B.n)?'d\''+B.n:'de '+B.n):'Read the page on '+B.n)+'</a>';
 var L1=cmp(A.a,B.a),L2=A.p&&B.p?cmp(A.p,B.p):0,L3=A.p&&B.p?cmp(A.p/A.a,B.p/B.a):0,h=[],t;
 t=L1?(fr?L1[0]+' est environ '+L1[1]+' fois plus étendue.':L1[0]+' covers about '+L1[1]+' times the area.'):(fr?'Superficies comparables.':'Similar areas.');
 h.push('<b>'+(fr?'Superficie':'Area')+'</b><span>'+t+'</span>');
@@ -4098,7 +4098,7 @@ def area_block(r, c):
     default = "paris" if c["id"] != "paris" else "londres"
     data = {x["id"]: {"n": r.t(x["name"]), "a": CITY_AREA[x["id"]][0], "s": r.t(CITY_AREA[x["id"]][1]) if CITY_AREA[x["id"]][1] else "",
                       "d": SH[x["id"]]["d"], "e": SH[x["id"]]["e"],
-                      "p": CITY_POP.get(x["id"], (0, ""))[0], "y": CITY_POP.get(x["id"], (0, ""))[1]} for x in VL.CITIES if x["id"] in SH}
+                      "p": CITY_POP.get(x["id"], (0, ""))[0], "y": CITY_POP.get(x["id"], (0, ""))[1], "u": r.url("city-" + x["id"])} for x in VL.CITIES if x["id"] in SH}
     opts = "".join(f'<option value="{x["id"]}"{" selected" if x["id"] == default else ""}>{e(r.t(x["name"]))}</option>' for x in others)
     name = r.t(c["name"])
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
