@@ -1005,3 +1005,8 @@ html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){anim
 .ca-bar text{font-size:5px;fill:var(--mute);font-family:var(--sans)}
 [data-theme=dark] .ca-b{fill:#6b93d6;stroke:#9fb6dd}
 @media(max-width:560px){.ca-grid{gap:8px}.ca-grid figcaption{font-size:12px}}
+.ca-grid figcaption b{display:block;color:var(--ink);font-size:14.5px;margin-bottom:2px}
+.ca-grid figcaption small{display:block;font-size:12.5px;color:var(--mute);margin:-1px 0 3px}
+.ca-grid figcaption span{display:block}
+.ca-grid figcaption[data-c=both] b{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:6px 0 0}
+.ca-grid figcaption[data-c=both] b:first-child{margin-top:0}

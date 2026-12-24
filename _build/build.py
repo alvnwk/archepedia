@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "103"
+V = "104"
 
 
 def norm(t):
@@ -4041,10 +4041,18 @@ def _city_block(r, b):
 CITY_AREA = {
     "alep": (190, None), "paris": (105, None), "londres": (1572, ("Grand Londres", "Greater London")), "kyiv": (839, None),
     "new-york": (1224, None), "sao-paulo": (1521, None), "tokyo": (2194, ("métropole", "metropolis")),
-    "pekin": (16411, ("municipalité", "municipality")), "bombay": (476, ("contour OpenStreetMap", "OpenStreetMap boundary")), "le-caire": (3085, ("gouvernorat", "governorate")), "lagos": (3577, ("État de Lagos", "Lagos State")),
+    "pekin": (16411, ("municipalité", "municipality")), "bombay": (603, None), "le-caire": (3085, ("gouvernorat", "governorate")), "lagos": (3577, ("État de Lagos", "Lagos State")),
     "istanbul": (5343, ("province", "province")), "berlin": (891, None), "moscou": (2562, None), "washington": (177, None),
     "mexico": (1485, None), "buenos-aires": (203, None), "delhi": (1484, ("territoire", "territory")), "seoul": (605, None),
     "teheran": (686, None), "kinshasa": (9965, ("ville-province", "city-province")), "sydney": (12145, ("Grand Sydney", "Greater Sydney")),
+}
+# Habitants de la même zone que la superficie : fiche de la ville, ou Wikidata (Paris, Le Caire, Lagos). (nombre, année)
+CITY_POP = {
+    "paris": (2089752, "2025"), "londres": (9.8e6, "2025"), "kyiv": (2952301, "2022"), "new-york": (8804190, "2020"),
+    "sao-paulo": (11.9e6, "2025"), "pekin": (21893095, "2020"), "bombay": (12.4e6, "2011"), "le-caire": (9539673, "2017"),
+    "lagos": (11000598, "2016"), "berlin": (3.70e6, "2025"), "moscou": (13.3e6, "2025"), "washington": (689545, "2020"),
+    "mexico": (9.2e6, "2020"), "buenos-aires": (3.12e6, "2022"), "delhi": (16.8e6, "2011"), "seoul": (9.67e6, "2020"),
+    "teheran": (8.69e6, "2016"), "kinshasa": (14.6e6, "2020"),
 }
 
 AREA_JS = r"""(function(){var b=document.querySelector('.ca');if(!b)return;var D=JSON.parse(document.getElementById('cadata').textContent),me=b.dataset.me,sel=b.querySelector('select'),fr=document.documentElement.lang==='fr';
@@ -4058,11 +4066,18 @@ function sq(inner){return '<svg viewBox="0 0 100 100" aria-hidden="true">'+inner
 b.querySelector('[data-p=me]').innerHTML=sq(shp(A,'ca-a'));
 b.querySelector('[data-p=other]').innerHTML=sq(shp(B,'ca-b'));
 b.querySelector('[data-p=both]').innerHTML=sq(A.a>=B.a?shp(A,'ca-a')+shp(B,'ca-b o'):shp(B,'ca-b')+shp(A,'ca-a o'));
-b.querySelector('[data-c=me]').textContent=lab(A)+' : '+n(A.a)+' km²';
-b.querySelector('[data-c=other]').textContent=lab(B)+' : '+n(B.a)+' km²';
-var k=A.a/B.a,t;if(k>=1.1||k<=1/1.1){var x=k>=1?k:1/k,big2=k>=1?A:B,sm=k>=1?B:A,xs=(x<10?x.toFixed(1):Math.round(x).toString()).replace('.',fr?',':'.');
-t=fr?big2.n+' est environ '+xs+' fois plus étendue que '+sm.n+'.':big2.n+' covers about '+xs+' times the area of '+sm.n+'.'}else t=fr?A.n+' et '+B.n+' ont une superficie comparable.':A.n+' and '+B.n+' cover a similar area.';
-b.querySelector('[data-c=both]').textContent=t;
+function pop(c){return c.p>=1e6?String(parseFloat((c.p/1e6).toFixed(c.p>=1e7?1:2))).replace('.',fr?',':'.')+(fr?' millions':' million'):n(c.p)}
+function card(c){return '<b>'+c.n+' · '+n(c.a)+' km²</b>'+(c.s?'<small>'+c.s+'</small>':'')+(c.p?'<span>'+(fr?'Habitants : ':'Inhabitants: ')+pop(c)+' ('+c.y+')</span><span>'+(fr?'Densité : ':'Density: ')+n(c.p/c.a)+(fr?' hab./km²':' per km²')+'</span>':'')}
+function times(x){return (x<10?x.toFixed(1):Math.round(x).toString()).replace('.',fr?',':'.')}
+function cmp(a,b,word){var k=a/b;if(k<1.1&&k>1/1.1)return null;return k>=1?[A.n,times(k)]:[B.n,times(1/k)]}
+b.querySelector('[data-c=me]').innerHTML=card(A);
+b.querySelector('[data-c=other]').innerHTML=card(B);
+var L1=cmp(A.a,B.a),L2=A.p&&B.p?cmp(A.p,B.p):0,L3=A.p&&B.p?cmp(A.p/A.a,B.p/B.a):0,h=[],t;
+t=L1?(fr?L1[0]+' est environ '+L1[1]+' fois plus étendue.':L1[0]+' covers about '+L1[1]+' times the area.'):(fr?'Superficies comparables.':'Similar areas.');
+h.push('<b>'+(fr?'Superficie':'Area')+'</b><span>'+t+'</span>');
+if(L2!==0)h.push('<b>'+(fr?'Habitants':'Inhabitants')+'</b><span>'+(L2?(fr?L2[0]+' compte environ '+L2[1]+' fois plus d\'habitants.':L2[0]+' has about '+L2[1]+' times as many inhabitants.'):(fr?'Populations comparables.':'Similar populations.'))+'</span>');
+if(L3!==0)h.push('<b>'+(fr?'Densité':'Density')+'</b><span>'+(L3?(fr?L3[0]+' est environ '+L3[1]+' fois plus dense.':L3[0]+' is about '+L3[1]+' times as dense.'):(fr?'Densités comparables.':'Similar densities.'))+'</span>');
+b.querySelector('[data-c=both]').innerHTML=h.join('');
 b.querySelector('[role=img]').setAttribute('aria-label',t)}
 sel.addEventListener('change',draw);draw()})()"""
 
@@ -4082,7 +4097,8 @@ def area_block(r, c):
     others = sorted([x for x in VL.CITIES if x["id"] != c["id"] and x["id"] in SH], key=lambda x: norm(r.t(x["name"])))
     default = "paris" if c["id"] != "paris" else "londres"
     data = {x["id"]: {"n": r.t(x["name"]), "a": CITY_AREA[x["id"]][0], "s": r.t(CITY_AREA[x["id"]][1]) if CITY_AREA[x["id"]][1] else "",
-                      "d": SH[x["id"]]["d"], "e": SH[x["id"]]["e"]} for x in VL.CITIES if x["id"] in SH}
+                      "d": SH[x["id"]]["d"], "e": SH[x["id"]]["e"],
+                      "p": CITY_POP.get(x["id"], (0, ""))[0], "y": CITY_POP.get(x["id"], (0, ""))[1]} for x in VL.CITIES if x["id"] in SH}
     opts = "".join(f'<option value="{x["id"]}"{" selected" if x["id"] == default else ""}>{e(r.t(x["name"]))}</option>' for x in others)
     name = r.t(c["name"])
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -4092,7 +4108,7 @@ def area_block(r, c):
             f'<figure><div class="ca-sq" data-p="me"></div><figcaption data-c="me"></figcaption></figure>'
             f'<figure><div class="ca-sq" data-p="other"></div><figcaption data-c="other"></figcaption></figure>'
             f'<figure><div class="ca-sq" data-p="both"></div><figcaption data-c="both"></figcaption></figure></div>'
-            f'<p class="gl-note ca-note">{r.t(("Les trois carrés sont à la même échelle, nord en haut. Contours : <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">© les contributeurs d'OpenStreetMap</a> (licence ODbL), simplifiés. Superficies : celles de la fiche, ou Wikidata pour Londres, Lagos, Le Caire et Téhéran.", "The three squares share the same scale, north at the top. Boundaries: <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">© OpenStreetMap contributors</a> (ODbL licence), simplified. Areas: those of the profile, or Wikidata for London, Lagos, Cairo and Tehran."))}</p>'
+            f'<p class="gl-note ca-note">{r.t(("Les trois carrés sont à la même échelle, nord en haut. Contours : <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">© les contributeurs d'OpenStreetMap</a> (licence ODbL), simplifiés. Superficies et habitants : ceux de la fiche, ou Wikidata pour Paris, Londres, Lagos, Le Caire et Téhéran ; pour Bombay, le contour OpenStreetMap est un peu plus petit que la superficie officielle.", "The three squares share the same scale, north at the top. Boundaries: <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">© OpenStreetMap contributors</a> (ODbL licence), simplified. Areas and inhabitants: those of the profile, or Wikidata for Paris, London, Lagos, Cairo and Tehran; for Mumbai, the OpenStreetMap boundary is slightly smaller than the official area."))}</p>'
             f'<script type="application/json" id="cadata">{js}</script></section>')
 
 
