@@ -93,6 +93,18 @@ URL:https://archepedia.eu/cameroon/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:79c3af9f310978e69f1ae76035730db7@archepedia.eu
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:South Sudan: First general election
+DESCRIPTION:Presidential and parliamentary elections\, postponed on 14 Nove
+ mber 2026 from 22 December. It is the seventh postponement since 2015.\n\n
+ Source and context: https://archepedia.eu/south-sudan/#agenda
+URL:https://archepedia.eu/south-sudan/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:7f06deecfdbb331cc5343b9e460a9be7@archepedia.eu
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270217

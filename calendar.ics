@@ -211,6 +211,17 @@ URL:https://archepedia.eu/united-nations/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:8d90eece6b2a43ace52fda4329200db4@archepedia.eu
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Zimbabwe: On the Security Council
+DESCRIPTION:Zimbabwe\, elected on 3 June 2026\, sits for two years.\n\nSour
+ ce and context: https://archepedia.eu/zimbabwe/#agenda
+URL:https://archepedia.eu/zimbabwe/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:409a795f875ca4a193c5065599ec8d3c@archepedia.eu
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270103
@@ -355,6 +366,18 @@ DESCRIPTION:Called by decree on 9 November 2026\; Elections Cameroon publis
  hed the candidate lists on 8 December.\n\nSource and context: https://arch
  epedia.eu/cameroon/#agenda
 URL:https://archepedia.eu/cameroon/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:79c3af9f310978e69f1ae76035730db7@archepedia.eu
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:South Sudan: First general election
+DESCRIPTION:Presidential and parliamentary elections\, postponed on 14 Nove
+ mber 2026 from 22 December. It is the seventh postponement since 2015.\n\n
+ Source and context: https://archepedia.eu/south-sudan/#agenda
+URL:https://archepedia.eu/south-sudan/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -216,6 +216,17 @@ URL:https://archepedia.eu/fr/union-europeenne/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f8a6031edc9e88b2d1fde89dff58af9a@archepedia.eu
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Zimbabwe : Au Conseil de sécurité
+DESCRIPTION:Le Zimbabwe\, élu le 3 juin 2026\, siège pour deux ans.\n\nSo
+ urce et contexte : https://archepedia.eu/fr/zimbabwe/#agenda
+URL:https://archepedia.eu/fr/zimbabwe/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:768b1565779cb36dcbd82662187882ab@archepedia.eu
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270103
@@ -365,6 +376,18 @@ DESCRIPTION:Convoquées par décret du 9 novembre 2026 \; Elections Cameroo
  n a publié les listes de candidats le 8 décembre.\n\nSource et contexte 
  : https://archepedia.eu/fr/cameroun/#agenda
 URL:https://archepedia.eu/fr/cameroun/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:501cb01b2b4d31419c20036043f2a0d8@archepedia.eu
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Soudan du Sud : Premières élections générales
+DESCRIPTION:Présidentielle et législatives\, repoussées le 14 novembre 2
+ 026 depuis le 22 décembre. C'est le septième report depuis 2015.\n\nSour
+ ce et contexte : https://archepedia.eu/fr/soudan-du-sud/#agenda
+URL:https://archepedia.eu/fr/soudan-du-sud/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

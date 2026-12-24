@@ -4,7 +4,7 @@
 # iso (code numérique ISO 3166 du pays, celui de la carte world-atlas), lat, lon,
 # facts [(libellé, valeur)], secs [(titre, [paragraphes])], photo, src [(titre, url)].
 
-CITIES_DATE = ("19 décembre 2026", "19 December 2026")
+CITIES_DATE = ("24 décembre 2026", "24 December 2026")
 
 CITIES = [
     {
@@ -170,3 +170,5 @@ CITIES = [
 
 from c_villes_monde import MORE  # noqa: E402
 CITIES += MORE
+from c_villes_monde2 import MORE2  # noqa: E402
+CITIES += MORE2

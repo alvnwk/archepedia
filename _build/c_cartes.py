@@ -27,11 +27,12 @@ REGIME = {
     "rep_parl": ["germany", "italy", "israel", "poland", "greece", "finland", "ireland", "czechia", "hungary", "bulgaria", "croatia",
                  "estonia", "latvia", "malta", "slovakia", "slovenia", "iceland", "moldova", "serbia", "montenegro", "north-macedonia",
                  "albania", "kosovo", "san-marino", "georgia", "armenia", "austria", "bosnia", "switzerland", "iraq", "lebanon", "india",
-                 "pakistan", "south-africa", "ethiopia", "bangladesh", "singapore", "mongolia", "trinidad-and-tobago", "dominica", "suriname", "guyana", "nepal"],
-    "rep_semi": ["sri-lanka", "east-timor", "taiwan", "france", "portugal", "romania", "lithuania", "ukraine", "drc", "russia", "palestine"],
+                 "pakistan", "south-africa", "ethiopia", "somalia", "bangladesh", "singapore", "mongolia", "trinidad-and-tobago", "dominica", "suriname", "guyana", "nepal"],
+    "rep_semi": ["mozambique", "sri-lanka", "east-timor", "taiwan", "france", "portugal", "romania", "lithuania", "ukraine", "drc", "russia", "palestine"],
     "rep_pres": ["usa", "cyprus", "turkey", "mexico", "algeria", "congo", "senegal", "brazil", "south-korea", "argentina", "indonesia",
                  "tunisia", "egypt", "colombia", "chile", "peru", "belarus", "azerbaijan", "kazakhstan", "uzbekistan", "turkmenistan", "kyrgyzstan", "tajikistan", "nigeria", "kenya", "philippines", "ecuador", "bolivia", "ivory-coast", "ghana", "uruguay", "rwanda", "paraguay", "cameroon",
-                 "guatemala", "honduras", "el-salvador", "nicaragua", "costa-rica", "panama", "dominican-republic", "maldives"],
+                 "guatemala", "honduras", "el-salvador", "nicaragua", "costa-rica", "panama", "dominican-republic", "maldives",
+                 "tanzania", "uganda", "angola", "zambia", "zimbabwe", "chad", "south-sudan", "benin"],
     "unique": ["china", "cuba", "iran", "afghanistan", "vietnam", "north-korea", "laos"],
     "mil": ["yemen", "myanmar", "libya", "haiti", "madagascar", "burkina-faso", "mali", "niger", "sudan", "syria", "venezuela"],
 }
@@ -48,6 +49,16 @@ ORIENT_CATS = [
 ]
 # clé : (catégorie, qui dirige l'exécutif et son parti)
 ORIENT = {
+    "tanzania": ("se", "Samia Suluhu Hassan, Chama Cha Mapinduzi (parti dominant)"),
+    "uganda": ("se", "Yoweri Museveni, Mouvement de résistance nationale (parti dominant)"),
+    "angola": ("cg", "João Lourenço, MPLA"),
+    "mozambique": ("se", "Daniel Chapo, FRELIMO (parti dominant)"),
+    "zambia": ("c", "Hakainde Hichilema, UPND"),
+    "zimbabwe": ("se", "Emmerson Mnangagwa, ZANU-PF (parti dominant)"),
+    "chad": ("se", "Mahamat Idriss Déby, Mouvement patriotique du salut (parti dominant)"),
+    "somalia": ("se", "Hassan Sheikh Mohamud, président contesté"),
+    "south-sudan": ("se", "Salva Kiir, SPLM (parti dominant)"),
+    "benin": ("se", "Romuald Wadagni, sans étiquette, soutenu par l'UPR et le Bloc républicain"),
     "bhutan": ("c", "Tshering Tobgay, Parti démocratique populaire"),
     "cambodia": ("se", "Hun Manet, Parti du peuple cambodgien (parti dominant)"),
     "laos": ("np", "Thongloun Sisoulith, Parti populaire révolutionnaire lao"),
@@ -199,6 +210,10 @@ ORIENT = {
     "papua-new-guinea": ("c", "James Marape, Pangu Pati"),
 }
 ORIENT_EN = {
+    "Chama Cha Mapinduzi (parti dominant)": "Chama Cha Mapinduzi (dominant party)", "Mouvement de résistance nationale (parti dominant)": "National Resistance Movement (dominant party)",
+    "FRELIMO (parti dominant)": "FRELIMO (dominant party)", "ZANU-PF (parti dominant)": "ZANU-PF (dominant party)", "Mouvement patriotique du salut (parti dominant)": "Patriotic Salvation Movement (dominant party)",
+    "Hassan Sheikh Mohamud, président contesté": "Hassan Sheikh Mohamud, disputed president", "SPLM (parti dominant)": "SPLM (dominant party)",
+    "sans étiquette, soutenu par l'UPR et le Bloc républicain": "independent, backed by the UPR and the Republican Bloc",
     "Parti démocratique populaire": "People's Democratic Party", "Parti du peuple cambodgien (parti dominant)": "Cambodian People's Party (dominant party)", "Parti populaire révolutionnaire lao": "Lao People's Revolutionary Party", "Congrès national du peuple": "People's National Congress", "Parti national indépendant (RSP)": "Rastriya Swatantra Party (RSP)", "Pouvoir national du peuple": "National People's Power", "Congrès national pour la reconstruction du Timor": "National Congress for Timorese Reconstruction",
     "soutenu par le Parti Nouvel Ouzbékistan": "backed by the New Uzbekistan Party", "Parti démocratique (parti dominant)": "Democratic Party (dominant party)", "Parti démocratique populaire (parti dominant)": "People's Democratic Party (dominant party)",
     "Parti uni du peuple": "People's United Party", "Parti national": "National Party", "Nouvelles idées (parti dominant)": "Nuevas Ideas (dominant party)", "Daniel Ortega et Rosario Murillo, Front sandiniste": "Daniel Ortega and Rosario Murillo, Sandinista Front", "Peuple souverain": "Sovereign People's Party", "Parti révolutionnaire moderne": "Modern Revolutionary Party", "Parti travailliste jamaïcain": "Jamaica Labour Party", "Parti libéral progressiste": "Progressive Liberal Party", "Congrès national uni": "United National Congress", "Parti travailliste de la Dominique": "Dominica Labour Party", "Parti travailliste de Sainte-Lucie": "Saint Lucia Labour Party", "Parti progressiste du peuple": "People's Progressive Party", "Parti national démocratique": "National Democratic Party",
@@ -275,7 +290,7 @@ DEMO_CATS = [
     ("auth", ("Régime autoritaire (4 ou moins)", "Authoritarian regime (4 or less)"), "#a8433a"),
     ("na", ("Non évalué", "Not rated"), "#d9dce1"),
 ]
-DEMO = {"bhutan": 5.65, "cambodia": 2.7, "laos": 1.71, "nepal": 4.01, "sri-lanka": 6.57, "east-timor": 6.97, "uzbekistan": 2.1, "turkmenistan": 1.54, "kyrgyzstan": 3.27, "tajikistan": 1.94, "guatemala": 4.65, "honduras": 4.87, "el-salvador": 4.57, "nicaragua": 1.97, "costa-rica": 8.29, "panama": 7.04, "dominican-republic": 6.75, "jamaica": 6.74, "trinidad-and-tobago": 7.09, "guyana": 6.09, "suriname": 7.03, "papua-new-guinea": 5.9, "myanmar": 0.96, "libya": 2.31, "haiti": 2.81, "cameroon": 2.56, "yemen": 1.95, "kuwait": 2.78, "oman": 3.05, "bahrain": 2.45, "rwanda": 3.34, "paraguay": 6.04, "north-korea": 1.08, "mongolia": 6.5, "bangladesh": 4.27, "taiwan": 8.78, "singapore": 6.18, "ivory-coast": 4.24, "ghana": 6.24, "uruguay": 8.92, "malaysia": 7.11, "philippines": 6.31, "kenya": 5.05, "nigeria": 4.1, "jordan": 3.28, "ecuador": 5.2, "bolivia": 5.38, "thailand": 6.59, "new-zealand": 9.62, "kazakhstan": 2.91, "vietnam": 2.62, "ethiopia": 3.13, "uae": 3.18, "qatar": 3.17, "afghanistan": 0.25, "albania": 6.2, "algeria": 3.55, "argentina": 6.89, "armenia": 5.35, "australia": 8.85, "austria": 8.42,
+DEMO = {"tanzania": 5.13, "uganda": 4.31, "angola": 3.94, "mozambique": 3.38, "zambia": 5.82, "zimbabwe": 2.98, "chad": 1.76, "benin": 4.26, "bhutan": 5.65, "cambodia": 2.7, "laos": 1.71, "nepal": 4.01, "sri-lanka": 6.57, "east-timor": 6.97, "uzbekistan": 2.1, "turkmenistan": 1.54, "kyrgyzstan": 3.27, "tajikistan": 1.94, "guatemala": 4.65, "honduras": 4.87, "el-salvador": 4.57, "nicaragua": 1.97, "costa-rica": 8.29, "panama": 7.04, "dominican-republic": 6.75, "jamaica": 6.74, "trinidad-and-tobago": 7.09, "guyana": 6.09, "suriname": 7.03, "papua-new-guinea": 5.9, "myanmar": 0.96, "libya": 2.31, "haiti": 2.81, "cameroon": 2.56, "yemen": 1.95, "kuwait": 2.78, "oman": 3.05, "bahrain": 2.45, "rwanda": 3.34, "paraguay": 6.04, "north-korea": 1.08, "mongolia": 6.5, "bangladesh": 4.27, "taiwan": 8.78, "singapore": 6.18, "ivory-coast": 4.24, "ghana": 6.24, "uruguay": 8.92, "malaysia": 7.11, "philippines": 6.31, "kenya": 5.05, "nigeria": 4.1, "jordan": 3.28, "ecuador": 5.2, "bolivia": 5.38, "thailand": 6.59, "new-zealand": 9.62, "kazakhstan": 2.91, "vietnam": 2.62, "ethiopia": 3.13, "uae": 3.18, "qatar": 3.17, "afghanistan": 0.25, "albania": 6.2, "algeria": 3.55, "argentina": 6.89, "armenia": 5.35, "australia": 8.85, "austria": 8.42,
         "azerbaijan": 2.8, "belarus": 1.99, "belgium": 7.77, "bosnia": 5.23, "brazil": 6.76, "bulgaria": 6.34, "burkina-faso": 2.55,
         "canada": 9.08, "chile": 7.97, "china": 2.24, "colombia": 6.04, "congo": 2.79, "croatia": 6.5, "cuba": 2.58, "cyprus": 7.45,
         "czechia": 8.15, "denmark": 9.42, "drc": 1.92, "egypt": 2.79, "estonia": 8.07, "finland": 9.37, "france": 8.05, "georgia": 4.36,
@@ -302,6 +317,7 @@ DEATH_CATS = [
 ]
 # clé : (catégorie, année d'abolition ou None, dernière exécution ou None, note FR, note EN)
 DEATH = {
+    "tanzania": ("L", None, "1994"), "uganda": ("P", None, "2005"), "angola": ("A", "1992", "1977"), "mozambique": ("A", "1990", "1986"), "zambia": ("A", "2023", "1997"), "zimbabwe": ("E", "2024", "2005"), "chad": ("A", "2020", "2015"), "somalia": ("P", None, "2024"), "south-sudan": ("P", None, "2025"), "benin": ("A", "2012", "1987"),
     "bhutan": ("A", "2004", "1974"), "cambodia": ("A", "1989", "1989"), "laos": ("L", None, "1989"), "maldives": ("L", None, "1953"), "nepal": ("A", "1997", "1979"), "sri-lanka": ("L", None, "1976"), "east-timor": ("A", "2002", None),
     "guatemala": ("E", "2017", "2000"), "belize": ("L", None, "1985"), "honduras": ("A", "1956", "1940"), "el-salvador": ("E", "1983", "1973"), "nicaragua": ("A", "1979", None), "costa-rica": ("A", "1877", None), "panama": ("A", "1922", None), "dominican-republic": ("A", "1966", None), "jamaica": ("L", None, "1988"), "bahamas": ("L", None, "2000"), "trinidad-and-tobago": ("L", None, "1999"), "dominica": ("L", None, "1986"), "saint-lucia": ("L", None, "1995"), "guyana": ("L", None, "1997"), "suriname": ("A", "2015", "1982"), "papua-new-guinea": ("A", "2022", "1954"),
     "myanmar": ("P", None, "2022"), "libya": ("L", None, "2010"), "haiti": ("A", "1987", "1972"), "cameroon": ("L", None, "1997"),
@@ -354,6 +370,7 @@ SUFF_CATS = [
 # clé : (année, note FR, note EN) ; l'année retenue est la première où les femmes ont voté à l'échelle nationale,
 # même sous conditions ; la note précise quand le droit est devenu égal à celui des hommes.
 SUFF = {
+    "tanzania": (1959, "Alors Tanganyika", "Then Tanganyika"), "uganda": (1962,), "angola": (1975,), "mozambique": (1975,), "zambia": (1962, "Alors Rhodésie du Nord", "Then Northern Rhodesia"), "zimbabwe": (1919, "Femmes européennes de Rhodésie du Sud ; suffrage universel à l'indépendance, en 1980", "European women in Southern Rhodesia; universal suffrage at independence, in 1980"), "chad": (1958,), "somalia": (1956,), "south-sudan": (1964, "Alors partie du Soudan", "Then part of Sudan"), "benin": (1956, "Alors Dahomey", "Then Dahomey"),
     "bhutan": (1953,), "cambodia": (1955,), "laos": (1958,), "maldives": (1932,), "nepal": (1951,), "sri-lanka": (1931, "Alors colonie britannique de Ceylan", "Then the British colony of Ceylon"), "east-timor": (1976, "Sous l'occupation indonésienne ; Timor indépendant en 2002", "Under Indonesian occupation; Timor-Leste independent in 2002"),
     "uzbekistan": (1938,), "turkmenistan": (1924,), "kyrgyzstan": (1918,), "tajikistan": (1924,),
     "guatemala": (1945, "Femmes sachant lire ; suffrage universel en 1965", "Literate women; universal suffrage in 1965"), "belize": (1954,), "honduras": (1955,), "el-salvador": (1939,), "nicaragua": (1955,), "costa-rica": (1949,), "panama": (1941, "Suffrage complet en 1946", "Full suffrage in 1946"), "dominican-republic": (1942,), "jamaica": (1944,), "bahamas": (1962,), "trinidad-and-tobago": (1946,), "dominica": (1951,), "saint-lucia": (1951,), "guyana": (1953,), "suriname": (1948,), "papua-new-guinea": (1964,), "greenland": (1948,),
@@ -420,6 +437,7 @@ _G = ("Élections générales", "General election")
 _PL = ("Présidentielle et législatives", "Presidential and parliamentary elections")
 # clé : (date FR, date EN, scrutin) ou (catégorie, note FR, note EN) pour les cas sans date
 ELEC = {
+    "tanzania": ("2030", "2030", _G), "uganda": ("2031", "2031", _G), "angola": ("Août 2027", "August 2027", _G), "mozambique": ("2029", "2029", _G), "zambia": ("2031", "2031", _G), "south-sudan": ("11 février 2027", "11 February 2027", _G), "zimbabwe": ("unset", "Pas de date fixée depuis la révision de 2026 : mandats de sept ans, président élu par le Parlement", "No date set since the 2026 amendment: seven-year terms, president elected by parliament"), "chad": ("unset", "Pas de date annoncée", "No date announced"), "benin": ("unset", "Pas de date annoncée", "No date announced"), "somalia": ("unset", "À annoncer après l'arrêt de la Cour suprême du 5 novembre 2026", "To be announced after the Supreme Court ruling of 5 November 2026"),
     "bhutan": ("2028", "2028", ("Conseil national puis Assemblée nationale", "National Council, then National Assembly")), "cambodia": ("Juillet 2028", "July 2028", _L), "laos": ("2031", "2031", _L), "maldives": ("Septembre 2028", "September 2028", _P), "nepal": ("2031", "2031", _L), "sri-lanka": ("2029", "2029", _P), "east-timor": ("Mars 2027", "March 2027", _P),
     "guatemala": ("27 juin 2027", "27 June 2027", _G), "belize": ("Au plus tard en 2030", "By 2030", _G), "honduras": ("Novembre 2029", "November 2029", _G), "el-salvador": ("28 février 2027", "28 February 2027", _G), "nicaragua": ("unset", "Prévues en novembre 2027, tenue incertaine", "Scheduled for November 2027, uncertain"), "costa-rica": ("Février 2030", "February 2030", _G), "panama": ("Mai 2029", "May 2029", _G), "dominican-republic": ("Mai 2028", "May 2028", _G), "jamaica": ("Au plus tard en 2030", "By 2030", _G), "bahamas": ("Au plus tard en 2031", "By 2031", _G), "trinidad-and-tobago": ("Au plus tard en 2030", "By 2030", _G), "dominica": ("Au plus tard en 2031", "By 2031", _G), "saint-lucia": ("Au plus tard en 2030", "By 2030", _G), "guyana": ("2030", "2030", _G), "suriname": ("Mai 2030", "May 2030", _L), "greenland": ("Au plus tard en 2029", "By 2029", _L), "papua-new-guinea": ("2027", "2027", _G), "western-sahara": ("none", "Territoire au statut non réglé", "Territory with unresolved status"),
     "myanmar": ("Vers 2030-2031", "Around 2030-2031", _L), "libya": ("17 février 2027", "17 February 2027", _PL),

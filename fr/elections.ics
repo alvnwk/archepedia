@@ -95,6 +95,18 @@ URL:https://archepedia.eu/fr/cameroun/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:501cb01b2b4d31419c20036043f2a0d8@archepedia.eu
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Soudan du Sud : Premières élections générales
+DESCRIPTION:Présidentielle et législatives\, repoussées le 14 novembre 2
+ 026 depuis le 22 décembre. C'est le septième report depuis 2015.\n\nSour
+ ce et contexte : https://archepedia.eu/fr/soudan-du-sud/#agenda
+URL:https://archepedia.eu/fr/soudan-du-sud/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ea62ef846db71ecd1fe054595773e19f@archepedia.eu
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270217
