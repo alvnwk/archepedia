@@ -408,6 +408,10 @@ WHO = {
 }
 
 
+INNER_NOTE = ("Une organisation, comme l'ONU ou l'Union européenne, est l'ensemble créé par des États qui s'associent par un traité. Ses institutions sont les piliers que ce traité nomme lui-même : les sept institutions de l'UE (article 13 du traité sur l'UE) ou les organes principaux de la Charte des Nations unies. Les autres organes sont créés ensuite pour une mission précise, comme le Parquet européen, chargé des fraudes au budget de l'Union.",
+              "An organisation, such as the UN or the European Union, is the whole created by states that join together through a treaty. Its institutions are the pillars that treaty names itself: the EU's seven institutions (Article 13 of the Treaty on EU) or the principal organs of the UN Charter. Other bodies are created later for a specific task, such as the European Public Prosecutor's Office, which handles fraud against the Union budget.")
+
+
 UN_FAMILY = ["un", "unga", "unsc", "unsg", "ecosoc", "icj"]
 WHO_UN = {
     "unga": (("193 États, une voix chacun", "193 states, one vote each"), ("Débat de tout, vote le budget, élit les autres organes. Recommande.", "Debates everything, adopts the budget, elects the other organs. Recommends.")),
@@ -978,7 +982,8 @@ def home_page(lang):
         ks = lead + [k for k in ks if k not in lead]
         more = r.t(("Voir les %n autres", "Show the %n others"))
         less = r.t(("Réduire la liste", "Show fewer"))
-        groups.append(f'<div class="grp"><h3 class="sub">{e(r.t(gname))} <span style="font-weight:400;color:var(--mute)">· {len(ks)}</span></h3><div class="countries">{"".join(tile(k, gname) for k in ks)}</div>'
+        note = f'<p class="grp-note">{r.t(INNER_NOTE)}</p>' if gname[1] == "Internal institutions and organs" else ""
+        groups.append(f'<div class="grp"><h3 class="sub">{e(r.t(gname))} <span style="font-weight:400;color:var(--mute)">· {len(ks)}</span></h3>{note}<div class="countries">{"".join(tile(k, gname) for k in ks)}</div>'
                       f'<button type="button" class="more" hidden data-more="{e(more)}" data-less="{e(less)}"></button></div>')
     facts = "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}<small>{e(r.t(s))}</small></dd></div>" for k, v, s in C.HOME["facts"])
     feats = cards(r, C.HOME["features"])

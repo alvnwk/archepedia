@@ -621,3 +621,101 @@ PARLEMENT = {
         (("Wikipédia : Parlement européen", "Wikipedia: European Parliament"), "https://en.wikipedia.org/wiki/European_Parliament"),
     ],
 }
+
+
+# ------------------------------------------------------------------------------------------------
+# Parquet européen (organe de l'UE, et non institution). Faits : Wikipédia (en), règlement 2017/1939, consultés le 24 décembre 2026.
+# ------------------------------------------------------------------------------------------------
+D24E = ("24 décembre 2026", "24 December 2026")
+EPPO_REG = ("Règlement (UE) 2017/1939 (EUR-Lex)", "https://eur-lex.europa.eu/eli/reg/2017/1939/oj")
+EPPO_WP = ("Wikipédia : European Public Prosecutor's Office", "https://en.wikipedia.org/wiki/European_Public_Prosecutor%27s_Office")
+EPPO_SITE = ("Parquet européen", "https://www.eppo.europa.eu/fr")
+
+PARQUET = {
+    "name": ("Parquet européen", "European Public Prosecutor's Office"),
+    "date": D24E,
+    "region": EUI,
+    "own_titles": True,
+    "no_cal": True,
+    "desc": ("Le Parquet européen en clair : un organe indépendant de l'UE qui enquête et poursuit les fraudes au budget européen, la corruption et la grande fraude à la TVA, dans 25 des 27 États. Archè, une création Stoicism.",
+             "The European Public Prosecutor's Office explained: an independent EU body that investigates and prosecutes fraud against the EU budget, corruption and major VAT fraud, in 25 of the 27 states. Archè, a Stoicism creation."),
+    "flag": FLAG,
+    "lead": ("Le premier parquet supranational de l'Union : il enquête, poursuit et renvoie devant les tribunaux les auteurs d'infractions qui portent atteinte aux intérêts financiers de l'UE. C'est un organe de l'Union, et non l'une de ses sept institutions. Il fonctionne depuis le 1er juin 2021 et siège à Luxembourg.",
+             "The Union's first supranational prosecution office: it investigates, prosecutes and brings to judgment offences against the EU's financial interests. It is a body of the Union, not one of its seven institutions. It has operated since 1 June 2021 and sits in Luxembourg."),
+    "facts": [
+        (("Nature", "Nature"), ("Organe indépendant de l'UE", "Independent EU body"), ("Doté de la personnalité juridique", "With legal personality")),
+        (("Mission", "Mission"), ("Infractions contre le budget de l'UE", "Offences against the EU budget"), ("Fraude, corruption, blanchiment, grande fraude à la TVA", "Fraud, corruption, money laundering, major VAT fraud")),
+        (("Procureur européen en chef", "European Chief Prosecutor"), ("Andrés Ritter", "Andrés Ritter"), ("Allemand, depuis le 1er novembre 2026", "German, since 1 November 2026")),
+        (("États participants", "Participating states"), ("25 sur 27", "25 of 27"), ("Sans le Danemark ni l'Irlande", "Not Denmark or Ireland")),
+        (("Base juridique", "Legal basis"), ("Article 86 du traité sur le fonctionnement de l'UE", "Article 86 of the Treaty on the Functioning of the EU"), ("Règlement (UE) 2017/1939 du 12 octobre 2017", "Regulation (EU) 2017/1939 of 12 October 2017")),
+        (("En activité depuis", "Operating since"), ("Le 1er juin 2021", "1 June 2021"), ("", "")),
+        (("Siège", "Seat"), ("Luxembourg", "Luxembourg"), ("Quartier du Kirchberg, près de la Cour de justice", "Kirchberg district, near the Court of Justice")),
+    ],
+    "sections": [("agenda", ("Dates et actualités", "Dates and news")), ("regime", ("Comment il fonctionne", "How it works")), ("gouvernent", ("Qui le dirige", "Who runs it")),
+                 ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
+    "agenda": {
+        "next": [],
+        "next_src": [EPPO_WP],
+        "news": [
+            {"d": ("1er novembre 2026", "1 November 2026"), "h": ("Andrés Ritter prend ses fonctions", "Andrés Ritter takes office"), "p": ("Le procureur allemand succède à la Roumaine Laura Codruța Kövesi, dont le mandat de sept ans s'est achevé le 31 octobre 2026.", "The German prosecutor succeeds Romania's Laura Codruța Kövesi, whose seven-year term ended on 31 October 2026.")},
+            {"d": ("10 juillet 2026", "10 July 2026"), "h": ("La Hongrie rejoint le Parquet européen", "Hungary joins the EPPO"), "p": ("La Commission approuve la demande hongroise, déposée le 29 mai 2026 par le gouvernement de Péter Magyar. Seuls le Danemark et l'Irlande restent en dehors.", "The Commission approves Hungary's request, filed on 29 May 2026 by Péter Magyar's government. Only Denmark and Ireland remain outside.")},
+            {"d": ("25 mars 2026", "25 March 2026"), "h": ("Nomination du nouveau procureur en chef", "New Chief Prosecutor appointed"), "p": ("Le Parlement européen et le Conseil nomment Andrés Ritter pour sept ans, par la décision (UE) 2026/800.", "The European Parliament and the Council appoint Andrés Ritter for seven years, by Decision (EU) 2026/800.")},
+            {"d": ("29 février 2024", "29 February 2024"), "h": ("La Pologne participe", "Poland takes part"), "p": ("La Commission confirme la participation de la Pologne, qui l'avait demandée le 5 janvier 2024.", "The Commission confirms the participation of Poland, which had applied on 5 January 2024.")},
+        ],
+        "src": [EPPO_WP],
+    },
+    "regime": {
+        "intro": ("Le Parquet européen enquête lui-même et poursuit les auteurs devant les tribunaux nationaux des États participants. Il agit en toute indépendance, à l'égard des États comme des institutions de l'UE.",
+                  "The EPPO conducts its own investigations and prosecutes offenders before the national courts of the participating states. It acts independently of both the states and the EU institutions."),
+        "cards": [
+            {"k": ("Sa compétence", "Its remit"), "h": ("Les intérêts financiers de l'UE", "The EU's financial interests"), "p": ("Fraude aux fonds européens, corruption, blanchiment et fraude transfrontalière grave à la TVA.", "Fraud involving EU funds, corruption, money laundering and serious cross-border VAT fraud.")},
+            {"k": ("Le procureur européen en chef", "The European Chief Prosecutor"), "h": ("Sept ans, non renouvelable", "Seven years, non-renewable"), "p": ("Nommé par le Parlement européen et le Conseil, il dirige le Parquet, le représente et préside son collège.", "Appointed by the European Parliament and the Council, they head the office, represent it and chair its college.")},
+            {"k": ("Le collège", "The college"), "h": ("Un procureur par État participant", "One prosecutor per participating state"), "p": ("Le procureur en chef et un procureur européen par État ; deux d'entre eux sont ses adjoints.", "The Chief Prosecutor and one European Prosecutor per state; two of them are deputies.")},
+            {"k": ("Sur le terrain", "On the ground"), "h": ("Les procureurs européens délégués", "European Delegated Prosecutors"), "p": ("Installés dans chaque État participant, ils mènent les enquêtes et portent les affaires devant les juges nationaux, sous la supervision des procureurs européens.", "Based in each participating state, they conduct investigations and bring cases before national judges, supervised by the European Prosecutors.")},
+            {"k": ("Un organe, pas une institution", "A body, not an institution"), "h": ("Créé par un règlement", "Created by a regulation"), "p": ("Les traités prévoient sa création (article 86), mais il ne fait pas partie des sept institutions de l'Union énumérées à l'article 13 du traité sur l'UE.", "The treaties provide for it (Article 86), but it is not one of the Union's seven institutions listed in Article 13 of the Treaty on EU.")},
+        ],
+        "callout": ("Le Parquet européen ne remplace pas les parquets nationaux : il ne s'occupe que des infractions contre le budget de l'Union.", "The EPPO does not replace national prosecutors: it deals only with offences against the Union budget."),
+        "src": [EPPO_REG, EPPO_WP],
+    },
+    "gov": {
+        "intro": ("Le Parquet est dirigé par le procureur européen en chef, entouré du collège des procureurs européens.", "The office is headed by the European Chief Prosecutor, with the college of European Prosecutors."),
+        "people": [
+            {"role": ("Procureur européen en chef", "European Chief Prosecutor"), "name": "Andrés Ritter", "photo": "Andrés Ritter",
+             "text": ("Procureur allemand, nommé le 25 mars 2026 par le Parlement européen et le Conseil, en fonction depuis le 1er novembre 2026.", "German prosecutor, appointed on 25 March 2026 by the European Parliament and the Council, in office since 1 November 2026."),
+             "facts": [(("Pays d'origine", "Home country"), ("Allemagne", "Germany")), (("Mandat", "Term"), ("Sept ans, non renouvelable", "Seven years, non-renewable"))]},
+        ],
+        "extra": [
+            {"k": ("Première procureure en chef", "First Chief Prosecutor"), "name": ("Laura Codruța Kövesi", "Laura Codruța Kövesi"), "p": ("Roumaine, en fonction du 31 octobre 2019 au 31 octobre 2026 ; elle a mis le Parquet en place.", "Romanian, in office from 31 October 2019 to 31 October 2026; she set up the office.")},
+        ],
+        "src": [EPPO_WP, EPPO_SITE],
+    },
+    "issues": {
+        "intro": ("Les débats qui entourent le Parquet européen.", "The debates around the European Public Prosecutor's Office."),
+        "list": [
+            (("Les États qui restent en dehors", "States that stay out"), ("Le Danemark et l'Irlande ne participent pas, en raison de leurs dérogations en matière de justice. Le gouvernement irlandais a annoncé en novembre 2025 vouloir légiférer pour y entrer.", "Denmark and Ireland do not take part, because of their justice opt-outs. The Irish government said in November 2025 that it intended to legislate to join.")),
+            (("Élargir sa compétence ?", "Widen its remit?"), ("Certains proposent de lui confier d'autres crimes transfrontaliers, comme le terrorisme ; cela exigerait une décision unanime du Conseil européen.", "Some propose giving it other cross-border crimes, such as terrorism; that would require a unanimous decision of the European Council.")),
+            (("Les moyens", "Resources"), ("Son budget et ses effectifs, notamment le nombre de procureurs délégués, sont régulièrement discutés face au nombre d'affaires.", "Its budget and staff, including the number of delegated prosecutors, are regularly debated against its caseload.")),
+            (("Juger devant 25 systèmes", "Prosecuting in 25 systems"), ("Les affaires sont jugées selon le droit et par les tribunaux de chaque pays, ce qui crée des différences de procédure.", "Cases are tried under the law and by the courts of each country, which creates procedural differences.")),
+        ],
+        "src": [EPPO_WP, ("Traité sur le fonctionnement de l'UE, article 86 (EUR-Lex)", "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E086")],
+    },
+    "history": [
+        ("2009", ("Le traité de Lisbonne permet la création d'un parquet européen (article 86 du traité sur le fonctionnement de l'UE).", "The Treaty of Lisbon allows a European Public Prosecutor's Office to be created (Article 86 TFEU).")),
+        ("2013", ("Le 17 juillet, la Commission propose un règlement.", "On 17 July, the Commission proposes a regulation.")),
+        ("2017", ("Faute d'unanimité au Conseil, une partie des États l'adopte par une coopération renforcée : règlement du 12 octobre 2017.", "Without unanimity in the Council, a group of states adopts it through enhanced cooperation: regulation of 12 October 2017.")),
+        ("2019", ("Laura Codruța Kövesi devient la première procureure européenne en chef.", "Laura Codruța Kövesi becomes the first European Chief Prosecutor.")),
+        ("2021", ("Le 1er juin, le Parquet européen commence ses enquêtes.", "On 1 June, the EPPO starts its investigations.")),
+        ("2024", ("La Pologne rejoint le Parquet européen.", "Poland joins the EPPO.")),
+        ("2026", ("La Hongrie le rejoint ; Andrés Ritter succède à Laura Codruța Kövesi le 1er novembre.", "Hungary joins; Andrés Ritter succeeds Laura Codruța Kövesi on 1 November.")),
+    ],
+    "lexicon": [
+        (("Coopération renforcée", "Enhanced cooperation"), ("Procédure qui permet à au moins neuf États d'avancer ensemble quand l'unanimité est impossible.", "A procedure allowing at least nine states to move forward together when unanimity is impossible.")),
+        (("Procureur européen délégué", "European Delegated Prosecutor"), ("Procureur installé dans son pays, qui mène les enquêtes du Parquet européen et soutient l'accusation devant les juges nationaux.", "A prosecutor based in their own country who conducts EPPO investigations and argues the case before national judges.")),
+        (("Intérêts financiers de l'UE", "EU financial interests"), ("Les recettes et les dépenses du budget européen : fonds, subventions, droits de douane, part de la TVA.", "The revenue and spending of the EU budget: funds, grants, customs duties, share of VAT.")),
+    ],
+    "sources": [
+        (("Règlement (UE) 2017/1939 (EUR-Lex)", "Regulation (EU) 2017/1939 (EUR-Lex)"), "https://eur-lex.europa.eu/eli/reg/2017/1939/oj"),
+        (("Site du Parquet européen", "European Public Prosecutor's Office website"), "https://www.eppo.europa.eu/fr"),
+        (("Wikipédia : European Public Prosecutor's Office", "Wikipedia: European Public Prosecutor's Office"), "https://en.wikipedia.org/wiki/European_Public_Prosecutor%27s_Office"),
+    ],
+}
