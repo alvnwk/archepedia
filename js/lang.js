@@ -22,7 +22,13 @@
     if (!b) return;
     var t = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     try { localStorage.setItem(KEY, t); } catch (_) {}
-    apply(t);
+    // gentle 0.6 s crossfade of the whole page (as on steevebenoit.fr); instant if unsupported or reduced motion
+    if (!document.startViewTransition || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return apply(t);
+    html.classList.add('fondu');
+    var v = document.startViewTransition(function () { apply(t); });
+    if (v.ready) v.ready.catch(function () {});
+    b.v = v;
+    v.finished.finally(function () { if (b.v === v) html.classList.remove('fondu'); });
   });
 })();
 

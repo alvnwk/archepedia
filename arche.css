@@ -987,3 +987,4 @@ ul.cat-orgs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.cat-orgs li{disp
 [data-theme=dark] .fig marker [fill="#192940"],[data-theme=dark] .fig text[fill="#192940"]{fill:#9fb3da}
 [data-theme=dark] .fig [fill="#a3342a"]{fill:#e8786c}
 [data-theme=dark] .fig [stroke="#a3342a"]{stroke:#e8786c}
+html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){animation-duration:.6s;animation-timing-function:ease-in-out}
