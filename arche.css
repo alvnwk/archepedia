@@ -1012,3 +1012,7 @@ html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){anim
 .ca-grid figcaption[data-c=both] b:first-child{margin-top:0}
 .ca-go{display:inline-block;margin-top:6px;font-size:13.5px;font-weight:600;color:var(--gold);text-underline-offset:3px}
 .grp-note{max-width:760px;margin:-4px 0 14px;font-size:14.5px;line-height:1.55;color:var(--soft)}
+.gl-find{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin:0 0 12px}
+.gl-find input{width:min(360px,100%);font:inherit;font-size:15px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
+.gl-find input:focus-visible{outline:2px solid var(--goldf);outline-offset:1px}
+.gl-none{font-size:14px;color:var(--mute)}

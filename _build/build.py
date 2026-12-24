@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "104"
+V = "105"
 
 
 def norm(t):
@@ -4186,7 +4186,10 @@ def cities_page(lang):
            "hasPart": [{"@type": "City", "name": r.t(c["name"]), "url": SITE + r.url("city-" + c["id"])} for c in VL.CITIES]},
           crumbs_ld([("Archè", home), (name, path)])]
     o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
-    btns = "".join(f'<button type="button" class="ar-tag" data-city-btn="{c["id"]}" aria-pressed="false">{e(r.t(c["name"]))}</button>' for c in VL.CITIES)
+    def _cq(c):
+        return norm(" ".join([c["name"][0], c["name"][1], c.get("local", ""), c["facts"][0][1][0], c["facts"][0][1][1]]))
+    btns = "".join(f'<button type="button" class="ar-tag" data-city-btn="{c["id"]}" data-q="{e(_cq(c))}" aria-pressed="false">{e(r.t(c["name"]))}</button>'
+                   for c in sorted(VL.CITIES, key=lambda c: norm(r.t(c["name"]))))
     def tile(c):
         return (
         f'<a class="gl-tile" href="{r.url("city-" + c["id"])}">'
@@ -4208,6 +4211,7 @@ def cities_page(lang):
 </div>
 <main>
 <section class="s"><div class="wrap">
+  <div class="gl-find"><label class="vh" for="gq">{r.t(("Rechercher une ville", "Search for a city"))}</label><input id="gq" type="search" autocomplete="off" placeholder="{r.t(("Rechercher une ville ou un pays", "Search for a city or country"))}"><span class="gl-none" hidden>{r.t(("Aucune ville ne correspond.", "No city matches."))}</span></div>
   <div class="gl-tools"><span class="gl-hint">{r.t(("Villes :", "Cities:"))}</span> {btns}</div>
   <div class="gl-stage">
     {_globe_box(r)}
@@ -4228,8 +4232,15 @@ def cities_page(lang):
 </main>
 """)
     o.append(footer(r))
-    o.append(_globe_scripts(r, VL.CITIES) + f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
+    o.append(_globe_scripts(r, VL.CITIES) + f'<script src="/arche.js?v={V}"></script>\n<script>{CITY_FIND_JS}</script>\n</body>\n</html>\n')
     return path, "".join(o)
+
+
+CITY_FIND_JS = ("(function(){var q=document.getElementById('gq');if(!q)return;var bs=[].slice.call(document.querySelectorAll('[data-city-btn]')),none=document.querySelector('.gl-none');"
+                "function nz(v){return v.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().trim()}"
+                "function f(){var v=nz(q.value),n=0;bs.forEach(function(b){var ok=!v||b.dataset.q.indexOf(v)>=0;b.hidden=!ok;if(ok)n++});none.hidden=n>0}"
+                "q.addEventListener('input',f);q.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();var b=bs.filter(function(x){return !x.hidden})[0];if(b)b.click()}"
+                "if(ev.key==='Escape'){q.value='';f()}})})()")
 
 
 def legal_page(lang):
