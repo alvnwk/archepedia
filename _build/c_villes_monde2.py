@@ -411,6 +411,7 @@ MORE2 = [
                 ("p", ("Le maire et le conseil métropolitain sont élus au suffrage direct pour quatre ans, lors des élections locales nationales.",
                        "The mayor and the metropolitan council are directly elected for four years, in the nationwide local elections.")),
                 ("kv", [
+                    (("Maire", "Mayor"), ("Oh Se-hoon (Parti du pouvoir au peuple), en fonction depuis avril 2021 selon Wikipédia", "Oh Se-hoon (People Power Party), in office since April 2021 according to Wikipedia")),
                     (("Assemblée", "Council"), ("Conseil métropolitain de Séoul", "Seoul Metropolitan Council")),
                     (("Institutions nationales", "National institutions"), ("La présidence, l'Assemblée nationale et la Cour constitutionnelle", "The presidency, the National Assembly and the Constitutional Court")),
                 ]),
@@ -530,7 +531,7 @@ MORE2 = [
                 ("p", ("L'Assemblée provinciale, élue par les habitants, désigne le gouverneur. Chaque commune a son bourgmestre.",
                        "The Provincial Assembly, elected by residents, chooses the governor. Each commune has its own burgomaster.")),
                 ("kv", [
-                    (("Gouverneur", "Governor"), ("Daniel Bumba, élu en 2024", "Daniel Bumba, elected in 2024")),
+                    (("Gouverneur", "Governor"), ("Daniel Bumba Lubaki, depuis le 21 juin 2024", "Daniel Bumba Lubaki, since 21 June 2024")),
                     (("Assemblée", "Council"), ("Assemblée provinciale de Kinshasa", "Provincial Assembly of Kinshasa")),
                     (("Institutions nationales", "National institutions"), ("La présidence, le Parlement et le gouvernement", "The presidency, parliament and the government")),
                 ]),
@@ -557,7 +558,7 @@ MORE2 = [
                        "Kinshasa concentrates the country's administration and trade; many residents live from the informal economy. The city's rapid growth outpaces its water, power and transport networks.")),
             ]),
         ],
-        "src": [W("Kinshasa"), W("Daniel_Bumba")],
+        "src": [W("Kinshasa")],
     },
     {
         "id": "sydney", "name": ("Sydney", "Sydney"), "slug": ("sydney", "sydney"), "region": AS, "local": "",
