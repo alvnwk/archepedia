@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "98"
+V = "99"
 
 
 def norm(t):
@@ -192,10 +192,10 @@ def header(r, crumbs_current, alt_path, here_label):
     return f"""<header class="hd">
   <a class="hd-brand" href="{home}" aria-label="{r.t(('Archè, accueil', 'Archè, home'))}">{ARCHE_MARK}<span>Archè <i>/ Stoicism</i></span></a>
   <nav class="hd-nav" aria-label="Archè">{cur}
-    <button class="hd-theme" type="button" data-theme-toggle aria-pressed="false" aria-label="{r.t(('Mode sombre', 'Dark mode'))}" title="{r.t(('Mode sombre', 'Dark mode'))}"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <a href="{alt_path}" class="lang" hreflang="{olang}" lang="{olang}" data-lang="{olang}">{other}</a>
 {menu_html(r)}
   </nav>
+  <button class="hd-theme" type="button" data-theme-toggle aria-pressed="false" aria-label="{r.t(('Mode sombre', 'Dark mode'))}" title="{r.t(('Mode sombre', 'Dark mode'))}"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
 </header>
 """
 
