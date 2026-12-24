@@ -171,10 +171,23 @@
   svg.addEventListener("gesturestart", function (ev) { ev.preventDefault(); gz = zoom; });
   svg.addEventListener("gesturechange", function (ev) { ev.preventDefault(); if (!Object.keys(pts).length) { stop(); setZoom(gz * ev.scale); draw(); } });
 
+  /* redresser : axe des pôles vertical, équateur à l'horizontale, sans changer la longitude */
+  function upright() {
+    var a = rot.slice(), b = [a[0], 0, 0];
+    if (reduce) { rot = b; draw(); return; }
+    var t0 = performance.now(), dur = 700; anim = true;
+    (function step(t) {
+      var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+      rot = [spin ? rot[0] : a[0], a[1] * (1 - e), 0]; draw();
+      if (k < 1) requestAnimationFrame(step); else anim = null;
+    })(t0);
+  }
+
   /* zoom par boutons */
   [].slice.call(document.querySelectorAll("[data-zoom]")).forEach(function (b) {
     b.addEventListener("click", function () {
       var z = b.dataset.zoom;
+      if (z === "upright") { upright(); return; }
       if (z === "reset") { zoom = 1; } else { setZoom(zoom * (z === "in" ? 1.4 : 1 / 1.4)); }
       stop(); draw();
     });
