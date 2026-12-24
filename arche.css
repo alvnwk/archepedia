@@ -989,3 +989,19 @@ ul.cat-orgs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.cat-orgs li{disp
 [data-theme=dark] .fig [fill="#a3342a"]{fill:#e8786c}
 [data-theme=dark] .fig [stroke="#a3342a"]{stroke:#e8786c}
 html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){animation-duration:.6s;animation-timing-function:ease-in-out}
+
+/* city pages: compare the area (three squares, same scale) */
+.ca-ctl{margin:0 0 16px}
+.ca-ctl select{font:inherit;font-size:15px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);margin-left:6px}
+.ca-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ca-grid figure{margin:0}
+.ca-sq{aspect-ratio:1;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.ca-sq svg{display:block;width:100%;height:100%}
+.ca-grid figcaption{font-size:13.5px;line-height:1.4;color:var(--soft);margin-top:8px}
+.ca-a{fill:var(--goldf);fill-opacity:.85;stroke:var(--gold);stroke-width:.5}
+.ca-b{fill:#3d6db5;fill-opacity:.75;stroke:#2a4f8a;stroke-width:.5}
+.ca-sq circle.o{fill-opacity:.55}
+.ca-bar path{stroke:var(--mute);stroke-width:1;fill:none}
+.ca-bar text{font-size:5px;fill:var(--mute);font-family:var(--sans)}
+[data-theme=dark] .ca-b{fill:#6b93d6;stroke:#9fb6dd}
+@media(max-width:560px){.ca-grid{gap:8px}.ca-grid figcaption{font-size:12px}}

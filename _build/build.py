@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "101"
+V = "102"
 
 
 def norm(t):
@@ -4037,6 +4037,56 @@ def _city_block(r, b):
     return ""
 
 
+# Superficie retenue pour chaque ville (celle de la fiche ; Wikidata pour Londres, Lagos, Téhéran) et son périmètre.
+CITY_AREA = {
+    "alep": (190, None), "paris": (105, None), "londres": (1572, ("Grand Londres", "Greater London")), "kyiv": (839, None),
+    "new-york": (1224, None), "sao-paulo": (1521, None), "tokyo": (2194, ("métropole", "metropolis")),
+    "pekin": (16411, ("municipalité", "municipality")), "bombay": (603, None), "le-caire": (606, None), "lagos": (1171, None),
+    "istanbul": (5343, ("province", "province")), "berlin": (891, None), "moscou": (2562, None), "washington": (177, None),
+    "mexico": (1485, None), "buenos-aires": (203, None), "delhi": (1484, ("territoire", "territory")), "seoul": (605, None),
+    "teheran": (686, None), "kinshasa": (9965, ("ville-province", "city-province")), "sydney": (12145, ("Grand Sydney", "Greater Sydney")),
+}
+
+AREA_JS = r"""(function(){var b=document.querySelector('.ca');if(!b)return;var D=JSON.parse(document.getElementById('cadata').textContent),me=b.dataset.me,sel=b.querySelector('select'),fr=document.documentElement.lang==='fr';
+function n(x){return Math.round(x).toLocaleString(fr?'fr-FR':'en-GB')}
+function lab(c){return c.n+(c.s?' ('+c.s+')':'')}
+function draw(){var A=D[me],B=D[sel.value],big=Math.max(A.a,B.a),R=40,rk=Math.sqrt(big/Math.PI),u=R/rk;
+function rad(c){return Math.sqrt(c.a/Math.PI)*u}
+var nice=[0.5,1,2,5,10,20,50,100],L=nice[0];nice.forEach(function(v){if(v*u<=34)L=v});var bar='<g class="ca-bar"><path d="M8 93h'+(L*u).toFixed(2)+'"/><text x="8" y="89">'+(L<1?String(L).replace('.',fr?',':'.'):L)+' km</text></g>';
+function sq(inner){return '<svg viewBox="0 0 100 100" aria-hidden="true">'+inner+bar+'</svg>'}
+var ra=rad(A),rb=rad(B);
+b.querySelector('[data-p=me]').innerHTML=sq('<circle class="ca-a" cx="50" cy="48" r="'+ra.toFixed(2)+'"/>');
+b.querySelector('[data-p=other]').innerHTML=sq('<circle class="ca-b" cx="50" cy="48" r="'+rb.toFixed(2)+'"/>');
+var o=A.a>=B.a?'<circle class="ca-a" cx="50" cy="48" r="'+ra.toFixed(2)+'"/><circle class="ca-b o" cx="50" cy="48" r="'+rb.toFixed(2)+'"/>':'<circle class="ca-b" cx="50" cy="48" r="'+rb.toFixed(2)+'"/><circle class="ca-a o" cx="50" cy="48" r="'+ra.toFixed(2)+'"/>';
+b.querySelector('[data-p=both]').innerHTML=sq(o);
+b.querySelector('[data-c=me]').textContent=lab(A)+' : '+n(A.a)+' km²';
+b.querySelector('[data-c=other]').textContent=lab(B)+' : '+n(B.a)+' km²';
+var k=A.a/B.a,t;if(k>=1.1||k<=1/1.1){var x=k>=1?k:1/k,big2=k>=1?A:B,sm=k>=1?B:A,xs=(x<10?x.toFixed(1):Math.round(x).toString()).replace('.',fr?',':'.');
+t=fr?big2.n+' est environ '+xs+' fois plus étendue que '+sm.n+'.':big2.n+' covers about '+xs+' times the area of '+sm.n+'.'}else t=fr?A.n+' et '+B.n+' ont une superficie comparable.':A.n+' and '+B.n+' cover a similar area.';
+b.querySelector('[data-c=both]').textContent=t;
+b.querySelector('[role=img]').setAttribute('aria-label',t)}
+sel.addEventListener('change',draw);draw()})()"""
+
+
+def area_block(r, c):
+    """Section « Comparer la superficie » : la ville, une autre ville choisie, puis les deux superposées, à la même échelle."""
+    others = sorted([x for x in VL.CITIES if x["id"] != c["id"] and x["id"] in CITY_AREA], key=lambda x: norm(r.t(x["name"])))
+    default = "paris" if c["id"] != "paris" else "londres"
+    data = {x["id"]: {"n": r.t(x["name"]), "a": CITY_AREA[x["id"]][0], "s": r.t(CITY_AREA[x["id"]][1]) if CITY_AREA[x["id"]][1] else ""}
+            for x in VL.CITIES if x["id"] in CITY_AREA}
+    opts = "".join(f'<option value="{x["id"]}"{" selected" if x["id"] == default else ""}>{e(r.t(x["name"]))}</option>' for x in others)
+    name = r.t(c["name"])
+    js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return (f'<section class="gl-sec ca" id="superficie" data-me="{c["id"]}"><h2>{r.t(("Comparer la superficie", "Compare the area"))}</h2>'
+            f'<p class="ca-ctl"><label>{r.t(("Comparer {n} avec", "Compare {n} with")).format(n=e(name))} <select>{opts}</select></label></p>'
+            f'<div class="ca-grid" role="img">'
+            f'<figure><div class="ca-sq" data-p="me"></div><figcaption data-c="me"></figcaption></figure>'
+            f'<figure><div class="ca-sq" data-p="other"></div><figcaption data-c="other"></figcaption></figure>'
+            f'<figure><div class="ca-sq" data-p="both"></div><figcaption data-c="both"></figcaption></figure></div>'
+            f'<p class="gl-note ca-note">{r.t(("Les trois carrés sont à la même échelle. Chaque ville y est représentée par un disque de même superficie que la sienne, et non par ses limites réelles. Les superficies sont celles des limites administratives indiquées ; Londres, Lagos et Téhéran : Wikidata.", "The three squares share the same scale. Each city is shown as a disc with the same area as the city, not by its actual boundaries. Areas are those of the administrative limits shown; London, Lagos and Tehran: Wikidata."))}</p>'
+            f'<script type="application/json" id="cadata">{js}</script></section>')
+
+
 def city_page(c, lang):
     r = R(lang)
     key = "city-" + c["id"]
@@ -4055,6 +4105,8 @@ def city_page(c, lang):
     o = [head(r, title, desc, path, alt, ld=ld), header(r, "", alt, name)]
     o = o[:1] + ([f'<p class="alert" role="note"><span aria-hidden="true">⚠️</span> {r.t(c["alert"]["t"])} <span class="ad">{r.t(("Avertissement vérifié le ", "Warning checked on "))}{r.t(c["alert"]["d"])}.</span></p>\n\n'] if c.get("alert") else []) + o[1:]
     toc = "".join(f'<a href="#{sid}">{e(r.t(h))}</a>' for sid, h, _ in c.get("blocks", []))
+    if c["id"] in CITY_AREA:
+        toc += f'<a href="#superficie">{r.t(("Superficie", "Area"))}</a>'
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / <a href="{r.url("cities")}">{e(gname)}</a> / {e(r.t(c["region"][1]))} / {f'<a href="{r.url(c["country"])}">{e(country)}</a>' if (c["country"] in C.COUNTRIES or c["country"] == "france") else e(country)} / {e(name)}</p>
@@ -4073,6 +4125,8 @@ def city_page(c, lang):
     o.append(_city_kv(r, c.get("aka", [])))
     for sid, h, blocks in c.get("blocks", []):
         o.append(f'<section class="gl-sec" id="{sid}"><h2>{e(r.t(h))}</h2>' + "".join(_city_block(r, b) for b in blocks) + "</section>")
+    if c["id"] in CITY_AREA:
+        o.append(area_block(r, c))
     o.append(f'<div class="gl-src"><h2>{r.t(("Sources", "Sources"))}</h2><ul>'
              + "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a></li>' for t, u in c["src"]) + "</ul>"
              + f'<p class="gl-note">{r.t(("Fiche mise à jour le ", "Profile updated on "))}{r.t(VL.CITIES_DATE)}.</p></div>')
@@ -4085,7 +4139,7 @@ def city_page(c, lang):
         o.append(f' <a class="btn gl-btn2" href="{r.url(c["country"])}">{r.t(("Fiche du pays : ", "Country profile: "))}{e(country)}</a>')
     o.append("</p>\n</aside>\n</div></section>\n</main>\n")
     o.append(footer(r))
-    o.append(_globe_scripts(r, [c]) + f'<script src="/arche.js?v={V}"></script>\n</body>\n</html>\n')
+    o.append(_globe_scripts(r, [c]) + f'<script src="/arche.js?v={V}"></script>\n<script>{AREA_JS}</script>\n</body>\n</html>\n')
     return path, "".join(o)
 
 
