@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "97"
+V = "98"
 
 
 def norm(t):
@@ -147,7 +147,7 @@ def head(r, title, desc, path, alt_path, og=None, ld=None):
 <link rel="alternate" hreflang="en" href="{SITE}{en}">
 <link rel="alternate" hreflang="x-default" href="{SITE}{en}">
 <link rel="alternate" type="application/rss+xml" title="{"Archè · actualités" if r.lang == "fr" else "Archè · news"}" href="{"/fr/rss.xml" if r.lang == "fr" else "/rss.xml"}">
-<script src="/js/lang.js"></script>
+<script src="/js/lang.js?v={V}"></script>
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{SITE}/img/og/{og}">
@@ -192,6 +192,7 @@ def header(r, crumbs_current, alt_path, here_label):
     return f"""<header class="hd">
   <a class="hd-brand" href="{home}" aria-label="{r.t(('Archè, accueil', 'Archè, home'))}">{ARCHE_MARK}<span>Archè <i>/ Stoicism</i></span></a>
   <nav class="hd-nav" aria-label="Archè">{cur}
+    <button class="hd-theme" type="button" data-theme-toggle aria-pressed="false" aria-label="{r.t(('Mode sombre', 'Dark mode'))}" title="{r.t(('Mode sombre', 'Dark mode'))}"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <a href="{alt_path}" class="lang" hreflang="{olang}" lang="{olang}" data-lang="{olang}">{other}</a>
 {menu_html(r)}
   </nav>
