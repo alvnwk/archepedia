@@ -634,7 +634,7 @@ _PHOTOS2 = {
     'seoul': (('Le palais Deoksugung en automne (2017)', 'Deoksugung Palace in autumn (2017)'), '라성민', 'CC BY-SA 3.0'),
     'teheran': (('Le nord de Téhéran vu de la tour Milad', 'North Tehran seen from Milad Tower'), 'Amir Pashaei', 'CC BY-SA 4.0'),
     'kinshasa': (("Kinshasa vue d'un hôtel du centre (2019)", 'Kinshasa seen from a hotel in the centre (2019)'), 'Garcia-Pavilion', 'CC BY-SA 4.0'),
-    'sydney': (('Sydney, sa rade et son opéra (2006)', 'Sydney, its harbour and opera house (2006)'), 'W. Bulach', 'CC BY-SA 4.0'),
+    'sydney': (('Vue de Sydney (2006)', 'View of Sydney (2006)'), 'W. Bulach', 'CC BY-SA 4.0'),
 }
 from c_villes_monde import P  # noqa: E402
 from c_villes_photos import PH as _PH  # noqa: E402
