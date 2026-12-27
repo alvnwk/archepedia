@@ -29,11 +29,12 @@ MC = {
         ],
         "next_src": [("Conseil national", "https://www.conseil-national.mc/")],
         "news": [
+            {"d": ("17 décembre 2026", "17 December 2026"), "h": ("Budget 2027 adopté", "2027 budget adopted"), "p": ("Le Conseil national vote le budget primitif de la principauté.", "The National Council passes the principality's initial budget.")},
             {"d": ("21 juillet 2025", "21 July 2025"), "h": ("Nouveau ministre d'État", "New Minister of State"), "p": ("Christophe Mirmand succède à Didier Guillaume, mort en janvier 2025.", "Christophe Mirmand succeeds Didier Guillaume, who died in January 2025.")},
             {"d": ("3 avril 2024", "3 April 2024"), "h": ("Thomas Brezzo président du Conseil national", "Thomas Brezzo heads the National Council"), "p": ("Il remplace Brigitte Boccone-Pagès.", "He replaces Brigitte Boccone-Pagès.")},
             {"d": ("2024", "2024"), "h": ("Monaco sur la liste grise du GAFI", "Monaco on the FATF grey list"), "p": ("La principauté renforce sa lutte contre le blanchiment.", "The principality steps up its anti-money laundering efforts.")},
         ],
-        "src": [("Wikipédia, Christophe Mirmand", "https://en.wikipedia.org/wiki/Christophe_Mirmand")],
+        "src": [("Monaco Hebdo", "https://monaco-hebdo.com/politique/une-toute-nouvelle-seance-publique-au-printemps-2027-pour-mieux-preparer-le-prochain-budget/"), ("Wikipédia, Christophe Mirmand", "https://en.wikipedia.org/wiki/Christophe_Mirmand")],
     },
     "regime": {
         "intro": ("La Constitution de 1962 partage le pouvoir législatif entre le prince et le Conseil national, mais laisse l'exécutif au prince.", "The 1962 Constitution shares legislative power between the prince and the National Council, but leaves executive power with the prince."),

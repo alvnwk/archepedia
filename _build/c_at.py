@@ -24,16 +24,19 @@ AT = {
     "agenda": {
         "next": [
             {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Au Conseil de sécurité de l'ONU", "On the UN Security Council"), "p": ("L'Autriche y siège pour deux ans comme membre non permanent.", "Austria takes a two-year non-permanent seat.")},
+            {"d": ("Janvier 2027", "January 2027"), "h": ("Markus Marterbauer vice-chancelier", "Markus Marterbauer becomes Vice-Chancellor"), "p": ("Le ministre des Finances (SPÖ) doit succéder à Andreas Babler.", "The Finance Minister (SPÖ) is due to succeed Andreas Babler."), "hot": True},
+            {"d": ("Printemps 2027", "Spring 2027"), "h": ("Congrès du SPÖ", "SPÖ congress"), "p": ("Le parti doit y élire sa nouvelle direction.", "The party is due to elect its new leadership.")},
             {"d": ("Automne 2028", "Autumn 2028"), "h": ("Élection présidentielle", "Presidential election"), "p": ("Alexander Van der Bellen, réélu en 2022, ne peut pas se représenter.", "Alexander Van der Bellen, re-elected in 2022, cannot run again."), "hot": True},
             {"d": ("Au plus tard 2029", "By 2029"), "h": ("Élections législatives", "General election"), "p": ("Renouvellement du Conseil national pour 5 ans.", "Renewal of the National Council for 5 years.")},
         ],
         "next_src": [("Ministère de l'Intérieur, élections", "https://www.bmi.gv.at/412/")],
         "news": [
+            {"d": ("23 décembre 2026", "23 December 2026"), "h": ("Dernier Conseil des ministres d'Andreas Babler comme vice-chancelier", "Andreas Babler's last cabinet meeting as Vice-Chancellor"), "p": ("Il cède aussi la tête du SPÖ, dirigé par intérim par Eva-Maria Holzleitner et Philip Kucher, et doit rester ministre.", "He is also giving up the SPÖ leadership, held on an acting basis by Eva-Maria Holzleitner and Philip Kucher, and is due to remain a minister."), "hot": True},
             {"d": ("3 juin 2026", "3 June 2026"), "h": ("Élue au Conseil de sécurité", "Elected to the Security Council"), "p": ("L'Assemblée générale de l'ONU élit l'Autriche pour la période 2027-2028.", "The UN General Assembly elects Austria for 2027-2028.")},
             {"d": ("3 mars 2025", "3 March 2025"), "h": ("Gouvernement Stocker", "Stocker government"), "p": ("ÖVP, SPÖ et NEOS forment un gouvernement après l'échec des négociations entre le FPÖ et l'ÖVP.", "ÖVP, SPÖ and NEOS form a government after talks between the FPÖ and ÖVP failed.")},
             {"d": ("29 septembre 2024", "29 September 2024"), "h": ("Le FPÖ en tête", "FPÖ comes first"), "p": ("Pour la première fois, le FPÖ arrive premier à des législatives, avec 28,8 %.", "For the first time, the FPÖ wins a general election, with 28.8%.")},
         ],
-        "src": [("Wikipédia, gouvernement Stocker", "https://en.wikipedia.org/wiki/Stocker_government")],
+        "src": [("Heute", "https://www.heute.at/s/babler-geht-kanzler-aeussert-wunsch-an-spoe-und-neos-120301058"), ("ORF", "https://orf.at/stories/3444111/"), ("Wikipédia, gouvernement Stocker", "https://en.wikipedia.org/wiki/Stocker_government")],
     },
     "regime": {
         "intro": ("La Constitution de 1920, rédigée par Hans Kelsen et rétablie en 1945, organise un État fédéral et a inventé la cour constitutionnelle moderne.", "The 1920 Constitution, drafted by Hans Kelsen and restored in 1945, sets up a federal state and invented the modern constitutional court."),
@@ -64,7 +67,7 @@ AT = {
         "list_i": ("Ministres au 6 décembre 2026.", "Ministers on 6 December 2026."),
         "list": [
             ("Christian Stocker", ("Chancelier", "Chancellor"), "ÖVP"),
-            ("Andreas Babler", ("Vice-chancelier, Logement, Culture et Sport", "Vice-Chancellor, Housing, Culture and Sport"), "SPÖ"),
+            ("Andreas Babler", ("Vice-chancelier jusqu'en janvier 2027, Logement, Culture et Sport", "Vice-Chancellor until January 2027, Housing, Culture and Sport"), "SPÖ"),
             ("Beate Meinl-Reisinger", ("Affaires européennes et internationales", "European and International Affairs"), "NEOS"),
             ("Markus Marterbauer", ("Finances", "Finance"), "SPÖ"),
             ("Gerhard Karner", ("Intérieur", "Interior"), "ÖVP"),
@@ -94,7 +97,7 @@ AT = {
         "list": [
             (("Parti de la liberté d'Autriche", "Freedom Party of Austria"), "FPÖ", ("Droite radicale", "Radical right"), ("Dirigé par Herbert Kickl, premier parti en 2024, dans l'opposition.", "Led by Herbert Kickl, largest party in 2024, in opposition.")),
             (("Parti populaire autrichien", "Austrian People's Party"), "ÖVP", ("Centre droit", "Centre-right"), ("Parti du chancelier, au gouvernement presque sans interruption depuis 1987.", "The Chancellor's party, in government almost without interruption since 1987.")),
-            (("Parti social-démocrate", "Social Democratic Party"), "SPÖ", ("Centre gauche", "Centre-left"), ("Dirigé par le vice-chancelier Andreas Babler.", "Led by Vice-Chancellor Andreas Babler.")),
+            (("Parti social-démocrate", "Social Democratic Party"), "SPÖ", ("Centre gauche", "Centre-left"), ("Direction par intérim d'Eva-Maria Holzleitner et Philip Kucher, jusqu'au congrès du printemps 2027.", "Led on an acting basis by Eva-Maria Holzleitner and Philip Kucher until the spring 2027 congress.")),
             (("NEOS", "NEOS"), "NEOS", ("Centre libéral", "Liberal centre"), ("Pro-européen, dirigé par la ministre des Affaires étrangères Beate Meinl-Reisinger ; au gouvernement pour la première fois.", "Pro-European, led by Foreign Minister Beate Meinl-Reisinger; in government for the first time.")),
             (("Les Verts", "The Greens"), "Grüne", ("Écologiste", "Green"), ("Au gouvernement avec l'ÖVP de 2020 à 2025.", "In government with the ÖVP from 2020 to 2025.")),
         ],

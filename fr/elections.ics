@@ -36,6 +36,21 @@ URL:https://archepedia.eu/fr/nigeria/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:32e67ae37f1e7fb5f56fea0d15e13bc4@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Union européenne : Élection à la présidence du Parlement europ
+ éen
+DESCRIPTION:Le mandat de deux ans et demi de Roberta Metsola s'achève. Le 
+ PPE la présente pour un troisième mandat \; elle est pour l'instant la s
+ eule candidate déclarée. Les eurodéputés renouvellent aussi les vice-p
+ résidences.\n\nSource et contexte : https://archepedia.eu/fr/union-europe
+ enne/#agenda
+URL:https://archepedia.eu/fr/union-europeenne/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:6180ea9c4efb5b8ae4be9262c0ce496b@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270122
@@ -67,8 +82,10 @@ DTEND;VALUE=DATE:20270131
 SUMMARY:Allemagne : Élection du président fédéral
 DESCRIPTION:L'Assemblée fédérale (1 260 membres : les 630 députés et a
  utant de délégués des Länder) élit le successeur de Frank-Walter Stei
- nmeier\, qui ne peut pas se représenter.\n\nSource et contexte : https://
- archepedia.eu/fr/allemagne/#agenda
+ nmeier. Candidates et candidat : Ilse Aigner (CSU\, soutenue par l'Union\,
+  le SPD\, les Verts et les Électeurs libres)\, Thomas Berthold (AfD) et S
+ eda Başay-Yıldız (Die Linke).\n\nSource et contexte : https://archepedi
+ a.eu/fr/allemagne/#agenda
 URL:https://archepedia.eu/fr/allemagne/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -119,6 +136,19 @@ DESCRIPTION:Date retenue par la feuille de route signée en juin 2026 par l
  les et sur un gouvernement unifié.\n\nSource et contexte : https://archep
  edia.eu/fr/libye/#agenda
 URL:https://archepedia.eu/fr/libye/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e0c3f754698fa33dce15d6731553cf8d@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Mongolie : Présidentielle anticipée
+DESCRIPTION:Les partis désignent leurs candidats du 16 au 18 janvier \; un
+  second tour éventuel aurait lieu au plus tard le 11 mars. Le président 
+ est élu pour un mandat unique de six ans.\n\nSource et contexte : https:/
+ /archepedia.eu/fr/mongolie/#agenda
+URL:https://archepedia.eu/fr/mongolie/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

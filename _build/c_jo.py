@@ -30,11 +30,12 @@ JO = {
         ],
         "next_src": [("Commission électorale indépendante", "https://iec.jo/en"), ("Wikipédia, élections de 2024", "https://en.wikipedia.org/wiki/2024_Jordanian_general_election")],
         "news": [
+            {"d": ("Décembre 2026", "December 2026"), "h": ("La Chambre approuve le budget 2027", "The lower house approves the 2027 budget"), "p": ("Un budget record, avec la première hausse directe des salaires publics depuis 2011.", "A record budget, with the first direct public pay raise since 2011.")},
             {"d": ("2 novembre 2026", "2 November 2026"), "h": ("Ouverture de la session parlementaire", "Parliament session opens"), "p": ("Le roi avait reporté l'ouverture de la session ordinaire au 2 novembre ; la Chambre élit son bureau.", "The king had postponed the opening of the ordinary session to 2 November; the House elects its leadership.")},
             {"d": ("Avril 2025", "April 2025"), "h": ("Les Frères musulmans interdits", "Muslim Brotherhood banned"), "p": ("Après l'arrestation de 16 personnes accusées de préparer des attaques à la roquette et au drone, le gouvernement interdit la confrérie et saisit ses biens. Le Front d'action islamique n'est pas dissous.", "After 16 people were arrested on charges of plotting rocket and drone attacks, the government bans the Brotherhood and seizes its assets. The Islamic Action Front is not dissolved."), "hot": True},
             {"d": ("Septembre 2024", "September 2024"), "h": ("Le Front d'action islamique en tête", "Islamic Action Front comes first"), "p": ("Le parti islamiste obtient 31 des 138 sièges, son meilleur résultat depuis des décennies.", "The Islamist party wins 31 of the 138 seats, its best result in decades.")},
         ],
-        "src": [("Jordan Times, 2 novembre 2026", "https://jordantimes.com/jordantimes/uploads/pdf/2026/11/02/-20261102-1.pdf"), ("Al Jazeera, avril 2025", "https://www.aljazeera.com/news/2025/4/23/jordan-outlaws-muslim-brotherhood-group-confiscates-assets"),
+        "src": [("Forbes Middle East", "https://forbesmiddleeast.com/industry/economy/jordans-lower-house-backs-record-2027-budget-with-first-direct-pay-raise-since-2011"), ("Jordan Times, 2 novembre 2026", "https://jordantimes.com/jordantimes/uploads/pdf/2026/11/02/-20261102-1.pdf"), ("Al Jazeera, avril 2025", "https://www.aljazeera.com/news/2025/4/23/jordan-outlaws-muslim-brotherhood-group-confiscates-assets"),
                 ("Wikipédia, élections de 2024", "https://en.wikipedia.org/wiki/2024_Jordanian_general_election")],
     },
     "regime": {

@@ -35,6 +35,18 @@ URL:https://archepedia.eu/fr/bangladesh/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:33272a1db003db984eec7543e33a0475@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+SUMMARY:Chine : Comité permanent de l'Assemblée
+DESCRIPTION:Dernière session de l'année du Comité permanent de l'Assembl
+ ée nationale populaire.\n\nSource et contexte : https://archepedia.eu/fr/
+ chine/#agenda
+URL:https://archepedia.eu/fr/chine/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f327e1f48d1df926b3481dd57f95ebec@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261228
@@ -59,14 +71,26 @@ URL:https://archepedia.eu/fr/italie/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6f0d73f11a45c3154fd34864c8928041@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Roumanie : La Cour constitutionnelle examine le budget 2027
+DESCRIPTION:Elle doit se prononcer sur le recours de l'AUR \; la promulgati
+ on en dépend.\n\nSource et contexte : https://archepedia.eu/fr/roumanie/#
+ agenda
+URL:https://archepedia.eu/fr/roumanie/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bea13e9f15f904abfe6ae1ecaeb2f6c6@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:OSCE : Fin de la présidence suisse
-DESCRIPTION:La présidence change chaque année \; elle est décidée par c
- onsensus\, ce que la Russie a parfois bloqué.\n\nSource et contexte : htt
- ps://archepedia.eu/fr/osce/#agenda
+DESCRIPTION:Aucun pays n'a été désigné pour 2027\, faute de consensus. 
+ Les discussions se poursuivent à Vienne.\n\nSource et contexte : https://
+ archepedia.eu/fr/osce/#agenda
 URL:https://archepedia.eu/fr/osce/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -140,6 +164,18 @@ URL:https://archepedia.eu/fr/g7/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2a0be0ebb6b01ae8674c3f0d311491c5@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Lituanie : Présidence du Conseil de l'UE
+DESCRIPTION:La Lituanie préside le Conseil jusqu'au 30 juin 2027\, après 
+ l'Irlande.\n\nSource et contexte : https://archepedia.eu/fr/lituanie/#agen
+ da
+URL:https://archepedia.eu/fr/lituanie/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:d21e026f45a628304e778ff925655864@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -171,8 +207,10 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Suisse : Marco Chiesa entre au Conseil fédéral
-DESCRIPTION:Ignazio Cassis devient président de la Confédération pour un
-  an.\n\nSource et contexte : https://archepedia.eu/fr/suisse/#agenda
+DESCRIPTION:Il doit prendre le département de l'Économie\, une répartiti
+ on à confirmer formellement le 13 janvier. Ignazio Cassis devient présid
+ ent de la Confédération pour un an\, avec Albert Rösti comme vice-prés
+ ident.\n\nSource et contexte : https://archepedia.eu/fr/suisse/#agenda
 URL:https://archepedia.eu/fr/suisse/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -239,6 +277,17 @@ URL:https://archepedia.eu/fr/nigeria/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:4bc38fe59165df72d6a7ed4a4860b8ec@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Croatie : Reprise des travaux du Sabor
+DESCRIPTION:Première session depuis l'annonce de la nouvelle majorité.\n\
+ nSource et contexte : https://archepedia.eu/fr/croatie/#agenda
+URL:https://archepedia.eu/fr/croatie/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:145adc321e81fcb4a41f248c5da48fce@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270118
@@ -247,6 +296,34 @@ SUMMARY:Haïti : Liste définitive des candidats
 DESCRIPTION:Après l'examen des contestations\, déposées du 26 au 28 déc
  embre.\n\nSource et contexte : https://archepedia.eu/fr/haiti/#agenda
 URL:https://archepedia.eu/fr/haiti/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32e67ae37f1e7fb5f56fea0d15e13bc4@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Union européenne : Élection à la présidence du Parlement europ
+ éen
+DESCRIPTION:Le mandat de deux ans et demi de Roberta Metsola s'achève. Le 
+ PPE la présente pour un troisième mandat \; elle est pour l'instant la s
+ eule candidate déclarée. Les eurodéputés renouvellent aussi les vice-p
+ résidences.\n\nSource et contexte : https://archepedia.eu/fr/union-europe
+ enne/#agenda
+URL:https://archepedia.eu/fr/union-europeenne/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:579598581a306412831f1360ae2f7443@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Union européenne : Sommet sur le budget 2028-2034
+DESCRIPTION:Sommet extraordinaire\, reporté de décembre : les dirigeants 
+ doivent s'accorder à l'unanimité sur le cadre financier pluriannuel et s
+ ur le prêt à l'Ukraine.\n\nSource et contexte : https://archepedia.eu/fr
+ /union-europeenne/#agenda
+URL:https://archepedia.eu/fr/union-europeenne/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -304,8 +381,10 @@ DTEND;VALUE=DATE:20270131
 SUMMARY:Allemagne : Élection du président fédéral
 DESCRIPTION:L'Assemblée fédérale (1 260 membres : les 630 députés et a
  utant de délégués des Länder) élit le successeur de Frank-Walter Stei
- nmeier\, qui ne peut pas se représenter.\n\nSource et contexte : https://
- archepedia.eu/fr/allemagne/#agenda
+ nmeier. Candidates et candidat : Ilse Aigner (CSU\, soutenue par l'Union\,
+  le SPD\, les Verts et les Électeurs libres)\, Thomas Berthold (AfD) et S
+ eda Başay-Yıldız (Die Linke).\n\nSource et contexte : https://archepedi
+ a.eu/fr/allemagne/#agenda
 URL:https://archepedia.eu/fr/allemagne/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -319,6 +398,18 @@ DESCRIPTION:Les 513 députés élus le 4 octobre prennent leurs fonctions \
  ; la droite y est majoritaire.\n\nSource et contexte : https://archepedia.
  eu/fr/bresil/#agenda
 URL:https://archepedia.eu/fr/bresil/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cf2710152d01c7525739792b5080325d@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Palestine : Arrivée attendue de la force internationale à Gaza
+DESCRIPTION:Un premier contingent de la force de stabilisation est attendu 
+ \; le calendrier a déjà glissé.\n\nSource et contexte : https://archepe
+ dia.eu/fr/palestine/#agenda
+URL:https://archepedia.eu/fr/palestine/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -397,6 +488,30 @@ DESCRIPTION:Date retenue par la feuille de route signée en juin 2026 par l
  les et sur un gouvernement unifié.\n\nSource et contexte : https://archep
  edia.eu/fr/libye/#agenda
 URL:https://archepedia.eu/fr/libye/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ce9e460db083307777fc2621c2e9deb@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Vatican : Consistoire : sept nouveaux cardinaux
+DESCRIPTION:Les premiers cardinaux créés par Léon XIV.\n\nSource et cont
+ exte : https://archepedia.eu/fr/vatican/#agenda
+URL:https://archepedia.eu/fr/vatican/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e0c3f754698fa33dce15d6731553cf8d@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Mongolie : Présidentielle anticipée
+DESCRIPTION:Les partis désignent leurs candidats du 16 au 18 janvier \; un
+  second tour éventuel aurait lieu au plus tard le 11 mars. Le président 
+ est élu pour un mandat unique de six ans.\n\nSource et contexte : https:/
+ /archepedia.eu/fr/mongolie/#agenda
+URL:https://archepedia.eu/fr/mongolie/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -506,6 +621,17 @@ URL:https://archepedia.eu/fr/france/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:b7db03dff01a702a23c341fe412ee6fd@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Israël : Date limite pour voter le budget
+DESCRIPTION:Sans budget à cette date\, la Knesset est dissoute.\n\nSource 
+ et contexte : https://archepedia.eu/fr/israel/#agenda
+URL:https://archepedia.eu/fr/israel/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c9051998fd5e2f9511dbf052568a7278@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270513
@@ -586,6 +712,18 @@ DESCRIPTION:Le sommet d'Abuja a prolongé jusqu'à cette date les discussio
  ns avec les trois pays sahéliens sortis de l'organisation.\n\nSource et c
  ontexte : https://archepedia.eu/fr/cedeao/#agenda
 URL:https://archepedia.eu/fr/cedeao/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:99f699f592414cff4fd9a85c2663bda5@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Irak : Date limite pour le désarmement des factions
+DESCRIPTION:Le gouvernement veut désarmer les groupes soutenus par l'Iran 
+ et les intégrer aux forces de l'État d'ici là.\n\nSource et contexte : 
+ https://archepedia.eu/fr/irak/#agenda
+URL:https://archepedia.eu/fr/irak/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

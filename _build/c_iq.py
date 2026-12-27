@@ -27,7 +27,7 @@ IQ = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("2027", "2027"), "h": ("Désarmement des factions", "Disarming the factions"), "p": ("Une commission du gouvernement doit superviser le désarmement des groupes armés et leur intégration dans l'armée ; aucun calendrier n'est publié.", "A government committee is to oversee the disarmament of armed groups and their integration into the army; no timetable has been published.")},
+            {"d": ("30 juin 2027", "30 June 2027"), "h": ("Date limite pour le désarmement des factions", "Deadline for disarming the factions"), "p": ("Le gouvernement veut désarmer les groupes soutenus par l'Iran et les intégrer aux forces de l'État d'ici là.", "The government wants to disarm Iran-backed groups and bring them into state forces by then."), "hot": True},
             {"d": ("Fin 2029", "Late 2029"), "h": ("Élections législatives", "Parliamentary election"), "p": ("Fin du mandat de quatre ans du Parlement élu en 2025.", "End of the four-year term of the parliament elected in 2025.")},
         ],
         "next_src": [("Euronews, 15 mai 2026", "https://www.euronews.com/2026/05/15/iraq-swears-in-new-prime-minister-as-us-presses-baghdad-to-disarm-iran-backed-groups")],

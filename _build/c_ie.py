@@ -29,11 +29,12 @@ IE = {
         ],
         "next_src": [("Oireachtas", "https://www.oireachtas.ie/en/")],
         "news": [
+            {"d": ("17 décembre 2026", "17 December 2026"), "h": ("Micheál Martin refuse de démissionner", "Micheál Martin refuses to resign"), "p": ("Le Premier ministre rejette les appels à son départ.", "The Taoiseach rejects calls for him to go.")},
             {"d": ("11 novembre 2025", "11 November 2025"), "h": ("Catherine Connolly présidente", "Catherine Connolly becomes president"), "p": ("Députée indépendante de gauche, elle a été élue face à la candidate de Fine Gael avec le soutien de l'opposition de gauche.", "An independent left-wing TD, she was elected against the Fine Gael candidate with the backing of the left-wing opposition.")},
             {"d": ("23 janvier 2025", "23 January 2025"), "h": ("Retour de Micheál Martin", "Micheál Martin returns"), "p": ("Fianna Fáil et Fine Gael reconduisent leur coalition, cette fois avec des indépendants plutôt que les Verts.", "Fianna Fáil and Fine Gael renew their coalition, this time with independents rather than the Greens.")},
             {"d": ("29 novembre 2024", "29 November 2024"), "h": ("Élections législatives", "General election"), "p": ("Fianna Fáil arrive en tête ; les Verts perdent presque tous leurs sièges.", "Fianna Fáil comes first; the Greens lose almost all their seats.")},
         ],
-        "src": [("Gouvernement irlandais", "https://www.gov.ie/en/")],
+        "src": [("Extra.ie, 17 décembre 2026", "https://extra.ie/2026/12/17/news/irish-news/taoiseach-speaks-calls-resignation"), ("Gouvernement irlandais", "https://www.gov.ie/en/")],
     },
     "regime": {
         "intro": ("La Constitution de 1937 a fait de l'Irlande une république ; elle ne peut être modifiée que par référendum.", "The 1937 Constitution made Ireland a republic; it can only be amended by referendum."),

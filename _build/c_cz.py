@@ -29,11 +29,12 @@ CZ = {
         ],
         "next_src": [("Office tchèque de statistique, élections", "https://www.volby.cz/index_en.htm")],
         "news": [
+            {"d": ("2 décembre 2026", "2 December 2026"), "h": ("Budget 2027 adopté", "2027 budget adopted"), "p": ("La Chambre des députés l'approuve par 104 voix contre 88, avec un déficit de 386 milliards de couronnes.", "The Chamber of Deputies approves it by 104 votes to 88, with a deficit of 386 billion koruna.")},
             {"d": ("Octobre 2026", "October 2026"), "h": ("Sénatoriales et municipales", "Senate and municipal elections"), "p": ("L'opposition de centre droit conserve une large majorité au Sénat.", "The centre-right opposition keeps a large majority in the Senate.")},
             {"d": ("15 décembre 2025", "15 December 2025"), "h": ("Gouvernement Babiš III", "Third Babiš government"), "p": ("ANO gouverne avec le SPD de Tomio Okamura et les Automobilistes (AUTO).", "ANO governs with Tomio Okamura's SPD and the Motorists (AUTO).")},
             {"d": ("3-4 octobre 2025", "3-4 October 2025"), "h": ("Élections législatives", "General election"), "p": ("ANO arrive en tête avec 34,5 % devant la coalition SPOLU du Premier ministre sortant Petr Fiala.", "ANO comes first with 34.5%, ahead of outgoing prime minister Petr Fiala's SPOLU coalition.")},
         ],
-        "src": [("Gouvernement tchèque", "https://vlada.gov.cz/en/")],
+        "src": [("Ministère tchèque des Finances", "https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/poslanecka-snemovna-schvalila-statni-rozpocet-na-r-66085"), ("Gouvernement tchèque", "https://vlada.gov.cz/en/")],
     },
     "regime": {
         "intro": ("La Constitution de 1992 a préparé la séparation pacifique de la Tchécoslovaquie, effective le 1er janvier 1993.", "The 1992 Constitution prepared the peaceful split of Czechoslovakia, effective on 1 January 1993."),

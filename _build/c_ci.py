@@ -30,11 +30,12 @@ CI = {
         ],
         "next_src": [("Commission électorale indépendante", "https://www.cei.ci/")],
         "news": [
+            {"d": ("16 décembre 2026", "16 December 2026"), "h": ("Projet de nouveau Code électoral", "New electoral code planned"), "p": ("Le Conseil des ministres adopte un projet de loi organique portant Code électoral.", "The cabinet adopts a draft organic law on the electoral code.")},
             {"d": ("23 janvier 2026", "23 January 2026"), "h": ("Nouveau gouvernement", "New government"), "p": ("Robert Beugré Mambé forme un gouvernement de 34 membres ; Téné Birahima Ouattara, frère du président, devient vice-Premier ministre chargé de la Défense.", "Robert Beugré Mambé forms a 34-member government; Téné Birahima Ouattara, the president's brother, becomes deputy prime minister for defence.")},
             {"d": ("27 décembre 2025", "27 December 2025"), "h": ("Législatives", "Parliamentary election"), "p": ("Le RHDP conserve la majorité à l'Assemblée nationale.", "The RHDP keeps its majority in the National Assembly.")},
             {"d": ("25 octobre 2025", "25 October 2025"), "h": ("Quatrième mandat pour Ouattara", "Fourth term for Ouattara"), "p": ("Réélu dès le premier tour face à quatre candidats mineurs ; la candidature de Tidjane Thiam avait été rejetée pour une question de nationalité, celle de Laurent Gbagbo pour une condamnation.", "Re-elected in the first round against four minor candidates; Tidjane Thiam's candidacy had been rejected over a nationality issue, Laurent Gbagbo's over a conviction."), "hot": True},
         ],
-        "src": [("Agence Ecofin", "https://www.agenceecofin.com/actualites/2401-135144-cote-d-ivoire-le-premier-ministre-robert-beugre-mambe-a-forme-un-nouveau-gouvernement"), ("Présidence de la République", "https://www.presidence.ci/")],
+        "src": [("Présidence ivoirienne", "https://www.presidence.ci/communiques-ministres/communique-du-conseil-des-ministres-du-mercredi-16-decembre-2026/"), ("Agence Ecofin", "https://www.agenceecofin.com/actualites/2401-135144-cote-d-ivoire-le-premier-ministre-robert-beugre-mambe-a-forme-un-nouveau-gouvernement"), ("Présidence de la République", "https://www.presidence.ci/")],
     },
     "regime": {
         "intro": ("Un régime présidentiel fort, avec un vice-président et un Premier ministre nommés.", "A strong presidential system, with an appointed vice president and prime minister."),

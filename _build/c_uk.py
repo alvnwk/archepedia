@@ -23,6 +23,7 @@ UK = {
     "agenda": {
         "next": [
             {"d": ("Mai 2027", "May 2027"), "h": ("Élections locales en Angleterre", "Local elections in England"), "p": ("Comme chaque printemps, une partie des conseils locaux est renouvelée : premier test électoral national pour Andy Burnham.", "As every spring, some local councils are elected: Andy Burnham's first nationwide electoral test.")},
+            {"d": ("Automne 2027", "Autumn 2027"), "h": ("Revue des dépenses", "Spending review"), "p": ("Le gouvernement d'Andy Burnham y fixera les budgets des ministères.", "Andy Burnham's government will set departmental budgets.")},
             {"d": ("Au plus tard le 15 août 2029", "By 15 August 2029"), "h": ("Élections générales", "General election"), "p": ("Le Premier ministre peut demander une dissolution anticipée au roi à tout moment.", "The Prime Minister can ask the King for an early dissolution at any time."), "hot": True},
         ],
         "next_src": [("Wikipédia, prochaines élections générales", "https://en.wikipedia.org/wiki/Next_United_Kingdom_general_election")],

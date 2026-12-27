@@ -23,17 +23,18 @@ VA = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("À venir", "To come"), "h": ("Premier consistoire de Léon XIV", "Leo XIV's first consistory"), "p": ("La création de nouveaux cardinaux modifiera le collège électoral.", "Creating new cardinals will change the electoral college.")},
+            {"d": ("22 février 2027", "22 February 2027"), "h": ("Consistoire : sept nouveaux cardinaux", "Consistory: seven new cardinals"), "p": ("Les premiers cardinaux créés par Léon XIV.", "The first cardinals created by Leo XIV."), "hot": True},
             {"d": ("2027", "2027"), "h": ("Réforme de la Curie", "Curia reform"), "p": ("Application de la constitution Praedicate Evangelium de 2022.", "Implementation of the 2022 constitution Praedicate Evangelium.")},
             {"d": ("Non fixée", "Not set"), "h": ("Prochain conclave", "Next conclave"), "p": ("Il ne se réunit qu'à la mort ou à la renonciation du pape.", "It only meets on the death or resignation of the pope."), "hot": True},
         ],
         "next_src": [("Saint-Siège", "https://www.vatican.va/")],
         "news": [
+            {"d": ("13 décembre 2026", "13 December 2026"), "h": ("Sept nouveaux cardinaux annoncés", "Seven new cardinals announced"), "p": ("Léon XIV annonce ses premières créations de cardinaux.", "Leo XIV announces the first cardinals of his pontificate."), "hot": True},
             {"d": ("8 mai 2025", "8 May 2025"), "h": ("Élection de Léon XIV", "Leo XIV elected"), "p": ("Premier pape né aux États-Unis, élu au quatrième tour du conclave par 133 cardinaux électeurs.", "The first pope born in the United States, elected on the fourth ballot by 133 cardinal electors.")},
             {"d": ("21 avril 2025", "21 April 2025"), "h": ("Mort du pape François", "Death of Pope Francis"), "p": ("Il avait été élu en 2013.", "He had been elected in 2013.")},
             {"d": ("Mars 2025", "March 2025"), "h": ("Une femme à la tête du Gouvernorat", "A woman heads the Governorate"), "p": ("Sœur Raffaella Petrini devient présidente de la Commission pontificale.", "Sister Raffaella Petrini becomes president of the Pontifical Commission.")},
         ],
-        "src": [("Wikipédia, conclave de 2025", "https://en.wikipedia.org/wiki/2025_papal_conclave")],
+        "src": [("Daily Finland", "https://www.dailyfinland.fi/europe/52784/Pope-announces-appointment-of-7-Cardinals-at-Extraordinary-Consistory"), ("Wikipédia, conclave de 2025", "https://en.wikipedia.org/wiki/2025_papal_conclave")],
     },
     "regime": {
         "intro": ("Il faut distinguer l'État de la Cité du Vatican, créé en 1929, et le Saint-Siège, le gouvernement de l'Église catholique, qui mène la diplomatie.", "The State of Vatican City, created in 1929, must be distinguished from the Holy See, the government of the Catholic Church, which conducts diplomacy."),

@@ -30,11 +30,12 @@ QA = {
         ],
         "next_src": [("Ministère des Affaires étrangères", "https://mofa.gov.qa/en")],
         "news": [
+            {"d": ("18 décembre 2026", "18 December 2026"), "h": ("La médiation continue", "Mediation continues"), "p": ("Le Premier ministre affirme que Doha poursuit ses efforts entre les États-Unis et l'Iran.", "The Prime Minister says Doha is continuing its efforts between the United States and Iran.")},
             {"d": ("2026", "2026"), "h": ("Ras Laffan touché", "Ras Laffan hit"), "p": ("Une frappe iranienne sur le complexe gazier de Ras Laffan réduit d'environ 17 % les capacités d'exportation de GNL pour trois à cinq ans ; l'aviation qatarie abat deux bombardiers iraniens, une première.", "An Iranian strike on the Ras Laffan gas complex cuts LNG export capacity by about 17% for three to five years; the Qatari air force shoots down two Iranian bombers, a first."), "hot": True},
             {"d": ("9 septembre 2025", "9 September 2025"), "h": ("Frappe israélienne à Doha", "Israeli strike in Doha"), "p": ("Israël vise des dirigeants du Hamas réunis à Doha ; le Qatar dénonce une violation de sa souveraineté.", "Israel targets Hamas leaders meeting in Doha; Qatar denounces a violation of its sovereignty.")},
             {"d": ("5 novembre 2024", "5 November 2024"), "h": ("Fin des élections à la Choura", "Shura elections abolished"), "p": ("90,6 % des votants approuvent le retour à un Conseil entièrement nommé par l'émir.", "90.6% of voters approve a return to a council fully appointed by the emir.")},
         ],
-        "src": [("Wikipédia, le Qatar dans la guerre de 2026", "https://en.wikipedia.org/wiki/Qatar_in_the_2026_Iran_war"), ("Wikipédia, référendum de 2024", "https://en.wikipedia.org/wiki/2024_Qatari_constitutional_referendum")],
+        "src": [("Al Jazeera, 18 décembre 2026", "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"), ("Wikipédia, le Qatar dans la guerre de 2026", "https://en.wikipedia.org/wiki/Qatar_in_the_2026_Iran_war"), ("Wikipédia, référendum de 2024", "https://en.wikipedia.org/wiki/2024_Qatari_constitutional_referendum")],
     },
     "regime": {
         "intro": ("Une monarchie où l'émir concentre les pouvoirs.", "A monarchy where the emir concentrates powers."),

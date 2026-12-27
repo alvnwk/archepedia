@@ -28,12 +28,13 @@ GR = {
         ],
         "next_src": [("Wikipédia, élections de 2027", "https://en.wikipedia.org/wiki/2027_Greek_parliamentary_election")],
         "news": [
+            {"d": ("16 décembre 2026", "16 December 2026"), "h": ("Élections au printemps 2027, confirme Mitsotakis", "Mitsotakis confirms a spring 2027 election"), "p": ("Le Premier ministre annonce que les législatives auront lieu au printemps, sans donner de date.", "The Prime Minister says the general election will be held in spring, without giving a date.")},
             {"d": ("15 décembre 2026", "15 December 2026"), "h": ("Budget 2027 adopté", "2027 budget adopted"), "p": ("Le Parlement l'approuve par 158 voix contre 137.", "Parliament approves it by 158 votes to 137.")},
             {"d": ("2026", "2026"), "h": ("Le nouveau parti d'Alexis Tsipras", "Alexis Tsipras's new party"), "p": ("L'ancien Premier ministre fonde l'Alliance de la gauche grecque (ELAS), après avoir quitté Syriza.", "The former prime minister founds the Greek Left Alliance (ELAS), having left Syriza.")},
             {"d": ("3 avril 2026", "3 April 2026"), "h": ("Remaniement", "Reshuffle"), "p": ("Plusieurs ministres sont remplacés après le scandale des subventions agricoles européennes indûment versées (affaire OPEKEPE).", "Several ministers are replaced after the scandal over improperly paid EU farm subsidies (the OPEKEPE affair).")},
             {"d": ("2 mars 2026", "2 March 2026"), "h": ("Frégates vers Chypre", "Frigates to Cyprus"), "p": ("La Grèce déploie deux frégates et des F-16 à Chypre après des frappes de drones iraniens sur l'île.", "Greece deploys two frigates and F-16s to Cyprus after Iranian drone strikes on the island.")},
         ],
-        "src": [("Protothema, 15 décembre 2026", "https://en.protothema.gr/2026/12/15/the-2027-budget-passes-with-158-votes-in-favour-and-137-against/"), ("Wikipédia, 2026 en Grèce", "https://en.wikipedia.org/wiki/2026_in_Greece")],
+        "src": [("Neos Kosmos, 16 décembre 2026", "https://neoskosmos.com/en/2026/12/16/news/greece/greece-to-hold-elections-in-spring-2027-mitsotakis-says/"), ("Protothema, 15 décembre 2026", "https://en.protothema.gr/2026/12/15/the-2027-budget-passes-with-158-votes-in-favour-and-137-against/"), ("Wikipédia, 2026 en Grèce", "https://en.wikipedia.org/wiki/2026_in_Greece")],
     },
     "regime": {
         "intro": ("La Constitution de 1975 a refondé la démocratie après la dictature des colonels (1967-1974) ; un référendum de 1974 a aboli la monarchie.", "The 1975 Constitution re-founded democracy after the colonels' dictatorship (1967-1974); a 1974 referendum abolished the monarchy."),

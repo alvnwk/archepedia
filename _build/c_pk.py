@@ -30,12 +30,13 @@ PK = {
         ],
         "next_src": [("Commission électorale du Pakistan", "https://www.ecp.gov.pk/")],
         "news": [
+            {"d": ("23-24 décembre 2026", "23-24 December 2026"), "h": ("Frappes en Afghanistan et attentat meurtrier", "Strikes in Afghanistan and a deadly bombing"), "p": ("Kaboul accuse Islamabad d'avoir tué 12 civils en Paktika. Le lendemain, un attentat-suicide lors de funérailles dans le Khyber Pakhtunkhwa fait au moins 27 morts ; il n'est pas revendiqué.", "Kabul accuses Islamabad of killing 12 civilians in Paktika. The next day, a suicide bombing at a funeral in Khyber Pakhtunkhwa kills at least 27 people; no one has claimed it."), "hot": True},
             {"d": ("Octobre 2026", "October 2026"), "h": ("Affrontements à la frontière afghane", "Clashes on the Afghan border"), "p": ("Les combats reprennent avec les talibans afghans, qu'Islamabad accuse de protéger les talibans pakistanais du TTP.", "Fighting resumes with the Afghan Taliban, whom Islamabad accuses of protecting the Pakistani Taliban of the TTP."), "hot": True},
             {"d": ("Décembre 2025", "December 2025"), "h": ("Nouvelle condamnation d'Imran Khan", "New conviction for Imran Khan"), "p": ("17 ans de prison dans une deuxième affaire de cadeaux d'État, en plus de sa peine de 14 ans.", "17 years in prison in a second state-gifts case, on top of his 14-year sentence.")},
             {"d": ("Novembre 2025", "November 2025"), "h": ("27e amendement", "27th Amendment"), "p": ("Il crée le poste de chef des forces de défense et une Cour constitutionnelle fédérale.", "It creates the post of Chief of Defence Forces and a Federal Constitutional Court.")},
             {"d": ("Mai 2025", "May 2025"), "h": ("Conflit avec l'Inde", "Conflict with India"), "p": ("Quatre jours de frappes après l'attentat de Pahalgam, au Cachemire indien, puis un cessez-le-feu le 10 mai.", "Four days of strikes after the Pahalgam attack in Indian Kashmir, then a ceasefire on 10 May.")},
         ],
-        "src": [("Long War Journal, octobre 2026", "https://www.longwarjournal.org/archives/2026/10/afghanistan-pakistan-border-clashes-continue-amid-reported-pakistani-outreach-to-anti-taliban-groups.php"),
+        "src": [("AP / Local 10, 24 décembre 2026", "https://www.local10.com/news/world/2026/12/24/afghanistan-claims-retaliatory-overnight-strikes-on-a-pakistani-intelligence-site/"), ("The Storm Media", "https://world.storm.mg/articles/1194468"), ("Long War Journal, octobre 2026", "https://www.longwarjournal.org/archives/2026/10/afghanistan-pakistan-border-clashes-continue-amid-reported-pakistani-outreach-to-anti-taliban-groups.php"),
                 ("Dawn, décembre 2025", "https://www.dawn.com/news/1962237"), ("Arab News", "https://www.arabnews.pk/node/2564881")],
     },
     "regime": {

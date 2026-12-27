@@ -30,11 +30,12 @@ RW = {
         ],
         "next_src": [("Commission électorale nationale", "https://www.nec.gov.rw/")],
         "news": [
+            {"d": ("15 décembre 2026", "15 December 2026"), "h": ("Kagame défend sa ministre sanctionnée par l'UE", "Kagame defends minister sanctioned by the EU"), "p": ("L'UE avait sanctionné Alice Uwase, chargée des Mines, le 11 décembre ; le président affirme qu'elle n'a rien fait de mal.", "The EU had sanctioned Alice Uwase, in charge of mining, on 11 December; the president says she did nothing wrong."), "hot": True},
             {"d": ("3 décembre 2026", "3 December 2026"), "h": ("Nouveaux élus locaux", "Newly elected local leaders"), "p": ("Paul Kagame réunit les responsables de district issus des élections locales et leur demande de « servir les citoyens ».", "Paul Kagame meets district leaders chosen in the local elections and asks them to \"serve citizens\"."), "hot": True},
             {"d": ("2 septembre 2026", "2 September 2026"), "h": ("Élection partielle", "By-election"), "p": ("Ben Niyonshuti devient député représentant la jeunesse, après la démission de Venuste Icyitegetse.", "Ben Niyonshuti becomes youth MP after Venuste Icyitegetse resigned.")},
             {"d": ("2026", "2026"), "h": ("Tensions avec la RDC", "Tension with the DRC"), "p": ("Malgré l'accord de paix signé à Washington, Kinshasa et des experts de l'ONU accusent Kigali de soutenir le M23 ; le Rwanda dénonce la menace des FDLR.", "Despite the peace deal signed in Washington, Kinshasa and UN experts accuse Kigali of backing the M23; Rwanda points to the threat from the FDLR.")},
         ],
-        "src": [("allAfrica", "https://allafrica.com/stories/202612040079.html"), ("The New Times", "https://www.newtimes.co.rw/article/38860/news/elections/ben-niyonshuti-confirmed-as-youth-mp")],
+        "src": [("TimesLIVE, 16 décembre 2026", "https://www.timeslive.co.za/news/africa/2026-12-16-rwandas-president-says-mining-minister-sanctioned-by-eu-did-nothing-wrong/"), ("allAfrica", "https://allafrica.com/stories/202612040079.html"), ("The New Times", "https://www.newtimes.co.rw/article/38860/news/elections/ben-niyonshuti-confirmed-as-youth-mp")],
     },
     "regime": {
         "intro": ("Un régime présidentiel avec un parti dominant et un partage du pouvoir imposé par la Constitution.", "A presidential system with a dominant party and power-sharing required by the constitution."),

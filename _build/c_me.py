@@ -29,11 +29,12 @@ ME = {
         ],
         "next_src": [("Commission électorale d'État", "https://dik.co.me/")],
         "news": [
+            {"d": ("15 décembre 2026", "15 December 2026"), "h": ("27 chapitres clos sur 33", "27 of 33 chapters closed"), "p": ("L'UE et le Monténégro closent provisoirement les chapitres 9 (services financiers) et 14 (transports).", "The EU and Montenegro provisionally close chapters 9 (financial services) and 14 (transport)."), "hot": True},
             {"d": ("2026", "2026"), "h": ("Chapitres de négociation clos", "Negotiating chapters closed"), "p": ("Le Monténégro poursuit la fermeture provisoire des chapitres avec Bruxelles.", "Montenegro keeps provisionally closing chapters with Brussels.")},
             {"d": ("Juillet 2024", "July 2024"), "h": ("Remaniement", "Reshuffle"), "p": ("La coalition pro-serbe d'Andrija Mandić entre au gouvernement.", "Andrija Mandić's pro-Serbian coalition joins the government.")},
             {"d": ("Juin 2024", "June 2024"), "h": ("Feu vert de l'UE", "EU green light"), "p": ("Le rapport sur les critères intermédiaires ouvre la voie à la clôture des chapitres.", "The interim benchmark report opens the way to closing chapters.")},
         ],
-        "src": [("Wikipédia, gouvernement Spajić", "https://en.wikipedia.org/wiki/Spaji%C4%87_Cabinet")],
+        "src": [("Commission européenne", "https://enlargement.ec.europa.eu/news/enlargement-eu-and-montenegro-provisionally-close-accession-negotiations-financial-services-and-2026-12-15_en"), ("Wikipédia, gouvernement Spajić", "https://en.wikipedia.org/wiki/Spaji%C4%87_Cabinet")],
     },
     "regime": {
         "intro": ("La Constitution de 2007 définit un régime parlementaire où le gouvernement dépend du Parlement.", "The 2007 Constitution sets up a parliamentary system where the government depends on parliament."),

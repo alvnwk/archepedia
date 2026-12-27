@@ -33,11 +33,12 @@ WTO = {
         ],
         "next_src": [("Wikipédia, OMC", "https://en.wikipedia.org/wiki/World_Trade_Organization")],
         "news": [
+            {"d": ("11-15 décembre 2026", "11-15 December 2026"), "h": ("Dernier Conseil général de l'année", "Last General Council of the year"), "p": ("Les membres poursuivent les discussions sur la réforme ; la prochaine réunion est prévue en février 2027.", "Members continue the reform talks; the next meeting is planned for February 2027.")},
             {"d": ("26 juin 2026", "26 June 2026"), "h": ("Feuille de route pour la réforme", "Reform roadmap"), "p": ("Le Conseil général adopte des lignes directrices et nomme cinq facilitateurs, de la Malaisie, du Japon, du Botswana, du Pérou et du Kazakhstan.", "The General Council adopts guidelines and appoints five facilitators, from Malaysia, Japan, Botswana, Peru and Kazakhstan.")},
             {"d": ("26-29 mars 2026", "26-29 March 2026"), "h": ("Conférence de Yaoundé", "Yaoundé conference"), "p": ("La 14e conférence ministérielle, au Cameroun, ne parvient pas à adopter de déclaration : trois décisions seulement sont renvoyées à Genève.", "The 14th Ministerial Conference, in Cameroon, fails to adopt a declaration: only three decisions are sent back to Geneva.")},
             {"d": ("Avril 2025", "April 2025"), "h": ("Droits de douane américains", "US tariffs"), "p": ("Les hausses de droits de douane décidées par Washington remettent en cause le principe de non-discrimination et poussent de nombreux pays à négocier des accords bilatéraux.", "Tariff increases decided by Washington challenge the non-discrimination principle and push many countries to negotiate bilateral deals.")},
         ],
-        "src": [("Wikipédia, OMC", "https://en.wikipedia.org/wiki/World_Trade_Organization"), ("OMC", "https://www.wto.org/indexfr.htm")],
+        "src": [("Logistics News", "https://logisticsnews.ph/2026/12/16/wto-members-push-for-results-oriented-reform-and-progress-in-trade-negotiations-in-2027/"), ("Wikipédia, OMC", "https://en.wikipedia.org/wiki/World_Trade_Organization"), ("OMC", "https://www.wto.org/indexfr.htm")],
     },
     "regime": {
         "intro": ("Trois missions : négocier des règles, les surveiller et régler les différends entre membres.", "Three missions: negotiating rules, monitoring them and settling disputes between members."),

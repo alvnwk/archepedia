@@ -29,11 +29,12 @@ BG = {
         ],
         "next_src": [("Commission électorale centrale", "https://www.cik.bg/en")],
         "news": [
+            {"d": ("11 décembre 2026", "11 December 2026"), "h": ("Budget 2027 adopté", "2027 budget adopted"), "p": ("L'Assemblée nationale l'approuve par 123 voix contre 42 (20 abstentions) ; il est publié le 22 décembre.", "The National Assembly approves it by 123 votes to 42 (20 abstentions); it is published on 22 December.")},
             {"d": ("1er novembre 2026", "1 November 2026"), "h": ("Iotova élue présidente", "Iotova elected president"), "p": ("Elle bat l'ancien Premier ministre par intérim Andrey Gurov avec 57,6 % : première femme élue à la présidence.", "She beats former caretaker prime minister Andrey Gurov with 57.6%: the first woman elected president.")},
             {"d": ("8 mai 2026", "8 May 2026"), "h": ("Gouvernement Radev", "Radev government"), "p": ("Premier gouvernement à parti unique depuis 2013 et premier majoritaire depuis 1997.", "The first single-party government since 2013 and the first with a majority since 1997.")},
             {"d": ("19 avril 2026", "19 April 2026"), "h": ("Raz-de-marée de Bulgarie progressiste", "Progressive Bulgaria landslide"), "p": ("43,9 % des voix et 131 sièges sur 240.", "43.9% of the vote and 131 of 240 seats.")},
         ],
-        "src": [("Wikipédia, législatives bulgares de 2026", "https://en.wikipedia.org/wiki/2026_Bulgarian_parliamentary_election")],
+        "src": [("BTA", "https://www.bta.bg/bg/news/bulgaria/1272150-zakonite-za-byudzheta-na-darzhavata-na-zdravnata-kasa-i-na-darzhavnoto-obshtest"), ("Wikipédia, législatives bulgares de 2026", "https://en.wikipedia.org/wiki/2026_Bulgarian_parliamentary_election")],
     },
     "regime": {
         "intro": ("La Constitution de 1991 a fondé une république parlementaire, avec un président élu au suffrage direct aux pouvoirs limités.", "The 1991 Constitution founded a parliamentary republic, with a directly elected president with limited powers."),

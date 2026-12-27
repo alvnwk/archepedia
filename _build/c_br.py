@@ -31,10 +31,11 @@ BR = {
         ],
         "next_src": [("Senado Notícias, octobre 2026", "https://www12.senado.leg.br/noticias/materias/2026/10/05/camara-pl-obtem-a-maior-bancada-federacao-pt-pcdob-pv-e-a-segunda-forca")],
         "news": [
+            {"d": ("23 décembre 2026", "23 December 2026"), "h": ("Le nouveau gouvernement se dessine", "New cabinet takes shape"), "p": ("Lula a annoncé 18 ministres, dont Geraldo Alckmin à la Sécurité publique et Camilo Santana à la Casa Civil. Les autres sont attendus d'ici l'investiture.", "Lula has named 18 ministers, including Geraldo Alckmin at Public Security and Camilo Santana as chief of staff. The rest are expected by the inauguration."), "hot": True},
             {"d": ("25 octobre 2026", "25 October 2026"), "h": ("Lula réélu", "Lula re-elected"), "p": ("51,8 % contre 48,2 % à Flávio Bolsonaro, soit environ 4,4 millions de voix d'écart.", "51.8% against 48.2% for Flávio Bolsonaro, a gap of about 4.4 million votes."), "hot": True},
             {"d": ("4 octobre 2026", "4 October 2026"), "h": ("Premier tour et élections au Congrès", "First round and congressional elections"), "p": ("Flávio Bolsonaro arrive en tête avec 47,03 % contre 45,16 % pour Lula. Le PL obtient 121 sièges de députés et 28 sénateurs ; la fédération menée par le PT, 88 députés.", "Flávio Bolsonaro comes first with 47.03% against 45.16% for Lula. The PL wins 121 deputy seats and 28 senators; the PT-led federation, 88 deputies.")},
         ],
-        "src": [("Al Jazeera, 25 octobre 2026", "https://www.aljazeera.com/amp/news/liveblog/2026/10/25/brazil-election-results-2026-live-polls-close-in-lula-bolsonaro-face-off"), ("Senado Notícias", "https://www12.senado.leg.br/noticias/materias/2026/10/05/camara-pl-obtem-a-maior-bancada-federacao-pt-pcdob-pv-e-a-segunda-forca"),
+        "src": [("Money Times", "https://www.moneytimes.com.br/lula-anuncia-mais-10-ministros-para-2027-veja-como-ficou-a-equipe-do-novo-governo-ate-agora/"), ("Al Jazeera, 25 octobre 2026", "https://www.aljazeera.com/amp/news/liveblog/2026/10/25/brazil-election-results-2026-live-polls-close-in-lula-bolsonaro-face-off"), ("Senado Notícias", "https://www12.senado.leg.br/noticias/materias/2026/10/05/camara-pl-obtem-a-maior-bancada-federacao-pt-pcdob-pv-e-a-segunda-forca"),
                 ("Rio Times, novembre 2026", "https://www.riotimesonline.com/brazil-election-congress-pl-largest-senate-bloc-right-2026/")],
     },
     "regime": {

@@ -36,6 +36,19 @@ URL:https://archepedia.eu/nigeria/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f91260745e5771b3cd242d609eafcc45@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:European Union: European Parliament presidential election
+DESCRIPTION:Roberta Metsola's two-and-a-half-year term ends. The EPP has no
+ minated her for a third term\; she is so far the only declared candidate. 
+ MEPs also renew the vice-presidencies.\n\nSource and context: https://arch
+ epedia.eu/european-union/#agenda
+URL:https://archepedia.eu/european-union/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fdc5ce07056e9fdb2d900a717e5e15ed@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270122
@@ -64,10 +77,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Germany: Federal presidential election
-DESCRIPTION:The Federal Convention (1\,260 members: the 630 MPs and as many
-  delegates from the Länder) elects Frank-Walter Steinmeier's successor\; 
- he cannot stand again.\n\nSource and context: https://archepedia.eu/german
- y/#agenda
+DESCRIPTION:The Federal Convention (1\,260 members: the 630 Bundestag membe
+ rs and as many delegates from the states) elects Frank-Walter Steinmeier's
+  successor. Candidates: Ilse Aigner (CSU\, backed by the Union\, SPD\, Gre
+ ens and Free Voters)\, Thomas Berthold (AfD) and Seda Başay-Yıldız (Die
+  Linke).\n\nSource and context: https://archepedia.eu/germany/#agenda
 URL:https://archepedia.eu/germany/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -118,6 +132,18 @@ DESCRIPTION:The date set by the roadmap signed in June 2026 by the heads of
  aws and a unified government.\n\nSource and context: https://archepedia.eu
  /libya/#agenda
 URL:https://archepedia.eu/libya/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f1a6b13cb4f2a6bbba7f6cd3e1f1fa0@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Mongolia: Early presidential election
+DESCRIPTION:Parties nominate their candidates from 16 to 18 January\; any r
+ unoff would be held by 11 March. The president serves a single six-year te
+ rm.\n\nSource and context: https://archepedia.eu/mongolia/#agenda
+URL:https://archepedia.eu/mongolia/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

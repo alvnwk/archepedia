@@ -30,11 +30,12 @@ EG = {
         ],
         "next_src": [("Ahram Online", "https://english.ahram.org.eg/")],
         "news": [
+            {"d": ("24 décembre 2026", "24 December 2026"), "h": ("Programme économique 2027-2030", "2027-2030 economic programme"), "p": ("Le gouvernement lance son Programme national de transformation économique.", "The government launches its National Economic Transformation Program.")},
             {"d": ("10 février 2026", "10 February 2026"), "h": ("Remaniement économique", "Economy-focused reshuffle"), "p": ("Le Parlement approuve un large remaniement du gouvernement Madbouli : 13 nouveaux ministres et un vice-Premier ministre chargé de l'économie, Hussein Eissa.", "Parliament approves a broad reshuffle of the Madbouly government: 13 new ministers and a deputy prime minister for the economy, Hussein Eissa.")},
             {"d": ("12 janvier 2026", "12 January 2026"), "h": ("Nouvelle Chambre des représentants", "New House of Representatives"), "p": ("Ancien président de la Cour des comptes, Hisham Badawi est élu président de la Chambre avec 521 voix sur 570.", "Former head of the audit authority Hisham Badawi is elected speaker with 521 votes out of 570.")},
             {"d": ("13 octobre 2025", "13 October 2025"), "h": ("Sommet de Charm el-Cheikh sur Gaza", "Sharm el-Sheikh summit on Gaza"), "p": ("L'Égypte accueille, avec les États-Unis, le sommet qui entérine le cessez-le-feu à Gaza.", "Egypt co-hosts with the United States the summit that endorses the Gaza ceasefire.")},
         ],
-        "src": [("Al Jazeera, février 2026", "https://www.aljazeera.com/news/2026/2/10/egypts-parliament-backs-economy-focused-cabinet-reshuffle"), ("Daily News Egypt, janvier 2026", "https://www.dailynewsegypt.com/2026/01/12/former-audit-chief-hisham-badawi-elected-egypt-house-speaker-with-521-votes/"),
+        "src": [("SIS", "https://sis.gov.eg/en/media-center/news/pm-attends-launch-of-national-economic-transformation-program-for-2027-2030/"), ("Al Jazeera, février 2026", "https://www.aljazeera.com/news/2026/2/10/egypts-parliament-backs-economy-focused-cabinet-reshuffle"), ("Daily News Egypt, janvier 2026", "https://www.dailynewsegypt.com/2026/01/12/former-audit-chief-hisham-badawi-elected-egypt-house-speaker-with-521-votes/"),
                 ("Egypt Today", "https://www.egypttoday.com/Article/1/144427/WRAP-UP-Egypt-concludes-its-longest-parliamentary-elections-after-reruns")],
     },
     "regime": {

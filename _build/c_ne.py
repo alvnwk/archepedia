@@ -30,11 +30,12 @@ NE = {
         ],
         "next_src": [("France 24", "https://www.france24.com/fr/tag/niger/")],
         "news": [
+            {"d": ("23 décembre 2026", "23 December 2026"), "h": ("Sommet de l'AES à Ouagadougou", "AES summit in Ouagadougou"), "p": ("Le général nigérien Abdourahamane Tiani succède au capitaine Ibrahim Traoré à la présidence de l'Alliance des États du Sahel, pour un an.", "Niger's General Abdourahamane Tiani succeeds Captain Ibrahim Traoré as president of the Alliance of Sahel States, for one year."), "hot": True},
             {"d": ("11 septembre 2026", "11 September 2026"), "h": ("Remaniement du commandement militaire", "Military command reshuffled"), "p": ("Après la mutinerie, le général Tiani change plusieurs chefs de l'armée.", "After the mutiny, General Tiani replaces several army chiefs.")},
             {"d": ("Août 2026", "August 2026"), "h": ("Mutinerie à Niamey", "Mutiny in Niamey"), "p": ("Des soldats se soulèvent dans une base de la capitale ; elle est reprise avec l'appui de forces russes.", "Soldiers rise up at a base in the capital; it is retaken with the support of Russian forces."), "hot": True},
             {"d": ("26 mars 2025", "26 March 2025"), "h": ("Tiani investi pour cinq ans", "Tiani sworn in for five years"), "p": ("Promu général d'armée, il dissout les partis politiques.", "Promoted to army general, he dissolves political parties.")},
         ],
-        "src": [("Agence Ecofin", "https://www.agenceecofin.com/"), ("Afriquinfos", "https://www.afriquinfos.com/")],
+        "src": [("Lefaso.net", "https://lefaso.net/3%E1%B5%89-sommet-de-l-AES-Le-capitaine-Ibrahim-Traore-passe-le-temoin-au-general"), ("Agence Ecofin", "https://www.agenceecofin.com/"), ("Afriquinfos", "https://www.afriquinfos.com/")],
     },
     "regime": {
         "intro": ("Un pouvoir militaire concentré entre les mains du général Tiani.", "Military power concentrated in General Tiani's hands."),

@@ -31,10 +31,11 @@ ZA = {
         ],
         "next_src": [("SWP, 2026", "https://www.swp-berlin.org/en/")],
         "news": [
+            {"d": ("25 novembre 2026", "25 November 2026"), "h": ("Phala Phala : le rapport annulé", "Phala Phala: report set aside"), "p": ("La Haute Cour du Cap-Occidental annule le rapport du panel visant Cyril Ramaphosa. La bataille judiciaire doit se poursuivre en 2027.", "The Western Cape High Court sets aside the panel report on Cyril Ramaphosa. The legal battle is due to continue in 2027."), "hot": True},
             {"d": ("8 novembre 2026", "8 November 2026"), "h": ("Revers historique de l'ANC aux municipales", "Historic setback for the ANC in local elections"), "p": ("Selon les résultats du 4 novembre, l'ANC obtient environ 30,8 %, la DA 24,5 % et le MK de Jacob Zuma 9,7 %. Plusieurs figures, dont l'ancien président Thabo Mbeki, appellent Cyril Ramaphosa à partir.", "According to the 4 November results, the ANC gets about 30.8%, the DA 24.5% and Jacob Zuma's MK 9.7%. Several figures, including former president Thabo Mbeki, call on Cyril Ramaphosa to step down."), "hot": True},
             {"d": ("Juin 2024", "June 2024"), "h": ("Gouvernement d'union nationale", "Government of National Unity"), "p": ("L'ANC perd la majorité absolue pour la première fois et s'allie à la DA.", "The ANC loses its outright majority for the first time and allies with the DA.")},
         ],
-        "src": [("The Citizen, novembre 2026", "https://www.citizen.co.za/"), ("Sunday Independent, novembre 2026", "https://iol.co.za/sundayindependent/")],
+        "src": [("EWN, 22 décembre 2026", "https://www.ewn.co.za/2026/12/22/phala-phala-impeachment-inquiry-legal-battles-set-to-continue-in-new-year"), ("The Citizen, novembre 2026", "https://www.citizen.co.za/"), ("Sunday Independent, novembre 2026", "https://iol.co.za/sundayindependent/")],
     },
     "regime": {
         "intro": ("Une démocratie née en 1994, avec une Constitution parmi les plus protectrices du monde.", "A democracy born in 1994, with one of the world's most protective constitutions."),

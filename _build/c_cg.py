@@ -19,7 +19,7 @@ CG = {
         (("Président", "President"), ("Denis Sassou Nguesso", "Denis Sassou Nguesso"), ("Réélu le 15 mars 2026 ; au pouvoir depuis 1997", "Re-elected on 15 March 2026; in power since 1997")),
         (("Premier ministre", "Prime Minister"), ("Anatole Collinet Makosso", "Anatole Collinet Makosso"), ("Depuis mai 2021, reconduit le 23 avril 2026", "Since May 2021, reappointed on 23 April 2026")),
         (("Parlement", "Parliament"), ("Assemblée nationale (151) et Sénat", "National Assembly (151) and Senate"), ("Le PCT détient 111 sièges de députés", "The PCT holds 111 seats in the Assembly")),
-        (("Prochaines élections", "Next elections"), ("Législatives et locales", "Parliamentary and local"), ("Attendues en 2027", "Expected in 2027")),
+        (("Prochaines élections", "Next elections"), ("Législatives et locales", "Parliamentary and local"), ("Attendues en juillet 2027", "Expected in July 2027")),
         (("Indépendance", "Independence"), ("15 août 1960", "15 August 1960"), ("Ancienne colonie française", "Former French colony")),
         (("Capitale", "Capital"), ("Brazzaville", "Brazzaville"), ("Environ 6 millions d'habitants dans le pays", "About 6 million people in the country")),
         (("Dans le monde", "In the world"), ("Membre de l'OPEP et de la CEMAC", "Member of OPEC and CEMAC"), ("Monnaie : le franc CFA", "Currency: the CFA franc")),
@@ -27,18 +27,19 @@ CG = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("2027", "2027"), "h": ("Élections législatives et locales", "Parliamentary and local elections"), "p": ("Fin du mandat de cinq ans des députés élus en juillet 2022. La date n'est pas encore fixée.", "End of the five-year term of the MPs elected in July 2022. The date has not yet been set."), "hot": True},
+            {"d": ("Juillet 2027", "July 2027"), "h": ("Élections législatives et locales", "Parliamentary and local elections"), "p": ("Fin du mandat de cinq ans des députés élus en juillet 2022. Le jour du scrutin n'est pas encore connu.", "End of the five-year term of the members elected in July 2022. The exact day is not yet known."), "hot": True},
             {"d": ("2031", "2031"), "h": ("Fin du mandat présidentiel", "End of the presidential term"), "p": ("Le quinquennat ouvert en avril 2026 s'achève en 2031.", "The five-year term that began in April 2026 ends in 2031.")},
         ],
         "next_src": [("allAfrica, juillet 2026", "https://fr.allafrica.com/stories/202607130435.html"), ("allAfrica, mars 2026", "https://fr.allafrica.com/stories/202603180145.html")],
         "news": [
+            {"d": ("21-22 décembre 2026", "21-22 December 2026"), "h": ("La force publique prépare les élections", "Security forces prepare for the elections"), "p": ("Réunions de planification à Brazzaville en vue des législatives et locales de juillet 2027.", "Planning meetings in Brazzaville ahead of the July 2027 parliamentary and local elections.")},
             {"d": ("24 avril 2026", "24 April 2026"), "h": ("Nouveau gouvernement", "New government"), "p": ("Une quarantaine de membres, dont un vice-Premier ministre, Jean-Jacques Bouya, et trois ministres d'État.", "About forty members, including a deputy prime minister, Jean-Jacques Bouya, and three ministers of state.")},
             {"d": ("23 avril 2026", "23 April 2026"), "h": ("Anatole Collinet Makosso reconduit", "Anatole Collinet Makosso reappointed"), "p": ("Le Premier ministre avait présenté sa démission le 17 avril, comme le veut l'usage après l'investiture.", "The Prime Minister had resigned on 17 April, as is customary after the inauguration.")},
             {"d": ("16 avril 2026", "16 April 2026"), "h": ("Investiture du président", "Presidential inauguration"), "p": ("Denis Sassou Nguesso prête serment pour un nouveau quinquennat.", "Denis Sassou Nguesso is sworn in for a new five-year term.")},
             {"d": ("28 mars 2026", "28 March 2026"), "h": ("Résultats définitifs", "Final results"), "p": ("La Cour constitutionnelle proclame la réélection de Denis Sassou Nguesso avec 94,90 % des voix.", "The Constitutional Court proclaims Denis Sassou Nguesso's re-election with 94.90% of the vote."), "hot": True},
             {"d": ("12 et 15 mars 2026", "12 and 15 March 2026"), "h": ("Élection présidentielle", "Presidential election"), "p": ("Vote anticipé des forces de sécurité le 12, des civils le 15. Une partie de l'opposition avait demandé l'arrêt du processus électoral.", "Early voting for the security forces on the 12th, civilians on the 15th. Part of the opposition had called for the electoral process to be halted.")},
         ],
-        "src": [("Xinhua, 24 avril 2026", "http://french.xinhuanet.com/20260424/23114811c24440d8858cd45203cf5b42/c.html"), ("Ambassade du Congo en France", "https://www.ambacongofr.org/index.php/l-ambassade/actualites/1263-le-nouveau-gouvernement-du-congo-est-connu-il-a-ete-rendu-public-le-24-avril-2026"),
+        "src": [("Adiac-Congo", "https://www.adiac-congo.com/content/elections-legislatives-et-locales-2027-la-force-publique-disposee-accompagner-la-vie"), ("Xinhua, 24 avril 2026", "http://french.xinhuanet.com/20260424/23114811c24440d8858cd45203cf5b42/c.html"), ("Ambassade du Congo en France", "https://www.ambacongofr.org/index.php/l-ambassade/actualites/1263-le-nouveau-gouvernement-du-congo-est-connu-il-a-ete-rendu-public-le-24-avril-2026"),
                 ("Wikipédia, présidentielle de 2026", "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_de_2026_en_r%C3%A9publique_du_Congo"), ("allAfrica, 18 mars 2026", "https://fr.allafrica.com/stories/202603180058.html")],
     },
     "regime": {

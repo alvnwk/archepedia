@@ -30,6 +30,7 @@ DZ = {
         ],
         "next_src": [("Wikipédia, politique de l'Algérie", "https://en.wikipedia.org/wiki/Politics_of_Algeria")],
         "news": [
+            {"d": ("24 décembre 2026", "24 December 2026"), "h": ("Tebboune reçoit treize partis", "Tebboune meets thirteen parties"), "p": ("Le président annonce un dialogue avec les partis politiques tous les six mois.", "The president announces a dialogue with political parties every six months.")},
             {"d": ("20 décembre 2026", "20 December 2026"), "h": ("Loi de finances 2027 signée", "2027 finance law signed"), "p": ("Abdelmadjid Tebboune signe la loi votée par le Parlement.", "Abdelmadjid Tebboune signs the law passed by Parliament.")},
             {"d": ("29 novembre 2026", "29 November 2026"), "h": ("Une journaliste poursuivie", "A journalist prosecuted"), "p": ("Le parquet requiert deux ans de prison contre la directrice du quotidien El Fadjr, Hadda Hazem, pour diffamation.", "Prosecutors seek two years in prison for the editor of the El Fadjr daily, Hadda Hazem, for defamation.")},
             {"d": ("25 octobre 2026", "25 October 2026"), "h": ("Déploiement militaire au Niger autorisé", "Military deployment to Niger authorised"), "p": ("Le Parlement approuve l'envoi de forces pour protéger les installations pétrolières de la Sonatrach.", "Parliament approves sending forces to protect Sonatrach's oil facilities.")},
@@ -38,7 +39,7 @@ DZ = {
             {"d": ("2 juillet 2026", "2 July 2026"), "h": ("Législatives : le FLN en tête", "Parliamentary election: FLN first"), "p": ("Le FLN obtient 91 sièges sur 407, devant le RND (74). La participation, de 21 %, est la plus faible jamais enregistrée.", "The FLN wins 91 of 407 seats, ahead of the RND (74). Turnout, at 21%, is the lowest on record."), "hot": True},
             {"d": ("13-14 avril 2026", "13-14 April 2026"), "h": ("Visite du pape Léon XIV", "Pope Leo XIV visits"), "p": ("Première visite d'un pape en Algérie.", "The first papal visit to Algeria.")},
         ],
-        "src": [("Maghreb Émergent, décembre 2026", "https://maghrebemergent.news/fr/algerie-abdelmadjid-tebboune-signe-la-loi-de-finances-2027/"), ("Wikipédia, 2026 en Algérie", "https://en.wikipedia.org/wiki/2026_in_Algeria")],
+        "src": [("Afreeque", "https://afreeque.com/fr/news/tebboune-annonce-un-dialogue-semestriel-avec-les-partis-algeriens"), ("Maghreb Émergent, décembre 2026", "https://maghrebemergent.news/fr/algerie-abdelmadjid-tebboune-signe-la-loi-de-finances-2027/"), ("Wikipédia, 2026 en Algérie", "https://en.wikipedia.org/wiki/2026_in_Algeria")],
     },
     "regime": {
         "intro": ("La Constitution de 2020 a gardé un exécutif dominé par le président, avec un Parlement à deux chambres.", "The 2020 constitution kept an executive dominated by the president, with a two-chamber parliament."),

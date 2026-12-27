@@ -26,15 +26,16 @@ PS = {
     "sections": secs("parlement"),
     "agenda": {
         "next": [
-            {"d": ("Janvier 2027", "January 2027"), "h": ("Déploiement possible de la force internationale", "Possible deployment of the international force"), "p": ("Le cabinet de sécurité israélien a approuvé un premier déploiement pilote de la force de stabilisation, avec des soldats marocains et ougandais.", "Israel's security cabinet has approved a first pilot deployment of the stabilisation force, with Moroccan and Ugandan troops."), "hot": True},
+            {"d": ("Début février 2027", "Early February 2027"), "h": ("Arrivée attendue de la force internationale à Gaza", "International force expected in Gaza"), "p": ("Un premier contingent de la force de stabilisation est attendu ; le calendrier a déjà glissé.", "A first contingent of the stabilisation force is expected; the timetable has already slipped."), "hot": True},
             {"d": ("11 septembre 2027", "11 September 2027"), "h": ("Élections présidentielle et législatives", "Presidential and legislative elections"), "p": ("Annoncées par Mahmoud Abbas ; il n'y a pas eu d'élection nationale depuis 2006.", "Announced by Mahmoud Abbas; there has been no national election since 2006."), "hot": True},
         ],
         "next_src": [("Times of Israel, décembre 2026", "https://www.timesofisrael.com/"), ("Al Jazeera", "https://www.aljazeera.com/where/palestine/")],
         "news": [
+            {"d": ("17 décembre 2026", "17 December 2026"), "h": ("L'Égypte formera des policiers palestiniens", "Egypt to train Palestinian police"), "p": ("Un accord est conclu avec Le Caire dans le cadre du plan pour Gaza.", "An agreement is reached with Cairo as part of the plan for Gaza.")},
             {"d": ("10 octobre 2026", "10 October 2026"), "h": ("Report des législatives", "Legislative elections postponed"), "p": ("Mahmoud Abbas renonce au scrutin prévu le 28 novembre et fixe des élections générales au 11 septembre 2027.", "Mahmoud Abbas drops the vote planned for 28 November and sets general elections for 11 September 2027.")},
             {"d": ("Octobre 2025", "October 2025"), "h": ("Cessez-le-feu à Gaza", "Gaza ceasefire"), "p": ("Libération des otages israéliens et de prisonniers palestiniens ; Israël garde le contrôle d'une grande partie de la bande derrière la « ligne jaune ». Le Hamas refuse de désarmer.", "Release of Israeli hostages and Palestinian prisoners; Israel keeps control of much of the Strip behind the \"Yellow Line\". Hamas refuses to disarm.")},
         ],
-        "src": [("Middle East Institute", "https://www.mei.edu/"), ("+972 Magazine", "https://www.972mag.com/")],
+        "src": [("Dhaka Tribune", "https://www.dhakatribune.com/world/middle-east/428491/gaza%E2%80%99s-board-of-peace-ceasefire-process-stalls"), ("Middle East Institute", "https://www.mei.edu/"), ("+972 Magazine", "https://www.972mag.com/")],
     },
     "regime": {
         "intro": ("Des institutions nées des accords d'Oslo, divisées depuis 2007 entre le Fatah et le Hamas.", "Institutions born of the Oslo Accords, split since 2007 between Fatah and Hamas."),

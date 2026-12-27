@@ -23,6 +23,7 @@ LT = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
+            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Présidence du Conseil de l'UE", "EU Council presidency"), "p": ("La Lituanie préside le Conseil jusqu'au 30 juin 2027, après l'Irlande.", "Lithuania chairs the Council until 30 June 2027, after Ireland."), "hot": True},
             {"d": ("Mars 2027", "March 2027"), "h": ("Élections municipales", "Municipal elections"), "p": ("Maires élus au suffrage direct.", "Directly elected mayors.")},
             {"d": ("8 octobre 2028", "8 October 2028"), "h": ("Élections législatives", "General election"), "p": ("Premier tour ; second tour dans les circonscriptions deux semaines plus tard.", "First round; constituency run-offs two weeks later."), "hot": True},
             {"d": ("Mai 2029", "May 2029"), "h": ("Élection présidentielle", "Presidential election"), "p": ("Gitanas Nausėda ne peut pas se représenter.", "Gitanas Nausėda cannot run again.")},

@@ -24,16 +24,17 @@ SM = {
     "agenda": {
         "next": [
             {"d": ("1er avril 2027", "1 April 2027"), "h": ("Nouveaux capitaines-régents", "New Captains Regent"), "p": ("Le Grand Conseil élit deux nouveaux chefs d'État pour six mois.", "The Council elects two new heads of state for six months."), "hot": True},
-            {"d": ("2027", "2027"), "h": ("Accord d'association avec l'UE", "EU association agreement"), "p": ("Négocié depuis 2015, il doit encore être signé et ratifié.", "Negotiated since 2015, it still has to be signed and ratified.")},
+            {"d": ("2027", "2027"), "h": ("Accord d'association avec l'UE", "EU association agreement"), "p": ("Ratifié par Saint-Marin en novembre 2026, il doit encore entrer en vigueur.", "Ratified by San Marino in November 2026, it has yet to enter into force.")},
             {"d": ("Au plus tard 2029", "By 2029"), "h": ("Élections générales", "General election"), "p": ("Les 60 sièges sont renouvelés.", "All 60 seats are up for election.")},
         ],
         "next_src": [("Grand Conseil général", "https://www.consigliograndeegenerale.sm/")],
         "news": [
+            {"d": ("25 novembre 2026", "25 November 2026"), "h": ("L'accord avec l'UE ratifié", "EU agreement ratified"), "p": ("Le Grand Conseil général ratifie l'accord d'association par 46 voix et rejette les demandes de référendum.", "The Grand and General Council ratifies the association agreement by 46 votes and rejects calls for a referendum."), "hot": True},
             {"d": ("1er octobre 2026", "1 October 2026"), "h": ("Nouvelle régence", "New regency"), "p": ("Gerardo Giovagnoli (PSD) et William Casali (PDCS) entrent en fonction.", "Gerardo Giovagnoli (PSD) and William Casali (PDCS) take office.")},
             {"d": ("Juillet 2024", "July 2024"), "h": ("Nouveau gouvernement", "New government"), "p": ("Coalition de la Démocratie chrétienne, de Libera-PS, du PSD et d'Alliance réformiste.", "Coalition of the Christian Democrats, Libera-PS, the PSD and Reformist Alliance.")},
             {"d": ("9 juin 2024", "9 June 2024"), "h": ("Élections générales", "General election"), "p": ("La Démocratie chrétienne arrive en tête avec 34,1 %.", "The Christian Democrats come first with 34.1%.")},
         ],
-        "src": [("Wikipédia, élections saint-marinaises de 2024", "https://en.wikipedia.org/wiki/2024_San_Marino_general_election")],
+        "src": [("Libertas", "https://www.libertas.sm/san-marino-ratifica-laccordo-con-lue-46-voti-favorevoli-respinti-i-referendum-approvazione-accolta-da-applauso/"), ("Wikipédia, élections saint-marinaises de 2024", "https://en.wikipedia.org/wiki/2024_San_Marino_general_election")],
     },
     "regime": {
         "intro": ("Saint-Marin n'a pas de Constitution écrite unique : ses règles reposent sur les Statuts de 1600 et une Déclaration des droits de 1974.", "San Marino has no single written constitution: its rules rest on the 1600 Statutes and a 1974 Declaration of Rights."),

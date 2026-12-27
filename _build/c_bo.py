@@ -30,11 +30,12 @@ BO = {
         ],
         "next_src": [("Tribunal suprême électoral", "https://www.oep.org.bo/")],
         "news": [
+            {"d": ("24 décembre 2026", "24 December 2026"), "h": ("Vers l'élection d'un procureur général", "Towards electing an attorney general"), "p": ("Une loi prévoit de le désigner dans les 90 jours.", "A law provides for the post to be filled within 90 days.")},
             {"d": ("8 novembre 2026", "8 November 2026"), "h": ("Un an de présidence Paz", "One year of the Paz presidency"), "p": ("Le gouvernement met en avant la stabilisation de l'économie ; l'opposition et la presse soulignent qu'aucune de ses grandes lois n'a été adoptée et que seuls cinq des quatorze ministres de départ sont encore en poste.", "The government highlights the stabilisation of the economy; the opposition and the press point out that none of its major laws has been passed and that only five of the fourteen original ministers are still in office."), "hot": True},
             {"d": ("Mars-avril 2026", "March-April 2026"), "h": ("Élections régionales", "Regional elections"), "p": ("Le camp présidentiel ne remporte que deux des neuf gouvernorats ; Libre, le parti de Tuto Quiroga, gagne Santa Cruz. Le MAS disparaît presque du paysage.", "The president's camp wins only two of the nine governorships; Libre, Tuto Quiroga's party, wins Santa Cruz. MAS all but disappears.")},
             {"d": ("Décembre 2025", "December 2025"), "h": ("Fin des subventions aux carburants", "Fuel subsidies end"), "p": ("Le gouvernement supprime la subvention à l'essence et au diesel, en place depuis vingt ans, et réduit les dépenses publiques, ce qui provoque des grèves et des blocages.", "The government ends the 20-year-old petrol and diesel subsidy and cuts public spending, sparking strikes and road blockades.")},
         ],
-        "src": [("Correo del Sur, 7 novembre 2026", "https://correodelsur.com/politica/20261107/primer-ano-del-gobierno-de-rodrigo-paz-entre-ajustes-economicos-y-turbulencias-politicas.html"),
+        "src": [("La Razón, 24 décembre 2026", "https://larazon.bo/economia-y-empresa/2026/12/24/paz-afirma-que-su-gestion-debe-resolver-el-futuro-del-pais-con-proyectos-e-inversiones/"), ("Correo del Sur, 7 novembre 2026", "https://correodelsur.com/politica/20261107/primer-ano-del-gobierno-de-rodrigo-paz-entre-ajustes-economicos-y-turbulencias-politicas.html"),
                 ("Los Tiempos, 21 avril 2026", "https://www.lostiempos.com/actualidad/pais/20260421/subnacionales-dejan-nuevas-figuras-extincion-del-mas-reves-paz"),
                 ("Diálogo Político", "https://dialogopolitico.org/agenda/analisis/rodrigo-paz-primer-ano-gobierno-bolivia/")],
     },

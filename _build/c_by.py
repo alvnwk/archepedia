@@ -29,11 +29,12 @@ BY = {
         ],
         "next_src": [("Commission électorale centrale", "https://rec.gov.by/en")],
         "news": [
+            {"d": ("17 décembre 2026", "17 December 2026"), "h": ("Loukachenko suspend les libérations de prisonniers", "Lukashenko halts prisoner releases"), "p": ("Il attend, dit-il, que les États-Unis respectent les accords conclus.", "He says he is waiting for the United States to honour the agreements reached."), "hot": True},
             {"d": ("Depuis 2025", "Since 2025"), "h": ("Libérations de prisonniers politiques", "Political prisoners released"), "p": ("Plusieurs centaines libérés après des négociations avec Washington ; plus d'un millier restent détenus selon l'ONG Viasna.", "Several hundred freed after talks with Washington; more than a thousand remain in detention according to the NGO Viasna.")},
             {"d": ("26 janvier 2025", "26 January 2025"), "h": ("Septième mandat pour Loukachenko", "Seventh term for Lukashenko"), "p": ("Officiellement 86,8 % des voix ; l'UE et les pays occidentaux ne reconnaissent pas le résultat.", "Officially 86.8% of the vote; the EU and Western countries do not recognise the result.")},
             {"d": ("10 mars 2025", "10 March 2025"), "h": ("Nouveau Premier ministre", "New prime minister"), "p": ("Alexandre Tourtchine remplace Roman Golovtchenko.", "Alexander Turchin replaces Roman Golovchenko.")},
         ],
-        "src": [("Wikipédia, présidentielle biélorusse de 2025", "https://en.wikipedia.org/wiki/2025_Belarusian_presidential_election")],
+        "src": [("bne IntelliNews", "https://www.intellinews.com/lukashenko-says-belarus-will-halt-prisoner-releases-until-us-agreements-are-resolved/"), ("Wikipédia, présidentielle biélorusse de 2025", "https://en.wikipedia.org/wiki/2025_Belarusian_presidential_election")],
     },
     "regime": {
         "intro": ("Sur le papier, la Biélorussie est une république présidentielle. Dans les faits, le président concentre tous les pouvoirs et l'opposition est interdite.", "On paper, Belarus is a presidential republic. In practice, the president holds all power and the opposition is banned."),

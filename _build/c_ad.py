@@ -25,15 +25,16 @@ AD = {
         "next": [
             {"d": ("Au plus tard 5 juin 2027", "By 5 June 2027"), "h": ("Élections au Conseil général", "General Council election"), "p": ("Xavier Espot, limité à deux mandats, ne peut pas se représenter comme chef du gouvernement.", "Xavier Espot, limited to two terms, cannot run again as head of government."), "hot": True},
             {"d": ("2027", "2027"), "h": ("Élections communales", "Local elections"), "p": ("Renouvellement des conseils des sept paroisses.", "Renewal of the councils of the seven parishes.")},
-            {"d": ("En cours", "Ongoing"), "h": ("Accord d'association avec l'UE", "EU association agreement"), "p": ("Négocié depuis 2015, il doit être ratifié et approuvé par référendum.", "Negotiated since 2015, it must be ratified and approved by referendum.")},
+            {"d": ("En cours", "Ongoing"), "h": ("Accord d'association avec l'UE", "EU association agreement"), "p": ("Négocié depuis 2015, il doit être approuvé par référendum. Selon Xavier Espot, c'est le prochain gouvernement qui le convoquera, après les élections de 2027.", "Negotiated since 2015, it must be approved by referendum. Xavier Espot says the next government will call it, after the 2027 election.")},
         ],
         "next_src": [("Conseil général", "https://www.consellgeneral.ad/")],
         "news": [
+            {"d": ("2 décembre 2026", "2 December 2026"), "h": ("Le référendum européen après les élections", "EU referendum after the election"), "p": ("Xavier Espot annonce que la consultation sur l'accord avec l'UE reviendra au prochain gouvernement.", "Xavier Espot says the vote on the EU agreement will be up to the next government.")},
             {"d": ("2025", "2025"), "h": ("Nouveau coprince épiscopal", "New episcopal co-prince"), "p": ("Josep-Lluís Serrano Pentinat succède à Joan-Enric Vives comme évêque d'Urgell.", "Josep-Lluís Serrano Pentinat succeeds Joan-Enric Vives as Bishop of Urgell.")},
             {"d": ("2 avril 2023", "2 April 2023"), "h": ("Quatrième victoire des Démocrates", "Fourth win for the Democrats"), "p": ("La liste DA-CC obtient la majorité absolue avec 16 sièges.", "The DA-CC list wins an absolute majority with 16 seats.")},
             {"d": ("2023", "2023"), "h": ("Concòrdia s'impose dans l'opposition", "Concòrdia leads the opposition"), "p": ("Le nouveau parti dépasse les sociaux-démocrates.", "The new party overtakes the Social Democrats.")},
         ],
-        "src": [("Wikipédia, législatives andorranes de 2027", "https://en.wikipedia.org/wiki/2027_Andorran_parliamentary_election")],
+        "src": [("Ràdio Valira", "https://radiovalira.ad/2026/12/02/el-referendum-sobre-lacord-amb-la-ue-quedara-en-mans-del-proxim-govern-segons-espot/"), ("Wikipédia, législatives andorranes de 2027", "https://en.wikipedia.org/wiki/2027_Andorran_parliamentary_election")],
     },
     "regime": {
         "intro": ("Héritée d'un accord médiéval de 1278, la coprincipauté est devenue une démocratie parlementaire moderne en 1993.", "Inherited from a medieval agreement of 1278, the co-principality became a modern parliamentary democracy in 1993."),

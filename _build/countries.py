@@ -410,13 +410,12 @@ GROUPS = [
 # Accueil : « Actualités récentes et à venir ». Chaque entrée renvoie à un fait déjà daté et sourcé
 # dans une fiche (repéré par son titre anglais) : la date, le titre et le texte sont repris de la fiche.
 HOME_NEWS = {
-    "updated": ("20 décembre 2026", "20 December 2026"),
-    "recent": [("philippines", "Sara Duterte removed from office"), ("g20", "Doral Declaration adopted"), ("drc", "Review of the Washington agreements"), ("commission", "No third term for von der Leyen"), ("spain", "Carles Puigdemont returns"), ("thailand", "Anutin survives the censure vote"),
-               ("indonesia", "Andi Amran Sulaiman becomes vice-president"), ("france", "2027 budgets definitively adopted"),
-               ("cyprus", "New York meeting: new crossing points"), ("israel", "Gadi Eisenkot sworn in as Prime Minister")],
-    "next": [("serbia", "Presidential election"),
-             ("unsc", "Vote on a caretaker Secretary-General"), ("un", "New Security Council members"), ("usa", "The 120th Congress is sworn in"),
-             ("germany", "Federal presidential election"), ("estonia", "General election"), ("mexico", "Midterm elections")],
+    "updated": ("27 décembre 2026", "27 December 2026"),
+    "recent": [("cuba", "Díaz-Canel: “no surrender”"), ("saudi-arabia", "Two killed in Riyadh"), ("philippines", "Vicente Sotto becomes vice-president"), ("un", "Catherine Pollard appointed caretaker Secretary-General"), ("finland", "A probably Russian missile shot down"),
+               ("croatia", "Plenković announces a new majority"), ("niger", "AES summit in Ouagadougou"), ("france", "2027 budgets definitively adopted"), ("commission", "No third term for von der Leyen"), ("israel", "Gadi Eisenkot sworn in as Prime Minister")],
+    "next": [("serbia", "Presidential election"), ("romania", "The Constitutional Court reviews the 2027 budget"),
+             ("un", "Catherine Pollard, caretaker Secretary-General"), ("un", "New Security Council members"), ("usa", "The 120th Congress is sworn in"),
+             ("ep", "Election of the Parliament's President"), ("eu", "Summit on the 2028-2034 budget"), ("germany", "Federal presidential election"), ("mongolia", "Early presidential election"), ("estonia", "General election"), ("mexico", "Midterm elections")],
 }
 GROUP_LEAD = {"Europe": ["france", "germany", "uk", "italy"], "International organisations": ["un", "eu", "nato", "coe"]}
 # Petit tag sur les boutons de la rubrique « Institutions et organes internes » : à quelle organisation appartient la fiche.
@@ -450,8 +449,8 @@ ALERTS = {
                  "<b>Transition and gang violence.</b> No elected national officials since 2023 and armed gangs control most of Port-au-Prince: the situation can change from one day to the next.")},
     "cameroon": {"d": AD16, "t": ("<b>Période électorale.</b> Législatives et municipales le 7 février 2027, dans un climat tendu depuis la présidentielle contestée de 2025 ; conflit armé dans les régions anglophones.",
                  "<b>Election period.</b> Parliamentary and local elections on 7 February 2027, amid tension since the disputed 2025 presidential election; armed conflict in the Anglophone regions.")},
-    "mongolia": {"d": AD12, "t": ("<b>Présidence par intérim.</b> Le président Khürelsükh a démissionné en novembre 2026 ; le président du Parlement assure l'intérim jusqu'à une présidentielle anticipée début 2027.",
-                 "<b>Acting presidency.</b> President Khürelsükh resigned in November 2026; the speaker of parliament is acting president until an early presidential election in early 2027.")},
+    "mongolia": {"d": AD12, "t": ("<b>Présidence par intérim.</b> Le président Khürelsükh a démissionné en novembre 2026 ; le président du Parlement assure l'intérim jusqu'à la présidentielle anticipée du 25 février 2027.",
+                 "<b>Acting presidency.</b> President Khürelsükh resigned in November 2026; the speaker of parliament is acting president until the early presidential election on 25 February 2027.")},
     "ethiopia": {"d": AD9, "t": ("<b>Pays en guerre.</b> Reprise des combats au Tigré depuis septembre 2026, intervention de l'Érythrée et insurrections en Amhara et en Oromia : la situation peut changer d'un jour à l'autre.",
                  "<b>Country at war.</b> Fighting resumed in Tigray in September 2026, Eritrea has intervened and there are insurgencies in Amhara and Oromia: the situation can change from one day to the next.")},
     "uae": {"d": AD9, "t": ("<b>Région en guerre.</b> Cible de frappes iraniennes depuis le 28 février 2026, sous cessez-le-feu depuis avril alors que le conflit régional se poursuit.",
@@ -460,8 +459,8 @@ ALERTS = {
               "<b>Region at war.</b> Hit by Iranian strikes in 2026, notably on the Ras Laffan gas complex; the regional conflict continues.")},
     "new-zealand": {"d": AD9, "t": ("<b>Gouvernement en formation.</b> Parlement sans majorité depuis les élections du 7 novembre 2026 ; un accord de gouvernement ou de nouvelles élections peuvent intervenir à tout moment.",
                     "<b>Government being formed.</b> A hung parliament since the 7 November 2026 election; a governing deal or a new election could come at any time.")},
-    "cuba": {"d": AD8, "t": ("<b>Crise grave.</b> Pénuries, coupures d'électricité générales et forte pression des États-Unis, qui bloquent l'approvisionnement en pétrole : la situation peut évoluer rapidement.",
-             "<b>Severe crisis.</b> Shortages, nationwide blackouts and heavy pressure from the United States, which is blocking oil supplies: the situation can change quickly.")},
+    "cuba": {"d": AD8, "t": ("<b>Crise grave.</b> Pénuries, coupures d'électricité générales et forte pression des États-Unis, qui bloquent l'approvisionnement en pétrole et renforcent leur présence militaire autour de l'île : la situation peut évoluer rapidement.",
+             "<b>Severe crisis.</b> Shortages, nationwide blackouts and heavy pressure from the United States, which is blocking oil supplies and building up its forces around the island: the situation can change quickly.")},
     "afghanistan": {"d": AD8, "t": ("<b>Régime non reconnu en conflit.</b> Pouvoir taliban reconnu par la seule Russie, affrontements récurrents à la frontière pakistanaise et crise humanitaire.",
                     "<b>Unrecognised regime in conflict.</b> Taliban rule recognised only by Russia, recurring clashes on the Pakistani border and a humanitarian crisis.")},
     "iran": {"d": AD7, "t": ("<b>Pays en guerre.</b> Conflit avec les États-Unis et Israël depuis le 28 février 2026, détroit d'Ormuz fermé et blocus américain : la situation peut changer d'un jour à l'autre.",
@@ -482,8 +481,8 @@ ALERTS = {
                      "<b>Military regime in conflict.</b> A government that came to power in a coup, parties dissolved and a jihadist insurgency across much of the country.")},
     "senegal": {"d": AD7, "t": ("<b>Crise institutionnelle.</b> Le président et l'Assemblée s'affrontent ; une dissolution et des législatives anticipées sont possibles à tout moment.",
                 "<b>Institutional crisis.</b> The president and the Assembly are at odds; a dissolution and a snap election are possible at any time.")},
-    "madagascar": {"d": AD7, "t": ("<b>Transition militaire.</b> Le pays est dirigé par un militaire depuis octobre 2025 et le calendrier électoral n'est pas fixé.",
-                   "<b>Military transition.</b> The country has been led by an army officer since October 2025 and the election timetable has not been set.")},
+    "madagascar": {"d": AD7, "t": ("<b>Transition militaire.</b> Le pays est dirigé par un militaire depuis octobre 2025 et aucune date électorale n'est officiellement fixée : la commission électorale vise un référendum mi-2027 et une présidentielle fin 2027.",
+                   "<b>Military transition.</b> The country has been led by an army officer since October 2025 and no election date has been officially set: the electoral commission is aiming for a referendum in mid-2027 and a presidential election in late 2027.")},
     "syria": {"d": AD8, "t": ("<b>Transition fragile.</b> Pouvoir de transition issu de la chute d'Assad, violences communautaires et présence militaire israélienne dans le sud : la situation peut évoluer rapidement.",
               "<b>Fragile transition.</b> A transitional government born of Assad's fall, sectarian violence and an Israeli military presence in the south: the situation can change quickly.")},
     "palestine": {"d": AD8, "t": ("<b>Territoires en crise.</b> Cessez-le-feu fragile à Gaza, occupation et violences en Cisjordanie, transition internationale en cours : la situation peut changer d'un jour à l'autre.",
@@ -719,7 +718,7 @@ _reverify()
 
 # Fiches revérifiées le 27 décembre 2026
 D27 = ("27 décembre 2026", "27 December 2026")
-REVERIFIED_27 = ['aes', 'argentina', 'bahamas', 'bangladesh', 'belize', 'cameroon', 'costa-rica', 'dominica', 'dominican-republic', 'drc', 'ecowas', 'el-salvador', 'g20', 'greenland', 'guatemala', 'guyana', 'haiti', 'honduras', 'iran', 'italy', 'jamaica', 'japan', 'kyrgyzstan', 'lebanon', 'libya', 'myanmar', 'netherlands', 'new-zealand', 'nicaragua', 'north-korea', 'norway', 'panama', 'papua-new-guinea', 'poland', 'russia', 'saint-lucia', 'senegal', 'serbia', 'south-korea', 'spain', 'suriname', 'tajikistan', 'trinidad-and-tobago', 'turkmenistan', 'un', 'unga', 'unsc', 'unsg', 'usa', 'uzbekistan', 'western-sahara']
+REVERIFIED_27 = ['aes', 'afghanistan', 'african-union', 'albania', 'algeria', 'andorra', 'arab-league', 'argentina', 'armenia', 'asean', 'australia', 'austria', 'azerbaijan', 'bahamas', 'bahrain', 'bangladesh', 'belarus', 'belgium', 'belize', 'bolivia', 'bosnia', 'brazil', 'brunei', 'bulgaria', 'burkina-faso', 'cameroon', 'canada', 'chile', 'china', 'coe', 'colombia', 'commission', 'congo', 'costa-rica', 'council', 'croatia', 'cuba', 'cyprus', 'czechia', 'denmark', 'dominica', 'dominican-republic', 'drc', 'ecowas', 'ecuador', 'egypt', 'el-salvador', 'ep', 'estonia', 'ethiopia', 'eu', 'euco', 'finland', 'g20', 'g7', 'georgia', 'germany', 'ghana', 'greece', 'greenland', 'guatemala', 'guyana', 'haiti', 'honduras', 'hungary', 'icc', 'iceland', 'icj', 'imf', 'india', 'indonesia', 'iran', 'iraq', 'ireland', 'israel', 'italy', 'ivory-coast', 'jamaica', 'japan', 'jordan', 'kazakhstan', 'kenya', 'kosovo', 'kuwait', 'kyrgyzstan', 'latvia', 'lebanon', 'libya', 'liechtenstein', 'lithuania', 'luxembourg', 'madagascar', 'malaysia', 'mali', 'malta', 'mercosur', 'mexico', 'moldova', 'monaco', 'mongolia', 'montenegro', 'morocco', 'myanmar', 'nato', 'netherlands', 'new-zealand', 'nicaragua', 'niger', 'nigeria', 'north-korea', 'north-macedonia', 'norway', 'oecd', 'oman', 'osce', 'pakistan', 'palestine', 'panama', 'papua-new-guinea', 'paraguay', 'peru', 'philippines', 'poland', 'portugal', 'qatar', 'romania', 'russia', 'rwanda', 'saint-lucia', 'san-marino', 'saudi-arabia', 'senegal', 'serbia', 'singapore', 'slovakia', 'slovenia', 'south-africa', 'south-korea', 'spain', 'sudan', 'suriname', 'sweden', 'switzerland', 'syria', 'taiwan', 'tajikistan', 'thailand', 'trinidad-and-tobago', 'tunisia', 'turkey', 'turkmenistan', 'uae', 'uk', 'ukraine', 'un', 'unga', 'unsc', 'unsg', 'uruguay', 'usa', 'uzbekistan', 'vatican', 'venezuela', 'vietnam', 'wb', 'western-sahara', 'wto', 'yemen']
 for _k in REVERIFIED_27:
     COUNTRIES[_k]["date"] = D27
     if _k in ALERTS:

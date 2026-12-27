@@ -30,11 +30,12 @@ AF = {
         ],
         "next_src": [("MANUA", "https://unama.unmissions.org/")],
         "news": [
+            {"d": ("23-24 décembre 2026", "23-24 December 2026"), "h": ("Frappes pakistanaises en Paktika", "Pakistani strikes in Paktika"), "p": ("Kaboul annonce 12 civils tués et dit avoir riposté contre un site du renseignement pakistanais, ce qu'Islamabad dément.", "Kabul reports 12 civilians killed and says it struck back at a Pakistani intelligence site, which Islamabad denies."), "hot": True},
             {"d": ("Octobre 2026", "October 2026"), "h": ("Nouveaux affrontements avec le Pakistan", "New clashes with Pakistan"), "p": ("Les forces talibanes et pakistanaises s'affrontent à plusieurs reprises le long de la frontière, malgré les trêves successives. Le commerce entre les deux pays s'est effondré.", "Taliban and Pakistani forces clash several times along the border, despite successive truces. Trade between the two countries has collapsed."), "hot": True},
             {"d": ("Août 2026", "August 2026"), "h": ("Cinq ans de pouvoir taliban", "Five years of Taliban rule"), "p": ("L'ONU juge que le pays n'est pas au bord de l'effondrement mais que sa trajectoire se dégrade, notamment pour les femmes.", "The UN finds the country is not on the brink of collapse but its trajectory is worsening, especially for women.")},
             {"d": ("Février 2026", "February 2026"), "h": ("« Guerre ouverte » avec le Pakistan", "“Open war” with Pakistan"), "p": ("Le Pakistan bombarde des positions talibanes, qu'il accuse d'abriter les combattants du TTP.", "Pakistan strikes Taliban positions, which it accuses of sheltering TTP fighters.")},
         ],
-        "src": [("Long War Journal, octobre 2026", "https://www.longwarjournal.org/archives/2026/10/afghanistan-pakistan-border-clashes-continue-amid-reported-pakistani-outreach-to-anti-taliban-groups.php"),
+        "src": [("AP / Local 10, 24 décembre 2026", "https://www.local10.com/news/world/2026/12/24/afghanistan-claims-retaliatory-overnight-strikes-on-a-pakistani-intelligence-site/"), ("Long War Journal, octobre 2026", "https://www.longwarjournal.org/archives/2026/10/afghanistan-pakistan-border-clashes-continue-amid-reported-pakistani-outreach-to-anti-taliban-groups.php"),
                 ("ACAPS / ReliefWeb, mars 2026", "https://reliefweb.int/report/afghanistan/acaps-briefing-note-afghanistan-conflict-escalation-affecting-multiple-provinces-21-february-2026-03-march-2026"),
                 ("Khaleej Times", "https://www.khaleejtimes.com/world/asia/pakistan-afghanistan-latest-fighting-explainer")],
     },

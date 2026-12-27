@@ -29,12 +29,13 @@ SK = {
         ],
         "next_src": [("Office statistique, élections", "https://volby.statistics.sk/")],
         "news": [
+            {"d": ("Octobre 2026", "October 2026"), "h": ("Budget 2027 adopté de justesse", "2027 budget narrowly adopted"), "p": ("76 députés sur 150 votent pour, soit une seule voix de marge.", "76 of the 150 members vote in favour, a margin of a single vote.")},
             {"d": ("27 septembre 2026", "27 September 2026"), "h": ("Une majorité menacée", "A majority under threat"), "p": ("La coalition ne tient qu'à 78 sièges sur 150 et la querelle entre Andrej Danko et Tomáš Taraba au sein du SNS fragilise sa majorité. Robert Fico se dit prêt à des élections anticipées dès janvier 2027 ; aucune date n'est fixée à ce jour.", "The coalition rests on just 78 of 150 seats, and the quarrel between Andrej Danko and Tomáš Taraba within the SNS weakens its majority. Robert Fico says he is ready for a snap election as early as January 2027; no date has been set so far.")},
             {"d": ("Septembre 2026", "September 2026"), "h": ("Départ de Tomáš Taraba", "Tomáš Taraba leaves"), "p": ("Le vice-Premier ministre chargé de l'Environnement quitte le gouvernement.", "The deputy prime minister for the environment leaves the government.")},
             {"d": ("Septembre 2025", "September 2025"), "h": ("Révision constitutionnelle", "Constitutional amendment"), "p": ("Le Parlement inscrit la primauté du droit national sur les questions « d'identité » et la reconnaissance de deux sexes seulement.", "Parliament enshrines the primacy of national law on “identity” issues and the recognition of only two sexes.")},
             {"d": ("15 mai 2024", "15 May 2024"), "h": ("Attentat contre Robert Fico", "Attack on Robert Fico"), "p": ("Le Premier ministre est grièvement blessé par balles à Handlová.", "The prime minister is seriously wounded by gunfire in Handlová.")},
         ],
-        "src": [("The Star (Reuters), 28 septembre 2026", "https://www.thestar.com.my/news/world/2026/09/28/slovak-pm-fico-ready-for-snap-election-in-january"), ("Ievropeiska pravda, 1er octobre 2026", "https://www.eurointegration.com.ua/eng/news/2026/10/1/7246677/"), ("Gouvernement slovaque", "https://www.vlada.gov.sk/")],
+        "src": [("Téma 21", "https://tema21.sk/clanek/predvolebny-rozpocet-presiel-o-jediny-hlas/"), ("The Star (Reuters), 28 septembre 2026", "https://www.thestar.com.my/news/world/2026/09/28/slovak-pm-fico-ready-for-snap-election-in-january"), ("Ievropeiska pravda, 1er octobre 2026", "https://www.eurointegration.com.ua/eng/news/2026/10/1/7246677/"), ("Gouvernement slovaque", "https://www.vlada.gov.sk/")],
     },
     "regime": {
         "intro": ("La Constitution de 1992 a précédé la séparation pacifique d'avec la République tchèque.", "The 1992 Constitution preceded the peaceful split from the Czech Republic."),

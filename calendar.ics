@@ -35,6 +35,17 @@ URL:https://archepedia.eu/bangladesh/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:12b8cc2d0c8a528b1f65893045cbb20d@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+SUMMARY:China: Assembly Standing Committee
+DESCRIPTION:The year's last session of the National People's Congress Stand
+ ing Committee.\n\nSource and context: https://archepedia.eu/china/#agenda
+URL:https://archepedia.eu/china/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a3437e9a7578843ec75f31b707718cc9@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261228
@@ -58,14 +69,25 @@ URL:https://archepedia.eu/italy/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:1989e725459b7d352cb3d62106c97273@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Romania: The Constitutional Court reviews the 2027 budget
+DESCRIPTION:It is due to rule on the AUR's challenge\; promulgation depends
+  on it.\n\nSource and context: https://archepedia.eu/romania/#agenda
+URL:https://archepedia.eu/romania/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e36d10041ec68e290cfeeb15aca18b01@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:OSCE: End of the Swiss chairmanship
-DESCRIPTION:The chairmanship changes every year\; it is decided by consensu
- s\, which Russia has sometimes blocked.\n\nSource and context: https://arc
- hepedia.eu/osce/#agenda
+DESCRIPTION:No country has been named for 2027\, for lack of consensus. Tal
+ ks continue in Vienna.\n\nSource and context: https://archepedia.eu/osce/#
+ agenda
 URL:https://archepedia.eu/osce/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -149,13 +171,26 @@ URL:https://archepedia.eu/germany/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:4f55da3b31883f7dea60293428105c1c@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Lithuania: EU Council presidency
+DESCRIPTION:Lithuania chairs the Council until 30 June 2027\, after Ireland
+ .\n\nSource and context: https://archepedia.eu/lithuania/#agenda
+URL:https://archepedia.eu/lithuania/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f8c4ede8f88191dfa0c750ca26ab7d4f@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Switzerland: Marco Chiesa joins the Federal Council
-DESCRIPTION:Ignazio Cassis becomes President of the Confederation for one y
- ear.\n\nSource and context: https://archepedia.eu/switzerland/#agenda
+DESCRIPTION:He is due to take the Economic Affairs department\, an allocati
+ on to be formally confirmed on 13 January. Ignazio Cassis becomes Presiden
+ t of the Confederation for a year\, with Albert Rösti as vice-president.\
+ n\nSource and context: https://archepedia.eu/switzerland/#agenda
 URL:https://archepedia.eu/switzerland/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -233,6 +268,17 @@ URL:https://archepedia.eu/nigeria/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:4eb6867638e13e4d3fb3f725ca08ceb6@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Croatia: The Sabor returns
+DESCRIPTION:The first sitting since the new majority was announced.\n\nSour
+ ce and context: https://archepedia.eu/croatia/#agenda
+URL:https://archepedia.eu/croatia/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:4c8a0273c2b6ebd29b904b0720e894cd@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270118
@@ -241,6 +287,31 @@ SUMMARY:Haiti: Final list of candidates
 DESCRIPTION:After challenges filed from 26 to 28 December have been examine
  d.\n\nSource and context: https://archepedia.eu/haiti/#agenda
 URL:https://archepedia.eu/haiti/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f91260745e5771b3cd242d609eafcc45@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:European Union: European Parliament presidential election
+DESCRIPTION:Roberta Metsola's two-and-a-half-year term ends. The EPP has no
+ minated her for a third term\; she is so far the only declared candidate. 
+ MEPs also renew the vice-presidencies.\n\nSource and context: https://arch
+ epedia.eu/european-union/#agenda
+URL:https://archepedia.eu/european-union/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e355fc750906d15ce70b73669042d809@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:European Union: Summit on the 2028-2034 budget
+DESCRIPTION:A special summit\, moved from December: leaders must agree unan
+ imously on the multiannual financial framework and the loan to Ukraine.\n\
+ nSource and context: https://archepedia.eu/european-union/#agenda
+URL:https://archepedia.eu/european-union/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -295,10 +366,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Germany: Federal presidential election
-DESCRIPTION:The Federal Convention (1\,260 members: the 630 MPs and as many
-  delegates from the Länder) elects Frank-Walter Steinmeier's successor\; 
- he cannot stand again.\n\nSource and context: https://archepedia.eu/german
- y/#agenda
+DESCRIPTION:The Federal Convention (1\,260 members: the 630 Bundestag membe
+ rs and as many delegates from the states) elects Frank-Walter Steinmeier's
+  successor. Candidates: Ilse Aigner (CSU\, backed by the Union\, SPD\, Gre
+ ens and Free Voters)\, Thomas Berthold (AfD) and Seda Başay-Yıldız (Die
+  Linke).\n\nSource and context: https://archepedia.eu/germany/#agenda
 URL:https://archepedia.eu/germany/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -312,6 +384,18 @@ DESCRIPTION:The 513 deputies elected on 4 October take office\; the right h
  olds a majority.\n\nSource and context: https://archepedia.eu/brazil/#agen
  da
 URL:https://archepedia.eu/brazil/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4d66ce97cd0dcc01e1c31a4fc0641697@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Palestine: International force expected in Gaza
+DESCRIPTION:A first contingent of the stabilisation force is expected\; the
+  timetable has already slipped.\n\nSource and context: https://archepedia.
+ eu/palestine/#agenda
+URL:https://archepedia.eu/palestine/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -388,6 +472,29 @@ DESCRIPTION:The date set by the roadmap signed in June 2026 by the heads of
  aws and a unified government.\n\nSource and context: https://archepedia.eu
  /libya/#agenda
 URL:https://archepedia.eu/libya/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e4ea70dbc6df9d9a9c2f98c697cbe98@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Vatican City: Consistory: seven new cardinals
+DESCRIPTION:The first cardinals created by Leo XIV.\n\nSource and context: 
+ https://archepedia.eu/vatican/#agenda
+URL:https://archepedia.eu/vatican/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f1a6b13cb4f2a6bbba7f6cd3e1f1fa0@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Mongolia: Early presidential election
+DESCRIPTION:Parties nominate their candidates from 16 to 18 January\; any r
+ unoff would be held by 11 March. The president serves a single six-year te
+ rm.\n\nSource and context: https://archepedia.eu/mongolia/#agenda
+URL:https://archepedia.eu/mongolia/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -495,6 +602,17 @@ URL:https://archepedia.eu/france/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e5fbf604dc172bef269435e9a1dce580@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Israel: Deadline to pass the budget
+DESCRIPTION:Without a budget by then\, the Knesset is dissolved.\n\nSource 
+ and context: https://archepedia.eu/israel/#agenda
+URL:https://archepedia.eu/israel/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:8d0df2df64bd2c092f5a5475620a8dba@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270513
@@ -573,6 +691,18 @@ DESCRIPTION:The Abuja summit extended the talks with the three Sahel countr
  ies that left the organisation until this date.\n\nSource and context: htt
  ps://archepedia.eu/ecowas/#agenda
 URL:https://archepedia.eu/ecowas/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ea03bce3ca680aae0d4064c5113e074@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Iraq: Deadline for disarming the factions
+DESCRIPTION:The government wants to disarm Iran-backed groups and bring the
+ m into state forces by then.\n\nSource and context: https://archepedia.eu/
+ iraq/#agenda
+URL:https://archepedia.eu/iraq/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

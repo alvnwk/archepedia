@@ -29,11 +29,12 @@ AL = {
         ],
         "next_src": [("Commission électorale centrale", "https://kqz.gov.al/")],
         "news": [
+            {"d": ("19 décembre 2026", "19 December 2026"), "h": ("Heurts à Tirana", "Clashes in Tirana"), "p": ("Après 200 jours de manifestations antigouvernementales, des protestataires mettent le feu à l'entrée du siège du Parti socialiste.", "After 200 days of anti-government protests, demonstrators set fire to the entrance of the Socialist Party headquarters."), "hot": True},
             {"d": ("26 février 2026", "26 February 2026"), "h": ("Nouvelle vice-Première ministre", "New deputy prime minister"), "p": ("Albana Koçiu remplace Belinda Balluku, suspendue de ses fonctions par la justice anticorruption en novembre 2025.", "Albana Koçiu replaces Belinda Balluku, suspended by the anti-corruption court in November 2025.")},
             {"d": ("Septembre 2025", "September 2025"), "h": ("Quatrième gouvernement Rama", "Fourth Rama government"), "p": ("Il comprend « Diella », une ministre virtuelle chargée des marchés publics.", "It includes \"Diella\", a virtual minister in charge of public procurement.")},
             {"d": ("11 mai 2025", "11 May 2025"), "h": ("Quatrième victoire socialiste", "Fourth Socialist win"), "p": ("53,3 % et 83 sièges, contre 32,9 % à l'alliance de Sali Berisha.", "53.3% and 83 seats, against 32.9% for Sali Berisha's alliance.")},
         ],
-        "src": [("Wikipédia, gouvernement Rama IV", "https://en.wikipedia.org/wiki/Rama_IV_Government")],
+        "src": [("Euronews, 19 décembre 2026", "https://www.euronews.com/2026/12/19/violence-erupts-in-tirana-as-anti-government-protesters-target-ruling-party-headquarters"), ("Wikipédia, gouvernement Rama IV", "https://en.wikipedia.org/wiki/Rama_IV_Government")],
     },
     "regime": {
         "intro": ("Après près de cinquante ans de dictature communiste, l'Albanie est devenue une démocratie parlementaire en 1991.", "After almost fifty years of communist dictatorship, Albania became a parliamentary democracy in 1991."),

@@ -69,7 +69,7 @@ EUCO = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("Seconde moitié de janvier 2027", "Second half of January 2027"), "h": ("Sommet sur le budget 2028-2034", "Summit on the 2028-2034 budget"), "p": ("Reporté de décembre : les dirigeants doivent s'accorder à l'unanimité sur le cadre financier pluriannuel et sur le prêt à l'Ukraine. La date exacte reste à annoncer.", "Moved from December: leaders must agree unanimously on the multiannual financial framework and the loan to Ukraine. The exact date is yet to be announced.")},
+            {"d": ("21 janvier 2027", "21 January 2027"), "h": ("Sommet sur le budget 2028-2034", "Summit on the 2028-2034 budget"), "p": ("Sommet extraordinaire, reporté de décembre : les dirigeants doivent s'accorder à l'unanimité sur le cadre financier pluriannuel et sur le prêt à l'Ukraine.", "A special summit, moved from December: leaders must agree unanimously on the multiannual financial framework and the loan to Ukraine."), "hot": True},
             {"d": ("31 mai 2027", "31 May 2027"), "h": ("Fin du premier mandat d'António Costa", "End of António Costa's first term"), "p": ("Le président est élu pour deux ans et demi, renouvelable une fois, à la majorité qualifiée des dirigeants.", "The President is elected for two and a half years, renewable once, by a qualified majority of the leaders."), "hot": True},
             {"d": ("2027", "2027"), "h": ("Le budget 2028-2034", "The 2028-2034 budget"), "p": ("Le cadre financier pluriannuel se négocie au sommet et exige l'unanimité des 27, puis l'accord du Parlement européen.", "The multiannual financial framework is negotiated at summit level and requires unanimity of the 27, then the European Parliament's consent.")},
             {"d": ("2029", "2029"), "h": ("Proposer le président de la Commission", "Proposing the Commission President"), "p": ("Après les élections européennes de juin 2029, il propose un candidat « en tenant compte » du résultat ; le Parlement l'élit ou le rejette.", "After the June 2029 European elections, it proposes a candidate “taking into account” the result; Parliament elects or rejects them.")},
@@ -200,12 +200,13 @@ CONSEIL = {
         ],
         "next_src": [("Conseil de l'UE, présidences", "https://www.consilium.europa.eu/fr/council-eu/presidency-council-eu/")],
         "news": [
+            {"d": ("10 décembre 2026", "10 December 2026"), "h": ("La Lituanie présente son programme", "Lithuania presents its programme"), "p": ("Priorités de sa présidence : sécurité et défense, élargissement, dont l'Ukraine, et compétitivité.", "Its presidency's priorities: security and defence, enlargement, including Ukraine, and competitiveness.")},
             {"d": ("Juillet 2026", "July 2026"), "h": ("L'Irlande à la présidence", "Ireland takes the chair"), "p": ("Après Chypre, l'Irlande dirige les travaux des ministres jusqu'au 31 décembre 2026.", "After Cyprus, Ireland chairs the ministers' work until 31 December 2026.")},
             {"d": ("Janvier 2026", "January 2026"), "h": ("Chypre à la présidence", "Cyprus takes the chair"), "p": ("Pour la deuxième fois depuis son adhésion en 2004, après 2012.", "For the second time since it joined in 2004, after 2012.")},
             {"d": ("Décembre 2025", "December 2025"), "h": ("Un nouveau président pour l'Eurogroupe", "A new Eurogroup president"), "p": ("Le ministre grec des Finances, Kyriakos Pierrakakis, succède à l'Irlandais Paschal Donohoe à la tête de cette réunion informelle des ministres de la zone euro.", "Greek Finance Minister Kyriakos Pierrakakis succeeds Ireland's Paschal Donohoe at the head of this informal meeting of euro-area ministers.")},
             {"d": ("5 novembre 2025", "5 November 2025"), "h": ("Objectif climat 2040", "2040 climate target"), "p": ("Les ministres de l'Environnement s'accordent sur une baisse de 90 % des émissions par rapport à 1990, dont une petite part pourra provenir de crédits internationaux.", "Environment ministers agree on a 90% emissions cut compared with 1990, a small share of which may come from international credits.")},
         ],
-        "src": [("Conseil de l'UE, communiqués", "https://www.consilium.europa.eu/fr/press/press-releases/")],
+        "src": [("EUalive", "https://eualive.net/lithuania-unveils-2027-eu-council-presidency-programme-security-ukraine-and-enlargement-at-the-core/"), ("Conseil de l'UE, communiqués", "https://www.consilium.europa.eu/fr/press/press-releases/")],
     },
     "regime": {
         "intro": ("Il « exerce, conjointement avec le Parlement européen, les fonctions législative et budgétaire » (article 16 du traité sur l'UE). Les ministres changent selon le sujet, l'institution reste la même.",
@@ -479,18 +480,19 @@ PARLEMENT = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("Janvier 2027", "January 2027"), "h": ("Élection à la présidence du Parlement", "Election of Parliament's President"), "p": ("Le mandat de deux ans et demi de Roberta Metsola s'achève : les eurodéputés élisent leur président, ses 14 vice-présidents et les questeurs pour la fin de la législature.", "Roberta Metsola's two-and-a-half-year term ends: MEPs elect their President, 14 Vice-Presidents and the quaestors for the rest of the term."), "hot": True},
+            {"d": ("19 janvier 2027", "19 January 2027"), "h": ("Élection à la présidence du Parlement", "Election of the Parliament's President"), "p": ("Le mandat de deux ans et demi de Roberta Metsola s'achève. Le PPE la présente pour un troisième mandat ; elle est pour l'instant la seule candidate déclarée. Les eurodéputés renouvellent aussi les vice-présidences.", "Roberta Metsola's two-and-a-half-year term ends. The EPP has nominated her for a third term; she is so far the only declared candidate. MEPs also renew the vice-presidencies."), "hot": True},
             {"d": ("2027", "2027"), "h": ("Approuver le budget 2028-2034", "Consenting to the 2028-2034 budget"), "p": ("Le Parlement ne peut pas amender le cadre financier pluriannuel, mais il peut le rejeter.", "Parliament cannot amend the multiannual financial framework, but it can reject it.")},
             {"d": ("Juin 2029", "June 2029"), "h": ("Élections européennes", "European elections"), "p": ("Les citoyens des 27 pays élisent la 11e législature.", "Citizens of the 27 countries elect the 11th Parliament."), "hot": True},
         ],
         "next_src": [("Parlement européen", "https://www.europarl.europa.eu/")],
         "news": [
+            {"d": ("Décembre 2026", "December 2026"), "h": ("Metsola candidate à un troisième mandat", "Metsola to seek a third term"), "p": ("Le groupe PPE confirme Roberta Metsola comme candidate à la présidence du Parlement.", "The EPP Group confirms Roberta Metsola as its candidate for President of the Parliament.")},
             {"d": ("13 novembre 2025", "13 November 2025"), "h": ("Un vote avec la droite radicale", "A vote with the radical right"), "p": ("Le PPE fait adopter sa position sur l'allègement des règles de durabilité des entreprises avec les voix de l'ECR, des Patriotes et de l'ESN, et non avec ses partenaires habituels.", "The EPP passes its position on easing corporate sustainability rules with votes from ECR, Patriots and ESN rather than its usual partners.")},
             {"d": ("9 octobre 2025", "9 October 2025"), "h": ("Deux motions de censure rejetées", "Two censure motions rejected"), "p": ("Après celle de juillet, deux nouvelles motions contre la Commission échouent largement.", "After July's, two new motions against the Commission fail by wide margins.")},
             {"d": ("27 novembre 2024", "27 November 2024"), "h": ("Approbation de la Commission", "Commission approved"), "p": ("370 voix pour, 282 contre, 36 abstentions.", "370 votes for, 282 against, 36 abstentions.")},
             {"d": ("16 juillet 2024", "16 July 2024"), "h": ("Roberta Metsola réélue", "Roberta Metsola re-elected"), "p": ("Avec 562 voix, dès le premier tour, pour la première moitié de la législature.", "With 562 votes, in the first round, for the first half of the term.")},
         ],
-        "src": [("Parlement européen, salle de presse", "https://www.europarl.europa.eu/news/fr/press-room")],
+        "src": [("Groupe PPE", "https://www.eppgroup.eu/newsroom/metsola-confirmed-epp-group-candidate-for-european-parliament-president"), ("Parlement européen, salle de presse", "https://www.europarl.europa.eu/news/fr/press-room")],
     },
     "regime": {
         "intro": ("Il « exerce, conjointement avec le Conseil, les fonctions législative et budgétaire » et des fonctions de contrôle politique (article 14 du traité sur l'UE).",

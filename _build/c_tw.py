@@ -30,11 +30,12 @@ TW = {
         ],
         "next_src": [("Commission électorale centrale", "https://www.cec.gov.tw/english")],
         "news": [
+            {"d": ("Début décembre 2026", "Early December 2026"), "h": ("Le budget 2027 toujours en attente", "2027 budget still pending"), "p": ("Le texte est en commission ; Lai Ching-te demande son adoption rapide.", "The bill is in committee; Lai Ching-te calls for its swift passage.")},
             {"d": ("28 novembre 2026", "28 November 2026"), "h": ("Élections locales serrées", "Close local elections"), "p": ("Le KMT garde 11 des 22 villes et comtés, dont Taipei, contre 10 au DPP, qui prend Taichung et remporte de peu le vote populaire (48 % contre 47 %).", "The KMT keeps 11 of the 22 cities and counties, including Taipei, against 10 for the DPP, which takes Taichung and narrowly wins the popular vote (48% to 47%)."), "hot": True},
             {"d": ("19 mai 2026", "19 May 2026"), "h": ("Destitution rejetée", "Impeachment fails"), "p": ("Le Yuan législatif vote la destitution de Lai par 56 voix contre 50, loin des deux tiers requis.", "The Legislative Yuan votes 56 to 50 to impeach Lai, far short of the two thirds required.")},
             {"d": ("Juillet-août 2025", "July-August 2025"), "h": ("Échec des révocations", "Recall votes fail"), "p": ("Les votes de révocation visant des députés du KMT, soutenus par des militants proches du DPP, échouent tous.", "Recall votes against KMT legislators, backed by DPP-leaning activists, all fail.")},
         ],
-        "src": [("Focus Taiwan", "https://focustaiwan.tw/politics/202611290003"), ("CNA, destitution", "https://www.globalsecurity.org/wmd/library/news/taiwan/2026/taiwan-260517-cna04.htm")],
+        "src": [("Taipei Times, 3 décembre 2026", "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868799"), ("Focus Taiwan", "https://focustaiwan.tw/politics/202611290003"), ("CNA, destitution", "https://www.globalsecurity.org/wmd/library/news/taiwan/2026/taiwan-260517-cna04.htm")],
     },
     "regime": {
         "intro": ("Un président élu au suffrage direct, un Premier ministre qu'il nomme, et cinq « Yuan » (pouvoirs) hérités de la Constitution de 1947.", "A directly elected president, a premier he appoints, and five \"Yuan\" (branches) inherited from the 1947 constitution."),

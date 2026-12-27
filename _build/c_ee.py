@@ -29,11 +29,12 @@ EE = {
         ],
         "next_src": [("Commission électorale", "https://www.valimised.ee/en")],
         "news": [
+            {"d": ("14 décembre 2026", "14 December 2026"), "h": ("Kristen Michal ne sera pas candidat au poste de Premier ministre", "Kristen Michal will not be the candidate for prime minister"), "p": ("Pour les législatives de mars, le Parti de la réforme présente Urmas Paet, ancien ministre des Affaires étrangères.", "For the March election, the Reform Party puts forward Urmas Paet, a former foreign minister."), "hot": True},
             {"d": ("16 septembre 2026", "16 September 2026"), "h": ("Remaniement", "Reshuffle"), "p": ("L'ancien chef d'état-major Martin Herem devient ministre de la Défense.", "Former defence chief Martin Herem becomes defence minister.")},
             {"d": ("2 septembre 2026", "2 September 2026"), "h": ("Ülle Madise élue présidente", "Ülle Madise elected president"), "p": ("La chancelière de justice succède à Alar Karis, qui ne se représentait pas.", "The Chancellor of Justice succeeds Alar Karis, who did not seek re-election.")},
             {"d": ("Mars 2025", "March 2025"), "h": ("Départ des sociaux-démocrates", "Social Democrats leave"), "p": ("Le gouvernement Michal devient minoritaire (50 sièges sur 101).", "The Michal government becomes a minority one (50 of 101 seats).")},
         ],
-        "src": [("Gouvernement estonien", "https://valitsus.ee/en")],
+        "src": [("ERR, 14 décembre 2026", "https://news.err.ee/1610223775/kristen-michal-will-not-be-reform-s-prime-minister-candidate-in-2027-election"), ("Gouvernement estonien", "https://valitsus.ee/en")],
     },
     "regime": {
         "intro": ("La Constitution de 1992 a rétabli la république née en 1918, après cinquante ans d'occupation soviétique.", "The 1992 Constitution restored the republic founded in 1918, after fifty years of Soviet occupation."),

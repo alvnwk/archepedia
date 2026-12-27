@@ -29,11 +29,12 @@ FI = {
         ],
         "next_src": [("Ministère de la Justice, élections", "https://vaalit.fi/en/frontpage")],
         "news": [
+            {"d": ("23 décembre 2026", "23 December 2026"), "h": ("Un missile probablement russe abattu", "A probably Russian missile shot down"), "p": ("Des chasseurs finlandais abattent un engin armé. Le 25, Alexander Stubb parle d'un missile de croisière russe Kh-101 « très probable » et dit ne rien voir qui indique un acte délibéré. L'ambassadeur de Russie est convoqué.", "Finnish fighter jets shoot down an armed object. On the 25th, Alexander Stubb says it was very likely a Russian Kh-101 cruise missile and sees no sign of a deliberate act. Russia's ambassador is summoned."), "hot": True},
             {"d": ("2026", "2026"), "h": ("Dernier budget avant les élections", "Last budget before the election"), "p": ("Le gouvernement poursuit les économies budgétaires lancées en 2023.", "The government pursues the spending cuts launched in 2023.")},
             {"d": ("1er mars 2024", "1 March 2024"), "h": ("Alexander Stubb président", "Alexander Stubb becomes president"), "p": ("Élu au second tour face à Pekka Haavisto.", "Elected in the run-off against Pekka Haavisto.")},
             {"d": ("4 avril 2023", "4 April 2023"), "h": ("Adhésion à l'OTAN", "Joining NATO"), "p": ("La Finlande quitte sa neutralité après l'invasion de l'Ukraine par la Russie.", "Finland ends its neutrality after Russia's invasion of Ukraine.")},
         ],
-        "src": [("Gouvernement finlandais", "https://valtioneuvosto.fi/en/frontpage")],
+        "src": [("Al Jazeera, 25 décembre 2026", "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"), ("The Aviationist", "https://theaviationist.com/2026/12/25/finland-shot-down-russian-kh-101/"), ("Gouvernement finlandais", "https://valtioneuvosto.fi/en/frontpage")],
     },
     "regime": {
         "intro": ("La Constitution de 2000 a renforcé le Parlement et le gouvernement au détriment du président.", "The 2000 Constitution strengthened parliament and the government at the expense of the president."),

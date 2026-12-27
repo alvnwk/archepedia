@@ -5,11 +5,11 @@ D14 = ("14 décembre 2026", "14 December 2026")
 HR = {
     "name": ("Croatie", "Croatia"),
     "date": D14,
-    "desc": ("La vie politique croate en clair : république parlementaire, Premier ministre Andrej Plenković, président Zoran Milanović, Sabor, coalition HDZ-Mouvement patriotique, partis et enjeux. Archè, une création Stoicism.",
-             "Croatian politics explained: parliamentary republic, Prime Minister Andrej Plenković, President Zoran Milanović, the Sabor, the HDZ-Homeland Movement coalition, parties and issues. Archè, a Stoicism creation."),
+    "desc": ("La vie politique croate en clair : république parlementaire, Premier ministre Andrej Plenković, président Zoran Milanović, Sabor, fin de la coalition HDZ-Mouvement patriotique, partis et enjeux. Archè, une création Stoicism.",
+             "Croatian politics explained: parliamentary republic, Prime Minister Andrej Plenković, President Zoran Milanović, the Sabor, the end of the HDZ-Homeland Movement coalition, parties and issues. Archè, a Stoicism creation."),
     "flag": ["#ff0000", "#f3efe6", "#171796"],
-    "lead": ("Une république parlementaire dominée par l'Union démocratique croate (HDZ), au pouvoir pendant la plus grande partie de l'histoire du pays. Andrej Plenković, Premier ministre depuis 2016, gouverne depuis 2024 avec la droite nationaliste du Mouvement patriotique. Le président social-démocrate Zoran Milanović, réélu en 2025, est son principal adversaire.",
-             "A parliamentary republic dominated by the Croatian Democratic Union (HDZ), in power for most of the country's history. Andrej Plenković, prime minister since 2016, has governed since 2024 with the nationalist right-wing Homeland Movement. Social Democratic President Zoran Milanović, re-elected in 2025, is his main adversary."),
+    "lead": ("Une république parlementaire dominée par l'Union démocratique croate (HDZ), au pouvoir pendant la plus grande partie de l'histoire du pays. Andrej Plenković, Premier ministre depuis 2016, a gouverné de 2024 à décembre 2026 avec la droite nationaliste du Mouvement patriotique ; après leur rupture, il dit disposer d'une nouvelle majorité, très courte. Le président social-démocrate Zoran Milanović, réélu en 2025, est son principal adversaire.",
+             "A parliamentary republic dominated by the Croatian Democratic Union (HDZ), in power for most of the country's history. Andrej Plenković, prime minister since 2016, governed from 2024 to December 2026 with the nationalist right-wing Homeland Movement; since their split, he says he has a new, very narrow majority. Social Democratic President Zoran Milanović, re-elected in 2025, is his main adversary."),
     "facts": [
         (("Régime", "System"), ("République parlementaire", "Parliamentary republic"), ("Président élu au suffrage direct", "Directly elected president")),
         (("Constitution", "Constitution"), ("22 décembre 1990", "22 December 1990"), ("Indépendance en 1991", "Independence in 1991")),
@@ -23,17 +23,20 @@ HR = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
+            {"d": ("18 janvier 2027", "18 January 2027"), "h": ("Reprise des travaux du Sabor", "The Sabor returns"), "p": ("Première session depuis l'annonce de la nouvelle majorité.", "The first sitting since the new majority was announced.")},
             {"d": ("Au plus tard avril 2028", "By April 2028"), "h": ("Élections législatives", "General election"), "p": ("Renouvellement du Sabor.", "Election of a new Sabor."), "hot": True},
             {"d": ("2029", "2029"), "h": ("Élections locales", "Local elections"), "p": ("Maires, préfets et conseils.", "Mayors, county prefects and councils.")},
         ],
         "next_src": [("Commission électorale d'État", "https://www.izbori.hr/")],
         "news": [
+            {"d": ("22 décembre 2026", "22 December 2026"), "h": ("Plenković annonce une nouvelle majorité", "Plenković announces a new majority"), "p": ("Le Premier ministre dit disposer de 77 députés sur 151 sans le Mouvement patriotique. L'opposition réclame des élections anticipées.", "The Prime Minister says he has 77 of the 151 members without the Homeland Movement. The opposition calls for an early election."), "hot": True},
+            {"d": ("Vers le 16 décembre 2026", "Around 16 December 2026"), "h": ("Rupture de la coalition HDZ-Mouvement patriotique", "The HDZ-Homeland Movement coalition breaks up"), "p": ("Andrej Plenković limoge le ministre de l'Agriculture David Vlajčić, opposé à un mémorial pour Aleksandra Zec, une enfant serbe tuée en 1991. Le Mouvement patriotique quitte le gouvernement.", "Andrej Plenković dismisses Agriculture Minister David Vlajčić, who opposed a memorial to Aleksandra Zec, a Serb girl killed in 1991. The Homeland Movement leaves the government.")},
             {"d": ("1er décembre 2026", "1 December 2026"), "h": ("Budget 2027 adopté", "2027 budget adopted"), "p": ("Le Sabor l'approuve par 82 voix contre 63.", "The Sabor approves it by 82 votes to 63.")},
             {"d": ("29 janvier 2026", "29 January 2026"), "h": ("Nouveau ministre des Finances", "New finance minister"), "p": ("Tomislav Ćorić devient vice-Premier ministre et ministre des Finances.", "Tomislav Ćorić becomes deputy prime minister and finance minister.")},
             {"d": ("12 janvier 2025", "12 January 2025"), "h": ("Milanović réélu", "Milanović re-elected"), "p": ("Le président sortant bat largement le candidat du HDZ, Dragan Primorac, au second tour.", "The incumbent comfortably defeats the HDZ candidate, Dragan Primorac, in the run-off.")},
             {"d": ("17 mai 2024", "17 May 2024"), "h": ("Troisième gouvernement Plenković", "Third Plenković government"), "p": ("Le HDZ s'allie pour la première fois au Mouvement patriotique.", "The HDZ allies for the first time with the Homeland Movement.")},
         ],
-        "src": [("tportal, 1er décembre 2026", "https://www.tportal.hr/vijesti/clanak/sabor-izglasao-proracun-za-iducu-godinu-evo-tko-ga-je-podrzao-a-tko-bio-protiv-20261201"), ("Gouvernement croate", "https://vlada.gov.hr/en")],
+        "src": [("Novi list", "https://www.novilist.hr/novosti/plenkovic-vlada-je-stabilna-o-bivsim-partnerima-necu-lose-govoriti-a-mozemo-nam-podmece-problem-pedofilije/"), ("Hina / Vjesnik, décembre 2026", "https://vjesnik.com.au/2026/12/croatias-ruling-coalition-breaks-apart/"), ("tportal, 1er décembre 2026", "https://www.tportal.hr/vijesti/clanak/sabor-izglasao-proracun-za-iducu-godinu-evo-tko-ga-je-podrzao-a-tko-bio-protiv-20261201"), ("Gouvernement croate", "https://vlada.gov.hr/en")],
     },
     "regime": {
         "intro": ("La Constitution de 1990, révisée en 2000, a fait passer la Croatie d'un régime semi-présidentiel à un régime parlementaire.", "The 1990 Constitution, revised in 2000, moved Croatia from a semi-presidential to a parliamentary system."),
@@ -61,7 +64,7 @@ HR = {
              "text": ("Député HDZ, président du Sabor depuis 2017.", "HDZ MP, Speaker of the Sabor since 2017.")},
         ],
         "list_h": ("Le gouvernement Plenković III", "The third Plenković government"),
-        "list_i": ("HDZ et Mouvement patriotique (DP).", "HDZ and the Homeland Movement (DP)."),
+        "list_i": ("HDZ et soutiens ; le Mouvement patriotique (DP) a quitté la coalition en décembre 2026.", "HDZ and supporters; the Homeland Movement (DP) left the coalition in December 2026."),
         "list": [
             ("Andrej Plenković", ("Premier ministre", "Prime Minister"), "HDZ"),
             ("Davor Božinović", ("Vice-Premier ministre, Intérieur", "Deputy Prime Minister, Interior"), "HDZ"),
@@ -81,7 +84,7 @@ HR = {
              "groups": [["Možemo", ("Možemo !", "We Can!"), 10, "#4fa83d"], ["SDP", ("Parti social-démocrate", "Social Democratic Party"), 34, "#e30613"], ["Opp", ("Autres opposants", "Other opposition"), 20, "#a7adb8"],
                         ["Vac.", ("Siège vacant", "Vacant seat"), 1, "#e2ddd2"], ["Sout.", ("Soutiens (minorités, petits partis)", "Supporters (minorities, small parties)"), 13, "#7a8a99"],
                         ["HDZ", ("Union démocratique croate", "Croatian Democratic Union"), 58, "#1f4e9c"], ["DP", ("Mouvement patriotique", "Homeland Movement"), 8, "#0c2340"], ["Most", ("Most", "The Bridge"), 7, "#ff7f00"]],
-             "note": ("La coalition HDZ-DP compte 66 sièges ; avec ses 13 soutiens, elle dispose de 79 voix sur 151.", "The HDZ-DP coalition holds 66 seats; with its 13 supporters, it has 79 votes out of 151."),
+             "note": ("Répartition avant la rupture de décembre 2026. Depuis le départ du DP, Andrej Plenković dit disposer de 77 voix sur 151.", "Breakdown before the December 2026 split. Since the DP left, Andrej Plenković says he has 77 votes out of 151."),
              "src": [("Sabor", "https://www.sabor.hr/en"), ("Wikipédia, Sabor", "https://en.wikipedia.org/wiki/Sabor")]},
         ],
     },
@@ -90,7 +93,7 @@ HR = {
         "list": [
             (("Union démocratique croate", "Croatian Democratic Union"), "HDZ", ("Centre droit", "Centre-right"), ("Fondée par Franjo Tuđman, parti du Premier ministre.", "Founded by Franjo Tuđman, the prime minister's party.")),
             (("Parti social-démocrate", "Social Democratic Party"), "SDP", ("Centre gauche", "Centre-left"), ("Principal parti d'opposition, dirigé par Siniša Hajdaš Dončić.", "The main opposition party, led by Siniša Hajdaš Dončić.")),
-            (("Mouvement patriotique", "Homeland Movement"), "DP", ("Droite nationaliste", "Nationalist right"), ("Partenaire de coalition du HDZ depuis 2024.", "HDZ coalition partner since 2024.")),
+            (("Mouvement patriotique", "Homeland Movement"), "DP", ("Droite nationaliste", "Nationalist right"), ("Partenaire de coalition du HDZ de 2024 à décembre 2026.", "HDZ coalition partner from 2024 to December 2026.")),
             (("Možemo !", "We Can!"), "Možemo", ("Gauche écologiste", "Green left"), ("Parti du maire de Zagreb, Tomislav Tomašević.", "The party of Zagreb mayor Tomislav Tomašević.")),
             (("Most", "The Bridge"), "Most", ("Droite conservatrice", "Conservative right"), ("Souverainiste et anticorruption.", "Sovereigntist and anti-corruption.")),
             (("Parti démocratique serbe indépendant", "Independent Democratic Serb Party"), "SDSS", ("Minorité serbe", "Serb minority"), ("Occupe les trois sièges réservés aux Serbes.", "Holds the three seats reserved for Serbs.")),

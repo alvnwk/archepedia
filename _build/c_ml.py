@@ -30,11 +30,12 @@ ML = {
         ],
         "next_src": [("Jeune Afrique", "https://www.jeuneafrique.com/pays/mali/")],
         "news": [
+            {"d": ("23 décembre 2026", "23 December 2026"), "h": ("Sommet de l'AES à Ouagadougou", "AES summit in Ouagadougou"), "p": ("Le général nigérien Abdourahamane Tiani succède au capitaine Ibrahim Traoré à la présidence de l'Alliance des États du Sahel, pour un an.", "Niger's General Abdourahamane Tiani succeeds Captain Ibrahim Traoré as president of the Alliance of Sahel States, for one year.")},
             {"d": ("25 avril 2026", "25 April 2026"), "h": ("Offensive du JNIM et du FLA", "JNIM and FLA offensive"), "p": ("Attaques coordonnées contre Bamako, Kati et d'autres villes ; le ministre de la Défense Sadio Camara est tué. Assimi Goïta reprend lui-même le portefeuille.", "Coordinated attacks on Bamako, Kati and other towns; defence minister Sadio Camara is killed. Assimi Goïta takes over the portfolio himself."), "hot": True},
             {"d": ("Septembre 2025", "September 2025"), "h": ("Blocus des carburants", "Fuel blockade"), "p": ("Le JNIM attaque les convois de carburant vers Bamako ; rationnement et fermeture d'écoles.", "JNIM attacks fuel convoys heading to Bamako; rationing and school closures.")},
             {"d": ("Mai 2025", "May 2025"), "h": ("Dissolution des partis", "Parties dissolved"), "p": ("Tous les partis et associations politiques sont dissous par décret.", "All political parties and associations are dissolved by decree.")},
         ],
-        "src": [("Wikipédia, 2026 au Mali", "https://en.wikipedia.org/wiki/2026_in_Mali"), ("Institut Montaigne", "https://www.institutmontaigne.org/")],
+        "src": [("Lefaso.net", "https://lefaso.net/3%E1%B5%89-sommet-de-l-AES-Le-capitaine-Ibrahim-Traore-passe-le-temoin-au-general"), ("Wikipédia, 2026 au Mali", "https://en.wikipedia.org/wiki/2026_in_Mali"), ("Institut Montaigne", "https://www.institutmontaigne.org/")],
     },
     "regime": {
         "intro": ("Un pouvoir militaire sans contre-pouvoir élu.", "Military rule with no elected check."),

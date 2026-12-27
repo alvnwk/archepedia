@@ -31,6 +31,7 @@ MX = {
         ],
         "next_src": [("Institut national électoral (INE)", "https://www.ine.mx/")],
         "news": [
+            {"d": ("21-22 décembre 2026", "21-22 December 2026"), "h": ("L'accord nord-américain attendu en 2027", "North American trade deal expected in 2027"), "p": ("Claudia Sheinbaum dit s'attendre à la signature du T-MEC en 2027, sans donner de date.", "Claudia Sheinbaum says she expects the USMCA to be signed in 2027, without giving a date.")},
             {"d": ("3 décembre 2026", "3 December 2026"), "h": ("Treize élus arrêtés pour corruption", "Thirteen officials arrested for corruption"), "p": ("Dont quatre maires de l'État de Mexico, soupçonnés de liens avec un groupe criminel.", "Including four mayors in the State of Mexico, suspected of links with a criminal group.")},
             {"d": ("25 octobre 2026", "25 October 2026"), "h": ("Démission de la présidente de l'INE", "Head of the electoral institute resigns"), "p": ("Guadalupe Taddei quitte la présidence de l'Institut national électoral après des accusations sur des contrats.", "Guadalupe Taddei steps down as president of the National Electoral Institute after allegations over contracts.")},
             {"d": ("24 juillet 2026", "24 July 2026"), "h": ("Nouveaux droits de douane américains", "New US tariffs"), "p": ("Les États-Unis imposent un droit de 10 % sur les produits mexicains, en invoquant le travail forcé.", "The United States imposes a 10% tariff on Mexican goods, citing forced labour.")},
@@ -38,7 +39,7 @@ MX = {
             {"d": ("29 avril 2026", "29 April 2026"), "h": ("Le gouverneur du Sinaloa inculpé aux États-Unis", "Sinaloa governor indicted in the US"), "p": ("La justice américaine accuse Rubén Rocha Moya (Morena) et neuf responsables de liens avec le cartel de Sinaloa ; il se met en congé.", "US prosecutors accuse Rubén Rocha Moya (Morena) and nine officials of links with the Sinaloa Cartel; he takes leave.")},
             {"d": ("22 février 2026", "22 February 2026"), "h": ("Mort du chef du cartel Jalisco Nueva Generación", "Head of the Jalisco New Generation Cartel killed"), "p": ("« El Mencho » est tué lors d'une opération militaire ; des barrages violents suivent dans plusieurs États.", "\"El Mencho\" is killed in a military operation; violent roadblocks follow in several states."), "hot": True},
         ],
-        "src": [("Wikipédia, 2026 au Mexique", "https://en.wikipedia.org/wiki/2026_in_Mexico")],
+        "src": [("SDP Noticias", "https://www.sdpnoticias.com/mexico/se-firmara-el-t-mec-en-2027-sheinbaum-expresa-sus-expectativas-para-mexico/"), ("Wikipédia, 2026 au Mexique", "https://en.wikipedia.org/wiki/2026_in_Mexico")],
     },
     "regime": {
         "intro": ("Un régime présidentiel avec séparation des pouvoirs, dans un État fédéral.", "A presidential system with separation of powers, in a federal state."),

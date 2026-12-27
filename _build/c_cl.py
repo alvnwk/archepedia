@@ -31,11 +31,12 @@ CL = {
         ],
         "next_src": [("Servel", "https://www.servel.cl/")],
         "news": [
+            {"d": ("18 décembre 2026", "18 December 2026"), "h": ("Quatrième remaniement", "Fourth reshuffle"), "p": ("José Antonio Kast change notamment les ministres de l'Économie, du Travail et de l'Énergie.", "José Antonio Kast replaces, among others, the ministers of the Economy, Labour and Energy."), "hot": True},
             {"d": ("Juillet 2026", "July 2026"), "h": ("La « méga-réforme » votée", "The “mega-reform” passes"), "p": ("Le Congrès approuve l'essentiel de la grande réforme fiscale et économique du gouvernement ; un point est renvoyé en commission mixte.", "Congress approves most of the government's sweeping tax and economic reform; one point goes to a joint committee.")},
             {"d": ("19 mai 2026", "19 May 2026"), "h": ("Premier remaniement", "First reshuffle"), "p": ("Deux mois après son arrivée, Kast remplace sa ministre de la Sécurité et sa porte-parole. Martín Arrau prend la Sécurité, Claudio Alvarado cumule l'Intérieur et le porte-parolat.", "Two months in, Kast replaces his security minister and spokesperson. Martín Arrau takes Security; Claudio Alvarado combines Interior and spokesperson duties.")},
             {"d": ("11 mars 2026", "11 March 2026"), "h": ("Investiture de Kast", "Kast sworn in"), "p": ("Il succède à Gabriel Boric.", "He succeeds Gabriel Boric.")},
         ],
-        "src": [("AJC / AP, juillet 2026", "https://www.ajc.com/news/2026/07/chiles-congress-puts-president-kasts-economic-overhaul-on-track-to-becoming-law/"), ("MercoPress, mai 2026", "https://en.mercopress.com/2026/05/20/chile-security-and-spokesperson-ministers-fall-in-first-cabinet-reshuffle-of-kast-s-government"),
+        "src": [("T13, 18 décembre 2026", "https://www.t13.cl/noticia/politica/asi-quedo-conformado-equipo-ministerial-presidente-kast-cambio-gabinete-18-12-2026"), ("AJC / AP, juillet 2026", "https://www.ajc.com/news/2026/07/chiles-congress-puts-president-kasts-economic-overhaul-on-track-to-becoming-law/"), ("MercoPress, mai 2026", "https://en.mercopress.com/2026/05/20/chile-security-and-spokesperson-ministers-fall-in-first-cabinet-reshuffle-of-kast-s-government"),
                 ("NPR, mars 2026", "https://www.npr.org/2026/03/11/nx-s1-5743653/chile-turns-right-kast-inaugurated-as-nations-most-conservative-leader-since-pinochet")],
     },
     "regime": {

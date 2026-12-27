@@ -22,7 +22,7 @@ CH = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Marco Chiesa entre au Conseil fédéral", "Marco Chiesa joins the Federal Council"), "p": ("Ignazio Cassis devient président de la Confédération pour un an.", "Ignazio Cassis becomes President of the Confederation for one year.")},
+            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Marco Chiesa entre au Conseil fédéral", "Marco Chiesa joins the Federal Council"), "p": ("Il doit prendre le département de l'Économie, une répartition à confirmer formellement le 13 janvier. Ignazio Cassis devient président de la Confédération pour un an, avec Albert Rösti comme vice-président.", "He is due to take the Economic Affairs department, an allocation to be formally confirmed on 13 January. Ignazio Cassis becomes President of the Confederation for a year, with Albert Rösti as vice-president."), "hot": True},
             {"d": ("2027", "2027"), "h": ("Accords avec l'UE", "Agreements with the EU"), "p": ("Le Parlement examine le nouveau paquet d'accords bilatéraux, qui sera soumis au peuple.", "Parliament is examining the new package of bilateral agreements, which will go to a popular vote.")},
             {"d": ("24 octobre 2027", "24 October 2027"), "h": ("Élections fédérales", "Federal election"), "p": ("Renouvellement des deux chambres.", "Election of both chambers.")},
         ],
@@ -33,7 +33,7 @@ CH = {
             {"d": ("14 juin 2026", "14 June 2026"), "h": ("Non à l'initiative « 10 millions »", "No to the “10 million” initiative"), "p": ("Le peuple rejette le plafonnement de la population voulu par l'UDC.", "Voters reject the population cap sought by the SVP.")},
             {"d": ("12 mars 2025", "12 March 2025"), "h": ("Martin Pfister élu", "Martin Pfister elected"), "p": ("Le Centriste zougois succède à Viola Amherd à la Défense.", "The Centre politician from Zug succeeds Viola Amherd at Defence.")},
         ],
-        "src": [('admin.ch', 'https://www.admin.ch/fr/election-au-conseil-federal-9-decembre-2026'), ('Parlement suisse, élection du 9 décembre 2026', 'https://www.parlament.ch/fr/ratsbetrieb/elections/election-remplacement-cf-parmelin'), ("Conseil fédéral", "https://www.admin.ch/gov/fr/accueil.html")],
+        "src": [("Conseil fédéral, répartition des départements", "https://www.admin.ch/de/newnsb/qqeYrnTfgO5w"), ('admin.ch', 'https://www.admin.ch/fr/election-au-conseil-federal-9-decembre-2026'), ('Parlement suisse, élection du 9 décembre 2026', 'https://www.parlament.ch/fr/ratsbetrieb/elections/election-remplacement-cf-parmelin'), ("Conseil fédéral", "https://www.admin.ch/gov/fr/accueil.html")],
     },
     "regime": {
         "intro": ("La Constitution de 1848, refondue en 1999, a fait de la Suisse un État fédéral où les cantons gardent de larges compétences.", "The 1848 Constitution, rewritten in 1999, made Switzerland a federal state where the cantons keep wide powers."),

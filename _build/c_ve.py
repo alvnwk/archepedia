@@ -30,11 +30,12 @@ VE = {
         ],
         "next_src": [("Bloomberg, 2026", "https://www.bloomberg.com/"), ("MercoPress", "https://en.mercopress.com/")],
         "news": [
+            {"d": ("7 décembre 2026", "7 December 2026"), "h": ("Une campagne sans date de scrutin", "A campaign without an election date"), "p": ("Delcy Rodríguez et María Corina Machado multiplient les rassemblements, alors qu'aucun calendrier électoral n'est fixé.", "Delcy Rodríguez and María Corina Machado hold rally after rally, although no election timetable has been set.")},
             {"d": ("5 décembre 2026", "5 December 2026"), "h": ("Grand rassemblement de l'opposition", "Major opposition rally"), "p": ("María Corina Machado réunit ses partisans à Caracas.", "María Corina Machado rallies her supporters in Caracas."), "hot": True},
             {"d": ("25 octobre 2026", "25 October 2026"), "h": ("Retour de María Corina Machado", "María Corina Machado returns"), "p": ("Elle revient au Venezuela après plus d'un an de clandestinité et d'exil.", "She returns to Venezuela after more than a year in hiding and exile.")},
             {"d": ("3 janvier 2026", "3 January 2026"), "h": ("Capture de Nicolás Maduro", "Nicolás Maduro captured"), "p": ("Des forces américaines l'enlèvent à Caracas ; il est inculpé à New York pour narcotrafic.", "US forces seize him in Caracas; he is indicted in New York on drug trafficking charges.")},
         ],
-        "src": [("Al Jazeera", "https://www.aljazeera.com/where/venezuela/"), ("CBS News", "https://www.cbsnews.com/"), ("NPR", "https://www.npr.org/")],
+        "src": [("Infobae", "https://www.infobae.com/america/agencias/2026/12/07/delcy-rodriguez-y-maria-corina-machado-en-campana-electoral-adelantada-y-sin-cronograma/"), ("Al Jazeera", "https://www.aljazeera.com/where/venezuela/"), ("CBS News", "https://www.cbsnews.com/"), ("NPR", "https://www.npr.org/")],
     },
     "regime": {
         "intro": ("Le chavisme garde l'appareil d'État, sous forte pression américaine.", "Chavismo keeps the state apparatus, under heavy US pressure."),

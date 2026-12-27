@@ -30,11 +30,12 @@ SD = {
         ],
         "next_src": [("Al Jazeera, Soudan", "https://www.aljazeera.com/where/sudan/")],
         "news": [
+            {"d": ("25-26 décembre 2026", "25-26 December 2026"), "h": ("Combats dans l'État de Gedaref", "Fighting in Gedaref state"), "p": ("L'armée dit avoir stoppé une avancée des FSR près de Gallabat, menée selon elle depuis le territoire éthiopien.", "The army says it stopped an RSF advance near Gallabat, launched, it says, from Ethiopian territory."), "hot": True},
             {"d": ("7 décembre 2026", "7 December 2026"), "h": ("Al-Burhan exclut la réconciliation", "Al-Burhan rules out reconciliation"), "p": ("Il exige la reddition des FSR et la fin du soutien qu'il attribue aux Émirats arabes unis, qui le nient.", "He demands the RSF's surrender and an end to the support he attributes to the United Arab Emirates, which deny it."), "hot": True},
             {"d": ("Janvier 2026", "January 2026"), "h": ("Le gouvernement revient à Khartoum", "The government returns to Khartoum"), "p": ("Après avoir siégé à Port-Soudan pendant la guerre.", "After sitting in Port Sudan during the war.")},
             {"d": ("Octobre 2025", "October 2025"), "h": ("Chute d'El Fasher", "Fall of El Fasher"), "p": ("Les FSR prennent la dernière grande ville du Darfour tenue par l'armée ; plus de 2 000 civils auraient été tués.", "The RSF take the last major Darfur city held by the army; more than 2,000 civilians were reportedly killed.")},
         ],
-        "src": [("Sudan Tribune, décembre 2026", "https://sudantribune.com/"), ("The National", "https://www.thenationalnews.com/")],
+        "src": [("Sudan Tribune", "https://sudantribune.com/article/322764"), ("Sudan Tribune, décembre 2026", "https://sudantribune.com/"), ("The National", "https://www.thenationalnews.com/")],
     },
     "regime": {
         "intro": ("Un pays coupé en deux.", "A country split in two."),
