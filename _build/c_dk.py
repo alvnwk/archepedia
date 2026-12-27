@@ -23,17 +23,17 @@ DK = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Budget 2027", "2027 budget"), "p": ("Premier budget du nouveau gouvernement, négocié avec ses partis de soutien.", "The new government's first budget, negotiated with its support parties.")},
             {"d": ("Novembre 2029", "November 2029"), "h": ("Élections municipales et régionales", "Municipal and regional elections"), "p": ("Tous les quatre ans.", "Every four years.")},
             {"d": ("Au plus tard mars 2030", "By March 2030"), "h": ("Élections législatives", "General election"), "p": ("La Première ministre peut les convoquer à tout moment.", "The Prime Minister can call them at any time."), "hot": True},
         ],
         "next_src": [("Folketing", "https://www.thedanishparliament.dk/")],
         "news": [
+            {"d": ("17 décembre 2026", "17 December 2026"), "h": ("Budget 2027 adopté", "2027 budget adopted"), "p": ("Le Folketing adopte la loi de finances par 89 voix contre 22.", "The Folketing passes the finance act by 89 votes to 22.")},
             {"d": ("6 octobre 2026", "6 October 2026"), "h": ("Nouveau président du Folketing", "New Speaker of the Folketing"), "p": ("Henrik Frandsen prend la présidence du Parlement à l'ouverture de la session.", "Henrik Frandsen becomes Speaker at the opening of the session.")},
             {"d": ("3 juin 2026", "3 June 2026"), "h": ("Gouvernement « trèfle à quatre feuilles »", "“Four-leaf clover” government"), "p": ("Sociaux-démocrates, Gauche verte, Modérés et sociaux-libéraux gouvernent ensemble ; pour la première fois, la majorité des ministres sont des femmes (11 sur 21).", "Social Democrats, Green Left, Moderates and Social Liberals govern together; for the first time, most ministers are women (11 of 21).")},
             {"d": ("24 mars 2026", "24 March 2026"), "h": ("Élections législatives", "General election"), "p": ("Les sociaux-démocrates restent premiers avec 21,85 % ; la Gauche verte devient deuxième.", "The Social Democrats stay first with 21.85%; the Green Left becomes second.")},
         ],
-        "src": [("Wikipédia, gouvernement Frederiksen III", "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet")],
+        "src": [("Lovguiden, 17 décembre 2026", "https://lovguiden.dk/det-offentlige/finansministeriet/2026-12-17-finansloven-for-2027-vedtaget-gratis-bus-og-tog-for-unge-og-tillaeg-til-pensionister"), ("Wikipédia, gouvernement Frederiksen III", "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet")],
     },
     "regime": {
         "intro": ("La Loi fondamentale de 1849 a fait du Danemark une monarchie constitutionnelle ; celle de 1953 a supprimé la chambre haute.", "The 1849 Constitutional Act made Denmark a constitutional monarchy; the 1953 revision abolished the upper house."),

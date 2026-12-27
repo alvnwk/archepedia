@@ -23,18 +23,18 @@ PL = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Budget 2027", "2027 budget"), "p": ("Le président peut saisir le Tribunal constitutionnel avant de signer la loi de finances.", "The president can refer the budget law to the Constitutional Tribunal before signing it.")},
             {"d": ("Automne 2027", "Autumn 2027"), "h": ("Élections législatives", "General election"), "p": ("Renouvellement de la Diète et du Sénat, au plus tard le 11 novembre 2027.", "Renewal of the Sejm and Senate, by 11 November 2027 at the latest."), "hot": True},
             {"d": ("2030", "2030"), "h": ("Élection présidentielle", "Presidential election"), "p": ("Fin du premier mandat de Karol Nawrocki.", "End of Karol Nawrocki's first term.")},
         ],
         "next_src": [("Commission électorale nationale", "https://pkw.gov.pl/")],
         "news": [
+            {"d": ("23 décembre 2026", "23 December 2026"), "h": ("Le président signe le budget 2027", "President signs the 2027 budget"), "p": ("Karol Nawrocki signe la loi, avec un déficit plafonné à 281,2 milliards de zlotys, mais demande au gouvernement un plan de redressement des finances publiques.", "Karol Nawrocki signs the law, with the deficit capped at 281.2 billion złoty, but asks the government for a plan to repair public finances.")},
             {"d": ("Juillet 2026", "July 2026"), "h": ("Scission au PiS", "PiS splits"), "p": ("Les proches de l'ancien Premier ministre Mateusz Morawiecki, réunis dans Rozwój Plus, forment un groupe de 40 députés.", "Allies of former prime minister Mateusz Morawiecki, gathered in Rozwój Plus, form a group of 40 deputies.")},
             {"d": ("18 février 2026", "18 February 2026"), "h": ("Scission de Polska 2050", "Poland 2050 splits"), "p": ("15 députés quittent le parti et créent le groupe Centrum, qui reste dans la majorité.", "15 deputies leave the party and create the Centre group, which stays in the majority.")},
             {"d": ("19 février 2026", "19 February 2026"), "h": ("Fin des aides spéciales aux réfugiés ukrainiens", "End of special aid for Ukrainian refugees"), "p": ("Le président signe la loi supprimant les mesures exceptionnelles de 2022.", "The president signs the law ending the exceptional 2022 measures.")},
             {"d": ("18 novembre 2025", "18 November 2025"), "h": ("Nouveau maréchal de la Diète", "New Marshal of the Sejm"), "p": ("Włodzimierz Czarzasty (Gauche) succède à Szymon Hołownia, selon l'accord de rotation de la coalition.", "Włodzimierz Czarzasty (Left) succeeds Szymon Hołownia under the coalition's rotation agreement.")},
         ],
-        "src": [("Wikipédia, gouvernement Tusk III", "https://en.wikipedia.org/wiki/Third_Tusk_cabinet"), ("Sejm", "https://www.sejm.gov.pl/")],
+        "src": [("Onet, décembre 2026", "https://www.onet.pl/informacje/onetwiadomosci/budzet-na-2027-rok-karol-nawrocki-zdecydowal/dczbvj5,79cfc278"), ("Finwire", "https://finwire.pl/artykuly/prezydent-podpisal-budzet-2027-druk-3150-deficyt"), ("Wikipédia, gouvernement Tusk III", "https://en.wikipedia.org/wiki/Third_Tusk_cabinet"), ("Sejm", "https://www.sejm.gov.pl/")],
     },
     "regime": {
         "intro": ("La Constitution de 1997 partage l'exécutif entre un président élu par le peuple et un gouvernement responsable devant la Diète.", "The 1997 Constitution splits executive power between a popularly elected president and a government accountable to the Sejm."),

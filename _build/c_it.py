@@ -22,18 +22,19 @@ IT = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Vote du budget 2027", "2027 budget vote"), "p": ("La loi de finances doit être adoptée par les deux chambres avant le 31 décembre.", "The budget law must pass both chambers by 31 December.")},
+            {"d": ("29 décembre 2026", "29 December 2026"), "h": ("Vote final du budget 2027 au Sénat", "Final Senate vote on the 2027 budget"), "p": ("Examen à partir du 28 décembre ; la loi doit être adoptée avant le 31.", "Debate starts on 28 December; the law must be passed before the 31st."), "hot": True},
             {"d": ("2027", "2027"), "h": ("Élections générales", "General election"), "p": ("La législature élue en septembre 2022 arrive à son terme ; ce sera le premier scrutin avec la loi électorale de 2026.", "The legislature elected in September 2022 reaches its end; it will be the first vote under the 2026 electoral law."), "hot": True},
             {"d": ("Début 2029", "Early 2029"), "h": ("Fin du mandat de Sergio Mattarella", "End of Sergio Mattarella's term"), "p": ("Le Parlement, réuni avec des délégués des régions, élira son successeur.", "Parliament, joined by regional delegates, will elect his successor.")},
         ],
         "next_src": [("Wikipédia, prochaines élections générales", "https://en.wikipedia.org/wiki/Next_Italian_general_election")],
         "news": [
+            {"d": ("22 décembre 2026", "22 December 2026"), "h": ("Budget 2027 : la Chambre vote", "2027 budget passes the Chamber"), "p": ("Les députés l'approuvent par 210 voix contre 139, après un vote de confiance la veille.", "Deputies approve it by 210 votes to 139, after a confidence vote the day before.")},
             {"d": ("Octobre 2026", "October 2026"), "h": ("Nouvelle loi électorale", "New electoral law"), "p": ("Adoptée définitivement le 8 octobre (227 voix contre 164), la loi 180/2026 entre en vigueur le 24 octobre : proportionnelle avec une prime de 105 sièges pour la coalition qui dépasse 42 %.", "Finally passed on 8 October (227 votes to 164), Law 180/2026 took effect on 24 October: proportional representation with a 105-seat bonus for any coalition above 42%.")},
             {"d": ("Septembre 2026", "September 2026"), "h": ("Un record de longévité", "A longevity record"), "p": ("Le gouvernement Meloni devient le plus long de l'histoire de la République italienne.", "The Meloni government becomes the longest-serving in the history of the Italian Republic.")},
             {"d": ("Mars 2026", "March 2026"), "h": ("Réforme de la justice rejetée par référendum", "Justice reform rejected by referendum"), "p": ("La réforme constitutionnelle séparant les carrières des juges et des procureurs est rejetée avec 53,24 % de « non ».", "The constitutional reform separating the careers of judges and prosecutors is rejected with 53.24% voting “no”.")},
             {"d": ("Avril 2026", "April 2026"), "h": ("Ajustements au gouvernement", "Government adjustments"), "p": ("Gianmarco Mazzi devient ministre du Tourisme et plusieurs secrétaires d'État sont remplacés.", "Gianmarco Mazzi becomes Tourism Minister and several junior ministers are replaced.")},
         ],
-        "src": [("Wikipédia, gouvernement Meloni", "https://en.wikipedia.org/wiki/Meloni_government"), ("Camera dei deputati", "https://www.camera.it/")],
+        "src": [("PMI.it, calendrier du budget", "https://www.pmi.it/impresa/normativa/281376/legge-di-bilancio-iter-calendario.html"), ("Wikipédia, gouvernement Meloni", "https://en.wikipedia.org/wiki/Meloni_government"), ("Camera dei deputati", "https://www.camera.it/")],
     },
     "regime": {
         "intro": ("La Constitution de 1948, née de la Résistance et du référendum de 1946 qui abolit la monarchie, a voulu un exécutif faible et un Parlement fort.",

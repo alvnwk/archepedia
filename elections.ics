@@ -13,9 +13,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Serbia: Presidential election
-DESCRIPTION:The Student List backs academic Radomir Saičić\; a run-off tw
- o weeks later if no one wins a majority.\n\nSource and context: https://ar
- chepedia.eu/serbia/#agenda
+DESCRIPTION:Three candidates: Radomir Saičić (Student List)\, Ivica Dači
+ ć (SPS) and Bogoljub Karić. Aleksandar Vučić's SNS is fielding no one.
+  Result not known when this page was checked\; a run-off two weeks later i
+ f no one wins a majority.\n\nSource and context: https://archepedia.eu/ser
+ bia/#agenda
 URL:https://archepedia.eu/serbia/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -50,9 +52,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Kyrgyzstan: Presidential election
-DESCRIPTION:Sadyr Japarov is seeking a second six-year term\; eleven people
-  have applied to run\, which requires 30\,000 signatures.\n\nSource and co
- ntext: https://archepedia.eu/kyrgyzstan/#agenda
+DESCRIPTION:Sadyr Japarov is seeking a second six-year term\; nine candidat
+ es are registered. The campaign ends on 26 January.\n\nSource and context:
+  https://archepedia.eu/kyrgyzstan/#agenda
 URL:https://archepedia.eu/kyrgyzstan/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT

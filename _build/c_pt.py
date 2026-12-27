@@ -23,17 +23,17 @@ PT = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Budget 2027", "2027 budget"), "p": ("Le gouvernement minoritaire a besoin de l'abstention du PS ou du soutien de Chega pour le faire adopter.", "The minority government needs the PS to abstain or Chega to back it to pass the budget.")},
             {"d": ("Automne 2029", "Autumn 2029"), "h": ("Élections législatives", "General election"), "p": ("Au plus tard le 14 octobre 2029, sauf dissolution.", "By 14 October 2029 at the latest, unless Parliament is dissolved."), "hot": True},
             {"d": ("2031", "2031"), "h": ("Élection présidentielle", "Presidential election"), "p": ("Fin du premier mandat d'António José Seguro.", "End of António José Seguro's first term.")},
         ],
         "next_src": [("Comissão Nacional de Eleições", "https://www.cne.pt/")],
         "news": [
+            {"d": ("23 décembre 2026", "23 December 2026"), "h": ("Budget 2027 promulgué", "2027 budget signed"), "p": ("Le président António José Seguro promulgue la loi et demande au Tribunal constitutionnel de contrôler trois de ses dispositions.", "President António José Seguro signs the law and asks the Constitutional Court to review three of its provisions.")},
             {"d": ("9 mars 2026", "9 March 2026"), "h": ("Investiture du président Seguro", "President Seguro takes office"), "p": ("Il succède à Marcelo Rebelo de Sousa, président pendant dix ans.", "He succeeds Marcelo Rebelo de Sousa, president for ten years.")},
             {"d": ("8 février 2026", "8 February 2026"), "h": ("Second tour de la présidentielle", "Presidential runoff"), "p": ("António José Seguro (PS) l'emporte avec 66,84 % face à André Ventura (Chega), qui obtient 33,16 %.", "António José Seguro (PS) wins with 66.84% against André Ventura (Chega), who takes 33.16%.")},
             {"d": ("18 mai 2025", "18 May 2025"), "h": ("Troisièmes législatives en trois ans", "Third general election in three years"), "p": ("L'Alliance démocratique gagne des sièges ; Chega dépasse le PS en sièges et devient le premier parti d'opposition.", "The Democratic Alliance gains seats; Chega overtakes the PS in seats and becomes the main opposition party.")},
         ],
-        "src": [("Wikipédia, présidentielle de 2026", "https://en.wikipedia.org/wiki/2026_Portuguese_presidential_election")],
+        "src": [("RTP, décembre 2026", "https://www.rtp.pt/noticias/economia/pr-promulga-decreto-e-pede-fiscalizacao-sucessiva-de-tres-normas_n1787509"), ("Wikipédia, présidentielle de 2026", "https://en.wikipedia.org/wiki/2026_Portuguese_presidential_election")],
     },
     "regime": {
         "intro": ("La Constitution de 1976, née de la révolution des Œillets de 1974, partage le pouvoir entre un président élu et un gouvernement responsable devant l'Assemblée.", "The 1976 Constitution, born of the 1974 Carnation Revolution, shares power between an elected president and a government accountable to the Assembly."),

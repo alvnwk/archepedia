@@ -31,12 +31,13 @@ UZ = {
         ],
         "next_src": [W("2024_Uzbek_parliamentary_election")],
         "news": [
+            {"d": ("25 décembre 2026", "25 December 2026"), "h": ("Adresse annuelle au Parlement", "Annual address to Parliament"), "p": ("Shavkat Mirziyoïev s'adresse aux députés et à la population ; deux jours plus tôt, il a proposé des consultations régulières avec les chefs des partis.", "Shavkat Mirziyoyev addresses MPs and the public; two days earlier, he proposed regular consultations with party leaders.")},
             {"d": ("Novembre 2026", "November 2026"), "h": ("Tournée diplomatique", "Diplomatic tour"), "p": ("Visites officielles en Turquie, à Oman et en Jordanie ; un partenariat stratégique est conclu avec Oman.", "Official visits to Türkiye, Oman and Jordan; a strategic partnership is agreed with Oman.")},
             {"d": ("13 novembre 2026", "13 November 2026"), "h": ("Budget 2027", "2027 budget"), "p": ("La présidence présente un budget de l'État pour 2027 orienté vers les dépenses sociales.", "The presidency presents a 2027 state budget focused on social spending.")},
             {"d": ("27 octobre 2024", "27 October 2024"), "h": ("Élections législatives", "Parliamentary election"), "p": ("Premier scrutin mixte : la moitié des 150 députés est élue à la proportionnelle. Le Parti libéral-démocrate arrive en tête ; aucun parti d'opposition n'est enregistré.", "The first mixed-system vote: half of the 150 members are elected by proportional representation. The Liberal Democratic Party comes first; no opposition party is registered."), "hot": True},
             {"d": ("9 juillet 2023", "9 July 2023"), "h": ("Mirziyoïev réélu", "Mirziyoyev re-elected"), "p": ("Présidentielle anticipée après le référendum constitutionnel : 87 % des voix. L'OSCE relève l'absence de véritable concurrence.", "Snap presidential election after the constitutional referendum: 87% of the vote. The OSCE notes the lack of genuine competition.")},
         ],
-        "src": [("Présidence de l'Ouzbékistan", "https://president.uz/en"), W("2024_Uzbek_parliamentary_election"), W("2023_Uzbek_presidential_election")],
+        "src": [("Daryo, 25 décembre 2026", "https://daryo.uz/en/2026/12/25/mirziyoyev-begins-annual-address-to-parliament-and-uzbek-people/"), ("Daryo, 24 décembre 2026", "https://daryo.uz/en/2026/12/24/mirziyoyev-proposes-regular-consultations-with-political-parties/"), ("Présidence de l'Ouzbékistan", "https://president.uz/en"), W("2024_Uzbek_parliamentary_election"), W("2023_Uzbek_presidential_election")],
     },
     "regime": {
         "intro": ("Un régime présidentiel fort, avec un Parlement à deux chambres.", "A strong presidential system with a two-chamber parliament."),
@@ -149,12 +150,13 @@ TM = {
         ],
         "next_src": [W("Assembly_of_Turkmenistan")],
         "news": [
+            {"d": ("Décembre 2026", "December 2026"), "h": ("Traité de coopération en Asie centrale", "Central Asian cooperation treaty"), "p": ("Le Turkménistan ratifie le traité régional ; la ratification est publiée le 7 décembre.", "Turkmenistan ratifies the regional treaty; the ratification is published on 7 December.")},
             {"d": ("2026", "2026"), "h": ("Travaux législatifs", "Legislative work"), "p": ("Le Mejlis adopte des lois préparées par le gouvernement, qui prépare aussi une nouvelle session du Halk Maslahaty.", "The Mejlis passes bills prepared by the government, which is also preparing a new session of the Halk Maslahaty.")},
             {"d": ("26 mars 2023", "26 March 2023"), "h": ("Élections au Mejlis", "Mejlis election"), "p": ("Le Parti démocratique obtient 65 des 125 sièges ; les autres vont à deux partis alliés et à des candidats proposés par des groupes de citoyens.", "The Democratic Party wins 65 of the 125 seats; the rest go to two allied parties and to candidates nominated by citizens' groups.")},
             {"d": ("Janvier 2023", "January 2023"), "h": ("Retour à une seule chambre", "Back to a single chamber"), "p": ("Le Conseil national à deux chambres, créé en 2020, est supprimé ; le Halk Maslahaty devient un organe suprême présidé par Gurbanguly Berdimouhamedov.", "The two-chamber National Council created in 2020 is abolished; the Halk Maslahaty becomes a supreme body chaired by Gurbanguly Berdimuhamedow."), "hot": True},
             {"d": ("12 mars 2022", "12 March 2022"), "h": ("Serdar Berdimouhamedov élu", "Serdar Berdimuhamedow elected"), "p": ("Présidentielle anticipée après le retrait de son père : 73 % des voix selon les chiffres officiels.", "Snap presidential election after his father stepped aside: 73% of the vote according to official figures.")},
         ],
-        "src": [("Mejlis du Turkménistan", "https://mejlis.gov.tm/?lang=en"), W("Assembly_of_Turkmenistan"), W("2022_Turkmen_presidential_election")],
+        "src": [("Trend, décembre 2026", "https://www.trend.az/casia/turkmenistan/4254668.html"), ("Mejlis du Turkménistan", "https://mejlis.gov.tm/?lang=en"), W("Assembly_of_Turkmenistan"), W("2022_Turkmen_presidential_election")],
     },
     "regime": {
         "intro": ("Un pouvoir personnel transmis de père en fils.", "Personal rule handed from father to son."),
@@ -248,11 +250,12 @@ KG = {
     "sections": secs("lexique", "partis"),
     "agenda": {
         "next": [
-            {"d": ("27 janvier 2027", "27 January 2027"), "h": ("Élection présidentielle", "Presidential election"), "p": ("Sadyr Japarov brigue un second mandat de six ans ; onze personnes ont déposé une candidature, qui doit être validée par 30 000 signatures.", "Sadyr Japarov is seeking a second six-year term; eleven people have applied to run, which requires 30,000 signatures."), "hot": True},
+            {"d": ("27 janvier 2027", "27 January 2027"), "h": ("Élection présidentielle", "Presidential election"), "p": ("Sadyr Japarov brigue un second mandat de six ans ; neuf candidats sont enregistrés. La campagne se termine le 26 janvier.", "Sadyr Japarov is seeking a second six-year term; nine candidates are registered. The campaign ends on 26 January."), "hot": True},
             {"d": ("2030", "2030"), "h": ("Élections législatives", "Parliamentary election"), "p": ("Fin de la législature élue en 2025.", "End of the parliament elected in 2025.")},
         ],
         "next_src": [W("2027_Kyrgyz_presidential_election")],
         "news": [
+            {"d": ("20 décembre 2026", "20 December 2026"), "h": ("Neuf candidats enregistrés", "Nine candidates registered"), "p": ("La commission électorale en écarte deux, faute des 30 000 signatures requises. La campagne s'ouvre le 23 décembre.", "The electoral commission turns down two for lack of the required 30,000 signatures. The campaign opens on 23 December."), "hot": True},
             {"d": ("10 novembre 2026", "10 November 2026"), "h": ("Japarov candidat", "Japarov files to run"), "p": ("Le président dépose sa candidature pour un second mandat.", "The president files his bid for a second term."), "hot": True},
             {"d": ("13 août 2026", "13 August 2026"), "h": ("« Il n'était pas prêt »", "\"He was not ready\""), "p": ("Japarov affirme qu'il avait d'abord prévu de soutenir Kamtchybek Tachiev pour lui succéder, avant d'y renoncer.", "Japarov says he had first planned to back Kamchybek Tashiev as his successor, before giving up on the idea.")},
             {"d": ("16 juillet 2026", "16 July 2026"), "h": ("Tachiev renonce", "Tashiev steps back"), "p": ("L'ancien chef des services de sécurité, visé par une procédure pénale, annonce qu'il ne sera pas candidat et soutiendra Japarov.", "The former security chief, who faces criminal proceedings, says he will not run and will back Japarov.")},
@@ -260,7 +263,7 @@ KG = {
             {"d": ("Février 2026", "February 2026"), "h": ("Tachiev limogé", "Tashiev dismissed"), "p": ("Japarov démet son allié de la tête du Comité d'État pour la sécurité nationale et du poste de vice-président du gouvernement.", "Japarov removes his ally as head of the State Committee for National Security and as deputy head of government.")},
             {"d": ("30 novembre 2025", "30 November 2025"), "h": ("Législatives anticipées", "Snap parliamentary election"), "p": ("Premier scrutin avec 30 circonscriptions de trois sièges ; selon l'agence AP, aucun candidat d'opposition n'est élu.", "The first vote with 30 three-seat constituencies; according to AP, no opposition candidate is elected.")},
         ],
-        "src": [W("2027_Kyrgyz_presidential_election"), ("The Star (Reuters), 10 novembre 2026", "https://www.thestar.com.my/news/world/2026/11/10/kyrgyz-strongman-japarov-bids-for-second-term-as-president"),
+        "src": [("commonspace.eu, décembre 2026", "https://www.commonspace.eu/news/nine-candidates-registered-kyrgyz-presidential-election-osce-opens-observation-mission"), W("2027_Kyrgyz_presidential_election"), ("The Star (Reuters), 10 novembre 2026", "https://www.thestar.com.my/news/world/2026/11/10/kyrgyz-strongman-japarov-bids-for-second-term-as-president"),
                 ("Fergana, Tachiev", "https://en.fergana.agency/news/147971/?country=kg"), ("24.kg, Mamataliev", "https://24.kg/english/361759_Marlen_Mamataliev_elected_Speaker_of_Parliament_of_Kyrgyzstan"),
                 ("WTOP (AP), décembre 2025", "https://wtop.com/national/2025/12/kyrgyzstans-newly-elected-parliament-convenes-for-the-first-time")],
     },
@@ -312,7 +315,7 @@ KG = {
     "issues": {
         "intro": ISSUES_I,
         "list": [
-            (("La présidentielle de 2027", "The 2027 presidential election"), ("Japarov part favori ; reste à savoir quels candidats seront enregistrés.", "Japarov is the favourite; it remains to be seen which candidates will be registered.")),
+            (("La présidentielle de 2027", "The 2027 presidential election"), ("Japarov part favori face à huit autres candidats, dont Klara Sooronkoulova et Iskhak Massaliev.", "Japarov is the favourite against eight other candidates, including Klara Sooronkulova and Iskhak Masaliev.")),
             (("Les libertés", "Freedoms"), ("Fermetures de médias indépendants et poursuites contre des journalistes, selon les ONG.", "Independent media closed and journalists prosecuted, according to NGOs.")),
             (("La frontière avec le Tadjikistan", "The border with Tajikistan"), ("Après les affrontements meurtriers de 2021 et 2022, un traité frontalier a été signé en mars 2025.", "After deadly clashes in 2021 and 2022, a border treaty was signed in March 2025.")),
             (("La Russie et les sanctions", "Russia and sanctions"), ("Les échanges avec la Russie ont fortement augmenté depuis 2022 ; des banques kirghizes sont visées par des sanctions occidentales.", "Trade with Russia has risen sharply since 2022; Kyrgyz banks have been targeted by Western sanctions.")),
@@ -363,12 +366,13 @@ TJ = {
         ],
         "next_src": [W("2027_Tajik_presidential_election")],
         "news": [
+            {"d": ("24 décembre 2026", "24 December 2026"), "h": ("Adresse annuelle de Rahmon", "Rahmon's annual address"), "p": ("Le président annonce une croissance de 8,5 % en 2026, chiffre officiel.", "The president reports growth of 8.5% in 2026, an official figure.")},
             {"d": ("Janvier 2026", "January 2026"), "h": ("Purge sécuritaire", "Security purge"), "p": ("Selon la Jamestown Foundation, Rahmon remplace la quasi-totalité des hauts responsables de la sécurité nationale.", "According to the Jamestown Foundation, Rahmon replaces almost all senior national security officials.")},
             {"d": ("19 mars 2025", "19 March 2025"), "h": ("Nouveau président de la chambre basse", "New lower house speaker"), "p": ("Fayzali Idizoda est élu à la tête de l'Assemblée des représentants.", "Fayzali Idizoda is elected speaker of the Assembly of Representatives.")},
             {"d": ("13 mars 2025", "13 March 2025"), "h": ("Traité frontalier avec le Kirghizistan", "Border treaty with Kyrgyzstan"), "p": ("Les deux pays règlent leur frontière après les affrontements de 2021 et 2022.", "The two countries settle their border after the clashes of 2021 and 2022.")},
             {"d": ("2 mars 2025", "2 March 2025"), "h": ("Élections législatives", "Parliamentary election"), "p": ("Le Parti démocratique populaire du président obtient 49 des 63 sièges.", "The president's People's Democratic Party wins 49 of 63 seats.")},
         ],
-        "src": [W("2025_Tajik_parliamentary_election"), ("Jamestown Foundation", "https://jamestown.org/tajikistan-yet-to-complete-leadership-transition-and-problems-are-growing"), W("Assembly_of_Representatives_(Tajikistan)")],
+        "src": [("Trend, décembre 2026", "https://www.trend.az/casia/tajikistan/4261165.html"), W("2025_Tajik_parliamentary_election"), ("Jamestown Foundation", "https://jamestown.org/tajikistan-yet-to-complete-leadership-transition-and-problems-are-growing"), W("Assembly_of_Representatives_(Tajikistan)")],
     },
     "regime": {
         "intro": ("Un pouvoir présidentiel concentré autour d'une famille.", "Presidential power concentrated around one family."),

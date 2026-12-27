@@ -23,17 +23,17 @@ SE = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Budget du nouveau gouvernement", "The new government's budget"), "p": ("Le gouvernement minoritaire doit faire adopter son budget au Riksdag, où il ne dispose que de 136 sièges.", "The minority government must pass its budget in the Riksdag, where it holds only 136 seats.")},
             {"d": ("Juin 2029", "June 2029"), "h": ("Élections européennes", "European elections"), "p": ("La Suède élit 21 eurodéputés.", "Sweden elects 21 MEPs.")},
             {"d": ("8 septembre 2030", "8 September 2030"), "h": ("Élections législatives", "General election"), "p": ("Riksdag, conseils régionaux et municipaux sont élus le même jour.", "The Riksdag, regional and municipal councils are elected on the same day."), "hot": True},
         ],
         "next_src": [("Valmyndigheten (autorité électorale)", "https://www.val.se/")],
         "news": [
+            {"d": ("9 décembre 2026", "9 December 2026"), "h": ("Cadre du budget 2027 adopté", "2027 budget framework adopted"), "p": ("Le Riksdag fixe le cadre du budget de l'État pour 2027.", "The Riksdag sets the framework of the 2027 state budget.")},
             {"d": ("4 décembre 2026", "4 December 2026"), "h": ("Le gouvernement Kristersson II entre en fonction", "The second Kristersson government takes office"), "p": ("Modérés, Centre, chrétiens-démocrates et libéraux gouvernent ensemble ; Elisabeth Thand Ringqvist (Centre) devient vice-Première ministre.", "Moderates, Centre, Christian Democrats and Liberals govern together; Elisabeth Thand Ringqvist (Centre) becomes Deputy Prime Minister.")},
             {"d": ("Octobre-novembre 2026", "October-November 2026"), "h": ("Deux tentatives échouées", "Two failed attempts"), "p": ("Magdalena Andersson (sociaux-démocrates), puis Elisabeth Thand Ringqvist (Centre), échouent à former un gouvernement.", "Magdalena Andersson (Social Democrats), then Elisabeth Thand Ringqvist (Centre), fail to form a government.")},
             {"d": ("13 septembre 2026", "13 September 2026"), "h": ("Élections législatives", "General election"), "p": ("Les partis de l'accord de Tidö obtiennent 173 sièges, l'opposition 176 : aucun bloc n'atteint la majorité de 175.", "The Tidö agreement parties win 173 seats, the opposition 176: neither bloc reaches the 175 majority.")},
         ],
-        "src": [("Wikipédia, formation du gouvernement 2026", "https://en.wikipedia.org/wiki/2026_Swedish_government_formation")],
+        "src": [("Gouvernement suédois, décembre 2026", "https://www.regeringen.se/artiklar/2026/12/riksdagens-beslut-om-statens-budget-for-2027/"), ("Wikipédia, formation du gouvernement 2026", "https://en.wikipedia.org/wiki/2026_Swedish_government_formation")],
     },
     "regime": {
         "intro": ("Depuis 1974, la Suède est une démocratie parlementaire où tout le pouvoir procède du Riksdag.", "Since 1974 Sweden has been a parliamentary democracy where all power stems from the Riksdag."),

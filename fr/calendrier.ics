@@ -8,28 +8,54 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:b705d82ed6c65ca7be9902f2d1ddb989@archepedia.eu
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20270101
-SUMMARY:Bangladesh : Retour annoncé de Sheikh Hasina
-DESCRIPTION:L'ancienne Première ministre dit vouloir rentrer avant la fin 
- de l'année \; le gouvernement lui refuse ses documents de voyage et les f
- orces de sécurité sont en alerte.\n\nSource et contexte : https://archep
- edia.eu/fr/bangladesh/#agenda
-URL:https://archepedia.eu/fr/bangladesh/#agenda
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:c198a7c489c58f49b801dec733faad88@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Serbie : Élection présidentielle
-DESCRIPTION:La Liste étudiante soutient l'universitaire Radomir Saičić \
- ; second tour deux semaines plus tard si personne n'a la majorité.\n\nSou
- rce et contexte : https://archepedia.eu/fr/serbie/#agenda
+DESCRIPTION:Trois candidats : Radomir Saičić (Liste étudiante)\, Ivica D
+ ačić (SPS) et Bogoljub Karić. Le SNS d'Aleksandar Vučić ne présente 
+ personne. Résultat non connu au moment de la vérification \; second tour
+  deux semaines plus tard si personne n'a la majorité.\n\nSource et contex
+ te : https://archepedia.eu/fr/serbie/#agenda
 URL:https://archepedia.eu/fr/serbie/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2ab6e4e78ca822377ca09f1a371159b2@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Bangladesh : Retour annoncé de Sheikh Hasina
+DESCRIPTION:La Ligue Awami annonce son retour d'Inde par le poste frontièr
+ e de Benapole. Le gouvernement parle de mise en scène et n'envisage qu'un
+ e extradition.\n\nSource et contexte : https://archepedia.eu/fr/bangladesh
+ /#agenda
+URL:https://archepedia.eu/fr/bangladesh/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f327e1f48d1df926b3481dd57f95ebec@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261230
+SUMMARY:Espagne : Consultations du roi
+DESCRIPTION:Felipe VI reçoit les représentants des partis\, Alberto Núñ
+ ez Feijóo en dernier\, puis propose un candidat à l'investiture.\n\nSour
+ ce et contexte : https://archepedia.eu/fr/espagne/#agenda
+URL:https://archepedia.eu/fr/espagne/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8bf1963768bfe56e7131009ab3c0aa7@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Italie : Vote final du budget 2027 au Sénat
+DESCRIPTION:Examen à partir du 28 décembre \; la loi doit être adoptée 
+ avant le 31.\n\nSource et contexte : https://archepedia.eu/fr/italie/#agen
+ da
+URL:https://archepedia.eu/fr/italie/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -120,10 +146,9 @@ DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Organisation des Nations unies : Catherine Pollard\, Secrétaire g
  énérale intérimaire
-DESCRIPTION:Si l'Assemblée l'approuve\, la Guyanienne assure l'intérim pe
- ndant deux mois. La résolution du Conseil prévoit qu'elle ne pourra pas 
- devenir Secrétaire générale.\n\nSource et contexte : https://archepedia
- .eu/fr/onu/#agenda
+DESCRIPTION:La Guyanienne assure l'intérim pendant deux mois. La résoluti
+ on du Conseil prévoit qu'elle ne pourra pas devenir Secrétaire général
+ e.\n\nSource et contexte : https://archepedia.eu/fr/onu/#agenda
 URL:https://archepedia.eu/fr/onu/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -188,6 +213,18 @@ URL:https://archepedia.eu/fr/etats-unis/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a30a5ce1d06b999d27a230067350c716@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Guyana : Reprise de l'audience d'extradition
+DESCRIPTION:La procédure demandée par les États-Unis contre Azruddin Moh
+ amed et son père se poursuit.\n\nSource et contexte : https://archepedia.
+ eu/fr/guyana/#agenda
+URL:https://archepedia.eu/fr/guyana/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:4268250e234e639dd5ca1c35a6402f26@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270116
@@ -199,6 +236,17 @@ DESCRIPTION:18 candidats à la présidence\, dont Bola Tinubu (APC)\, Atiku
   deux tiers des États.\n\nSource et contexte : https://archepedia.eu/fr/n
  igeria/#agenda
 URL:https://archepedia.eu/fr/nigeria/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:145adc321e81fcb4a41f248c5da48fce@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Haïti : Liste définitive des candidats
+DESCRIPTION:Après l'examen des contestations\, déposées du 26 au 28 déc
+ embre.\n\nSource et contexte : https://archepedia.eu/fr/haiti/#agenda
+URL:https://archepedia.eu/fr/haiti/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -242,10 +290,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Kirghizistan : Élection présidentielle
-DESCRIPTION:Sadyr Japarov brigue un second mandat de six ans \; onze person
- nes ont déposé une candidature\, qui doit être validée par 30 000 sign
- atures.\n\nSource et contexte : https://archepedia.eu/fr/kirghizistan/#age
- nda
+DESCRIPTION:Sadyr Japarov brigue un second mandat de six ans \; neuf candid
+ ats sont enregistrés. La campagne se termine le 26 janvier.\n\nSource et 
+ contexte : https://archepedia.eu/fr/kirghizistan/#agenda
 URL:https://archepedia.eu/fr/kirghizistan/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -527,6 +574,18 @@ DESCRIPTION:Présidence\, Congrès et mairies \; second tour présidentiel
  le 22 août 2027. Le nouveau président entrera en fonction le 14 janvier 
  2028.\n\nSource et contexte : https://archepedia.eu/fr/guatemala/#agenda
 URL:https://archepedia.eu/fr/guatemala/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:40efb3a5fc43c5e20107479fe0304c46@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Cédéao : Fin du mandat du négociateur avec l'AES
+DESCRIPTION:Le sommet d'Abuja a prolongé jusqu'à cette date les discussio
+ ns avec les trois pays sahéliens sortis de l'organisation.\n\nSource et c
+ ontexte : https://archepedia.eu/fr/cedeao/#agenda
+URL:https://archepedia.eu/fr/cedeao/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

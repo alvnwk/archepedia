@@ -8,28 +8,53 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:be7341b1a9fa7d36545af1cf253cf968@archepedia.eu
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20270101
-SUMMARY:Bangladesh: Sheikh Hasina's announced return
-DESCRIPTION:The former prime minister says she wants to return before the e
- nd of the year\; the government refuses her travel documents and the secur
- ity forces are on alert.\n\nSource and context: https://archepedia.eu/bang
- ladesh/#agenda
-URL:https://archepedia.eu/bangladesh/#agenda
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:5ff4a1b9311bda17e3603058bf39ba0d@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Serbia: Presidential election
-DESCRIPTION:The Student List backs academic Radomir Saičić\; a run-off tw
- o weeks later if no one wins a majority.\n\nSource and context: https://ar
- chepedia.eu/serbia/#agenda
+DESCRIPTION:Three candidates: Radomir Saičić (Student List)\, Ivica Dači
+ ć (SPS) and Bogoljub Karić. Aleksandar Vučić's SNS is fielding no one.
+  Result not known when this page was checked\; a run-off two weeks later i
+ f no one wins a majority.\n\nSource and context: https://archepedia.eu/ser
+ bia/#agenda
 URL:https://archepedia.eu/serbia/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e76ac70f1ba624f224957dcc5587a34f@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Bangladesh: Sheikh Hasina's announced return
+DESCRIPTION:The Awami League announces her return from India through the Be
+ napole border post. The government calls it political theatre and says onl
+ y an extradition is possible.\n\nSource and context: https://archepedia.eu
+ /bangladesh/#agenda
+URL:https://archepedia.eu/bangladesh/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3437e9a7578843ec75f31b707718cc9@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261230
+SUMMARY:Spain: The King's consultations
+DESCRIPTION:Felipe VI meets party representatives\, Alberto Núñez Feijóo
+  last\, then proposes a candidate for investiture.\n\nSource and context: 
+ https://archepedia.eu/spain/#agenda
+URL:https://archepedia.eu/spain/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb1b3c19a0eb4fcac250d66afec0e750@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Italy: Final Senate vote on the 2027 budget
+DESCRIPTION:Debate starts on 28 December\; the law must be passed before th
+ e 31st.\n\nSource and context: https://archepedia.eu/italy/#agenda
+URL:https://archepedia.eu/italy/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -140,10 +165,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:United Nations: Catherine Pollard\, caretaker Secretary-General
-DESCRIPTION:If the Assembly approves\, the Guyanese official serves as care
- taker for two months. The Council's resolution provides that she cannot be
- come Secretary-General.\n\nSource and context: https://archepedia.eu/unite
- d-nations/#agenda
+DESCRIPTION:The Guyanese official serves as caretaker for two months. The C
+ ouncil's resolution provides that she cannot become Secretary-General.\n\n
+ Source and context: https://archepedia.eu/united-nations/#agenda
 URL:https://archepedia.eu/united-nations/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -183,6 +207,18 @@ URL:https://archepedia.eu/united-states/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:1ed76e708e7c422d7ccd88fe6decd67f@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Guyana: Extradition hearing resumes
+DESCRIPTION:The proceedings sought by the United States against Azruddin Mo
+ hamed and his father continue.\n\nSource and context: https://archepedia.e
+ u/guyana/#agenda
+URL:https://archepedia.eu/guyana/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:659ac6a365b800b7f7aab89a85edb263@archepedia.eu
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270116
@@ -194,6 +230,17 @@ DESCRIPTION:18 presidential candidates\, including Bola Tinubu (APC)\, Atik
   of the states.\n\nSource and context: https://archepedia.eu/nigeria/#agen
  da
 URL:https://archepedia.eu/nigeria/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c8a0273c2b6ebd29b904b0720e894cd@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Haiti: Final list of candidates
+DESCRIPTION:After challenges filed from 26 to 28 December have been examine
+ d.\n\nSource and context: https://archepedia.eu/haiti/#agenda
+URL:https://archepedia.eu/haiti/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -236,9 +283,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Kyrgyzstan: Presidential election
-DESCRIPTION:Sadyr Japarov is seeking a second six-year term\; eleven people
-  have applied to run\, which requires 30\,000 signatures.\n\nSource and co
- ntext: https://archepedia.eu/kyrgyzstan/#agenda
+DESCRIPTION:Sadyr Japarov is seeking a second six-year term\; nine candidat
+ es are registered. The campaign ends on 26 January.\n\nSource and context:
+  https://archepedia.eu/kyrgyzstan/#agenda
 URL:https://archepedia.eu/kyrgyzstan/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -514,6 +561,18 @@ DESCRIPTION:Presidency\, Congress and mayors\; presidential runoff on 22 Au
  gust 2027. The new president will take office on 14 January 2028.\n\nSourc
  e and context: https://archepedia.eu/guatemala/#agenda
 URL:https://archepedia.eu/guatemala/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:294c40524939d6decdaec8b962ea2cc9@archepedia.eu
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:ECOWAS: Mandate of the chief negotiator with the AES ends
+DESCRIPTION:The Abuja summit extended the talks with the three Sahel countr
+ ies that left the organisation until this date.\n\nSource and context: htt
+ ps://archepedia.eu/ecowas/#agenda
+URL:https://archepedia.eu/ecowas/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -23,18 +23,18 @@ NO = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Vote du budget 2027", "2027 budget vote"), "p": ("Le gouvernement minoritaire doit trouver une majorité avec ses partenaires.", "The minority government must find a majority with its partners."), "hot": True},
             {"d": ("Septembre 2027", "September 2027"), "h": ("Élections municipales et régionales", "Municipal and county elections"), "p": ("À mi-mandat, tous les quatre ans.", "Mid-term, every four years.")},
             {"d": ("Septembre 2029", "September 2029"), "h": ("Élections législatives", "General election"), "p": ("Le Storting est élu pour quatre ans, sans dissolution possible.", "The Storting is elected for four years, with no possible dissolution.")},
         ],
         "next_src": [("Storting", "https://www.stortinget.no/en/")],
         "news": [
+            {"d": ("7 décembre 2026", "7 December 2026"), "h": ("Budget 2027 adopté", "2027 budget adopted"), "p": ("Le Storting adopte le cadre budgétaire après un accord entre les travaillistes, la gauche socialiste, le Centre, les Rouges et les Verts.", "The Storting adopts the budget framework after a deal between Labour, the Socialist Left, the Centre, the Reds and the Greens.")},
             {"d": ("28 août 2026", "28 August 2026"), "h": ("Mort du roi Harald V, Haakon VIII lui succède", "King Harald V dies, Haakon VIII succeeds him"), "p": ("Le roi Harald V meurt à 89 ans, après 35 ans de règne. Son fils devient roi sous le nom de Haakon VIII et prête serment devant le Storting le 1er septembre ; la princesse Ingrid Alexandra devient héritière du trône.", "King Harald V dies aged 89, after 35 years on the throne. His son becomes king as Haakon VIII and takes his oath before the Storting on 1 September; Princess Ingrid Alexandra becomes heir to the throne.")},
             {"d": ("11 septembre 2026", "11 September 2026"), "h": ("Remaniement", "Reshuffle"), "p": ("Jonas Gahr Støre fait entrer quatre nouveaux ministres.", "Jonas Gahr Støre brings in four new ministers.")},
             {"d": ("8 septembre 2025", "8 September 2025"), "h": ("Élections législatives", "General election"), "p": ("Les travaillistes gagnent avec 28 % ; le Parti du progrès devient deuxième avec 23,9 %.", "Labour wins with 28%; the Progress Party comes second with 23.9%.")},
             {"d": ("4 février 2025", "4 February 2025"), "h": ("Fin de la coalition", "End of the coalition"), "p": ("Le Parti du centre quitte le gouvernement ; Jens Stoltenberg, ancien secrétaire général de l'OTAN, devient ministre des Finances.", "The Centre Party leaves the government; Jens Stoltenberg, former NATO Secretary General, becomes finance minister.")},
         ],
-        "src": [("Gouvernement norvégien", "https://www.regjeringen.no/en/"), ("AP / OPB, 28 août 2026", "https://www.opb.org/article/2026/08/28/norway-s-king-harald-v-dies-at-89-and-his-son-becomes-king-haakon-viii/")],
+        "src": [("Aftenposten, décembre 2026", "https://www.aftenposten.no/norge/politikk/i/9BOdvr/statsbudsjettet-for-2027-er-vedtatt-i-stortinget"), ("Gouvernement norvégien", "https://www.regjeringen.no/en/"), ("AP / OPB, 28 août 2026", "https://www.opb.org/article/2026/08/28/norway-s-king-harald-v-dies-at-89-and-his-son-becomes-king-haakon-viii/")],
     },
     "regime": {
         "intro": ("La Constitution d'Eidsvoll de 1814 a fondé une monarchie limitée ; le parlementarisme s'impose en 1884.", "The 1814 Eidsvoll Constitution founded a limited monarchy; parliamentary government took hold in 1884."),

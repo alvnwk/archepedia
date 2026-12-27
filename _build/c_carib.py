@@ -132,11 +132,12 @@ JM = {
         "next": [{"d": ("Au plus tard en 2030", "By 2030"), "h": ("Élections générales", "General election"), "p": ("La législature dure au plus cinq ans.", "Parliament sits for at most five years.")}],
         "next_src": [("Commission électorale", "https://ecj.com.jm/")],
         "news": [
+            {"d": ("Décembre 2026", "December 2026"), "h": ("Recul des meurtres", "Murders fall"), "p": ("478 meurtres sont recensés au 12 décembre, 25 % de moins qu'un an plus tôt selon les chiffres officiels. Andrew Holness annonce une nouvelle stratégie contre les gangs pour 2027.", "478 murders are recorded by 12 December, 25% fewer than a year earlier according to official figures. Andrew Holness announces a new anti-gang approach for 2027.")},
             {"d": ("Novembre 2026", "November 2026"), "h": ("Congrès du JLP", "JLP conference"), "p": ("Andrew Holness appelle ses militants à répondre à la « désinformation » ; le parti crée un fonds d'aide pour ses membres touchés par l'ouragan.", "Andrew Holness urges activists to push back against \"misinformation\"; the party sets up a relief fund for members hit by the hurricane.")},
             {"d": ("28 octobre 2025", "28 October 2025"), "h": ("Ouragan Melissa", "Hurricane Melissa"), "p": ("Ouragan de catégorie 5 qui frappe l'ouest du pays ; dégâts massifs et des dizaines de morts.", "A Category 5 hurricane strikes the west of the country; massive damage and dozens of deaths.")},
             {"d": ("3 septembre 2025", "3 September 2025"), "h": ("Troisième mandat pour Holness", "Third term for Holness"), "p": ("Le JLP garde la majorité avec 35 sièges sur 63, contre 49 en 2020.", "The JLP keeps its majority with 35 of 63 seats, down from 49 in 2020."), "hot": True},
         ],
-        "src": [("The Star (Reuters)", "https://www.thestar.com.my/news/world/2025/09/09/jamaica039s-opposition-doubles-seats-in-final-election-tally"), ("Jamaica Observer", "https://www.jamaicaobserver.com/designweek/2026/11/15/holness-urges-labourites-push-back-lies-misinformation/")],
+        "src": [("Jamaica Observer, 23 décembre 2026", "https://www.jamaicaobserver.com/2026/12/23/stop-glorifying-guns-violence-says-holness/"), ("The Star (Reuters)", "https://www.thestar.com.my/news/world/2025/09/09/jamaica039s-opposition-doubles-seats-in-final-election-tally"), ("Jamaica Observer", "https://www.jamaicaobserver.com/designweek/2026/11/15/holness-urges-labourites-push-back-lies-misinformation/")],
     },
     "regime": {
         "intro": WEST,
@@ -219,9 +220,10 @@ BS = {
         "next": [{"d": ("Au plus tard en 2031", "By 2031"), "h": ("Élections générales", "General election"), "p": ("La législature élue en 2026 siège depuis le 20 mai 2026.", "The parliament elected in 2026 has sat since 20 May 2026.")}],
         "next_src": [("Wikipédia, 15e Parlement", "https://en.wikipedia.org/wiki/15th_Bahamian_Parliament")],
         "news": [
+            {"d": ("21 décembre 2026", "21 December 2026"), "h": ("Manifestation à Nassau après un scandale", "Protest in Nassau after a scandal"), "p": ("Des centaines de personnes réclament la démission de Philip Davis et de ministres. L'ancien chef de la police Clayton Fernander, arrêté à Miami le 13 décembre et accusé de trafic de cocaïne, nie les faits. Davis refuse de partir et annonce des enquêtes.", "Hundreds of people call for Philip Davis and several ministers to resign. Former police commissioner Clayton Fernander, arrested in Miami on 13 December and accused of cocaine trafficking, denies the charges. Davis refuses to step down and announces investigations."), "hot": True},
             {"d": ("12 mai 2026", "12 May 2026"), "h": ("Victoire du PLP", "PLP wins"), "p": ("Selon les résultats provisoires, le PLP remporte 33 des 41 sièges ; le chef de l'opposition, Michael Pintard (FNM), reconnaît sa défaite.", "According to provisional results, the PLP wins 33 of the 41 seats; opposition leader Michael Pintard (FNM) concedes."), "hot": True},
         ],
-        "src": [("Al Jazeera, 13 mai 2026", "https://www.aljazeera.com/amp/news/2026/5/13/philip-davis-and-progressive-liberal-party-win-general-election-in-bahamas"), ("Commonwealth", "https://thecommonwealth.org/news/commonwealth-observers-praise-peaceful-bahamas-election")],
+        "src": [("Tribune 242, 22 décembre 2026", "https://www.tribune242.com/news/2026/dec/22/protestors-pepper-sprayed-as-hundreds-gathered-calling-for-ministers-to-resign/"), ("Caribbean360", "https://caribbean360.com/bahamas-pm-refuses-to-resign-i-am-on-the-wall-and-i-m-not-coming-down"), ("Al Jazeera, 13 mai 2026", "https://www.aljazeera.com/amp/news/2026/5/13/philip-davis-and-progressive-liberal-party-win-general-election-in-bahamas"), ("Commonwealth", "https://thecommonwealth.org/news/commonwealth-observers-praise-peaceful-bahamas-election")],
     },
     "regime": {
         "intro": WEST,
@@ -384,13 +386,16 @@ DM = {
     ],
     "sections": S,
     "agenda": {
-        "next": [{"d": ("Au plus tard en 2031", "By 2031"), "h": ("Élections générales", "General election"), "p": ("La législature dure au plus cinq ans à compter de la première séance.", "Parliament sits for at most five years from its first sitting.")}],
+        "next": [
+            {"d": ("Janvier 2027", "January 2027"), "h": ("Suite du gouvernement", "Rest of the cabinet"), "p": ("Roosevelt Skerrit doit nommer les autres ministres après les fêtes.", "Roosevelt Skerrit is due to appoint the other ministers after the holidays.")},
+{"d": ("Au plus tard en 2031", "By 2031"), "h": ("Élections générales", "General election"), "p": ("La législature dure au plus cinq ans à compter de la première séance.", "Parliament sits for at most five years from its first sitting.")}],
         "next_src": [("IDEA", "https://www.idea.int/country-info/DM")],
         "news": [
+            {"d": ("17-21 décembre 2026", "17-21 December 2026"), "h": ("Skerrit prête serment", "Skerrit sworn in"), "p": ("Investi le 17 décembre, le Premier ministre garde les Finances et nomme trois premiers ministres le 21.", "Sworn in on 17 December, the Prime Minister keeps the Finance portfolio and appoints his first three ministers on the 21st.")},
             {"d": ("16 décembre 2026", "16 December 2026"), "h": ("Skerrit reconduit, l'opposition de retour", "Skerrit returned, the opposition is back"), "p": ("Le Parti travailliste gagne 16 des 21 sièges élus (19 en 2022), avec 58,2 % des voix. Le Parti uni des travailleurs en obtient 4, dont celui de son chef Thomson Fontaine, avec 32,3 %. L'indépendant Gregor Nassief l'emporte à Mahaut. Participation : 80,3 %.", "The Labour Party wins 16 of the 21 elected seats (19 in 2022) with 58.2% of the vote. The United Workers' Party takes 4, including that of its leader Thomson Fontaine, with 32.3%. Independent Gregor Nassief wins Mahaut. Turnout: 80.3%."), "hot": True},
             {"d": ("18 novembre 2026", "18 November 2026"), "h": ("Élections anticipées convoquées", "Snap election called"), "p": ("Roosevelt Skerrit demande la dissolution du Parlement et sollicite un nouveau mandat de cinq ans.", "Roosevelt Skerrit asks for parliament to be dissolved and seeks a new five-year term."), "hot": True},
         ],
-        "src": [("Reuters, 16 décembre 2026", "https://www.reuters.com/world/americas/dominica-heads-polls-skerrit-looks-extend-22-year-premiership-2026-12-16/"), ("Bureau électoral de la Dominique", "https://results2026.electoraloffice.gov.dm/"), ("Wikipédia, élections de 2026", "https://en.wikipedia.org/wiki/2026_Dominican_general_election"), ("Jamaica Gleaner", "https://jamaica-gleaner.com/article/world-news/20261118/pm-names-december-16-date-general-election-dominica")],
+        "src": [("Dominica News Online", "https://dominicanewsonline.com/news/elections/skerrit-and-three-senior-ministers-sworn-in-as-new-cabinet-takes-shape/"), ("Reuters, 16 décembre 2026", "https://www.reuters.com/world/americas/dominica-heads-polls-skerrit-looks-extend-22-year-premiership-2026-12-16/"), ("Bureau électoral de la Dominique", "https://results2026.electoraloffice.gov.dm/"), ("Wikipédia, élections de 2026", "https://en.wikipedia.org/wiki/2026_Dominican_general_election"), ("Jamaica Gleaner", "https://jamaica-gleaner.com/article/world-news/20261118/pm-names-december-16-date-general-election-dominica")],
     },
     "regime": {
         "intro": ("Une république parlementaire à une chambre.", "A single-chamber parliamentary republic."),

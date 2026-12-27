@@ -23,7 +23,6 @@ US = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Seconds tours en Louisiane", "Louisiana runoffs"), "p": ("Les deux derniers sièges de la Chambre (5e et 6e circonscriptions) se jouent dans un second tour.", "The last two House seats (5th and 6th districts) are decided in a runoff.")},
             {"d": ("3 janvier 2027", "3 January 2027"), "h": ("Installation du 120e Congrès", "The 120th Congress is sworn in"), "p": ("Les élus de novembre prennent leurs fonctions ; la Chambre élit son président (speaker), Chuck Schumer devient chef de la majorité au Sénat.", "The members elected in November take office; the House elects its Speaker, and Chuck Schumer becomes Senate Majority Leader."), "hot": True},
             {"d": ("Début 2027", "Early 2027"), "h": ("Discours sur l'état de l'Union", "State of the Union address"), "p": ("Le président s'adresse au Congrès réuni, pour la première fois face à deux chambres d'opposition.", "The president addresses a joint session of Congress, for the first time facing two opposition chambers.")},
             {"d": ("2028", "2028"), "h": ("Primaires présidentielles", "Presidential primaries"), "p": ("Les deux partis désignent leur candidat, État par État, de janvier à juin.", "Both parties pick their nominee, state by state, from January to June.")},
@@ -31,13 +30,14 @@ US = {
         ],
         "next_src": [("Wikipédia, 120e Congrès", "https://en.wikipedia.org/wiki/120th_United_States_Congress")],
         "news": [
+            {"d": ("12 décembre 2026", "12 December 2026"), "h": ("Seconds tours en Louisiane", "Louisiana runoffs"), "p": ("Les républicains Gabe Firment (5e circonscription) et Blake Miguez (6e) gagnent les deux derniers sièges : la nouvelle Chambre comptera 260 démocrates et 175 républicains.", "Republicans Gabe Firment (5th district) and Blake Miguez (6th) win the last two seats: the new House will have 260 Democrats and 175 Republicans.")},
             {"d": ("17 décembre 2026", "17 December 2026"), "h": ("Le Congrès passe outre un veto de Trump", "Congress overrides a Trump veto"), "p": ("Les deux chambres surmontent le veto du président sur une deuxième loi imposant la publication des dossiers Epstein (Epstein Files Transparency Act II).", "Both chambers override the president's veto of a second law requiring the release of the Epstein files (Epstein Files Transparency Act II)."), "hot": True},
-            {"d": ("3 novembre 2026", "3 November 2026"), "h": ("Élections de mi-mandat : vague démocrate", "Midterms: a Democratic wave"), "p": ("Les démocrates gagnent au moins 45 sièges à la Chambre (au moins 260 sur 435) et 9 sièges au Sénat (56 sur 100 avec deux indépendants). C'est la première fois depuis 2006 que les deux chambres changent de camp.", "The Democrats gain at least 45 House seats (at least 260 of 435) and 9 Senate seats (56 of 100 with two independents). It is the first time since 2006 that both chambers have changed hands.")},
+            {"d": ("3 novembre 2026", "3 November 2026"), "h": ("Élections de mi-mandat : vague démocrate", "Midterms: a Democratic wave"), "p": ("Les démocrates gagnent au moins 45 sièges à la Chambre (260 sur 435) et 9 sièges au Sénat (56 sur 100 avec deux indépendants). C'est la première fois depuis 2006 que les deux chambres changent de camp.", "The Democrats gain at least 45 House seats (260 of 435) and 9 Senate seats (56 of 100 with two independents). It is the first time since 2006 that both chambers have changed hands.")},
             {"d": ("Novembre 2026", "November 2026"), "h": ("Une majorité de gouverneurs démocrates", "A majority of Democratic governors"), "p": ("Les démocrates prennent six postes de gouverneur et dirigent environ 60 % des États, une première depuis 2010.", "The Democrats flip six governorships and lead about 60% of the states, a first since 2010.")},
             {"d": ("2026", "2026"), "h": ("Inflation et guerre avec l'Iran", "Inflation and the Iran war"), "p": ("La campagne a été dominée par la hausse des prix (essence, santé, alimentation), les droits de douane et la crise du détroit d'Ormuz liée à la guerre de 2026 contre l'Iran.", "The campaign was dominated by rising prices (fuel, healthcare, food), tariffs and the Strait of Hormuz crisis linked to the 2026 war with Iran.")},
             {"d": ("Avril à octobre 2026", "April to October 2026"), "h": ("Changements au gouvernement", "Cabinet changes"), "p": ("Pam Bondi est remplacée par Todd Blanche à la Justice (avril), Lori Chavez-DeRemer par Keith Sonderling au Travail ; Markwayne Mullin dirige la Sécurité intérieure depuis mars.", "Pam Bondi is replaced by Todd Blanche as Attorney General (April), Lori Chavez-DeRemer by Keith Sonderling at Labor; Markwayne Mullin has led Homeland Security since March.")},
         ],
-        "src": [("BBC News, 17 décembre 2026", "https://www.bbc.com/news/articles/cqj9mmre7v1mo"), ("Wikipédia, élections de 2026", "https://en.wikipedia.org/wiki/2026_United_States_elections"), ("Wikipédia, Cabinet", "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States")],
+        "src": [("Roll Call, 12 décembre 2026", "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"), ("BBC News, 17 décembre 2026", "https://www.bbc.com/news/articles/cqj9mmre7v1mo"), ("Wikipédia, élections de 2026", "https://en.wikipedia.org/wiki/2026_United_States_elections"), ("Wikipédia, Cabinet", "https://en.wikipedia.org/wiki/Cabinet_of_the_United_States")],
     },
     "regime": {
         "intro": ("La plus ancienne constitution écrite encore en vigueur organise des pouvoirs séparés qui se contrôlent les uns les autres (les checks and balances), et un partage entre l'État fédéral et les 50 États.",
@@ -101,7 +101,7 @@ US = {
     "parl": {
         "chambers": [
             {"name": ("Chambre des représentants", "House of Representatives"), "meta": ("120e Congrès, élu le 3 novembre 2026, en fonctions le 3 janvier 2027", "120th Congress, elected on 3 November 2026, takes office on 3 January 2027"), "rows": 10, "maj": 218,
-             "groups": [["D", ("Démocrates", "Democrats"), 260, "#1a6dd1"], ["—", ("Second tour en Louisiane", "Louisiana runoff"), 2, "#e4e2dc"], ["R", ("Républicains", "Republicans"), 173, "#d1352b"]],
+             "groups": [["D", ("Démocrates", "Democrats"), 260, "#1a6dd1"], ["R", ("Républicains", "Republicans"), 175, "#d1352b"]],
              "note": ("Dans la Chambre sortante (119e Congrès), les républicains avaient la majorité depuis 2023.", "In the outgoing House (119th Congress), the Republicans had held the majority since 2023."),
              "src": [("Wikipédia, élections à la Chambre de 2026", "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections"), ("House.gov", "https://www.house.gov/")]},
             {"name": ("Sénat", "Senate"), "meta": ("120e Congrès, en fonctions le 3 janvier 2027", "120th Congress, takes office on 3 January 2027"), "rows": 5, "maj": 51,
@@ -135,7 +135,7 @@ US = {
             {"k": ("Élections de mi-mandat, 3 novembre 2026", "Midterm elections, 3 November 2026"), "h": ("Les démocrates prennent les deux chambres", "The Democrats take both chambers"),
              "p": ("À la Chambre, les démocrates obtiennent 56,3 % des voix au niveau national, leur plus large avance depuis 1974. Au Sénat, ils prennent l'Alaska, l'Iowa, le Kansas, le Maine, le Mississippi, la Caroline du Nord, l'Ohio, la Caroline du Sud et le Texas.", "In the House, the Democrats win 56.3% of the national vote, their widest margin since 1974. In the Senate, they flip Alaska, Iowa, Kansas, Maine, Mississippi, North Carolina, Ohio, South Carolina and Texas."),
              "bars": [(("Démocrates (Chambre)", "Democrats (House)"), 56.3), (("Républicains (Chambre)", "Republicans (House)"), 42.1)],
-             "stack": [(("Démocrates", "Democrats"), 260, "#1a6dd1"), (("En attente", "Pending"), 2, "#e4e2dc"), (("Républicains", "Republicans"), 173, "#d1352b")],
+             "stack": [(("Démocrates", "Democrats"), 260, "#1a6dd1"), (("Républicains", "Republicans"), 175, "#d1352b")],
              "aria": ("Sièges à la Chambre élue en 2026", "House seats elected in 2026"),
              "src": [("Wikipédia, élections de 2026", "https://en.wikipedia.org/wiki/2026_United_States_elections")]},
         ],

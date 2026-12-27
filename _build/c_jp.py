@@ -25,12 +25,13 @@ JP = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("20 décembre 2026", "20 December 2026"), "h": ("Élection du gouverneur de Saga", "Saga gubernatorial election"), "p": ("Suivie le 27 décembre de celle de Miyazaki.", "Followed on 27 December by the Miyazaki election.")},
             {"d": ("Janvier 2027", "January 2027"), "h": ("Ouverture de la session ordinaire de la Diète", "Ordinary Diet session opens"), "p": ("La session de 150 jours examine d'abord le budget de l'exercice qui commence en avril.", "The 150-day session first examines the budget for the fiscal year starting in April.")},
             {"d": ("Été 2028", "Summer 2028"), "h": ("Élection de la Chambre des conseillers", "House of Councillors election"), "p": ("La moitié des 248 sièges sera renouvelée. La coalition n'y a pas la majorité.", "Half of the 248 seats will be up. The coalition has no majority there."), "hot": True},
         ],
         "next_src": [("Wikipédia, Chambre des conseillers", "https://en.wikipedia.org/wiki/House_of_Councillors_(Japan)")],
         "news": [
+            {"d": ("27 décembre 2026", "27 December 2026"), "h": ("Miyazaki change de gouverneur", "Miyazaki changes governor"), "p": ("Selon les projections de la NHK, l'ancien gouverneur Hideo Higashikokubaru bat le sortant.", "According to NHK projections, former governor Hideo Higashikokubaru beats the incumbent.")},
+            {"d": ("20 décembre 2026", "20 December 2026"), "h": ("Saga réélit son gouverneur", "Saga re-elects its governor"), "p": ("Yoshinori Yamaguchi obtient un quatrième mandat avec 180 675 voix, contre 144 424 à Yukari Yoshida.", "Yoshinori Yamaguchi wins a fourth term with 180,675 votes to Yukari Yoshida's 144,424.")},
             {"d": ("17 septembre 2026", "17 September 2026"), "h": ("Remaniement du gouvernement Takaichi", "Takaichi cabinet reshuffle"), "p": ("Le Parti de l'innovation entre pour la première fois au gouvernement, avec un ministre.", "The Japan Innovation Party joins the cabinet for the first time, with one minister.")},
             {"d": ("Septembre 2026", "September 2026"), "h": ("L'opposition se recompose", "The opposition regroups"), "p": ("Créée en janvier par la fusion du Parti constitutionnel-démocrate et du Komeito à la Chambre basse, l'Alliance de réforme centriste se défait ; Junya Ogawa prend la tête du Parti de la réforme démocratique.", "Formed in January by merging the Constitutional Democratic Party and Komeito in the lower house, the Centrist Reform Alliance falls apart; Junya Ogawa becomes leader of the Democratic Reform Party.")},
             {"d": ("Juillet 2026", "July 2026"), "h": ("Réforme de la loi sur la Maison impériale", "Imperial House Law reformed"), "p": ("Les deux chambres adoptent un texte sur la succession impériale, qui suscite des manifestations.", "Both chambers pass a bill on imperial succession, which sparks protests.")},
@@ -38,7 +39,7 @@ JP = {
             {"d": ("18 février 2026", "18 February 2026"), "h": ("Sanae Takaichi reconduite", "Sanae Takaichi reappointed"), "p": ("La Diète la réélit Première ministre ; elle forme son deuxième gouvernement.", "The Diet re-elects her Prime Minister; she forms her second cabinet.")},
             {"d": ("8 février 2026", "8 February 2026"), "h": ("Raz-de-marée du PLD", "LDP landslide"), "p": ("Le PLD obtient seul les deux tiers des sièges de la Chambre des représentants, une première depuis 1945.", "The LDP alone wins two thirds of the seats in the House of Representatives, a first since 1945."), "hot": True},
         ],
-        "src": [("Wikipédia, 2026 au Japon", "https://en.wikipedia.org/wiki/2026_in_Japan"), ("Wikipédia, gouvernement Takaichi II", "https://en.wikipedia.org/wiki/Second_Takaichi_cabinet")],
+        "src": [("NHK, Miyazaki", "https://news.web.nhk/newsweb/na/nd-20261227de98479"), ("NHK, Saga", "https://news.web.nhk/newsweb/na/nd-20261220de94520"), ("Wikipédia, 2026 au Japon", "https://en.wikipedia.org/wiki/2026_in_Japan"), ("Wikipédia, gouvernement Takaichi II", "https://en.wikipedia.org/wiki/Second_Takaichi_cabinet")],
     },
     "regime": {
         "intro": ("La Constitution de 1947, jamais révisée, fonde un régime parlementaire classique : le Premier ministre est élu par la Diète et responsable devant elle.", "The 1947 constitution, never amended, sets up a classic parliamentary system: the Prime Minister is elected by the Diet and answers to it."),

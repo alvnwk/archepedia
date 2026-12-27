@@ -23,17 +23,17 @@ LU = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Budget 2027", "2027 budget"), "p": ("Vote à la Chambre des députés.", "Vote in the Chamber of Deputies.")},
             {"d": ("Au plus tard octobre 2028", "By October 2028"), "h": ("Élections législatives", "General election"), "p": ("Renouvellement des 60 députés.", "Election of all 60 deputies."), "hot": True},
             {"d": ("Juin 2029", "June 2029"), "h": ("Élections communales et européennes", "Municipal and European elections"), "p": ("Les étrangers résidents peuvent voter aux communales.", "Foreign residents can vote in municipal elections.")},
         ],
         "next_src": [("Élections au Luxembourg", "https://elections.public.lu/fr.html")],
         "news": [
+            {"d": ("16 décembre 2026", "16 December 2026"), "h": ("Budget 2027 adopté", "2027 budget adopted"), "p": ("La Chambre des députés l'approuve par 35 voix contre 25.", "The Chamber of Deputies approves it by 35 votes to 25.")},
             {"d": ("11 décembre 2025", "11 December 2025"), "h": ("Remaniement", "Reshuffle"), "p": ("Changements au sein du gouvernement après le départ de Georges Mischo.", "Government changes after Georges Mischo's departure.")},
             {"d": ("3 octobre 2025", "3 October 2025"), "h": ("Avènement du grand-duc Guillaume", "Grand Duke Guillaume accedes"), "p": ("Le grand-duc Henri abdique après 25 ans de règne.", "Grand Duke Henri abdicates after 25 years on the throne.")},
             {"d": ("2025", "2025"), "h": ("Réforme des retraites", "Pension reform"), "p": ("La réforme du gouvernement provoque la plus grande manifestation syndicale depuis des décennies.", "The government's reform sparks the largest union demonstration in decades.")},
         ],
-        "src": [("Gouvernement luxembourgeois", "https://gouvernement.lu/fr.html")],
+        "src": [("Paperjam, décembre 2026", "https://paperjam.lu/article/budget-adopte-roth-ecarte-toute-baisse-des-prestations-sociales"), ("Gouvernement luxembourgeois", "https://gouvernement.lu/fr.html")],
     },
     "regime": {
         "intro": ("La Constitution, entièrement modernisée en 2023, décrit le Luxembourg comme une démocratie parlementaire sous la forme d'une monarchie constitutionnelle.", "The Constitution, fully modernised in 2023, describes Luxembourg as a parliamentary democracy in the form of a constitutional monarchy."),

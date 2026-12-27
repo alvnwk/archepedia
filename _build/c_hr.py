@@ -23,17 +23,17 @@ HR = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Budget 2027", "2027 budget"), "p": ("Dernier budget complet avant les législatives.", "The last full budget before the general election.")},
             {"d": ("Au plus tard avril 2028", "By April 2028"), "h": ("Élections législatives", "General election"), "p": ("Renouvellement du Sabor.", "Election of a new Sabor."), "hot": True},
             {"d": ("2029", "2029"), "h": ("Élections locales", "Local elections"), "p": ("Maires, préfets et conseils.", "Mayors, county prefects and councils.")},
         ],
         "next_src": [("Commission électorale d'État", "https://www.izbori.hr/")],
         "news": [
+            {"d": ("1er décembre 2026", "1 December 2026"), "h": ("Budget 2027 adopté", "2027 budget adopted"), "p": ("Le Sabor l'approuve par 82 voix contre 63.", "The Sabor approves it by 82 votes to 63.")},
             {"d": ("29 janvier 2026", "29 January 2026"), "h": ("Nouveau ministre des Finances", "New finance minister"), "p": ("Tomislav Ćorić devient vice-Premier ministre et ministre des Finances.", "Tomislav Ćorić becomes deputy prime minister and finance minister.")},
             {"d": ("12 janvier 2025", "12 January 2025"), "h": ("Milanović réélu", "Milanović re-elected"), "p": ("Le président sortant bat largement le candidat du HDZ, Dragan Primorac, au second tour.", "The incumbent comfortably defeats the HDZ candidate, Dragan Primorac, in the run-off.")},
             {"d": ("17 mai 2024", "17 May 2024"), "h": ("Troisième gouvernement Plenković", "Third Plenković government"), "p": ("Le HDZ s'allie pour la première fois au Mouvement patriotique.", "The HDZ allies for the first time with the Homeland Movement.")},
         ],
-        "src": [("Gouvernement croate", "https://vlada.gov.hr/en")],
+        "src": [("tportal, 1er décembre 2026", "https://www.tportal.hr/vijesti/clanak/sabor-izglasao-proracun-za-iducu-godinu-evo-tko-ga-je-podrzao-a-tko-bio-protiv-20261201"), ("Gouvernement croate", "https://vlada.gov.hr/en")],
     },
     "regime": {
         "intro": ("La Constitution de 1990, révisée en 2000, a fait passer la Croatie d'un régime semi-présidentiel à un régime parlementaire.", "The 1990 Constitution, revised in 2000, moved Croatia from a semi-presidential to a parliamentary system."),

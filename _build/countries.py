@@ -439,7 +439,7 @@ ALERTS = {
                 "<b>Region at war.</b> Hit by Iranian strikes in 2026; the country hosts the US Fifth Fleet and the regional conflict continues.")},
     "paraguay": {"d": AD12, "t": ("<b>Crise politique.</b> Le président Santiago Peña a été destitué le 6 novembre 2026 après la faillite de la banque Ueno ; son successeur Pedro Alliana gouverne depuis cette date.",
                  "<b>Political crisis.</b> President Santiago Peña was removed on 6 November 2026 after the Ueno bank collapse; his successor Pedro Alliana has governed since then.")},
-    "kyrgyzstan": {"d": AD16, "t": ("<b>Présidentielle le 27 janvier 2027.</b> Sadyr Japarov brigue un second mandat ; la liste des candidats enregistrés reste à publier.", "<b>Presidential election on 27 January 2027.</b> Sadyr Japarov is seeking a second term; the list of registered candidates has yet to be published.")},
+    "kyrgyzstan": {"d": AD16, "t": ("<b>Présidentielle le 27 janvier 2027.</b> Sadyr Japarov brigue un second mandat face à huit autres candidats ; la campagne est ouverte depuis le 23 décembre.", "<b>Presidential election on 27 January 2027.</b> Sadyr Japarov is seeking a second term against eight other candidates; the campaign opened on 23 December.")},
     "western-sahara": {"d": AD16, "t": ("<b>Territoire au statut non réglé.</b> Revendiqué par le Maroc et le Front Polisario ; la mission de l'ONU a pris fin le 31 octobre 2026. Archè présente les positions sans trancher.",
                  "<b>Territory with unresolved status.</b> Claimed by Morocco and the Polisario Front; the UN mission ended on 31 October 2026. Archè presents the positions without taking sides.")},
     "myanmar": {"d": AD16, "t": ("<b>Pays en guerre.</b> La guerre civile oppose l'armée aux groupes armés ethniques et à la résistance depuis le coup d'État de 2021 ; le pouvoir issu des élections de 2025-2026 n'est pas reconnu par l'opposition ni par l'ASEAN.",
@@ -569,7 +569,7 @@ CMP = {
         "system": [("Proportionnelle par province", "Proportional by province"), ("Méthode d'Hondt", "D'Hondt method")],
         "fall": [("Motion de censure constructive", "Constructive censure motion"), ("Réussie une fois, en 2018", "Succeeded once, in 2018")],
         "last": [("Générales, 29 novembre 2026", "General, 29 November 2026"), ("", "")],
-        "next": [("Nouvelles Cortes le 23 décembre 2026", "New Cortes on 23 December 2026"), ("Puis vote d'investiture", "Then the investiture vote")],
+        "next": [("Consultations du roi les 28 et 29 décembre 2026", "King's consultations on 28 and 29 December 2026"), ("Puis vote d'investiture", "Then the investiture vote")],
         "stack": {"h": ("Congrès des députés", "Congress of Deputies"), "items": [(("Gauche alternative", "Alternative left"), 13, "#e51c55"), (("Régionalistes", "Regionalists"), 34, "#ffb232"), ("PSOE", 117, "#e30613"), ("PP", 132, "#1d84ce"), ("UPN", 2, "#2a52be"), ("Vox", 52, "#63be21")]},
     },
     "italy": {
@@ -598,7 +598,7 @@ CMP = {
         "fall": [("Impossible, sauf destitution", "Not possible, except impeachment"), ("Deux tiers du Sénat requis", "Two thirds of the Senate required")],
         "last": [("Élections de mi-mandat, 3 novembre 2026", "Midterms, 3 November 2026"), ("Démocrates majoritaires dans les deux chambres", "Democrats win both chambers")],
         "next": [("Présidentielle, 7 novembre 2028", "Presidential, 7 November 2028"), ("Nouveau Congrès le 3 janvier 2027", "New Congress on 3 January 2027")],
-        "stack": {"h": ("Chambre des représentants (2027)", "House of Representatives (2027)"), "items": [(("Démocrates", "Democrats"), 260, "#1a5fb4"), (("À pourvoir", "Pending"), 2, "#e4e2dc"), (("Républicains", "Republicans"), 173, "#c01c28")]},
+        "stack": {"h": ("Chambre des représentants (2027)", "House of Representatives (2027)"), "items": [(("Démocrates", "Democrats"), 260, "#1a5fb4"), (("Républicains", "Republicans"), 175, "#c01c28")]},
     },
     "israel": {
         "name": ("Israël", "Israel"),
@@ -716,6 +716,14 @@ def _reverify():
             if _k in ALERTS:
                 ALERTS[_k]["d"] = D20
 _reverify()
+
+# Fiches revérifiées le 27 décembre 2026
+D27 = ("27 décembre 2026", "27 December 2026")
+REVERIFIED_27 = ['aes', 'argentina', 'bahamas', 'bangladesh', 'belize', 'cameroon', 'costa-rica', 'dominica', 'dominican-republic', 'drc', 'ecowas', 'el-salvador', 'g20', 'greenland', 'guatemala', 'guyana', 'haiti', 'honduras', 'iran', 'italy', 'jamaica', 'japan', 'kyrgyzstan', 'lebanon', 'libya', 'myanmar', 'netherlands', 'new-zealand', 'nicaragua', 'north-korea', 'norway', 'panama', 'papua-new-guinea', 'poland', 'russia', 'saint-lucia', 'senegal', 'serbia', 'south-korea', 'spain', 'suriname', 'tajikistan', 'trinidad-and-tobago', 'turkmenistan', 'un', 'unga', 'unsc', 'unsg', 'usa', 'uzbekistan', 'western-sahara']
+for _k in REVERIFIED_27:
+    COUNTRIES[_k]["date"] = D27
+    if _k in ALERTS:
+        ALERTS[_k]["d"] = D27
 
 
 def _home_count():

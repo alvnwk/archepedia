@@ -23,19 +23,19 @@ NL = {
     "date": D14,
     "agenda": {
         "next": [
-            {"d": ("Décembre 2026", "December 2026"), "h": ("Budget 2027 au Sénat", "2027 budget in the Senate"), "p": ("Sans majorité dans aucune des deux chambres, le gouvernement doit négocier chaque texte budgétaire avec l'opposition.", "With no majority in either chamber, the government must negotiate every budget bill with the opposition.")},
             {"d": ("Mars 2027", "March 2027"), "h": ("Élections provinciales", "Provincial elections"), "p": ("Les électeurs choisissent les conseils des 12 provinces, qui élisent ensuite le Sénat.", "Voters choose the councils of the 12 provinces, which then elect the Senate."), "hot": True},
             {"d": ("Mai 2027", "May 2027"), "h": ("Élection du Sénat", "Senate election"), "p": ("Les élus provinciaux renouvellent les 75 sièges de la Première Chambre.", "Provincial councillors renew the 75 seats of the Senate.")},
             {"d": ("Au plus tard mai 2030", "By May 2030"), "h": ("Élections législatives", "General election"), "p": ("Sauf dissolution anticipée, fréquente aux Pays-Bas.", "Unless Parliament is dissolved early, which is frequent in the Netherlands.")},
         ],
         "next_src": [("Kiesraad (conseil électoral)", "https://www.kiesraad.nl/")],
         "news": [
+            {"d": ("15 décembre 2026", "15 December 2026"), "h": ("Plan fiscal 2027 adopté", "2027 tax plan adopted"), "p": ("Le Sénat approuve le plan fiscal 2027 du gouvernement minoritaire.", "The Senate approves the minority government's 2027 tax plan.")},
             {"d": ("1er juillet 2026", "1 July 2026"), "h": ("Naissance de Progressief Nederland", "Progressief Nederland is born"), "p": ("GroenLinks et le Parti travailliste fusionnent en un seul parti, dirigé par Jesse Klaver.", "GroenLinks and the Labour Party merge into a single party, led by Jesse Klaver.")},
             {"d": ("18 mars 2026", "18 March 2026"), "h": ("Élections municipales", "Municipal elections"), "p": ("Les conseils de 333 communes sont renouvelés.", "The councils of 333 municipalities are renewed.")},
             {"d": ("23 février 2026", "23 February 2026"), "h": ("Le gouvernement Jetten entre en fonction", "The Jetten government takes office"), "p": ("D66, VVD et CDA forment un gouvernement minoritaire sans accord de soutien, une première depuis 1918.", "D66, VVD and CDA form a minority government with no support agreement, a first since 1918.")},
             {"d": ("20 janvier 2026", "20 January 2026"), "h": ("Scission du PVV", "The PVV splits"), "p": ("Sept députés quittent le groupe de Geert Wilders et forment le groupe Markuszower, devenu le parti De Nederlandse Alliantie.", "Seven MPs leave Geert Wilders' group and form the Markuszower group, which became the De Nederlandse Alliantie party.")},
         ],
-        "src": [("Wikipédia, gouvernement Jetten", "https://en.wikipedia.org/wiki/Jetten_cabinet"), ("Tweede Kamer", "https://www.houseofrepresentatives.nl/")],
+        "src": [("Accountancy Vanmorgen, 15 décembre 2026", "https://www.accountancyvanmorgen.nl/2026/12/15/eerste-kamer-stemt-in-met-belastingplan-2027/"), ("Wikipédia, gouvernement Jetten", "https://en.wikipedia.org/wiki/Jetten_cabinet"), ("Tweede Kamer", "https://www.houseofrepresentatives.nl/")],
     },
     "regime": {
         "intro": ("Une monarchie constitutionnelle où le roi règne sans gouverner, et où tout repose sur des coalitions négociées par les partis.",

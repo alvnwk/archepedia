@@ -26,15 +26,15 @@ AR = {
     "sections": secs("parlement"),
     "agenda": {
         "next": [
-            {"d": ("Jusqu'au 31 décembre 2026", "Until 31 December 2026"), "h": ("Sessions extraordinaires du Congrès", "Extraordinary sessions of Congress"), "p": ("Au programme : budget 2027, réforme électorale et loi sur les Malouines.", "On the agenda: 2027 budget, electoral reform and a Falklands bill."), "hot": True},
             {"d": ("Octobre 2027", "October 2027"), "h": ("Élections générales", "General election"), "p": ("Présidentielle et renouvellement partiel du Congrès.", "Presidential vote and partial renewal of Congress.")},
         ],
         "next_src": [("Buenos Aires Herald, décembre 2026", "https://buenosairesherald.com/")],
         "news": [
+            {"d": ("22 décembre 2026", "22 December 2026"), "h": ("Budget 2027 adopté", "2027 budget adopted"), "p": ("Les députés adoptent définitivement la loi par 144 voix contre 6 et 85 abstentions, après les modifications du Sénat.", "The lower house gives final approval by 144 votes to 6 with 85 abstentions, after Senate amendments.")},
             {"d": ("Décembre 2026", "December 2026"), "h": ("Nouvelle charte de la Banque centrale", "New Central Bank charter"), "p": ("Adoptée par 144 voix contre 102, l'une des victoires législatives du gouvernement.", "Approved by 144 votes to 102, one of the government's legislative wins.")},
             {"d": ("Octobre 2025", "October 2025"), "h": ("Victoire aux législatives de mi-mandat", "Midterm win"), "p": ("La Libertad Avanza progresse nettement, sans obtenir la majorité.", "La Libertad Avanza makes clear gains, without winning a majority.")},
         ],
-        "src": [("Rio Times, décembre 2026", "https://www.riotimesonline.com/"), ("Buenos Aires Herald", "https://buenosairesherald.com/")],
+        "src": [("EFE / Swissinfo, 22 décembre 2026", "https://www.swissinfo.ch/spa/el-congreso-de-argentina-aprueba-la-ley-de-presupuesto-2027/92586138"), ("Rio Times, décembre 2026", "https://www.riotimesonline.com/"), ("Buenos Aires Herald", "https://buenosairesherald.com/")],
     },
     "regime": {
         "intro": ("Un président fort, un Congrès fragmenté et des provinces influentes.", "A strong president, a fragmented Congress and influential provinces."),

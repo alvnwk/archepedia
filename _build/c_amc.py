@@ -32,10 +32,11 @@ GT = {
         ],
         "next_src": [("AGN, Tribunal suprême électoral", "https://agn.gt/tse-anuncia-que-elecciones-generales-de-guatemala-seran-el-27-de-junio-del-2027/"), ("Prensa Latina", "https://www.prensa-latina.cu/2026/06/25/guatemala-elecciones-primera-vuelta-sera-el-27-de-junio-de-2027/")],
         "news": [
+            {"d": ("3 décembre 2026", "3 December 2026"), "h": ("Bras de fer sur le budget 2027", "Standoff over the 2027 budget"), "p": ("En désaccord avec le Congrès sur le budget, qu'il a annoncé vouloir bloquer par son veto, Bernardo Arévalo ordonne d'avancer des fonds au Tribunal suprême électoral.", "At odds with Congress over the budget, which he has said he will veto, Bernardo Arévalo orders funds to be advanced to the Supreme Electoral Tribunal.")},
             {"d": ("Mai 2026", "May 2026"), "h": ("Nouveau procureur général", "New attorney general"), "p": ("À la fin du mandat de Consuelo Porras, Bernardo Arévalo nomme Gabriel García Luna à la tête du ministère public, sur une liste de six candidats.", "When Consuelo Porras's term ends, Bernardo Arévalo appoints Gabriel García Luna to head the public prosecutor's office, from a shortlist of six."), "hot": True},
             {"d": ("Avril 2026", "April 2026"), "h": ("Nouvelle Cour constitutionnelle", "New Constitutional Court"), "p": ("Les juges désignés pour 2026-2031 prennent leurs fonctions ; un nouveau Tribunal suprême électoral est aussi désigné en 2026.", "Judges appointed for 2026-2031 take office; a new Supreme Electoral Tribunal is also appointed in 2026.")},
         ],
-        "src": [("WTOP (AP), mai 2026", "https://wtop.com/world/2026/05/guatemalas-president-replaces-attorney-general-after-years-long-struggle/"), ("Human Rights Watch", "https://www.hrw.org/news/2026/04/29/arevalos-narrow-path-to-change-in-guatemala")],
+        "src": [("Emisoras Unidas, 3 décembre 2026", "https://emisorasunidas.com/nacional/2026/12/03/bernardo-arevalo-ordena-adelantar-fondos-al-tse/"), ("WTOP (AP), mai 2026", "https://wtop.com/world/2026/05/guatemalas-president-replaces-attorney-general-after-years-long-struggle/"), ("Human Rights Watch", "https://www.hrw.org/news/2026/04/29/arevalos-narrow-path-to-change-in-guatemala")],
     },
     "regime": {
         "intro": ("Un président fort, un Congrès fragmenté.", "A strong president and a fragmented Congress."),
@@ -211,10 +212,11 @@ HN = {
         "next": [{"d": ("Novembre 2029", "November 2029"), "h": ("Élections générales", "General election"), "p": ("Présidence, Congrès et mairies, tous les quatre ans.", "Presidency, Congress and mayors, every four years.")}],
         "next_src": [("Constitute Project", "https://www.constituteproject.org/constitution/Honduras_2013")],
         "news": [
+            {"d": ("15 décembre 2026", "15 December 2026"), "h": ("Réforme électorale sans second tour", "Electoral reform without a runoff"), "p": ("Le Congrès adopte une réforme électorale, mais l'instauration d'un second tour présidentiel échoue avec 79 voix sur les 86 nécessaires.", "Congress passes an electoral reform, but a proposed presidential runoff fails with 79 of the 86 votes needed.")},
             {"d": ("Printemps 2026", "Spring 2026"), "h": ("Austérité et réforme de l'État", "Austerity and state reform"), "p": ("Le gouvernement réduit le budget 2026, prévoit de supprimer ou fusionner une vingtaine d'institutions et réexamine ses relations avec Pékin, sans exclure un retour vers Taïwan.", "The government cuts the 2026 budget, plans to close or merge around twenty institutions and reviews its relations with Beijing, without ruling out a return to Taiwan.")},
             {"d": ("27 janvier 2026", "27 January 2026"), "h": ("Investiture de Nasry Asfura", "Nasry Asfura sworn in"), "p": ("Il succède à Xiomara Castro après l'élection du 30 novembre 2025.", "He succeeds Xiomara Castro after the election of 30 November 2025."), "hot": True},
         ],
-        "src": [("Americas Quarterly", "https://americasquarterly.org/article/asfuras-pragmatism-collides-with-honduras-reality/"), ("Atlantic Council", "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/one-month-in-can-hondurass-new-president-put-the-country-on-the-path-to-lasting-economic-gains/")],
+        "src": [("The Rio Times, décembre 2026", "https://www.riotimesonline.com/honduras-congress-rejects-presidential-runoff/"), ("Americas Quarterly", "https://americasquarterly.org/article/asfuras-pragmatism-collides-with-honduras-reality/"), ("Atlantic Council", "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/one-month-in-can-hondurass-new-president-put-the-country-on-the-path-to-lasting-economic-gains/")],
     },
     "regime": {
         "intro": ("Un président élu à un seul tour.", "A president elected in a single round."),
@@ -302,11 +304,12 @@ SV = {
         "next": [{"d": ("28 février 2027", "28 February 2027"), "h": ("Élections générales", "General election"), "p": ("Un seul tour depuis la réforme de 2025 ; le mandat présidentiel en cours s'achève le 1er juin 2027 au lieu de 2029. L'élu gouvernera jusqu'en 2033.", "A single round since the 2025 reform; the current presidential term ends on 1 June 2027 instead of 2029. The winner will serve until 2033.")}],
         "next_src": [("Al Jazeera, 20 novembre 2026", "https://aljazeera.com/news/2026/11/20/el-salvadors-bukele-expected-to-formalise-bid-for-third-presidential-term"), ("WOLA", "https://www.wola.org/es/analysis/elecciones-el-salvador-bukele-2027/")],
         "news": [
+            {"d": ("24 novembre 2026", "24 November 2026"), "h": ("Cinq candidats à la présidence", "Five presidential candidates"), "p": ("La candidature de Nayib Bukele est officialisée ; cinq partis présentent un candidat.", "Nayib Bukele's candidacy is made official; five parties are fielding a candidate.")},
             {"d": ("19 novembre 2026", "19 November 2026"), "h": ("Fin des inscriptions", "Registration closes"), "p": ("Clôture du dépôt des candidatures ; Nayib Bukele se présente à nouveau avec Félix Ulloa.", "Candidate registration closes; Nayib Bukele runs again with Félix Ulloa."), "hot": True},
             {"d": ("Juillet 2026", "July 2026"), "h": ("Bukele investi par son parti", "Bukele nominated by his party"), "p": ("Nouvelles idées ratifie sa candidature à un troisième mandat.", "Nuevas Ideas ratifies his bid for a third term.")},
             {"d": ("31 juillet 2025", "31 July 2025"), "h": ("Réforme constitutionnelle", "Constitutional reform"), "p": ("Réélection illimitée, mandat de six ans, suppression du second tour et élections avancées à 2027.", "Unlimited re-election, a six-year term, no runoff and elections brought forward to 2027.")},
         ],
-        "src": [("Al Jazeera", "https://aljazeera.com/news/2026/11/20/el-salvadors-bukele-expected-to-formalise-bid-for-third-presidential-term"), ("ABC News (AP)", "https://abcnews.com/International/wireStory/el-salvadors-ruling-party-clears-bukeles-3rd-term-134732056")],
+        "src": [("Estrategia y Negocios", "https://www.revistaeyn.com/centroamericaymundo/el-salvador-cinco-candidatos-aspiran-a-presidencia-con-bukele-de-favorito-HB32881161"), ("Al Jazeera", "https://aljazeera.com/news/2026/11/20/el-salvadors-bukele-expected-to-formalise-bid-for-third-presidential-term"), ("ABC News (AP)", "https://abcnews.com/International/wireStory/el-salvadors-ruling-party-clears-bukeles-3rd-term-134732056")],
     },
     "regime": {
         "intro": ("Un pouvoir concentré autour du président.", "Power concentrated around the president."),
@@ -393,10 +396,11 @@ NI = {
         "next": [{"d": ("Novembre 2027", "November 2027"), "h": ("Élections générales, incertaines", "General election, uncertain"), "p": ("Date issue de la réforme de 2025, qui a porté le mandat à six ans ; leur tenue est mise en doute par les déclarations de juillet 2026.", "The date set by the 2025 reform, which extended the term to six years; whether they will be held is in doubt after the July 2026 statements.")}],
         "next_src": [("NPR, 21 juillet 2026", "https://npr.org/2026/07/21/nx-s1-5902228/nicaragua-ortega-no-elections")],
         "news": [
+            {"d": ("26 décembre 2026", "26 December 2026"), "h": ("Daniel Ortega absent en public", "Daniel Ortega out of public view"), "p": ("Selon Infobae, il n'a plus été vu en public depuis le 9 novembre. Le pouvoir n'a rien confirmé sur son état de santé.", "According to Infobae, he has not been seen in public since 9 November. The authorities have confirmed nothing about his health.")},
             {"d": ("Juillet 2026", "July 2026"), "h": ("« Plus d'élections »", "\"No more elections\""), "p": ("Daniel Ortega déclare qu'il n'y aura plus d'élections ; Rosario Murillo assure ensuite qu'il y en aura, « fondées sur notre souveraineté ».", "Daniel Ortega says there will be no more elections; Rosario Murillo then says there will be, \"based on our sovereignty\"."), "hot": True},
             {"d": ("18 février 2025", "18 February 2025"), "h": ("Coprésidence", "Co-presidency"), "p": ("Entrée en vigueur de la réforme qui fait de Rosario Murillo coprésidente, avec un mandat porté à six ans.", "The reform making Rosario Murillo co-president, with a six-year term, comes into force.")},
         ],
-        "src": [("NPR", "https://npr.org/2026/07/21/nx-s1-5902228/nicaragua-ortega-no-elections"), ("La Prensa", "https://www.laprensani.com/2026/07/29/english/3749616-how-daniel-ortega-ended-elections-in-nicaragua-five-key-moments-that-led-to-dictatorship")],
+        "src": [("Infobae, 26 décembre 2026", "https://www.infobae.com/nicaragua/2026/12/26/nicaragua-sin-ortega-en-publico-por-47-dias-y-los-movimientos-del-regimen-que-nadie-anticipo-en-2026/"), ("NPR", "https://npr.org/2026/07/21/nx-s1-5902228/nicaragua-ortega-no-elections"), ("La Prensa", "https://www.laprensani.com/2026/07/29/english/3749616-how-daniel-ortega-ended-elections-in-nicaragua-five-key-moments-that-led-to-dictatorship")],
     },
     "regime": {
         "intro": ("Une coprésidence qui coordonne tous les pouvoirs.", "A co-presidency that coordinates every branch."),
@@ -564,10 +568,11 @@ PA = {
         "next": [{"d": ("Mai 2029", "May 2029"), "h": ("Élections générales", "General election"), "p": ("Présidence et Assemblée, tous les cinq ans.", "Presidency and Assembly, every five years.")}],
         "next_src": [("Tribunal électoral", "https://www.tribunal-electoral.gob.pa/")],
         "news": [
+            {"d": ("Novembre 2026", "November 2026"), "h": ("Discussions sur la mine", "Talks on the mine"), "p": ("José Raúl Mulino propose de négocier avec Minera Panamá une éventuelle réouverture de Cobre Panamá.", "José Raúl Mulino proposes talks with Minera Panamá on a possible reopening of Cobre Panamá.")},
             {"d": ("Octobre 2026", "October 2026"), "h": ("Budget 2027 et avenir de la mine", "2027 budget and the mine's future"), "p": ("Le budget 2027 et le sort de la mine Cobre Panamá restent les principaux dossiers devant l'Assemblée.", "The 2027 budget and the future of the Cobre Panamá mine remain the main issues before the Assembly.")},
             {"d": ("Février 2025", "February 2025"), "h": ("Sortie des Nouvelles routes de la soie", "Exit from the Belt and Road"), "p": ("Sous la pression de Washington, qui conteste l'influence chinoise sur le canal, le Panama quitte l'initiative chinoise.", "Under pressure from Washington, which objects to Chinese influence over the canal, Panama leaves the Chinese initiative.")},
         ],
-        "src": [("Rio Times, octobre 2026", "https://www.riotimesonline.com/panama-politics-key-players-2026/"), ("La Estrella de Panamá", "https://www.laestrella.com.pa/panama/nacional/transparencia-orden-fiscal-y-generacion-de-empleo-las-deudas-de-los-dos-anos-de-la-administracion-mulino-BE23729778")],
+        "src": [("Estrategia y Negocios", "https://www.revistaeyn.com/centroamericaymundo/mulino-negociara-con-minera-panama-opciones-para-una-reactivacion-IB32665159"), ("Rio Times, octobre 2026", "https://www.riotimesonline.com/panama-politics-key-players-2026/"), ("La Estrella de Panamá", "https://www.laestrella.com.pa/panama/nacional/transparencia-orden-fiscal-y-generacion-de-empleo-las-deudas-de-los-dos-anos-de-la-administracion-mulino-BE23729778")],
     },
     "regime": {
         "intro": ("Un président élu à un seul tour.", "A president elected in a single round."),

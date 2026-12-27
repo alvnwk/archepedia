@@ -13,7 +13,7 @@ ES = {
         (("Chef de l'État", "Head of State"), ("Le roi Felipe VI", "King Felipe VI"), ("Depuis le 19 juin 2014", "Since 19 June 2014")),
         (("Président du gouvernement", "Prime Minister"), ("Pedro Sánchez (PSOE)", "Pedro Sánchez (PSOE)"), ("En fonctions jusqu'à l'investiture d'un successeur", "Caretaker until a successor is invested")),
         (("Parlement", "Parliament"), ("Cortes Generales", "Cortes Generales"), ("350 députés, 267 sénateurs", "350 deputies, 267 senators")),
-        (("Prochaine étape", "Next step"), ("23 décembre 2026", "23 December 2026"), ("Constitution des nouvelles Cortes", "The new Cortes convene")),
+        (("Prochaine étape", "Next step"), ("28-29 décembre 2026", "28-29 December 2026"), ("Consultations du roi avant l'investiture", "King's consultations before the investiture")),
         (("Capitale", "Capital"), ("Madrid", "Madrid"), ("Siège des institutions", "Seat of the institutions")),
         (("Dans le monde", "In the world"), ("Membre de l'UE depuis 1986", "EU member since 1986"), ("Membre de l'OTAN depuis 1982", "NATO member since 1982")),
     ],
@@ -22,18 +22,18 @@ ES = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("23 décembre 2026", "23 December 2026"), "h": ("Ouverture de la XVIe législature", "The 16th legislature opens"), "p": ("Les nouvelles chambres élisent leurs présidents et leurs bureaux.", "The new chambers elect their presidents and governing boards."), "hot": True},
-            {"d": ("Ensuite", "Then"), "h": ("Consultations du roi", "The King's consultations"), "p": ("Felipe VI reçoit les représentants des partis puis propose un candidat à l'investiture.", "Felipe VI meets party representatives, then proposes a candidate for investiture.")},
-            {"d": ("Début 2027", "Early 2027"), "h": ("Vote d'investiture", "Investiture vote"), "p": ("Le candidat doit obtenir la majorité absolue (176 voix), ou la majorité simple 48 heures plus tard. Sans investiture deux mois après le premier vote, de nouvelles élections sont convoquées.", "The candidate needs an absolute majority (176 votes), or a simple majority 48 hours later. With no investiture two months after the first vote, new elections are called."), "hot": True},
+            {"d": ("28 et 29 décembre 2026", "28 and 29 December 2026"), "h": ("Consultations du roi", "The King's consultations"), "p": ("Felipe VI reçoit les représentants des partis, Alberto Núñez Feijóo en dernier, puis propose un candidat à l'investiture.", "Felipe VI meets party representatives, Alberto Núñez Feijóo last, then proposes a candidate for investiture."), "hot": True},
+            {"d": ("Janvier 2027", "January 2027"), "h": ("Vote d'investiture", "Investiture vote"), "p": ("Attendu vers la mi-janvier selon la presse ; la présidente du Congrès fixe la date. Le candidat doit obtenir la majorité absolue (176 voix), ou la majorité simple 48 heures plus tard. Sans investiture deux mois après le premier vote, de nouvelles élections sont convoquées.", "Expected around mid-January according to the press; the President of Congress sets the date. The candidate needs an absolute majority (176 votes), or a simple majority 48 hours later. With no investiture two months after the first vote, new elections are called."), "hot": True},
         ],
         "next_src": [("Constitution, article 99", "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"), ("Wikipédia", "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026")],
         "news": [
+            {"d": ("23 décembre 2026", "23 December 2026"), "h": ("Ouverture de la XVIe législature", "The 16th legislature opens"), "p": ("Cayetana Álvarez de Toledo (PP) est élue présidente du Congrès avec 186 voix ; Pedro Rollán (PP) préside le Sénat.", "Cayetana Álvarez de Toledo (PP) is elected President of Congress with 186 votes; Pedro Rollán (PP) presides over the Senate."), "hot": True},
             {"d": ("12 décembre 2026", "12 December 2026"), "h": ("Retour de Carles Puigdemont", "Carles Puigdemont returns"), "p": ("L'ancien président de la Généralité, chef de Junts, rentre à Barcelone après neuf ans en Belgique. Le Tribunal suprême avait levé en octobre son mandat d'arrêt en appliquant la loi d'amnistie.", "The former Catalan president and Junts leader returns to Barcelona after nine years in Belgium. In October, the Supreme Court lifted his arrest warrant under the amnesty law.")},
             {"d": ("29 novembre 2026", "29 November 2026"), "h": ("Le PP en tête, la droite majoritaire", "PP first, the right in the majority"), "p": ("Le Parti populaire d'Alberto Núñez Feijóo obtient 132 sièges, le PSOE 117 et Vox 52. Avec l'UPN, le bloc de droite atteint 186 sièges sur 350 ; Podemos disparaît du Congrès.", "Alberto Núñez Feijóo's People's Party wins 132 seats, the PSOE 117 and Vox 52. With UPN, the right-wing bloc reaches 186 of 350 seats; Podemos leaves Congress.")},
             {"d": ("29 novembre 2026", "29 November 2026"), "h": ("Majorité absolue du PP au Sénat", "PP absolute majority in the Senate"), "p": ("Le PP remporte 126 des 209 sièges de sénateurs élus au suffrage direct, le PSOE 64.", "The PP wins 126 of the 209 directly elected Senate seats, the PSOE 64.")},
             {"d": ("5 octobre 2026", "5 October 2026"), "h": ("Dissolution des Cortes", "The Cortes are dissolved"), "p": ("Pedro Sánchez convoque des élections anticipées après le rejet par le Congrès de deux décrets-lois sur le logement et une vague de manifestations.", "Pedro Sánchez calls a snap election after Congress rejected two housing decree-laws and amid a wave of protests.")},
         ],
-        "src": [('Infobae, 12 décembre 2026', 'https://www.infobae.com/espana/2026/12/12/ultima-hora-del-regreso-de-carles-puigdemont-a-espana-en-directo-su-vuelo-va-ya-camino-de-barcelona/'), ("Ministère de l'Intérieur, résultats", "https://resultados.29neleccionesgenerales.es/"), ("Wikipédia", "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026")],
+        "src": [("Público, 23 décembre 2026", "https://www.publico.es/politica/congreso/constitucion-cortes-generales-directo.html"), ("elDiario.es, consultations du roi", "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html"), ('Infobae, 12 décembre 2026', 'https://www.infobae.com/espana/2026/12/12/ultima-hora-del-regreso-de-carles-puigdemont-a-espana-en-directo-su-vuelo-va-ya-camino-de-barcelona/'), ("Ministère de l'Intérieur, résultats", "https://resultados.29neleccionesgenerales.es/"), ("Wikipédia", "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026")],
     },
     "regime": {
         "intro": ("La Constitution de 1978 a organisé la transition démocratique après la dictature franquiste : une monarchie parlementaire et un État des autonomies.",
@@ -54,7 +54,7 @@ ES = {
         "src": [("Constitution espagnole (BOE)", "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"), ("Congreso de los Diputados", "https://www.congreso.es/")],
     },
     "gov": {
-        "intro": ("Les plus hautes fonctions au 14 décembre 2026, entre l'élection et l'investiture.", "The highest offices on 14 December 2026, between the election and the investiture."),
+        "intro": ("Les plus hautes fonctions au 27 décembre 2026, entre l'élection et l'investiture.", "The highest offices on 27 December 2026, between the election and the investiture."),
         "people": [
             {"role": ("Chef de l'État", "Head of State"), "name": "Felipe VI", "photo": "Felipe VI",
              "text": ("Roi depuis l'abdication de son père Juan Carlos Ier en 2014. C'est lui qui proposera le prochain candidat à l'investiture.", "King since his father Juan Carlos I abdicated in 2014. He will propose the next candidate for investiture."),
@@ -64,8 +64,9 @@ ES = {
              "facts": [(("En fonction depuis", "In office since"), ("2 juin 2018", "2 June 2018")), (("Statut", "Status"), ("Gouvernement en fonctions", "Caretaker government")), (("Famille politique", "Political family"), ("PSOE (centre gauche)", "PSOE (centre-left)"))]},
             {"role": ("Chef de l'opposition, vainqueur des élections", "Opposition leader, election winner"), "name": "Alberto Núñez Feijóo", "photo": "Alberto Núñez Feijóo",
              "text": ("Président du Parti populaire depuis 2022, ancien président de la Galice. Candidat naturel à l'investiture.", "People's Party leader since 2022, former President of Galicia. The natural candidate for investiture.")},
-            {"role": ("Présidente du Congrès (jusqu'au 23 décembre)", "President of Congress (until 23 December)"), "name": "Francina Armengol", "photo": "Francina Armengol",
-             "text": ("PSOE, présidente du Congrès depuis 2023. Son successeur sera élu à l'ouverture de la nouvelle législature.", "PSOE, President of Congress since 2023. Her successor will be elected when the new legislature opens.")},
+            {"role": ("Présidente du Congrès", "President of Congress"), "name": "Cayetana Álvarez de Toledo",
+             "text": ("Députée du Parti populaire, élue présidente du Congrès par 186 voix à l'ouverture de la législature. Elle succède à la socialiste Francina Armengol.", "People's Party MP, elected President of Congress with 186 votes when the legislature opened. She succeeds the Socialist Francina Armengol."),
+             "facts": [(("En fonction depuis", "In office since"), ("23 décembre 2026", "23 December 2026"))]},
         ],
         "extra": [{"k": ("Président de Vox", "Leader of Vox"), "name": "Santiago Abascal", "p": ("Troisième force avec 52 sièges, Vox est le partenaire possible du PP pour atteindre la majorité.", "Third force with 52 seats, Vox is the PP's possible partner for a majority."), "wide": True}],
         "callout": ("Le PP (132) et Vox (52) totalisent 184 sièges, 186 avec l'UPN : plus que les 176 de la majorité absolue. Tout dépend désormais d'un accord entre eux.", "The PP (132) and Vox (52) hold 184 seats, 186 with UPN: more than the 176 of an absolute majority. Everything now depends on an agreement between them."),
@@ -130,7 +131,7 @@ ES = {
     "issues": {
         "intro": ("Les questions qui structurent le débat en cette fin 2026.", "The questions shaping the debate at the end of 2026."),
         "list": [
-            (("Former un gouvernement", "Forming a government"), ("Le PP peut-il gouverner avec Vox, ou seul avec son abstention ? Les négociations commencent après le 23 décembre.", "Can the PP govern with Vox, or alone with its abstention? Negotiations start after 23 December.")),
+            (("Former un gouvernement", "Forming a government"), ("Le PP peut-il gouverner avec Vox, ou seul avec son appui ? Vox dit vouloir voter l'investiture de Feijóo, mais l'accord entre les deux partis n'est pas conclu.", "Can the PP govern with Vox, or alone with its backing? Vox says it will vote for Feijóo's investiture, but the two parties have not concluded a deal.")),
             (("Le logement", "Housing"), ("Le rejet de deux décrets sur le logement a provoqué la dissolution ; loyers et prix restent la première préoccupation.", "The rejection of two housing decrees triggered the dissolution; rents and prices remain the top concern.")),
             (("La Catalogne et l'amnistie", "Catalonia and the amnesty"), ("La loi d'amnistie de 2024 a divisé le pays ; la droite promettait de revenir sur une partie de la politique catalane de Sánchez.", "The 2024 amnesty law divided the country; the right pledged to undo parts of Sánchez's Catalan policy.")),
             (("La corruption", "Corruption"), ("Plusieurs enquêtes, dont l'affaire Koldo, ont visé l'entourage du gouvernement Sánchez.", "Several investigations, including the Koldo case, have targeted people close to the Sánchez government.")),

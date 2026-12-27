@@ -13,9 +13,11 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Serbie : Élection présidentielle
-DESCRIPTION:La Liste étudiante soutient l'universitaire Radomir Saičić \
- ; second tour deux semaines plus tard si personne n'a la majorité.\n\nSou
- rce et contexte : https://archepedia.eu/fr/serbie/#agenda
+DESCRIPTION:Trois candidats : Radomir Saičić (Liste étudiante)\, Ivica D
+ ačić (SPS) et Bogoljub Karić. Le SNS d'Aleksandar Vučić ne présente 
+ personne. Résultat non connu au moment de la vérification \; second tour
+  deux semaines plus tard si personne n'a la majorité.\n\nSource et contex
+ te : https://archepedia.eu/fr/serbie/#agenda
 URL:https://archepedia.eu/fr/serbie/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -51,10 +53,9 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Kirghizistan : Élection présidentielle
-DESCRIPTION:Sadyr Japarov brigue un second mandat de six ans \; onze person
- nes ont déposé une candidature\, qui doit être validée par 30 000 sign
- atures.\n\nSource et contexte : https://archepedia.eu/fr/kirghizistan/#age
- nda
+DESCRIPTION:Sadyr Japarov brigue un second mandat de six ans \; neuf candid
+ ats sont enregistrés. La campagne se termine le 26 janvier.\n\nSource et 
+ contexte : https://archepedia.eu/fr/kirghizistan/#agenda
 URL:https://archepedia.eu/fr/kirghizistan/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
