@@ -410,8 +410,8 @@ GROUPS = [
 # Accueil : « Actualités récentes et à venir ». Chaque entrée renvoie à un fait déjà daté et sourcé
 # dans une fiche (repéré par son titre anglais) : la date, le titre et le texte sont repris de la fiche.
 HOME_NEWS = {
-    "updated": ("27 décembre 2026", "27 December 2026"),
-    "recent": [("cuba", "Díaz-Canel: “no surrender”"), ("saudi-arabia", "Two killed in Riyadh"), ("philippines", "Vicente Sotto becomes vice-president"), ("un", "Catherine Pollard appointed caretaker Secretary-General"), ("finland", "A probably Russian missile shot down"),
+    "updated": ("28 décembre 2026", "28 December 2026"),
+    "recent": [("cuba", "US strike on the port of Havana"), ("saudi-arabia", "Two killed in Riyadh"), ("philippines", "Vicente Sotto becomes vice-president"), ("un", "Catherine Pollard appointed caretaker Secretary-General"), ("finland", "A probably Russian missile shot down"),
                ("croatia", "Plenković announces a new majority"), ("niger", "AES summit in Ouagadougou"), ("france", "2027 budgets definitively adopted"), ("commission", "No third term for von der Leyen"), ("israel", "Gadi Eisenkot sworn in as Prime Minister")],
     "next": [("serbia", "Presidential election"), ("romania", "The Constitutional Court reviews the 2027 budget"),
              ("un", "Catherine Pollard, caretaker Secretary-General"), ("un", "New Security Council members"), ("usa", "The 120th Congress is sworn in"),
@@ -459,8 +459,8 @@ ALERTS = {
               "<b>Region at war.</b> Hit by Iranian strikes in 2026, notably on the Ras Laffan gas complex; the regional conflict continues.")},
     "new-zealand": {"d": AD9, "t": ("<b>Gouvernement en formation.</b> Parlement sans majorité depuis les élections du 7 novembre 2026 ; un accord de gouvernement ou de nouvelles élections peuvent intervenir à tout moment.",
                     "<b>Government being formed.</b> A hung parliament since the 7 November 2026 election; a governing deal or a new election could come at any time.")},
-    "cuba": {"d": AD8, "t": ("<b>Crise grave.</b> Pénuries, coupures d'électricité générales et forte pression des États-Unis, qui bloquent l'approvisionnement en pétrole et renforcent leur présence militaire autour de l'île : la situation peut évoluer rapidement.",
-             "<b>Severe crisis.</b> Shortages, nationwide blackouts and heavy pressure from the United States, which is blocking oil supplies and building up its forces around the island: the situation can change quickly.")},
+    "cuba": {"d": AD8, "t": ("<b>Attention : Cuba frappé par les États-Unis.</b> Le 28 décembre 2026, l'armée américaine a bombardé un site militaire et un chantier naval dans le port de La Havane. Les informations sont encore partielles et la situation peut changer d'une heure à l'autre.",
+             "<b>Warning: Cuba struck by the United States.</b> On 28 December 2026, the US military bombed a military site and a shipyard in the port of Havana. Information is still incomplete and the situation can change from one hour to the next.")},
     "afghanistan": {"d": AD8, "t": ("<b>Régime non reconnu en conflit.</b> Pouvoir taliban reconnu par la seule Russie, affrontements récurrents à la frontière pakistanaise et crise humanitaire.",
                     "<b>Unrecognised regime in conflict.</b> Taliban rule recognised only by Russia, recurring clashes on the Pakistani border and a humanitarian crisis.")},
     "iran": {"d": AD7, "t": ("<b>Pays en guerre.</b> Conflit avec les États-Unis et Israël depuis le 28 février 2026, détroit d'Ormuz fermé et blocus américain : la situation peut changer d'un jour à l'autre.",
@@ -723,6 +723,13 @@ for _k in REVERIFIED_27:
     COUNTRIES[_k]["date"] = D27
     if _k in ALERTS:
         ALERTS[_k]["d"] = D27
+
+# Fiches revérifiées le 28 décembre 2026
+D28 = ("28 décembre 2026", "28 December 2026")
+for _k in ["cuba", "usa"]:
+    COUNTRIES[_k]["date"] = D28
+    if _k in ALERTS:
+        ALERTS[_k]["d"] = D28
 
 
 def _home_count():
