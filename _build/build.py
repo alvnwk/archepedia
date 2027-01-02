@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "116"
+V = "117"
 
 
 def norm(t):
@@ -4364,6 +4364,8 @@ def alerts_page(lang, log):
     tiers = [(("Pays en guerre", "Countries at war"), lambda l: l.startswith("Pays en guerre"), "war"),
              (("Conflits armés", "Armed conflicts"), lambda l: "en conflit" in l, "cf"),
              (("Touchés par une guerre voisine", "Hit by a nearby war"), lambda l: l.startswith("Région en guerre"), "rg")]
+    _t = [t for _, t, _ in tiers]
+    tiers.append((("Autres situations critiques", "Other critical situations"), lambda l: not any(t(l) for t in _t), "ot"))
     rows = []
     for lab, test, cls in tiers:
         ks = sorted((k for k in C.ALERTS if alert_level(k) == "red" and test(lead(k))), key=lambda k: norm(nm(k)))
@@ -4372,7 +4374,7 @@ def alerts_page(lang, log):
             rows.append(f'<div class="dz-row {cls}"><h3>{r.t(lab)} <span>{len(ks)}</span></h3><div class="dz-chips">{chips}</div></div>')
     danger = (f'<section class="dz" aria-labelledby="dz-t"><div class="wrap"><p class="dz-k" id="dz-t"><span aria-hidden="true">‼️</span> {r.t(("Zones les plus dangereuses", "Most dangerous areas"))}</p>'
               + "".join(rows)
-              + f'<p class="dz-n">{r.t(("Classement tiré de l’intitulé de chaque alerte : « Pays en guerre », « en conflit » ou « Région en guerre ». Ce n’est pas un conseil aux voyageurs : pour voyager, consultez les conseils officiels de votre pays.", "Grouping taken from the heading of each alert: country at war, in conflict, or region at war. This is not travel advice: before travelling, check your own government’s official advice."))}</p></div></section>') if rows else ""
+              + f'<p class="dz-n">{r.t(("Classement tiré de l’intitulé de chaque alerte : « Pays en guerre », « en conflit » ou « Région en guerre » ; les autres alertes rouges sont regroupées à la fin. Ce n’est pas un conseil aux voyageurs : pour voyager, consultez les conseils officiels de votre pays.", "Grouping taken from the heading of each alert: country at war, in conflict, or region at war; other red alerts are grouped at the end. This is not travel advice: before travelling, check your own government’s official advice."))}</p></div></section>') if rows else ""
     n_red = sum(1 for k in C.ALERTS if alert_level(k) == "red")
     n_or = len(C.ALERTS) - n_red
     legend = (f'<section class="lv"><div class="wrap"><p class="lv-h">{r.t(("Deux niveaux d’alerte", "Two alert levels"))}</p><div class="lv-g">'

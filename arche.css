@@ -1090,3 +1090,4 @@ html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){anim
 .alert>span:first-child,.dz-k span{display:inline-block;transform-origin:50% 55%;animation:alarme 1.1s ease-in-out infinite}
 .alert.orange>span:first-child{animation-name:alarme-o}
 @media (prefers-reduced-motion:reduce){.alert>span:first-child,.dz-k span{animation:none}}
+.dz-row.ot .dz-chips a{background:transparent}.dz-row.ot .dz-chips a:hover,.dz-row.ot .dz-chips a:focus-visible{background:#fff;color:#8a1c14;border-color:#fff}
