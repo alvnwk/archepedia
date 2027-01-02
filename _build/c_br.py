@@ -16,7 +16,7 @@ BR = {
     "facts": [
         (("Régime", "System"), ("République fédérale présidentielle", "Federal presidential republic"), ("Constitution de 1988", "1988 constitution")),
         (("Président", "President"), ("Luiz Inácio Lula da Silva (PT)", "Luiz Inácio Lula da Silva (PT)"), ("Réélu le 25 octobre 2026", "Re-elected on 25 October 2026")),
-        (("Prochaine investiture", "Next inauguration"), ("1er janvier 2027", "1 January 2027"), ("Pour un mandat de quatre ans", "For a four-year term")),
+        (("Prochaine investiture", "Next inauguration"), ("5 janvier 2027", "5 January 2027"), ("Pour un mandat de quatre ans", "For a four-year term")),
         (("Congrès", "Congress"), ("Chambre des députés (513) et Sénat (81)", "Chamber of Deputies (513) and Senate (81)"), ("Le PL de Bolsonaro, premier parti dans les deux chambres", "Bolsonaro's PL, the largest party in both houses")),
         (("Fédération", "Federation"), ("26 États et un district fédéral", "26 states and a federal district"), ("Gouverneurs élus en octobre 2026", "Governors elected in October 2026")),
         (("Vote", "Voting"), ("Obligatoire", "Compulsory"), ("De 18 à 70 ans", "From 18 to 70")),
@@ -26,10 +26,10 @@ BR = {
     "sections": secs("parlement"),
     "agenda": {
         "next": [
-            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Investiture de Lula", "Lula's inauguration"), "p": ("Début de son quatrième mandat, jusqu'en 2030.", "Start of his fourth term, until 2030."), "hot": True},
+            {"d": ("5 janvier 2027", "5 January 2027"), "h": ("Investiture de Lula", "Lula's inauguration"), "p": ("Début de son quatrième mandat. La cérémonie, longtemps fixée au 1er janvier, a lieu pour la première fois le 5, en application d'un amendement constitutionnel de 2021.", "Start of his fourth term. The ceremony, long held on 1 January, takes place on the 5th for the first time, under a 2021 constitutional amendment."), "hot": True},
             {"d": ("1er février 2027", "1 February 2027"), "h": ("Installation du nouveau Congrès", "New Congress sworn in"), "p": ("Les 513 députés élus le 4 octobre prennent leurs fonctions ; la droite y est majoritaire.", "The 513 deputies elected on 4 October take office; the right holds a majority.")},
         ],
-        "next_src": [("Senado Notícias, octobre 2026", "https://www12.senado.leg.br/noticias/materias/2026/10/05/camara-pl-obtem-a-maior-bancada-federacao-pt-pcdob-pv-e-a-segunda-forca")],
+        "next_src": [("Rio Times, investiture", "https://www.riotimesonline.com/lula-inauguration-brasilia/"), ("Senado Notícias, octobre 2026", "https://www12.senado.leg.br/noticias/materias/2026/10/05/camara-pl-obtem-a-maior-bancada-federacao-pt-pcdob-pv-e-a-segunda-forca")],
         "news": [
             {"d": ("23 décembre 2026", "23 December 2026"), "h": ("Le nouveau gouvernement se dessine", "New cabinet takes shape"), "p": ("Lula a annoncé 18 ministres, dont Geraldo Alckmin à la Sécurité publique et Camilo Santana à la Casa Civil. Les autres sont attendus d'ici l'investiture.", "Lula has named 18 ministers, including Geraldo Alckmin at Public Security and Camilo Santana as chief of staff. The rest are expected by the inauguration."), "hot": True},
             {"d": ("25 octobre 2026", "25 October 2026"), "h": ("Lula réélu", "Lula re-elected"), "p": ("51,8 % contre 48,2 % à Flávio Bolsonaro, soit environ 4,4 millions de voix d'écart.", "51.8% against 48.2% for Flávio Bolsonaro, a gap of about 4.4 million votes."), "hot": True},

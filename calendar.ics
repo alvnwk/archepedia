@@ -14,8 +14,9 @@ DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:United States: The 120th Congress is sworn in
 DESCRIPTION:The members elected in November take office\; the House elects 
- its Speaker\, and Chuck Schumer becomes Senate Majority Leader.\n\nSource 
- and context: https://archepedia.eu/united-states/#agenda
+ its Speaker\, most likely Hakeem Jeffries\, and Chuck Schumer becomes Sena
+ te Majority Leader.\n\nSource and context: https://archepedia.eu/united-st
+ ates/#agenda
 URL:https://archepedia.eu/united-states/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -29,6 +30,56 @@ DESCRIPTION:The proceedings sought by the United States against Azruddin Mo
  hamed and his father continue.\n\nSource and context: https://archepedia.e
  u/guyana/#agenda
 URL:https://archepedia.eu/guyana/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7218d62c494068b34e320201bcd5650@archepedia.eu
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Brazil: Lula's inauguration
+DESCRIPTION:Start of his fourth term. The ceremony\, long held on 1 January
+ \, takes place on the 5th for the first time\, under a 2021 constitutional
+  amendment.\n\nSource and context: https://archepedia.eu/brazil/#agenda
+URL:https://archepedia.eu/brazil/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7f9447c815ac35f924159ffc78512707@archepedia.eu
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:United States: A bill to end the Iran war
+DESCRIPTION:House Democrats announce binding legislation in the first days 
+ of the new Congress. Donald Trump could veto it\, and overriding a veto ta
+ kes two thirds.\n\nSource and context: https://archepedia.eu/united-states
+ /#agenda
+URL:https://archepedia.eu/united-states/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c55660c9ac54ac2257c59c14fddf1ee7@archepedia.eu
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270114
+SUMMARY:Spain: Investiture vote
+DESCRIPTION:Alberto Núñez Feijóo (PP) is the candidate proposed by the K
+ ing. He needs an absolute majority (176 votes)\, or a simple majority 48 h
+ ours later. With no investiture two months after the first vote\, new elec
+ tions are called.\n\nSource and context: https://archepedia.eu/spain/#agen
+ da
+URL:https://archepedia.eu/spain/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a530c093cdae56c2ab635a771e6aa16@archepedia.eu
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Switzerland: Allocation of departments
+DESCRIPTION:The Federal Council is due to confirm Marco Chiesa at Economic 
+ Affairs.\n\nSource and context: https://archepedia.eu/switzerland/#agenda
+URL:https://archepedia.eu/switzerland/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

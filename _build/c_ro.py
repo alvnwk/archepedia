@@ -23,18 +23,18 @@ RO = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("29 décembre 2026", "29 December 2026"), "h": ("La Cour constitutionnelle examine le budget 2027", "The Constitutional Court reviews the 2027 budget"), "p": ("Elle doit se prononcer sur le recours de l'AUR ; la promulgation en dépend.", "It is due to rule on the AUR's challenge; promulgation depends on it."), "hot": True},
             {"d": ("2028", "2028"), "h": ("Élections locales", "Local elections"), "p": ("Maires et conseils départementaux.", "Mayors and county councils.")},
             {"d": ("Au plus tard novembre 2028", "By November 2028"), "h": ("Élections législatives", "General election"), "p": ("Renouvellement des deux chambres.", "Election of both chambers.")},
         ],
         "next_src": [("Autorité électorale permanente", "https://www.roaep.ro/")],
         "news": [
+            {"d": ("29 décembre 2026", "29 December 2026"), "h": ("Le budget 2027 promulgué", "2027 budget promulgated"), "p": ("La Cour constitutionnelle rejette le recours de l'AUR contre l'adoption sans vote ; le président Nicușor Dan promulgue la loi le jour même.", "The Constitutional Court rejects the AUR's challenge to its adoption without a vote; President Nicușor Dan promulgates the law the same day.")},
             {"d": ("23-25 décembre 2026", "23-25 December 2026"), "h": ("Budget 2027 adopté sans vote", "2027 budget adopted without a vote"), "p": ("Luca Niculescu engage la responsabilité du gouvernement ; faute de motion de censure dans les trois jours, le budget est considéré comme adopté.", "Luca Niculescu stakes the government's survival on it; with no censure motion filed within three days, the budget is deemed adopted."), "hot": True},
             {"d": ("20 octobre 2026", "20 October 2026"), "h": ("Fin de la crise", "End of the crisis"), "p": ("Luca Niculescu, ancien ambassadeur en France, prête serment à la tête d'un gouvernement dominé par le PSD.", "Luca Niculescu, a former ambassador to France, is sworn in at the head of a PSD-dominated government.")},
             {"d": ("Avril 2026", "April 2026"), "h": ("Chute du gouvernement Bolojan", "Bolojan government falls"), "p": ("Le Parlement adopte une motion de censure ; une première nomination de Premier ministre échoue ensuite.", "Parliament passes a no-confidence motion; a first nomination for prime minister then fails.")},
             {"d": ("18 mai 2025", "18 May 2025"), "h": ("Nicușor Dan élu président", "Nicușor Dan elected president"), "p": ("Le maire de Bucarest bat le nationaliste George Simion au second tour.", "The mayor of Bucharest defeats nationalist George Simion in the run-off.")},
         ],
-        "src": [("Știrile ProTV, Cour constitutionnelle", "https://stirileprotv.ro/stiri/politic/ccr-a-stabilit-data-la-care-va-analiza-contestatia-aur-privind-bugetul-pe-2027.html"), ("Euronews Romania, décembre 2026", "https://www.euronews.ro/articole/guvernul-niculescu-a-scapat-de-motiunea-de-cenzura-cand-ar-putea-intra-in-vigoare"), ("Wikipédia, crise politique roumaine de 2026", "https://en.wikipedia.org/wiki/2026_Romanian_political_crisis")],
+        "src": [("Adevărul, 29 décembre 2026", "https://adevarul.ro/politica/ccr-a-respins-sesizarea-aur-privind-bugetul-pe-2582549.html"), ("Știrile ProTV, Cour constitutionnelle", "https://stirileprotv.ro/stiri/politic/ccr-a-stabilit-data-la-care-va-analiza-contestatia-aur-privind-bugetul-pe-2027.html"), ("Euronews Romania, décembre 2026", "https://www.euronews.ro/articole/guvernul-niculescu-a-scapat-de-motiunea-de-cenzura-cand-ar-putea-intra-in-vigoare"), ("Wikipédia, crise politique roumaine de 2026", "https://en.wikipedia.org/wiki/2026_Romanian_political_crisis")],
     },
     "regime": {
         "intro": ("La Constitution de 1991, inspirée de la Ve République française, partage le pouvoir exécutif entre le président et le gouvernement.", "The 1991 Constitution, inspired by the French Fifth Republic, shares executive power between the president and the government."),

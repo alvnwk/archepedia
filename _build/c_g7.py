@@ -21,7 +21,7 @@ G7 = {
         (("Nature", "Nature"), ("Forum informel", "Informal forum"), ("Sans traité ni secrétariat permanent", "No treaty, no permanent secretariat")),
         (("Membres", "Members"), ("7 pays et l'UE", "7 countries and the EU"), ("Allemagne, Canada, États-Unis, France, Italie, Japon, Royaume-Uni", "Canada, France, Germany, Italy, Japan, United Kingdom, United States")),
         (("Présidence 2026", "2026 presidency"), ("France", "France"), ("Sommet d'Évian, 15 au 17 juin 2026", "Évian summit, 15 to 17 June 2026")),
-        (("Présidence 2027", "2027 presidency"), ("États-Unis", "United States"), ("À partir du 1er janvier 2027", "From 1 January 2027")),
+        (("Présidence 2027", "2027 presidency"), ("États-Unis", "United States"), ("Depuis le 1er janvier 2027", "Since 1 January 2027")),
         (("Décisions", "Decisions"), ("Par consensus", "By consensus"), ("Déclarations politiques, non contraignantes", "Political, non-binding statements")),
         (("Premier sommet", "First summit"), ("Rambouillet, 1975", "Rambouillet, 1975"), ("À six, sans le Canada", "With six members, before Canada")),
         (("Poids", "Weight"), ("Environ 10 % de la population mondiale", "About 10% of the world's population"), ("Et près de 45 % du PIB mondial", "And close to 45% of world GDP")),
@@ -30,12 +30,12 @@ G7 = {
     "sections": S(("Les membres", "The members"), None, ("Sommets", "Summits")),
     "agenda": {
         "next": [
-            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Les États-Unis prennent la présidence", "The United States takes the presidency"), "p": ("Le pays qui préside fixe les priorités, invite qui il veut et accueille le sommet des dirigeants.", "The presiding country sets priorities, invites whomever it wishes and hosts the leaders' summit."), "hot": True},
             {"d": ("2027", "2027"), "h": ("53e sommet du G7, aux États-Unis", "53rd G7 summit, in the United States"), "p": ("Lieu et dates restent à annoncer par la Maison-Blanche.", "Venue and dates are still to be announced by the White House.")},
             {"d": ("2028", "2028"), "h": ("Présidence du Royaume-Uni", "UK presidency"), "p": ("La présidence suit un ordre fixe : France, États-Unis, Royaume-Uni, Allemagne, Japon, Italie, Canada.", "The presidency follows a fixed order: France, United States, United Kingdom, Germany, Japan, Italy, Canada.")},
         ],
         "next_src": [("Wikipédia, G7", "https://en.wikipedia.org/wiki/G7")],
         "news": [
+            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Les États-Unis président le G7", "The United States chairs the G7"), "p": ("Après la France. Le lieu et les dates du sommet de 2027 restent à annoncer.", "After France. The venue and dates of the 2027 summit are still to be announced.")},
             {"d": ("17 juin 2026", "17 June 2026"), "h": ("Accord États-Unis–Iran signé à Versailles", "US–Iran deal signed at Versailles"), "p": ("Au dîner offert par Emmanuel Macron après le sommet, Donald Trump signe un protocole d'accord visant à mettre fin à la guerre avec l'Iran et à rouvrir le détroit d'Ormuz.", "At the dinner hosted by Emmanuel Macron after the summit, Donald Trump signs a memorandum aimed at ending the war with Iran and reopening the Strait of Hormuz.")},
             {"d": ("15-17 juin 2026", "15-17 June 2026"), "h": ("Sommet d'Évian", "Évian summit"), "p": ("Déclarations sur l'Ukraine, le Moyen-Orient, les minerais critiques et les déséquilibres économiques. Le Brésil, l'Inde, le Kenya et la Corée du Sud étaient associés aux travaux.", "Statements on Ukraine, the Middle East, critical minerals and economic imbalances. Brazil, India, Kenya and South Korea were involved in the work.")},
             {"d": ("Juin 2026", "June 2026"), "h": ("Alliance sur les minerais critiques", "Critical minerals alliance"), "p": ("Objectif : ramener sous 60 % d'ici 2030 la dépendance à un fournisseur unique pour les terres rares et les aimants, une mesure qui vise implicitement la Chine.", "Goal: cut dependence on any single supplier of rare earths and magnets below 60% by 2030, a measure implicitly aimed at China.")},
@@ -63,8 +63,8 @@ G7 = {
              "text": ("Il a accueilli le sommet d'Évian en juin, son dernier en tant que président en exercice du G7 : son mandat s'achève en 2027.", "He hosted the Évian summit in June, his last as G7 president: his term ends in 2027."),
              "facts": [(("Présidence", "Presidency"), ("Jusqu'au 31 décembre 2026", "Until 31 December 2026"))]},
             {"role": ("Président des États-Unis, présidence 2027", "President of the United States, 2027 presidency"), "name": "Donald Trump", "photo": "Donald Trump",
-             "text": ("Il présidera le G7 en 2027, après avoir accueilli le G20 à Miami en décembre 2026.", "He will chair the G7 in 2027, after hosting the G20 in Miami in December 2026."),
-             "facts": [(("Présidence", "Presidency"), ("À partir du 1er janvier 2027", "From 1 January 2027"))]},
+             "text": ("Il préside le G7 en 2027, après avoir accueilli le G20 à Miami en décembre 2026.", "He chairs the G7 in 2027, after hosting the G20 in Miami in December 2026."),
+             "facts": [(("Présidence", "Presidency"), ("Depuis le 1er janvier 2027", "Since 1 January 2027"))]},
         ],
         "list_h": ("Les dirigeants du G7", "The G7 leaders"),
         "list_i": ("Chefs d'État ou de gouvernement au 6 décembre 2026.", "Heads of state or government on 6 December 2026."),

@@ -14,9 +14,9 @@ DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:États-Unis : Installation du 120e Congrès
 DESCRIPTION:Les élus de novembre prennent leurs fonctions \; la Chambre é
- lit son président (speaker)\, Chuck Schumer devient chef de la majorité 
- au Sénat.\n\nSource et contexte : https://archepedia.eu/fr/etats-unis/#ag
- enda
+ lit son président (speaker)\, sans doute Hakeem Jeffries\, et Chuck Schum
+ er devient chef de la majorité au Sénat.\n\nSource et contexte : https:/
+ /archepedia.eu/fr/etats-unis/#agenda
 URL:https://archepedia.eu/fr/etats-unis/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,6 +30,58 @@ DESCRIPTION:La procédure demandée par les États-Unis contre Azruddin Moh
  amed et son père se poursuit.\n\nSource et contexte : https://archepedia.
  eu/fr/guyana/#agenda
 URL:https://archepedia.eu/fr/guyana/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:53232c8f7513719e73eac0c28150279c@archepedia.eu
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Brésil : Investiture de Lula
+DESCRIPTION:Début de son quatrième mandat. La cérémonie\, longtemps fix
+ ée au 1er janvier\, a lieu pour la première fois le 5\, en application d
+ 'un amendement constitutionnel de 2021.\n\nSource et contexte : https://ar
+ chepedia.eu/fr/bresil/#agenda
+URL:https://archepedia.eu/fr/bresil/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06c421db4a6199f427bacad849b9e097@archepedia.eu
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:États-Unis : Un texte pour mettre fin à la guerre en Iran
+DESCRIPTION:Les démocrates de la Chambre annoncent un texte contraignant d
+ ès les premiers jours du nouveau Congrès. Donald Trump pourrait y oppose
+ r son veto\, qui ne peut être surmonté qu'aux deux tiers.\n\nSource et c
+ ontexte : https://archepedia.eu/fr/etats-unis/#agenda
+URL:https://archepedia.eu/fr/etats-unis/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bbdb6eccf5f541c14e38dd75f0f10801@archepedia.eu
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270114
+SUMMARY:Espagne : Vote d'investiture
+DESCRIPTION:Alberto Núñez Feijóo (PP) est le candidat proposé par le ro
+ i. Il doit obtenir la majorité absolue (176 voix)\, ou la majorité simpl
+ e 48 heures plus tard. Sans investiture deux mois après le premier vote\,
+  de nouvelles élections sont convoquées.\n\nSource et contexte : https:/
+ /archepedia.eu/fr/espagne/#agenda
+URL:https://archepedia.eu/fr/espagne/#agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5bac5df5f0eb0b9efe705586b65c5111@archepedia.eu
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Suisse : Répartition des départements
+DESCRIPTION:Le Conseil fédéral doit confirmer l'attribution de l'Économi
+ e à Marco Chiesa.\n\nSource et contexte : https://archepedia.eu/fr/suisse
+ /#agenda
+URL:https://archepedia.eu/fr/suisse/#agenda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

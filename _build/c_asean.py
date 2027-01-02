@@ -17,7 +17,7 @@ ASEAN = {
         (("Nature", "Nature"), ("Organisation régionale", "Regional organisation"), ("Charte de l'ASEAN de 2007", "2007 ASEAN Charter")),
         (("Membres", "Members"), ("11 pays", "11 countries"), ("Le Timor oriental depuis octobre 2025", "Timor-Leste since October 2025")),
         (("Présidence 2026", "2026 chair"), ("Philippines", "Philippines"), ("Sommet de Manille, 15-17 novembre 2026", "Manila summit, 15-17 November 2026")),
-        (("Présidence 2027", "2027 chair"), ("Singapour", "Singapore"), ("À partir du 1er janvier 2027", "From 1 January 2027")),
+        (("Présidence 2027", "2027 chair"), ("Singapour", "Singapore"), ("Depuis le 1er janvier 2027", "Since 1 January 2027")),
         (("Secrétaire général", "Secretary-General"), ("Kao Kim Hourn", "Kao Kim Hourn"), ("Cambodgien, depuis janvier 2023", "Cambodian, since January 2023")),
         (("Décisions", "Decisions"), ("Par consensus", "By consensus"), ("Principe de non-ingérence", "Non-interference principle")),
         (("Siège", "Headquarters"), ("Jakarta", "Jakarta"), ("Indonésie", "Indonesia")),
@@ -26,11 +26,11 @@ ASEAN = {
     "sections": S(None, ("Les organes", "The bodies"), ("Sommets", "Summits")),
     "agenda": {
         "next": [
-            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Singapour prend la présidence", "Singapore takes the chair"), "p": ("La cité-État veut notamment conclure le code de conduite en mer de Chine méridionale, négocié avec Pékin depuis plus de vingt ans.", "The city-state wants notably to conclude the South China Sea code of conduct, negotiated with Beijing for over twenty years."), "hot": True},
             {"d": ("2027", "2027"), "h": ("Sommets de Singapour", "Singapore summits"), "p": ("Deux sommets des dirigeants par an, en principe au printemps et à l'automne.", "Two leaders' summits a year, usually in spring and autumn.")},
         ],
         "next_src": [("The Star, novembre 2026", "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/24/asean-sec-gen-warns-of-renewed-thai-cambodian-clashes-backs-singapore-to-conclude-south-china-sea-pact")],
         "news": [
+            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Singapour prend la présidence", "Singapore takes the chair"), "p": ("La cité-État succède aux Philippines. Elle veut notamment conclure le code de conduite en mer de Chine méridionale, négocié avec Pékin depuis plus de vingt ans.", "The city-state succeeds the Philippines. It wants notably to conclude the South China Sea code of conduct, negotiated with Beijing for over twenty years.")},
             {"d": ("15-17 novembre 2026", "15-17 November 2026"), "h": ("49e sommet à Manille", "49th summit in Manila"), "p": ("Premier sommet avec un emblème mis à jour pour onze membres ; Lula et Mark Carney y sont invités, un sommet spécial avec Donald Trump est prévu le 17.", "First summit with an updated emblem for eleven members; Lula and Mark Carney attend as guests, and a special summit with Donald Trump is planned for the 17th.")},
             {"d": ("11 novembre 2026", "11 November 2026"), "h": ("La Charte modifiée entre en vigueur", "The amended Charter enters into force"), "p": ("Le protocole de Cebu inscrit officiellement le Timor oriental comme onzième membre.", "The Cebu Protocol formally records Timor-Leste as the eleventh member.")},
             {"d": ("Janvier 2026", "January 2026"), "h": ("Pas de reconnaissance des élections birmanes", "No recognition of Myanmar's elections"), "p": ("La présidence philippine indique que l'ASEAN ne reconnaît pas les élections organisées par la junte, qui excluaient les principaux partis d'opposition.", "The Philippine chair says ASEAN does not recognise the elections held by the junta, which excluded the main opposition parties.")},
@@ -55,8 +55,8 @@ ASEAN = {
             {"role": ("Secrétaire général de l'ASEAN", "ASEAN Secretary-General"), "name": "Kao Kim Hourn", "photo": "Kao Kim Hourn",
              "text": ("Diplomate cambodgien. En novembre 2026, il juge les efforts sur la Birmanie en deçà des attentes et défend un « engagement calibré » avec la junte.", "Cambodian diplomat. In November 2026, he judged efforts on Myanmar to have fallen short and defended “calibrated engagement” with the junta."),
              "facts": [(("En fonction depuis", "In office since"), ("1er janvier 2023", "1 January 2023"))]},
-            {"role": ("Présidence 2026", "2026 chair"), "name": "Ferdinand Marcos Jr.", "photo": "Ferdinand Marcos Jr.",
-             "text": ("Président des Philippines, il a accueilli le sommet de Manille avant de passer la main à Singapour.", "President of the Philippines, he hosted the Manila summit before handing over to Singapore."),
+            {"role": ("Présidence 2027", "2027 chair"), "name": "Lawrence Wong", "photo": "Lawrence Wong",
+             "text": ("Premier ministre de Singapour. Il succède à Ferdinand Marcos Jr., qui avait accueilli le sommet de Manille en novembre 2026.", "Prime Minister of Singapore. He succeeds Ferdinand Marcos Jr., who hosted the Manila summit in November 2026."),
              "facts": []},
         ],
         "src": [("ASEAN, secrétaire général", "https://asean.org/2026/01/09/"), ("The Star, novembre 2026", "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/24/asean-sec-gen-warns-of-renewed-thai-cambodian-clashes-backs-singapore-to-conclude-south-china-sea-pact")],

@@ -182,7 +182,7 @@ CONSEIL = {
     "facts": [
         (("Nature", "Nature"), ("Colégislateur", "Co-legislator"), ("Avec le Parlement européen", "With the European Parliament")),
         (("Membres", "Members"), ("Un ministre par État", "One minister per state"), ("Dans dix formations selon les sujets", "In ten configurations by subject")),
-        (("Présidence", "Presidency"), ("L'Irlande", "Ireland"), ("Jusqu'au 31 décembre 2026, puis la Lituanie", "Until 31 December 2026, then Lithuania")),
+        (("Présidence", "Presidency"), ("La Lituanie", "Lithuania"), ("Jusqu'au 30 juin 2027, puis la Grèce", "Until 30 June 2027, then Greece")),
         (("Vote habituel", "Usual vote"), ("Majorité qualifiée", "Qualified majority"), ("55 % des États, 65 % de la population", "55% of states, 65% of the population")),
         (("Unanimité", "Unanimity"), ("Fiscalité, politique étrangère", "Taxation, foreign policy"), ("Élargissement, budget pluriannuel", "Enlargement, multiannual budget")),
         (("Secrétaire générale", "Secretary-General"), ("Thérèse Blanchet", "Thérèse Blanchet"), ("Depuis novembre 2022", "Since November 2022")),
@@ -193,20 +193,20 @@ CONSEIL = {
                  ("enjeux", ("Enjeux", "Issues")), ("histoire", ("Histoire", "History")), ("lexique", ("Lexique", "Glossary")), ("sources", ("Sources", "Sources"))],
     "agenda": {
         "next": [
-            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("La Lituanie prend la présidence", "Lithuania takes the presidency"), "p": ("Pour six mois, après l'Irlande : ses ministres présideront les réunions et négocieront au nom du Conseil avec le Parlement.", "For six months, after Ireland: its ministers will chair meetings and negotiate with Parliament on the Council's behalf."), "hot": True},
             {"d": ("1er juillet 2027", "1 July 2027"), "h": ("La Grèce prend la présidence", "Greece takes the presidency"), "p": ("Dernière présidence du trio Irlande, Lituanie, Grèce.", "The last presidency of the Ireland, Lithuania, Greece trio.")},
             {"d": ("2027", "2027"), "h": ("Le budget 2028-2034", "The 2028-2034 budget"), "p": ("Le Conseil doit l'adopter à l'unanimité, après approbation du Parlement européen.", "The Council must adopt it unanimously, after the European Parliament's consent.")},
             {"d": ("1er janvier 2028", "1 January 2028"), "h": ("L'Italie prend la présidence", "Italy takes the presidency"), "p": ("Suivie de la Lettonie au second semestre 2028.", "Followed by Latvia in the second half of 2028.")},
         ],
         "next_src": [("Conseil de l'UE, présidences", "https://www.consilium.europa.eu/fr/council-eu/presidency-council-eu/")],
         "news": [
+            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("La Lituanie préside le Conseil", "Lithuania chairs the Council"), "p": ("Pour six mois, après l'Irlande et avant la Grèce. Priorités annoncées : sécurité et défense, élargissement et compétitivité.", "For six months, after Ireland and before Greece. Announced priorities: security and defence, enlargement and competitiveness.")},
             {"d": ("10 décembre 2026", "10 December 2026"), "h": ("La Lituanie présente son programme", "Lithuania presents its programme"), "p": ("Priorités de sa présidence : sécurité et défense, élargissement, dont l'Ukraine, et compétitivité.", "Its presidency's priorities: security and defence, enlargement, including Ukraine, and competitiveness.")},
             {"d": ("Juillet 2026", "July 2026"), "h": ("L'Irlande à la présidence", "Ireland takes the chair"), "p": ("Après Chypre, l'Irlande dirige les travaux des ministres jusqu'au 31 décembre 2026.", "After Cyprus, Ireland chairs the ministers' work until 31 December 2026.")},
             {"d": ("Janvier 2026", "January 2026"), "h": ("Chypre à la présidence", "Cyprus takes the chair"), "p": ("Pour la deuxième fois depuis son adhésion en 2004, après 2012.", "For the second time since it joined in 2004, after 2012.")},
             {"d": ("Décembre 2025", "December 2025"), "h": ("Un nouveau président pour l'Eurogroupe", "A new Eurogroup president"), "p": ("Le ministre grec des Finances, Kyriakos Pierrakakis, succède à l'Irlandais Paschal Donohoe à la tête de cette réunion informelle des ministres de la zone euro.", "Greek Finance Minister Kyriakos Pierrakakis succeeds Ireland's Paschal Donohoe at the head of this informal meeting of euro-area ministers.")},
             {"d": ("5 novembre 2025", "5 November 2025"), "h": ("Objectif climat 2040", "2040 climate target"), "p": ("Les ministres de l'Environnement s'accordent sur une baisse de 90 % des émissions par rapport à 1990, dont une petite part pourra provenir de crédits internationaux.", "Environment ministers agree on a 90% emissions cut compared with 1990, a small share of which may come from international credits.")},
         ],
-        "src": [("EUalive", "https://eualive.net/lithuania-unveils-2027-eu-council-presidency-programme-security-ukraine-and-enlargement-at-the-core/"), ("Conseil de l'UE, communiqués", "https://www.consilium.europa.eu/fr/press/press-releases/")],
+        "src": [("Conseil de l'UE, présidences", "https://www.consilium.europa.eu/fr/council-eu/presidency-council-eu/"), ("EUalive", "https://eualive.net/lithuania-unveils-2027-eu-council-presidency-programme-security-ukraine-and-enlargement-at-the-core/"), ("Conseil de l'UE, communiqués", "https://www.consilium.europa.eu/fr/press/press-releases/")],
     },
     "regime": {
         "intro": ("Il « exerce, conjointement avec le Parlement européen, les fonctions législative et budgétaire » (article 16 du traité sur l'UE). Les ministres changent selon le sujet, l'institution reste la même.",
@@ -228,9 +228,9 @@ CONSEIL = {
     "gov": {
         "intro": ("Le Conseil n'a pas de président permanent : la présidence revient à un pays, pour six mois.", "The Council has no permanent president: the presidency goes to a country, for six months."),
         "people": [
-            {"role": ("Présidence du Conseil, 2nd semestre 2026", "Council presidency, second half of 2026"), "name": "Micheál Martin", "photo": "Micheál Martin",
-             "text": ("Le Taoiseach irlandais. Pendant la présidence, ce sont les ministres irlandais qui président chaque formation du Conseil.", "Ireland's Taoiseach. During the presidency, Irish ministers chair each Council configuration."),
-             "facts": [(("Pays", "Country"), ("Irlande", "Ireland")), (("Jusqu'au", "Until"), ("31 décembre 2026", "31 December 2026"))]},
+            {"role": ("Présidence du Conseil, 1er semestre 2027", "Council presidency, first half of 2027"), "name": "Mindaugas Sinkevičius", "photo": "Mindaugas Sinkevičius",
+             "text": ("Premier ministre de Lituanie. Pendant la présidence, ce sont les ministres lituaniens qui président chaque formation du Conseil.", "Prime Minister of Lithuania. During the presidency, Lithuanian ministers chair each Council configuration."),
+             "facts": [(("Pays", "Country"), ("Lituanie", "Lithuania")), (("Jusqu'au", "Until"), ("30 juin 2027", "30 June 2027"))]},
             {"role": ("Présidente du Conseil Affaires étrangères", "Chair of the Foreign Affairs Council"), "name": "Kaja Kallas", "photo": "Kaja Kallas",
              "text": ("Haute représentante de l'Union et vice-présidente de la Commission, elle réunit chaque mois les ministres des Affaires étrangères.", "EU High Representative and Commission Vice-President, she convenes foreign ministers every month.")},
         ],

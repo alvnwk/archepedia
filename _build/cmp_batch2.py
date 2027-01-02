@@ -87,7 +87,7 @@ CMP2 = {
     "switzerland": {
         "name": ("Suisse", "Switzerland"),
         "regime": [("État fédéral directorial", "Federal directorial state"), ("Constitution de 1999", "1999 Constitution")],
-        "state": [("Le Conseil fédéral", "The Federal Council"), ("Présidé en 2026 par Guy Parmelin", "Chaired in 2026 by Guy Parmelin")],
+        "state": [("Le Conseil fédéral", "The Federal Council"), ("Présidé en 2027 par Ignazio Cassis", "Chaired in 2027 by Ignazio Cassis")],
         "gov": [("Conseil fédéral (7 membres)", "Federal Council (7 members)"), ("Présidence tournante annuelle", "Annual rotating presidency")],
         "coalition": [("UDC, PS, Centre, PLR", "SVP, SP, Centre, FDP"), ("« Formule magique », 160 sièges sur 200", "“Magic formula”, 160 of 200 seats")],
         "lower": [("Conseil national, 200 sièges", "National Council, 200 seats"), ("Majorité : 101", "Majority: 101")],

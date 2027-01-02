@@ -29,11 +29,12 @@ KW = {
         ],
         "next_src": [("CRS, Kuwait", "https://www.congress.gov/crs-product/RS21513")],
         "news": [
+            {"d": ("2 janvier 2027", "2 January 2027"), "h": ("Alerte aux missiles iraniens", "Iranian missile alert"), "p": ("L'armée dit répondre à des menaces de missiles venus d'Iran, après la reprise des frappes américaines et israéliennes.", "The army says it is responding to missile threats from Iran, after US and Israeli strikes resumed."), "hot": True},
             {"d": ("Avril à juillet 2026", "April to July 2026"), "h": ("Frappes iraniennes", "Iranian strikes"), "p": ("Pendant la guerre entre l'Iran et les États-Unis, des frappes visent une usine de dessalement, la raffinerie d'Al-Ahmadi et des bases utilisées par l'armée américaine.", "During the war between Iran and the United States, strikes hit a desalination plant, the Al-Ahmadi refinery and bases used by the US military."), "hot": True},
             {"d": ("1er février 2026", "1 February 2026"), "h": ("Remaniement", "Cabinet reshuffle"), "p": ("Sept nouveaux ministres entrent au gouvernement ; Jarrah Jaber al-Ahmad al-Sabah devient ministre des Affaires étrangères.", "Seven new ministers join the government; Jarrah Jaber al-Ahmad al-Sabah becomes foreign minister.")},
             {"d": ("10 mai 2024", "10 May 2024"), "h": ("Parlement dissous", "Parliament dissolved"), "p": ("L'émir dissout l'Assemblée élue un mois plus tôt et suspend sept articles de la Constitution.", "The emir dissolves the Assembly elected a month earlier and suspends seven articles of the constitution.")},
         ],
-        "src": [("KUNA, remaniement", "https://www.kuna.net.kw/ArticleDetails.aspx?id=3272898&language=en"), ("Al Jazeera, 8 avril 2026", "https://www.aljazeera.com/news/2026/4/8/uae-kuwait-bahrain-report-attacks-despite-iran-us-ceasefire")],
+        "src": [("Al Jazeera, 2 janvier 2027, pays du Golfe", "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"), ("KUNA, remaniement", "https://www.kuna.net.kw/ArticleDetails.aspx?id=3272898&language=en"), ("Al Jazeera, 8 avril 2026", "https://www.aljazeera.com/news/2026/4/8/uae-kuwait-bahrain-report-attacks-despite-iran-us-ceasefire")],
     },
     "regime": {
         "intro": ("Une monarchie qui avait le Parlement le plus fort du Golfe, aujourd'hui suspendu.", "A monarchy that had the strongest parliament in the Gulf, now suspended."),

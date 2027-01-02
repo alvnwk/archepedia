@@ -23,7 +23,6 @@ AT = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Au Conseil de sécurité de l'ONU", "On the UN Security Council"), "p": ("L'Autriche y siège pour deux ans comme membre non permanent.", "Austria takes a two-year non-permanent seat.")},
             {"d": ("Janvier 2027", "January 2027"), "h": ("Markus Marterbauer vice-chancelier", "Markus Marterbauer becomes Vice-Chancellor"), "p": ("Le ministre des Finances (SPÖ) doit succéder à Andreas Babler.", "The Finance Minister (SPÖ) is due to succeed Andreas Babler."), "hot": True},
             {"d": ("Printemps 2027", "Spring 2027"), "h": ("Congrès du SPÖ", "SPÖ congress"), "p": ("Le parti doit y élire sa nouvelle direction.", "The party is due to elect its new leadership.")},
             {"d": ("Automne 2028", "Autumn 2028"), "h": ("Élection présidentielle", "Presidential election"), "p": ("Alexander Van der Bellen, réélu en 2022, ne peut pas se représenter.", "Alexander Van der Bellen, re-elected in 2022, cannot run again."), "hot": True},
@@ -31,6 +30,7 @@ AT = {
         ],
         "next_src": [("Ministère de l'Intérieur, élections", "https://www.bmi.gv.at/412/")],
         "news": [
+            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Au Conseil de sécurité de l'ONU", "On the UN Security Council"), "p": ("L'Autriche y siège pour deux ans comme membre non permanent.", "Austria takes a two-year non-permanent seat.")},
             {"d": ("23 décembre 2026", "23 December 2026"), "h": ("Dernier Conseil des ministres d'Andreas Babler comme vice-chancelier", "Andreas Babler's last cabinet meeting as Vice-Chancellor"), "p": ("Il cède aussi la tête du SPÖ, dirigé par intérim par Eva-Maria Holzleitner et Philip Kucher, et doit rester ministre.", "He is also giving up the SPÖ leadership, held on an acting basis by Eva-Maria Holzleitner and Philip Kucher, and is due to remain a minister."), "hot": True},
             {"d": ("3 juin 2026", "3 June 2026"), "h": ("Élue au Conseil de sécurité", "Elected to the Security Council"), "p": ("L'Assemblée générale de l'ONU élit l'Autriche pour la période 2027-2028.", "The UN General Assembly elects Austria for 2027-2028.")},
             {"d": ("3 mars 2025", "3 March 2025"), "h": ("Gouvernement Stocker", "Stocker government"), "p": ("ÖVP, SPÖ et NEOS forment un gouvernement après l'échec des négociations entre le FPÖ et l'ÖVP.", "ÖVP, SPÖ and NEOS form a government after talks between the FPÖ and ÖVP failed.")},

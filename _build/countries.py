@@ -410,11 +410,10 @@ GROUPS = [
 # Accueil : « Actualités récentes et à venir ». Chaque entrée renvoie à un fait déjà daté et sourcé
 # dans une fiche (repéré par son titre anglais) : la date, le titre et le texte sont repris de la fiche.
 HOME_NEWS = {
-    "updated": ("28 décembre 2026", "28 December 2026"),
-    "recent": [("cuba", "US strike on the port of Havana"), ("saudi-arabia", "Two killed in Riyadh"), ("philippines", "Vicente Sotto becomes vice-president"), ("un", "Catherine Pollard appointed caretaker Secretary-General"), ("finland", "A probably Russian missile shot down"),
-               ("croatia", "Plenković announces a new majority"), ("niger", "AES summit in Ouagadougou"), ("france", "2027 budgets definitively adopted"), ("commission", "No third term for von der Leyen"), ("israel", "Gadi Eisenkot sworn in as Prime Minister")],
-    "next": [("serbia", "Presidential election"), ("romania", "The Constitutional Court reviews the 2027 budget"),
-             ("un", "Catherine Pollard, caretaker Secretary-General"), ("un", "New Security Council members"), ("usa", "The 120th Congress is sworn in"),
+    "updated": ("2 janvier 2027", "2 January 2027"),
+    "recent": [("iran", "The United States and Israel resume strikes"), ("iran", "Iran retaliates across the region"), ("un", "Catherine Pollard takes office"), ("eu", "Lithuania chairs the Council"), ("france", "State budget largely upheld"), ("spain", "The King proposes Alberto Núñez Feijóo"),
+               ("cuba", "Cuba cuts ties with the United States"), ("serbia", "Radomir Saičić elected president"), ("philippines", "Vicente Sotto becomes vice-president"), ("israel", "Gadi Eisenkot sworn in as Prime Minister")],
+    "next": [("usa", "The 120th Congress is sworn in"), ("brazil", "Lula's inauguration"), ("spain", "Investiture vote"),
              ("ep", "Election of the Parliament's President"), ("eu", "Summit on the 2028-2034 budget"), ("germany", "Federal presidential election"), ("mongolia", "Early presidential election"), ("estonia", "General election"), ("mexico", "Midterm elections")],
 }
 GROUP_LEAD = {"Europe": ["france", "germany", "uk", "italy"], "International organisations": ["un", "eu", "nato", "coe"]}
@@ -429,13 +428,18 @@ AD8 = ("8 décembre 2026", "8 December 2026")
 AD9 = ("9 décembre 2026", "9 December 2026")
 AD12 = ("12 décembre 2026", "12 December 2026")
 AD16 = ("16 décembre 2026", "16 December 2026")
+AJ2 = ("2 janvier 2027", "2 January 2027")
 ALERTS = {
+    "jordan": {"d": AJ2, "t": ("<b>Région en guerre.</b> L'armée jordanienne a abattu des missiles iraniens après la reprise des frappes contre l'Iran, le 1er janvier 2027 : la situation peut changer d'une heure à l'autre.",
+              "<b>Region at war.</b> The Jordanian army shot down Iranian missiles after strikes on Iran resumed on 1 January 2027: the situation can change from one hour to the next.")},
+    "saudi-arabia": {"d": AJ2, "t": ("<b>Région en guerre.</b> Le royaume a intercepté des missiles iraniens après la reprise des frappes contre l'Iran, le 1er janvier 2027, et reste visé par les Houthis : la situation peut changer d'une heure à l'autre.",
+              "<b>Region at war.</b> The kingdom intercepted Iranian missiles after strikes on Iran resumed on 1 January 2027, and is still being targeted by the Houthis: the situation can change from one hour to the next.")},
     "yemen": {"d": AD12, "t": ("<b>Pays en guerre.</b> Guerre entre le gouvernement reconnu et les Houthis, relancée en 2026, et crise humanitaire majeure : la situation peut changer d'un jour à l'autre.",
               "<b>Country at war.</b> War between the recognised government and the Houthis, reignited in 2026, and a major humanitarian crisis: the situation can change from one day to the next.")},
-    "kuwait": {"d": AD12, "t": ("<b>Région en guerre.</b> Visé par des frappes iraniennes en 2026, notamment sur la raffinerie d'Al-Ahmadi ; le conflit régional se poursuit.",
-               "<b>Region at war.</b> Hit by Iranian strikes in 2026, notably on the Al-Ahmadi refinery; the regional conflict continues.")},
-    "bahrain": {"d": AD12, "t": ("<b>Région en guerre.</b> Visé par des frappes iraniennes en 2026 ; le pays abrite la Ve flotte américaine et le conflit régional se poursuit.",
-                "<b>Region at war.</b> Hit by Iranian strikes in 2026; the country hosts the US Fifth Fleet and the regional conflict continues.")},
+    "kuwait": {"d": AJ2, "t": ("<b>Région en guerre.</b> Après la reprise des frappes contre l'Iran, le 1er janvier 2027, l'armée koweïtienne dit répondre à des menaces de missiles : la situation peut changer d'une heure à l'autre.",
+              "<b>Region at war.</b> After strikes on Iran resumed on 1 January 2027, the Kuwaiti army says it is responding to missile threats: the situation can change from one hour to the next.")},
+    "bahrain": {"d": AJ2, "t": ("<b>Région en guerre.</b> Après la reprise des frappes contre l'Iran, le 1er janvier 2027, des alertes ont été émises à Bahreïn, qui abrite la Ve flotte américaine : la situation peut changer d'une heure à l'autre.",
+              "<b>Region at war.</b> After strikes on Iran resumed on 1 January 2027, alerts were issued in Bahrain, which hosts the US Fifth Fleet: the situation can change from one hour to the next.")},
     "paraguay": {"d": AD12, "t": ("<b>Crise politique.</b> Le président Santiago Peña a été destitué le 6 novembre 2026 après la faillite de la banque Ueno ; son successeur Pedro Alliana gouverne depuis cette date.",
                  "<b>Political crisis.</b> President Santiago Peña was removed on 6 November 2026 after the Ueno bank collapse; his successor Pedro Alliana has governed since then.")},
     "kyrgyzstan": {"d": AD16, "t": ("<b>Présidentielle le 27 janvier 2027.</b> Sadyr Japarov brigue un second mandat face à huit autres candidats ; la campagne est ouverte depuis le 23 décembre.", "<b>Presidential election on 27 January 2027.</b> Sadyr Japarov is seeking a second term against eight other candidates; the campaign opened on 23 December.")},
@@ -453,24 +457,24 @@ ALERTS = {
                  "<b>Acting presidency.</b> President Khürelsükh resigned in November 2026; the speaker of parliament is acting president until the early presidential election on 25 February 2027.")},
     "ethiopia": {"d": AD9, "t": ("<b>Pays en guerre.</b> Reprise des combats au Tigré depuis septembre 2026, intervention de l'Érythrée et insurrections en Amhara et en Oromia : la situation peut changer d'un jour à l'autre.",
                  "<b>Country at war.</b> Fighting resumed in Tigray in September 2026, Eritrea has intervened and there are insurgencies in Amhara and Oromia: the situation can change from one day to the next.")},
-    "uae": {"d": AD9, "t": ("<b>Région en guerre.</b> Cible de frappes iraniennes depuis le 28 février 2026, sous cessez-le-feu depuis avril alors que le conflit régional se poursuit.",
-            "<b>Region at war.</b> Targeted by Iranian strikes from 28 February 2026, under a ceasefire since April while the regional conflict continues.")},
-    "qatar": {"d": AD9, "t": ("<b>Région en guerre.</b> Visé par des frappes iraniennes en 2026, notamment sur le complexe gazier de Ras Laffan ; le conflit régional se poursuit.",
-              "<b>Region at war.</b> Hit by Iranian strikes in 2026, notably on the Ras Laffan gas complex; the regional conflict continues.")},
+    "uae": {"d": AJ2, "t": ("<b>Région en guerre.</b> Après la reprise des frappes contre l'Iran, le 1er janvier 2027, des missiles iraniens ont de nouveau visé la région et une personne a été tuée à Dubaï : la situation peut changer d'une heure à l'autre.",
+              "<b>Region at war.</b> After strikes on Iran resumed on 1 January 2027, Iranian missiles again targeted the region and one person was killed in Dubai: the situation can change from one hour to the next.")},
+    "qatar": {"d": AJ2, "t": ("<b>Région en guerre.</b> Après la reprise des frappes contre l'Iran, le 1er janvier 2027, une attaque de drone a causé des dégâts matériels au Qatar : la situation peut changer d'une heure à l'autre.",
+              "<b>Region at war.</b> After strikes on Iran resumed on 1 January 2027, a drone attack caused material damage in Qatar: the situation can change from one hour to the next.")},
     "new-zealand": {"d": AD9, "t": ("<b>Gouvernement en formation.</b> Parlement sans majorité depuis les élections du 7 novembre 2026 ; un accord de gouvernement ou de nouvelles élections peuvent intervenir à tout moment.",
                     "<b>Government being formed.</b> A hung parliament since the 7 November 2026 election; a governing deal or a new election could come at any time.")},
-    "cuba": {"d": AD8, "t": ("<b>Attention : Cuba frappé par les États-Unis.</b> Le 28 décembre 2026, l'armée américaine a bombardé un site militaire et un chantier naval dans le port de La Havane. Les informations sont encore partielles et la situation peut changer d'une heure à l'autre.",
-             "<b>Warning: Cuba struck by the United States.</b> On 28 December 2026, the US military bombed a military site and a shipyard in the port of Havana. Information is still incomplete and the situation can change from one hour to the next.")},
+    "cuba": {"d": AJ2, "t": ("<b>Cuba frappé par les États-Unis.</b> Après la frappe du 28 décembre 2026 sur le port de La Havane, Cuba a rompu ses relations diplomatiques avec Washington. Donald Trump menace d'aller plus loin : la situation peut changer d'un jour à l'autre.",
+              "<b>Cuba struck by the United States.</b> After the strike of 28 December 2026 on the port of Havana, Cuba cut diplomatic ties with Washington. Donald Trump threatens to go further: the situation can change from one day to the next.")},
     "afghanistan": {"d": AD8, "t": ("<b>Régime non reconnu en conflit.</b> Pouvoir taliban reconnu par la seule Russie, affrontements récurrents à la frontière pakistanaise et crise humanitaire.",
                     "<b>Unrecognised regime in conflict.</b> Taliban rule recognised only by Russia, recurring clashes on the Pakistani border and a humanitarian crisis.")},
-    "iran": {"d": AD7, "t": ("<b>Pays en guerre.</b> Conflit avec les États-Unis et Israël depuis le 28 février 2026, détroit d'Ormuz fermé et blocus américain : la situation peut changer d'un jour à l'autre.",
-             "<b>Country at war.</b> Conflict with the United States and Israel since 28 February 2026, the Strait of Hormuz closed and a US blockade: the situation can change from one day to the next.")},
-    "israel": {"d": ("10 décembre 2026", "10 December 2026"), "t": ("<b>Situation en évolution rapide.</b> Un nouveau gouvernement minoritaire, investi le 10 décembre, un conflit régional avec l'Iran et le front libanais.",
-               "<b>Fast-moving situation.</b> A new minority government, sworn in on 10 December, a regional conflict with Iran and the Lebanese front.")},
+    "iran": {"d": AJ2, "t": ("<b>Pays en guerre, informations partielles.</b> Les États-Unis et Israël ont relancé leurs frappes dans la nuit du 1er au 2 janvier 2027. Le sort du Guide suprême Mojtaba Khamenei, qui était visé, n'est pas confirmé : la situation peut changer d'une heure à l'autre.",
+              "<b>Country at war, incomplete information.</b> The United States and Israel resumed strikes in the night of 1 to 2 January 2027. The fate of Supreme Leader Mojtaba Khamenei, who was targeted, is unconfirmed: the situation can change from one hour to the next.")},
+    "israel": {"d": AJ2, "t": ("<b>Pays en guerre.</b> Israël et les États-Unis ont relancé leurs frappes contre l'Iran dans la nuit du 1er au 2 janvier 2027 ; l'Iran riposte par des missiles. La situation peut changer d'une heure à l'autre.",
+              "<b>Country at war.</b> Israel and the United States resumed strikes on Iran in the night of 1 to 2 January 2027; Iran is retaliating with missiles. The situation can change from one hour to the next.")},
     "lebanon": {"d": AD7, "t": ("<b>Situation fragile.</b> Trêve précaire avec Israël, troupes israéliennes au sud et fortes tensions autour du désarmement du Hezbollah.",
                 "<b>Fragile situation.</b> A shaky truce with Israel, Israeli troops in the south and high tension over Hezbollah's disarmament.")},
-    "iraq": {"d": AD7, "t": ("<b>Situation instable.</b> Le pays est exposé à la guerre entre les États-Unis et l'Iran, et le désarmement des factions armées reste incertain.",
-             "<b>Unstable situation.</b> The country is exposed to the war between the United States and Iran, and the disarmament of armed factions remains uncertain.")},
+    "iraq": {"d": AJ2, "t": ("<b>Région en guerre.</b> Des frappes et des attaques de drones ont touché le pays après la reprise de la guerre contre l'Iran, le 1er janvier 2027 : la situation peut changer d'une heure à l'autre.",
+              "<b>Region at war.</b> Strikes and drone attacks hit the country after the war on Iran resumed on 1 January 2027: the situation can change from one hour to the next.")},
     "ukraine": {"d": AD7, "t": ("<b>Pays en guerre.</b> Invasion russe à grande échelle depuis le 24 février 2022 et loi martiale : la situation peut changer rapidement.",
                 "<b>Country at war.</b> Full-scale Russian invasion since 24 February 2022 and martial law: the situation can change quickly.")},
     "russia": {"d": AD7, "t": ("<b>Pays en guerre.</b> La Russie mène depuis février 2022 une guerre d'invasion en Ukraine ; les libertés politiques sont fortement restreintes.",
@@ -730,6 +734,14 @@ for _k in ["cuba", "usa"]:
     COUNTRIES[_k]["date"] = D28
     if _k in ALERTS:
         ALERTS[_k]["d"] = D28
+
+
+# 2 janvier 2027 : reprise de la guerre contre l'Iran. Trois fiches revérifiées en entier ;
+# pour Cuba, le Golfe, la Jordanie et l'Irak, seuls l'actualité et le bandeau ont été mis à jour.
+for _k in ["iran", "israel", "usa"]:
+    COUNTRIES[_k]["date"] = AJ2
+for _k in ["iran", "israel", "cuba", "uae", "qatar", "kuwait", "bahrain", "saudi-arabia", "jordan", "iraq"]:
+    ALERTS[_k]["d"] = AJ2
 
 
 def _home_count():

@@ -23,18 +23,18 @@ LT = {
     "sections": SECTIONS,
     "agenda": {
         "next": [
-            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("Présidence du Conseil de l'UE", "EU Council presidency"), "p": ("La Lituanie préside le Conseil jusqu'au 30 juin 2027, après l'Irlande.", "Lithuania chairs the Council until 30 June 2027, after Ireland."), "hot": True},
             {"d": ("Mars 2027", "March 2027"), "h": ("Élections municipales", "Municipal elections"), "p": ("Maires élus au suffrage direct.", "Directly elected mayors.")},
             {"d": ("8 octobre 2028", "8 October 2028"), "h": ("Élections législatives", "General election"), "p": ("Premier tour ; second tour dans les circonscriptions deux semaines plus tard.", "First round; constituency run-offs two weeks later."), "hot": True},
             {"d": ("Mai 2029", "May 2029"), "h": ("Élection présidentielle", "Presidential election"), "p": ("Gitanas Nausėda ne peut pas se représenter.", "Gitanas Nausėda cannot run again.")},
         ],
         "next_src": [("Commission électorale centrale", "https://www.vrk.lt/en/")],
         "news": [
+            {"d": ("1er janvier 2027", "1 January 2027"), "h": ("La Lituanie préside le Conseil de l'UE", "Lithuania chairs the EU Council"), "p": ("Jusqu'au 30 juin 2027, après l'Irlande. Priorités annoncées : sécurité et défense, élargissement et compétitivité.", "Until 30 June 2027, after Ireland. Announced priorities: security and defence, enlargement and competitiveness."), "hot": True},
             {"d": ("14 juillet 2026", "14 July 2026"), "h": ("Gouvernement Sinkevičius", "Sinkevičius government"), "p": ("Sociaux-démocrates, Démocrates « Pour la Lituanie », paysans-verts et Action électorale des Polonais.", "Social Democrats, Democrats “For Lithuania”, Farmers and Greens and the Electoral Action of Poles.")},
             {"d": ("23 juin 2026", "23 June 2026"), "h": ("Démission d'Inga Ruginienė", "Inga Ruginienė resigns"), "p": ("Aube du Niémen quitte la coalition après des mois de tensions.", "Dawn of Nemunas leaves the coalition after months of tension.")},
             {"d": ("Juillet 2025", "July 2025"), "h": ("Démission de Gintautas Paluckas", "Gintautas Paluckas resigns"), "p": ("Le premier Premier ministre de la législature tombe sur des soupçons de conflits d'intérêts.", "The term's first prime minister falls over suspected conflicts of interest.")},
         ],
-        "src": [("Gouvernement lituanien", "https://lrv.lt/en/")],
+        "src": [("Conseil de l'UE, présidences", "https://www.consilium.europa.eu/fr/council-eu/presidency-council-eu/"), ("Gouvernement lituanien", "https://lrv.lt/en/")],
     },
     "regime": {
         "intro": ("La Constitution de 1992 partage l'exécutif entre un président élu au suffrage direct et un gouvernement responsable devant le Seimas.", "The 1992 Constitution shares executive power between a directly elected president and a government answerable to the Seimas."),

@@ -29,11 +29,12 @@ BH = {
         ],
         "next_src": [("IDEA, avril 2026", "https://www.idea.int/democracytracker/report/bahrain/april-2026"), ("Daily Tribune", "https://www.newsofbahrain.com/bahrain/131901.html")],
         "news": [
+            {"d": ("2 janvier 2027", "2 January 2027"), "h": ("Alerte après la reprise de la guerre", "Alert as the war resumes"), "p": ("Les autorités demandent aux habitants de se mettre à l'abri. Les Gardiens de la révolution iraniens affirment avoir touché les installations de la Ve flotte américaine, ce qui n'est pas confirmé.", "The authorities tell residents to take shelter. Iran's Revolutionary Guards claim to have hit US Fifth Fleet facilities, which is unconfirmed."), "hot": True},
             {"d": ("Décembre 2026", "December 2026"), "h": ("Une cinquième session", "A fifth session"), "p": ("Le Parlement entame une session supplémentaire d'un an, au lieu des élections attendues ; le roi fait de 2027 l'« Année d'Issa ben Salman ».", "Parliament opens an extra one-year session instead of the expected election; the king names 2027 the \"Year of Isa bin Salman\"."), "hot": True},
             {"d": ("Avril à juillet 2026", "April to July 2026"), "h": ("Frappes iraniennes", "Iranian strikes"), "p": ("Drones et missiles visent le pays pendant la guerre entre l'Iran et les États-Unis, notamment un centre de données et des quartiers résidentiels.", "Drones and missiles target the country during the war between Iran and the United States, including a data centre and residential areas.")},
             {"d": ("Avril 2026", "April 2026"), "h": ("Législature prolongée", "Legislature extended"), "p": ("Le roi prolonge d'un an le mandat des deux chambres en invoquant « les circonstances actuelles ».", "The king extends both chambers' term by a year, citing \"current circumstances\".")},
         ],
-        "src": [("Gulf Daily News", "https://www.gdnonline.com/Details/1393190/Legislative-term-is-extended-by-a-year"), ("Al Jazeera, 8 avril 2026", "https://www.aljazeera.com/news/2026/4/8/uae-kuwait-bahrain-report-attacks-despite-iran-us-ceasefire")],
+        "src": [("Al Jazeera, 2 janvier 2027, pays du Golfe", "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"), ("Gulf Daily News", "https://www.gdnonline.com/Details/1393190/Legislative-term-is-extended-by-a-year"), ("Al Jazeera, 8 avril 2026", "https://www.aljazeera.com/news/2026/4/8/uae-kuwait-bahrain-report-attacks-despite-iran-us-ceasefire")],
     },
     "regime": {
         "intro": ("Une monarchie où le roi nomme le gouvernement et la moitié du Parlement.", "A monarchy where the king appoints the government and half of parliament."),
