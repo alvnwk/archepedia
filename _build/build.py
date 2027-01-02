@@ -4344,13 +4344,13 @@ def alerts_page(lang, log):
         link = (k in C.COUNTRIES or k == "france")
         cn = f'<a href="{r.url(k)}">{e(nm(k, x.get("name")))}</a>' if link else e(nm(k, x.get("name")))
         if x["live"]:
-            tag = f'<span class="al-tag {lv}">{r.t(("Critique", "Critical") if lv == "red" else ("Préoccupante", "Concerning"))}</span>'
+            tag = f'<span class="al-tag {lv}"><span aria-hidden="true">{alert_emoji(k)}</span> {r.t(("Critique", "Critical") if lv == "red" else ("Préoccupante", "Concerning"))}</span>'
             meta = f'{r.t(("Signalée sur Archè depuis le ", "Flagged on Archè since "))}{r.t(_iso_label(x["st"]))}' if x["st"] else ""
         else:
             tag = f'<span class="al-tag off">{r.t(("Levée", "Lifted"))}</span>'
             meta = f'{r.t(("Alerte du ", "Alert from "))}{r.t(_iso_label(x["st"]))}{r.t((" au ", " to "))}{r.t(_iso_label(x["date"]))}'
         feed.append(f'<li class="al-it{" " + lv if lv else " off"}" data-q="{e(norm(both(k, x.get("name"))))}" data-s="{"on" if x["live"] else "off"}">'
-                    f'<p class="al-top">{tag}<b class="al-cn">{(alert_emoji(k) + " ") if x["live"] else ""}{cn}</b></p>'
+                    f'<p class="al-top">{tag}<b class="al-cn">{cn}</b></p>'
                     + (f'<h3>{h}</h3>' if h else "") + f'<p>{body}</p>' + (f'<p class="al-d">{meta}</p>' if meta else "") + "</li>")
     if last is not None:
         feed.append("</ol></section>")
