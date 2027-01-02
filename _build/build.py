@@ -4459,9 +4459,9 @@ def alerts_page(lang, log):
     <p class="al-upd">{r.t(("Dernière mise à jour le ", "Last updated on "))}{r.t(_iso_label(max(_vdate(al['d'][0]) for al in C.ALERTS.values())))}</p>
   </div>
 </div>
+{snav}
 {legend}
 {danger}
-{snav}
 <main>
 {amap}
 <section class="s" id="fil"><div class="wrap al-wrap">
