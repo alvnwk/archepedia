@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "107"
+V = "108"
 
 
 def norm(t):
@@ -222,6 +222,7 @@ def nav_groups(r):
             (r.url("elections"), ("Prochaines élections", "Upcoming elections")),
             (r.url("calendar"), ("Calendrier politique", "Political calendar"), "nomenu"),
             (r.url("maps"), ("Vu sur les cartes", "Seen on the map")),
+            (r.url("alerts"), ("Alertes en cours et passées", "Current and past alerts")),
             (r.url("warrants"), ("Mandats d'arrêt internationaux", "International arrest warrants")),
             (r.url("updates"), ("Dernières modifications", "Latest changes")),
         ]),
@@ -555,7 +556,7 @@ def country_page(slug, d, lang):
     o.append(f'<p class="notice" role="note">{ui(r, "notice", d=date)}{upd_link(r, slug)}</p>\n\n')
     if slug in C.ALERTS:
         al = C.ALERTS[slug]
-        o.append(f'<p class="alert" role="note"><span aria-hidden="true">⚠️</span> {r.t(al["t"])} <span class="ad">{r.t(("Avertissement vérifié le ", "Warning checked on "))}{r.t(al["d"])}.</span></p>\n\n')
+        o.append(f'<p class="alert" role="note"><span aria-hidden="true">⚠️</span> {r.t(al["t"])} <span class="ad">{r.t(("Avertissement vérifié le ", "Warning checked on "))}{r.t(al["d"])}. <a href="{r.url("alerts")}">{r.t(("Toutes les alertes", "All alerts"))}</a></span></p>\n\n')
     o.append(header(r, name, alt, name))
     flag = "".join(f'<span style="background:{c}"></span>' for c in d["flag"])
     facts = "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}<small>{e(r.t(s))}</small></dd></div>" for k, v, s in d["facts"])
@@ -4244,6 +4245,102 @@ CITY_FIND_JS = ("(function(){var q=document.getElementById('gq');if(!q)return;va
                 "if(ev.key==='Escape'){q.value='';f()}})})()")
 
 
+# ---------------------------------------------------------------------------
+# Alertes (/fr/alertes/, /alerts/) : bandeaux rouges en cours (C.ALERTS) et alertes retirées.
+# _build/alerts_log.json garde la date d'apparition de chaque alerte et, quand une alerte
+# disparaît de C.ALERTS, la déplace dans « past » avec sa date de retrait et son dernier texte.
+# ---------------------------------------------------------------------------
+C.SLUGS.setdefault("alerts", ("alertes", "alerts"))
+_ALOG = Path(__file__).parent / "alerts_log.json"
+_MFR = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+_MEN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def _iso_label(iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    return (f"{'1er' if d == 1 else d} {_MFR[m - 1]} {y}", f"{d} {_MEN[m - 1]} {y}")
+
+
+def alerts_log():
+    import datetime as _dt
+    today = _dt.date(*TODAY).isoformat()
+    try:
+        log = json.loads(_ALOG.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        log = {"active": {}, "past": []}
+    for k in list(log["active"]):
+        if k not in C.ALERTS:
+            a = log["active"].pop(k)
+            d = C.FRANCE if k == "france" else C.COUNTRIES.get(k, {"name": (k, k)})
+            log["past"].append({"k": k, "name": list(d["name"]), "start": a["start"], "end": today, "t": a.get("t") or ["", ""]})
+    for k, al in C.ALERTS.items():
+        a = log["active"].setdefault(k, {"start": today})
+        a["t"] = list(al["t"])
+    log["past"].sort(key=lambda x: (x["end"], x["start"]), reverse=True)
+    _ALOG.write_text(json.dumps(log, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return log
+
+
+def alerts_page(lang, log):
+    r = R(lang)
+    path, alt = r.url("alerts"), r.other("alerts")
+    title = r.t(("Alertes en cours et passées : pays en guerre ou en crise · Archè", "Current and past alerts: countries at war or in crisis · Archè"))
+    desc = r.t(("Les pays et territoires signalés par un avertissement rouge sur Archè : guerres, crises, coups d'État, élections. Les alertes en cours et celles qui ont été levées, avec leurs dates.",
+                "The countries and territories flagged with a red warning on Archè: wars, crises, coups, elections. Current alerts and those that have been lifted, with their dates."))
+    home = "/fr/" if lang == "fr" else "/"
+    def nm(k):
+        d = C.FRANCE if k == "france" else C.COUNTRIES.get(k)
+        return r.t(d["name"]) if d else k
+    def both(k):
+        d = C.FRANCE if k == "france" else C.COUNTRIES.get(k)
+        return " ".join([d["name"][0], d["name"][1], C.SEARCH_ALIASES.get(k, "")]) if d else k
+    cur = sorted(C.ALERTS.items(), key=lambda kv: norm(nm(kv[0])))
+    cur.sort(key=lambda kv: _vdate(kv[1]["d"][0]), reverse=True)
+    def ccard(k, al):
+        st = log["active"].get(k, {}).get("start")
+        since = f'{r.t(("Signalée sur Archè depuis le ", "Flagged on Archè since "))}{r.t(_iso_label(st))} · ' if st else ""
+        return (f'<article class="card al-c" data-q="{e(norm(both(k)))}"><h3><a href="{r.url(k)}">{e(nm(k))}</a></h3>'
+                f'<p>{r.t(al["t"])}</p><p class="al-d">{since}{r.t(("vérifiée le ", "checked on "))}{r.t(al["d"])}</p></article>')
+    def pcard(x):
+        k = x["k"]
+        h3 = f'<a href="{r.url(k)}">{e(r.t(tuple(x["name"])))}</a>' if (k in C.COUNTRIES or k == "france") else e(r.t(tuple(x["name"])))
+        return (f'<article class="card al-c al-p"><h3>{h3}</h3><p>{r.t(tuple(x["t"]))}</p>'
+                f'<p class="al-d">{r.t(("Du ", "From "))}{r.t(_iso_label(x["start"]))}{r.t((" au ", " to "))}{r.t(_iso_label(x["end"]))}</p></article>')
+    n = len(cur)
+    past = log["past"]
+    o = [head(r, title, desc, path, alt), header(r, "", alt, r.t(("Alertes", "Alerts")))]
+    o.append(f"""<div class="band" id="top">
+  <div class="wrap">
+    <p class="crumb"><a href="{home}">Archè</a> / {r.t(("Alertes", "Alerts"))}</p>
+    <h1 class="t">{r.t(("Alertes", "Alerts"))}</h1>
+    <p class="lead">{r.t(("Quand un pays est en guerre, en crise ou vit un moment qui peut tout changer, sa fiche porte un avertissement rouge : les informations peuvent y être dépassées d'une heure à l'autre. Voici les alertes en cours et celles qui ont été levées.", "When a country is at war, in crisis or going through a moment that could change everything, its profile carries a red warning: the information may be overtaken from one hour to the next. Here are the current alerts and those that have been lifted."))}</p>
+  </div>
+</div>
+<nav class="secnav" aria-label="{r.t(("Sections de la page", "Sections of this page"))}"><div class="wrap"><a href="#en-cours">{r.t(("En cours", "Current"))} · {n}</a><a href="#passees">{r.t(("Passées", "Past"))} · {len(past)}</a></div></nav>
+<main>
+<section class="s" id="en-cours"><div class="wrap">
+  <h2 class="t">{r.t(("Alertes en cours", "Current alerts"))} <span class="al-n">{n}</span></h2>
+  <div class="al-find"><label class="vh" for="alq">{r.t(("Rechercher un pays", "Search for a country"))}</label><input id="alq" type="search" autocomplete="off" placeholder="{r.t(("Rechercher un pays", "Search for a country"))}"><span class="al-none" hidden>{r.t(("Aucune alerte en cours pour ce pays.", "No current alert for this country."))}</span></div>
+  <div class="al-list">{"".join(ccard(k, al) for k, al in cur)}</div>
+</div></section>
+<section class="s" id="passees"><div class="wrap">
+  <h2 class="t">{r.t(("Alertes passées", "Past alerts"))} <span class="al-n">{len(past)}</span></h2>
+  <p class="intro full">{r.t(("Les avertissements levés, avec leur période et leur dernier texte. Le suivi commence le 7 décembre 2026.", "Warnings that have been lifted, with their period and their last wording. Tracking starts on 7 December 2026."))}</p>
+  <div class="al-list">{"".join(pcard(x) for x in past) or "<p>" + r.t(("Aucune alerte levée pour l'instant.", "No alert lifted yet.")) + "</p>"}</div>
+</div></section>
+</main>
+""")
+    o.append(footer(r))
+    o.append(f'<script src="/arche.js?v={V}"></script>\n<script>{AL_FIND_JS}</script>\n</body>\n</html>\n')
+    return path, "".join(o)
+
+
+AL_FIND_JS = ("(function(){var q=document.getElementById('alq');if(!q)return;var cs=[].slice.call(document.querySelectorAll('#en-cours .al-c')),none=document.querySelector('.al-none');"
+              "function nz(v){return v.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().trim()}"
+              "function f(){var v=nz(q.value),n=0;cs.forEach(function(c){var ok=!v||c.dataset.q.indexOf(v)>=0;c.hidden=!ok;if(ok)n++});none.hidden=n>0}"
+              "q.addEventListener('input',f);q.addEventListener('keydown',function(ev){if(ev.key==='Escape'){q.value='';f()}})})()")
+
+
 def legal_page(lang):
     r = R(lang)
     path = r.url("legal")
@@ -4652,6 +4749,7 @@ def extend_cmp():
 
 def main():
     extend_cmp()
+    _alog = alerts_log()
     for slug, d in C.COUNTRIES.items():
         for lang in ("fr", "en"):
             write(*country_page(slug, d, lang))
@@ -4680,6 +4778,7 @@ def main():
         for art in AR.ARTICLES:
             write(*article_page(art, lang))
         write(*warrants_page(lang))
+        write(*alerts_page(lang, _alog))
         write(*leaders_page(lang))
         rss_feed(lang)
         ics_feed(lang)

@@ -1,0 +1,277 @@
+{
+ "active": {
+  "iran": {
+   "start": "2026-12-07",
+   "t": [
+    "<b>Pays en guerre, informations partielles.</b> Les États-Unis et Israël ont relancé leurs frappes dans la nuit du 1er au 2 janvier 2027. Donald Trump affirme que le Guide suprême Mojtaba Khamenei a été tué ; la Maison-Blanche ne le confirme pas et l'Iran dément. La situation peut changer d'une heure à l'autre.",
+    "<b>Country at war, incomplete information.</b> The United States and Israel resumed strikes in the night of 1 to 2 January 2027. Donald Trump says Supreme Leader Mojtaba Khamenei was killed; the White House has not confirmed it and Iran denies it. The situation can change from one hour to the next."
+   ]
+  },
+  "israel": {
+   "start": "2026-12-07",
+   "t": [
+    "<b>Pays en guerre.</b> Israël et les États-Unis ont relancé leurs frappes contre l'Iran dans la nuit du 1er au 2 janvier 2027 ; l'Iran riposte par des missiles. La situation peut changer d'une heure à l'autre.",
+    "<b>Country at war.</b> Israel and the United States resumed strikes on Iran in the night of 1 to 2 January 2027; Iran is retaliating with missiles. The situation can change from one hour to the next."
+   ]
+  },
+  "lebanon": {
+   "start": "2026-12-07",
+   "t": [
+    "<b>Situation fragile.</b> Trêve précaire avec Israël, troupes israéliennes au sud et fortes tensions autour du désarmement du Hezbollah.",
+    "<b>Fragile situation.</b> A shaky truce with Israel, Israeli troops in the south and high tension over Hezbollah's disarmament."
+   ]
+  },
+  "iraq": {
+   "start": "2026-12-07",
+   "t": [
+    "<b>Région en guerre.</b> Des frappes et des attaques de drones ont touché le pays après la reprise de la guerre contre l'Iran, le 1er janvier 2027 : la situation peut changer d'une heure à l'autre.",
+    "<b>Region at war.</b> Strikes and drone attacks hit the country after the war on Iran resumed on 1 January 2027: the situation can change from one hour to the next."
+   ]
+  },
+  "ukraine": {
+   "start": "2026-12-07",
+   "t": [
+    "<b>Pays en guerre.</b> Invasion russe à grande échelle depuis le 24 février 2022 et loi martiale : la situation peut changer rapidement.",
+    "<b>Country at war.</b> Full-scale Russian invasion since 24 February 2022 and martial law: the situation can change quickly."
+   ]
+  },
+  "russia": {
+   "start": "2026-12-07",
+   "t": [
+    "<b>Pays en guerre.</b> La Russie mène depuis février 2022 une guerre d'invasion en Ukraine ; les libertés politiques sont fortement restreintes.",
+    "<b>Country at war.</b> Since February 2022 Russia has been waging a war of invasion in Ukraine; political freedoms are tightly restricted."
+   ]
+  },
+  "drc": {
+   "start": "2026-12-07",
+   "t": [
+    "<b>Pays en guerre.</b> Combats dans l'est entre l'armée et le FRN (ex-AFC/M23), projet de référendum constitutionnel : la situation peut changer d'un jour à l'autre.",
+    "<b>Country at war.</b> Fighting in the east between the army and the FRN (formerly AFC/M23), and a planned constitutional referendum: the situation can change from one day to the next."
+   ]
+  },
+  "burkina-faso": {
+   "start": "2026-12-07",
+   "t": [
+    "<b>Régime militaire en conflit.</b> Pouvoir issu d'un coup d'État, partis dissous et insurrection jihadiste sur une grande partie du territoire.",
+    "<b>Military regime in conflict.</b> A government that came to power in a coup, parties dissolved and a jihadist insurgency across much of the country."
+   ]
+  },
+  "senegal": {
+   "start": "2026-12-07",
+   "t": [
+    "<b>Crise institutionnelle.</b> Le président et l'Assemblée s'affrontent ; une dissolution et des législatives anticipées sont possibles à tout moment.",
+    "<b>Institutional crisis.</b> The president and the Assembly are at odds; a dissolution and a snap election are possible at any time."
+   ]
+  },
+  "madagascar": {
+   "start": "2026-12-07",
+   "t": [
+    "<b>Transition militaire.</b> Le pays est dirigé par un militaire depuis octobre 2025 et aucune date électorale n'est officiellement fixée : la commission électorale vise un référendum mi-2027 et une présidentielle fin 2027.",
+    "<b>Military transition.</b> The country has been led by an army officer since October 2025 and no election date has been officially set: the electoral commission is aiming for a referendum in mid-2027 and a presidential election in late 2027."
+   ]
+  },
+  "syria": {
+   "start": "2026-12-08",
+   "t": [
+    "<b>Transition fragile.</b> Pouvoir de transition issu de la chute d'Assad, violences communautaires et présence militaire israélienne dans le sud : la situation peut évoluer rapidement.",
+    "<b>Fragile transition.</b> A transitional government born of Assad's fall, sectarian violence and an Israeli military presence in the south: the situation can change quickly."
+   ]
+  },
+  "palestine": {
+   "start": "2026-12-08",
+   "t": [
+    "<b>Territoires en crise.</b> Cessez-le-feu fragile à Gaza, occupation et violences en Cisjordanie, transition internationale en cours : la situation peut changer d'un jour à l'autre.",
+    "<b>Territories in crisis.</b> A fragile ceasefire in Gaza, occupation and violence in the West Bank, an international transition under way: the situation can change from one day to the next."
+   ]
+  },
+  "sudan": {
+   "start": "2026-12-08",
+   "t": [
+    "<b>Pays en guerre.</b> Guerre entre l'armée et les Forces de soutien rapide depuis 2023 et crise humanitaire majeure.",
+    "<b>Country at war.</b> War between the army and the Rapid Support Forces since 2023, and a major humanitarian crisis."
+   ]
+  },
+  "venezuela": {
+   "start": "2026-12-08",
+   "t": [
+    "<b>Transition incertaine.</b> Présidence par intérim depuis la capture de Nicolás Maduro par les États-Unis, élections sans date : la situation peut évoluer rapidement.",
+    "<b>Uncertain transition.</b> An interim presidency since the US capture of Nicolás Maduro and elections with no date: the situation can change quickly."
+   ]
+  },
+  "mali": {
+   "start": "2026-12-08",
+   "t": [
+    "<b>Régime militaire en conflit.</b> Junte au pouvoir, partis dissous, blocus jihadiste de Bamako et attaques jusque dans la capitale.",
+    "<b>Military regime in conflict.</b> A ruling junta, parties dissolved, a jihadist blockade of Bamako and attacks reaching the capital."
+   ]
+  },
+  "niger": {
+   "start": "2026-12-08",
+   "t": [
+    "<b>Régime militaire en conflit.</b> Junte au pouvoir depuis 2023, partis dissous, mutinerie en 2026 et attaques jihadistes.",
+    "<b>Military regime in conflict.</b> A junta in power since 2023, parties dissolved, a mutiny in 2026 and jihadist attacks."
+   ]
+  },
+  "cuba": {
+   "start": "2026-12-08",
+   "t": [
+    "<b>Cuba frappé par les États-Unis.</b> Après la frappe du 28 décembre 2026 sur le port de La Havane, Cuba a rompu ses relations diplomatiques avec Washington. Donald Trump menace d'aller plus loin : la situation peut changer d'un jour à l'autre.",
+    "<b>Cuba struck by the United States.</b> After the strike of 28 December 2026 on the port of Havana, Cuba cut diplomatic ties with Washington. Donald Trump threatens to go further: the situation can change from one day to the next."
+   ]
+  },
+  "afghanistan": {
+   "start": "2026-12-08",
+   "t": [
+    "<b>Régime non reconnu en conflit.</b> Pouvoir taliban reconnu par la seule Russie, affrontements récurrents à la frontière pakistanaise et crise humanitaire.",
+    "<b>Unrecognised regime in conflict.</b> Taliban rule recognised only by Russia, recurring clashes on the Pakistani border and a humanitarian crisis."
+   ]
+  },
+  "ethiopia": {
+   "start": "2026-12-09",
+   "t": [
+    "<b>Pays en guerre.</b> Reprise des combats au Tigré depuis septembre 2026, intervention de l'Érythrée et insurrections en Amhara et en Oromia : la situation peut changer d'un jour à l'autre.",
+    "<b>Country at war.</b> Fighting resumed in Tigray in September 2026, Eritrea has intervened and there are insurgencies in Amhara and Oromia: the situation can change from one day to the next."
+   ]
+  },
+  "uae": {
+   "start": "2026-12-09",
+   "t": [
+    "<b>Région en guerre.</b> Après la reprise des frappes contre l'Iran, le 1er janvier 2027, des missiles iraniens ont de nouveau visé la région et une personne a été tuée à Dubaï : la situation peut changer d'une heure à l'autre.",
+    "<b>Region at war.</b> After strikes on Iran resumed on 1 January 2027, Iranian missiles again targeted the region and one person was killed in Dubai: the situation can change from one hour to the next."
+   ]
+  },
+  "qatar": {
+   "start": "2026-12-09",
+   "t": [
+    "<b>Région en guerre.</b> Après la reprise des frappes contre l'Iran, le 1er janvier 2027, une attaque de drone a causé des dégâts matériels au Qatar : la situation peut changer d'une heure à l'autre.",
+    "<b>Region at war.</b> After strikes on Iran resumed on 1 January 2027, a drone attack caused material damage in Qatar: the situation can change from one hour to the next."
+   ]
+  },
+  "new-zealand": {
+   "start": "2026-12-09",
+   "t": [
+    "<b>Gouvernement en formation.</b> Parlement sans majorité depuis les élections du 7 novembre 2026 ; un accord de gouvernement ou de nouvelles élections peuvent intervenir à tout moment.",
+    "<b>Government being formed.</b> A hung parliament since the 7 November 2026 election; a governing deal or a new election could come at any time."
+   ]
+  },
+  "yemen": {
+   "start": "2026-12-12",
+   "t": [
+    "<b>Pays en guerre.</b> Guerre entre le gouvernement reconnu et les Houthis, relancée en 2026, et crise humanitaire majeure : la situation peut changer d'un jour à l'autre.",
+    "<b>Country at war.</b> War between the recognised government and the Houthis, reignited in 2026, and a major humanitarian crisis: the situation can change from one day to the next."
+   ]
+  },
+  "kuwait": {
+   "start": "2026-12-12",
+   "t": [
+    "<b>Région en guerre.</b> Après la reprise des frappes contre l'Iran, le 1er janvier 2027, l'armée koweïtienne dit répondre à des menaces de missiles : la situation peut changer d'une heure à l'autre.",
+    "<b>Region at war.</b> After strikes on Iran resumed on 1 January 2027, the Kuwaiti army says it is responding to missile threats: the situation can change from one hour to the next."
+   ]
+  },
+  "bahrain": {
+   "start": "2026-12-12",
+   "t": [
+    "<b>Région en guerre.</b> Après la reprise des frappes contre l'Iran, le 1er janvier 2027, des alertes ont été émises à Bahreïn, qui abrite la Ve flotte américaine : la situation peut changer d'une heure à l'autre.",
+    "<b>Region at war.</b> After strikes on Iran resumed on 1 January 2027, alerts were issued in Bahrain, which hosts the US Fifth Fleet: the situation can change from one hour to the next."
+   ]
+  },
+  "paraguay": {
+   "start": "2026-12-12",
+   "t": [
+    "<b>Crise politique.</b> Le président Santiago Peña a été destitué le 6 novembre 2026 après la faillite de la banque Ueno ; son successeur Pedro Alliana gouverne depuis cette date.",
+    "<b>Political crisis.</b> President Santiago Peña was removed on 6 November 2026 after the Ueno bank collapse; his successor Pedro Alliana has governed since then."
+   ]
+  },
+  "mongolia": {
+   "start": "2026-12-12",
+   "t": [
+    "<b>Présidence par intérim.</b> Le président Khürelsükh a démissionné en novembre 2026 ; le président du Parlement assure l'intérim jusqu'à la présidentielle anticipée du 25 février 2027.",
+    "<b>Acting presidency.</b> President Khürelsükh resigned in November 2026; the speaker of parliament is acting president until the early presidential election on 25 February 2027."
+   ]
+  },
+  "myanmar": {
+   "start": "2026-12-16",
+   "t": [
+    "<b>Pays en guerre.</b> La guerre civile oppose l'armée aux groupes armés ethniques et à la résistance depuis le coup d'État de 2021 ; le pouvoir issu des élections de 2025-2026 n'est pas reconnu par l'opposition ni par l'ASEAN.",
+    "<b>Country at war.</b> Civil war has pitted the army against ethnic armed groups and the resistance since the 2021 coup; the government that emerged from the 2025-2026 elections is recognised neither by the opposition nor by ASEAN."
+   ]
+  },
+  "libya": {
+   "start": "2026-12-16",
+   "t": [
+    "<b>Pays divisé.</b> Deux gouvernements rivaux, à Tripoli et dans l'Est ; les élections prévues le 17 février 2027 dépendent d'un accord qui n'est pas acquis.",
+    "<b>Divided country.</b> Two rival governments, in Tripoli and in the east; the elections planned for 17 February 2027 depend on an agreement that has not been reached."
+   ]
+  },
+  "haiti": {
+   "start": "2026-12-16",
+   "t": [
+    "<b>Transition et violence des gangs.</b> Aucun élu national depuis 2023 et des gangs armés contrôlent la majeure partie de Port-au-Prince : la situation peut changer d'un jour à l'autre.",
+    "<b>Transition and gang violence.</b> No elected national officials since 2023 and armed gangs control most of Port-au-Prince: the situation can change from one day to the next."
+   ]
+  },
+  "cameroon": {
+   "start": "2026-12-16",
+   "t": [
+    "<b>Période électorale.</b> Législatives et municipales le 7 février 2027, dans un climat tendu depuis la présidentielle contestée de 2025 ; conflit armé dans les régions anglophones.",
+    "<b>Election period.</b> Parliamentary and local elections on 7 February 2027, amid tension since the disputed 2025 presidential election; armed conflict in the Anglophone regions."
+   ]
+  },
+  "western-sahara": {
+   "start": "2026-12-16",
+   "t": [
+    "<b>Territoire au statut non réglé.</b> Revendiqué par le Maroc et le Front Polisario ; la mission de l'ONU a pris fin le 31 octobre 2026. Archè présente les positions sans trancher.",
+    "<b>Territory with unresolved status.</b> Claimed by Morocco and the Polisario Front; the UN mission ended on 31 October 2026. Archè presents the positions without taking sides."
+   ]
+  },
+  "kyrgyzstan": {
+   "start": "2026-12-16",
+   "t": [
+    "<b>Présidentielle le 27 janvier 2027.</b> Sadyr Japarov brigue un second mandat face à huit autres candidats ; la campagne est ouverte depuis le 23 décembre.",
+    "<b>Presidential election on 27 January 2027.</b> Sadyr Japarov is seeking a second term against eight other candidates; the campaign opened on 23 December."
+   ]
+  },
+  "jordan": {
+   "start": "2027-01-02",
+   "t": [
+    "<b>Région en guerre.</b> L'armée jordanienne a abattu des missiles iraniens après la reprise des frappes contre l'Iran, le 1er janvier 2027 : la situation peut changer d'une heure à l'autre.",
+    "<b>Region at war.</b> The Jordanian army shot down Iranian missiles after strikes on Iran resumed on 1 January 2027: the situation can change from one hour to the next."
+   ]
+  },
+  "saudi-arabia": {
+   "start": "2027-01-02",
+   "t": [
+    "<b>Région en guerre.</b> Le royaume a intercepté des missiles iraniens après la reprise des frappes contre l'Iran, le 1er janvier 2027, et reste visé par les Houthis : la situation peut changer d'une heure à l'autre.",
+    "<b>Region at war.</b> The kingdom intercepted Iranian missiles after strikes on Iran resumed on 1 January 2027, and is still being targeted by the Houthis: the situation can change from one hour to the next."
+   ]
+  }
+ },
+ "past": [
+  {
+   "k": "dominica",
+   "name": [
+    "Dominique",
+    "Dominica"
+   ],
+   "start": "2026-12-16",
+   "end": "2026-12-20",
+   "t": [
+    "Jour d&#x27;élection. Les Dominiquais votent le 16 décembre 2026 ; cette fiche sera mise à jour avec les résultats.",
+    "Election day. Dominicans vote on 16 December 2026; this profile will be updated with the results."
+   ]
+  },
+  {
+   "k": "indonesia",
+   "name": [
+    "Indonésie",
+    "Indonesia"
+   ],
+   "start": "2026-12-08",
+   "end": "2026-12-20",
+   "t": [
+    "Situation politique tendue. Vice-présidence vacante, élection de son titulaire par le MPR le 11 décembre 2026 et manifestations : la fiche peut vite évoluer.",
+    "Tense political situation. The vice presidency is vacant, the MPR elects a new holder on 11 December 2026, and protests continue: this profile may change quickly."
+   ]
+  }
+ ]
+}

@@ -1016,3 +1016,13 @@ html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){anim
 .gl-find input{width:min(360px,100%);font:inherit;font-size:15px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
 .gl-find input:focus-visible{outline:2px solid var(--goldf);outline-offset:1px}
 .gl-none{font-size:14px;color:var(--mute)}
+.al-n{font-weight:400;color:var(--mute)}
+.al-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:18px}
+.al-c{border-left:3px solid #b3261e}.al-c h3{margin:0 0 6px;font-size:19px}.al-c h3 a{color:inherit;text-decoration:none}.al-c h3 a:hover{text-decoration:underline}
+.al-c p{margin:0;font-size:15px;line-height:1.5}.al-c b{color:#b3261e}.al-c .al-d{margin-top:10px;font-size:13px;color:var(--mute)}
+.al-p{border-left-color:var(--line)}.al-p b{color:inherit}
+.al-find{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:6px}
+.al-find input{width:min(360px,100%);font:inherit;font-size:16px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
+.al-none{font-size:14px;color:var(--mute)}
+[data-theme=dark] .al-c b{color:#ff9a8f}[data-theme=dark] .al-p b{color:inherit}
+.alert .ad a{color:inherit}

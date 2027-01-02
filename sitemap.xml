@@ -29,6 +29,13 @@
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
+    <loc>https://archepedia.eu/alerts/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/alertes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/alerts/"/>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
     <loc>https://archepedia.eu/algeria/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/algerie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/algeria/"/>
@@ -657,6 +664,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/albania/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/albania/"/>
     <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://archepedia.eu/fr/alertes/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://archepedia.eu/fr/alertes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archepedia.eu/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archepedia.eu/alerts/"/>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://archepedia.eu/fr/algerie/</loc>
