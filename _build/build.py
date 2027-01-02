@@ -3146,7 +3146,7 @@ def warrants_page(lang):
 
 # ---------------------------------------------------------------------------
 C.SLUGS.setdefault("legal", ("mentions-legales", "legal-notice"))
-LEGAL_DATE = ("8 décembre 2026", "8 December 2026")
+LEGAL_DATE = ("2 janvier 2027", "2 January 2027")
 MAIL_A = '<a href="mailto:contact@archepedia.eu">contact@archepedia.eu</a>'
 
 
@@ -3193,14 +3193,18 @@ def legal_sections():
         ("faits", ("Faits, données et sources", "Facts, data and sources"), [
             ("Nova Corporate ne revendique aucun droit sur les faits eux-mêmes ni sur les données publiques réutilisées : résultats électoraux officiels, données ouvertes de l'Assemblée nationale et du Sénat (Licence Ouverte d'Etalab), textes officiels et autres sources. Les sources sont citées en bas de chaque section.",
              "Nova Corporate claims no rights over the facts themselves or the public data it reuses: official election results, open data from the French National Assembly and Senate (Etalab Open Licence), official texts and other sources. Sources are cited at the end of each section."),
-            ("Les portraits proviennent de Wikimedia Commons et sont utilisés selon leurs licences libres ; ils restent la propriété de leurs auteurs, crédités sous chaque photo. Le fond des cartes vient de Natural Earth (domaine public).",
-             "Portraits come from Wikimedia Commons and are used under their free licences; they remain the property of their authors, credited under each photo. The base maps come from Natural Earth (public domain)."),
+            ("Les photographies (portraits et vues des villes) proviennent de Wikimedia Commons et sont utilisées selon leurs licences libres ou de réutilisation ; elles restent la propriété de leurs auteurs, crédités sous chaque photo avec leur licence. Le fond des cartes et du globe vient de Natural Earth (domaine public).",
+             "Photographs (portraits and city views) come from Wikimedia Commons and are used under their free or reuse licences; they remain the property of their authors, credited under each photo with its licence. The base maps and the globe come from Natural Earth (public domain)."),
+            (f"Les contours des villes utilisés pour comparer leurs superficies proviennent d'OpenStreetMap, © les contributeurs d'OpenStreetMap, sous licence ODbL ({_ext('https://www.openstreetmap.org/copyright', 'openstreetmap.org/copyright')}). Certaines données chiffrées des villes (superficie, population) viennent de Wikidata, publiée sous licence CC0.",
+             f"The city outlines used to compare their areas come from OpenStreetMap, © OpenStreetMap contributors, under the ODbL licence ({_ext('https://www.openstreetmap.org/copyright', 'openstreetmap.org/copyright')}). Some city figures (area, population) come from Wikidata, published under the CC0 licence."),
         ]),
         ("neutralite", ("Neutralité et exactitude", "Neutrality and accuracy"), [
             ("Archè a un but uniquement informatif. Il ne soutient aucun parti, aucun candidat ni aucune position, et ne publie pas de sondages. Les fiches sont datées et sourcées, mais la vie politique évolue vite : malgré le soin apporté, une information peut être incomplète ou dépassée. Elle ne remplace pas les sources officielles.",
              "Archè is for information only. It supports no party, candidate or position, and does not publish opinion polls. Profiles are dated and sourced, but politics moves fast: despite our care, some information may be incomplete or out of date. It does not replace official sources."),
             ("Les cartes et classements (familles de régimes, orientation politique, indices) sont indicatifs ; ceux qui viennent d'organismes extérieurs, comme l'indice de démocratie, restent l'évaluation de ces organismes.",
              "Maps and groupings (families of government, political leaning, indices) are indicative; those taken from outside bodies, such as the Democracy Index, remain those bodies' assessments."),
+            ("Les alertes (niveau orange, situation préoccupante ; niveau rouge, situation critique) signalent seulement qu'une fiche peut être rapidement dépassée. Elles ne portent aucun jugement sur un pays ou son régime et ne constituent pas un conseil aux voyageurs : avant un déplacement, consultez les conseils officiels de votre pays.",
+             "Alerts (orange, concerning situation; red, critical situation) only indicate that a profile may quickly be overtaken by events. They pass no judgement on a country or its government and are not travel advice: before travelling, check your own government's official advice."),
         ]),
         ("propositions", ("Propositions de modification", "Suggested edits"), [
             ("Chaque section des fiches comporte un bouton « Proposer une modification ». Les propositions sont relues par Nova Corporate, qui reste seule juge de leur publication ; rien n'est publié automatiquement. En envoyant une proposition, vous acceptez que Nova Corporate s'en inspire librement pour corriger ou compléter le site, sans contrepartie.",
@@ -3219,8 +3223,8 @@ def legal_sections():
              f"Under the General Data Protection Regulation (EU) 2016/679 and the French Data Protection Act, you have the right to access, correct, erase and port your data, and to object to or restrict its processing. Write to {MAIL_A}. You can also complain to the CNIL, the French data protection authority ({_ext('https://www.cnil.fr', 'cnil.fr')})."),
         ]),
         ("cookies", ("Cookies et stockage local", "Cookies and local storage"), [
-            ("Archè ne dépose aucun cookie. Il enregistre seulement, dans le stockage local de votre navigateur, la langue que vous avez choisie (français ou anglais). Cette préférence ne quitte jamais votre appareil.",
-             "Archè sets no cookies. It only stores, in your browser's local storage, the language you chose (French or English). This preference never leaves your device."),
+            ("Archè ne dépose aucun cookie. Il enregistre seulement, dans le stockage local de votre navigateur, deux préférences : la langue que vous avez choisie (français ou anglais) et l'affichage clair ou sombre, si vous l'avez changé. Ces préférences ne quittent jamais votre appareil ; vous pouvez les effacer à tout moment depuis les réglages de votre navigateur.",
+             "Archè sets no cookies. It only stores two preferences in your browser's local storage: the language you chose (French or English) and light or dark display, if you changed it. These preferences never leave your device; you can clear them at any time in your browser settings."),
         ]),
         ("liens", ("Liens et responsabilité", "Links and liability"), [
             ("Archè renvoie vers de nombreux sites extérieurs (sources officielles, presse, encyclopédies). Nova Corporate n'a aucun contrôle sur ces sites et n'est pas responsable de leur contenu.",
