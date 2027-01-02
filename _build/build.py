@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "108"
+V = "109"
 
 
 def norm(t):
@@ -4282,51 +4282,95 @@ def alerts_log():
 
 
 def alerts_page(lang, log):
+    import datetime as _dt
     r = R(lang)
     path, alt = r.url("alerts"), r.other("alerts")
-    title = r.t(("Alertes en cours et passées : pays en guerre ou en crise · Archè", "Current and past alerts: countries at war or in crisis · Archè"))
-    desc = r.t(("Les pays et territoires signalés par un avertissement rouge sur Archè : guerres, crises, coups d'État, élections. Les alertes en cours et celles qui ont été levées, avec leurs dates.",
-                "The countries and territories flagged with a red warning on Archè: wars, crises, coups, elections. Current alerts and those that have been lifted, with their dates."))
+    title = r.t(("Alertes : le fil des pays en guerre ou en crise · Archè", "Alerts: the feed of countries at war or in crisis · Archè"))
+    desc = r.t(("Le fil daté des avertissements d'Archè : guerres, crises, coups d'État, élections. Les alertes en cours et celles qui ont été levées, jour par jour.",
+                "Archè's dated feed of warnings: wars, crises, coups, elections. Current alerts and those that have been lifted, day by day."))
     home = "/fr/" if lang == "fr" else "/"
-    def nm(k):
+    DFR = ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"]
+    DEN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+    def day(iso):
+        wd = _dt.date.fromisoformat(iso).weekday()
+        a, b = _iso_label(iso)
+        return r.t((f"{DFR[wd]} {a}", f"{DEN[wd]} {b}"))
+    def nm(k, fb=None):
         d = C.FRANCE if k == "france" else C.COUNTRIES.get(k)
-        return r.t(d["name"]) if d else k
-    def both(k):
+        return r.t(d["name"]) if d else r.t(tuple(fb or (k, k)))
+    def both(k, fb=None):
         d = C.FRANCE if k == "france" else C.COUNTRIES.get(k)
-        return " ".join([d["name"][0], d["name"][1], C.SEARCH_ALIASES.get(k, "")]) if d else k
-    cur = sorted(C.ALERTS.items(), key=lambda kv: norm(nm(kv[0])))
-    cur.sort(key=lambda kv: _vdate(kv[1]["d"][0]), reverse=True)
-    def ccard(k, al):
+        nmv = d["name"] if d else (fb or (k, k))
+        return " ".join([nmv[0], nmv[1], C.SEARCH_ALIASES.get(k, "")])
+    def split(t):
+        m = _re.match(r"\s*<b>(.*?)</b>\s*(.*)", t, flags=_re.S)
+        if m:
+            return m.group(1).rstrip(" ."), m.group(2)
+        m = _re.match(r"(.{3,80}?)\.\s+(.*)", html.unescape(t), flags=_re.S)
+        return (e(m.group(1)), e(m.group(2))) if m else ("", t)
+    items = []
+    for k, al in C.ALERTS.items():
         st = log["active"].get(k, {}).get("start")
-        since = f'{r.t(("Signalée sur Archè depuis le ", "Flagged on Archè since "))}{r.t(_iso_label(st))} · ' if st else ""
-        return (f'<article class="card al-c" data-q="{e(norm(both(k)))}"><h3><a href="{r.url(k)}">{e(nm(k))}</a></h3>'
-                f'<p>{r.t(al["t"])}</p><p class="al-d">{since}{r.t(("vérifiée le ", "checked on "))}{r.t(al["d"])}</p></article>')
-    def pcard(x):
+        items.append({"date": _vdate(al["d"][0]), "k": k, "live": True, "t": r.t(al["t"]), "st": st})
+    for x in log["past"]:
+        items.append({"date": x["end"], "k": x["k"], "live": False, "t": r.t(tuple(x["t"])), "st": x["start"], "name": x["name"]})
+    items.sort(key=lambda x: (x["date"], not x["live"], norm(nm(x["k"], x.get("name")))), reverse=False)
+    items.sort(key=lambda x: x["date"], reverse=True)
+    feed, last = [], None
+    for x in items:
+        if x["date"] != last:
+            if last is not None:
+                feed.append("</ol></section>")
+            feed.append(f'<section class="al-day"><h2 class="al-dh"><time datetime="{x["date"]}">{day(x["date"])}</time></h2><ol class="al-feed">')
+            last = x["date"]
         k = x["k"]
-        h3 = f'<a href="{r.url(k)}">{e(r.t(tuple(x["name"])))}</a>' if (k in C.COUNTRIES or k == "france") else e(r.t(tuple(x["name"])))
-        return (f'<article class="card al-c al-p"><h3>{h3}</h3><p>{r.t(tuple(x["t"]))}</p>'
-                f'<p class="al-d">{r.t(("Du ", "From "))}{r.t(_iso_label(x["start"]))}{r.t((" au ", " to "))}{r.t(_iso_label(x["end"]))}</p></article>')
-    n = len(cur)
-    past = log["past"]
+        h, body = split(x["t"])
+        link = (k in C.COUNTRIES or k == "france")
+        cn = f'<a href="{r.url(k)}">{e(nm(k, x.get("name")))}</a>' if link else e(nm(k, x.get("name")))
+        if x["live"]:
+            tag = f'<span class="al-tag">{r.t(("En cours", "Current"))}</span>'
+            meta = f'{r.t(("Signalée sur Archè depuis le ", "Flagged on Archè since "))}{r.t(_iso_label(x["st"]))}' if x["st"] else ""
+        else:
+            tag = f'<span class="al-tag off">{r.t(("Levée", "Lifted"))}</span>'
+            meta = f'{r.t(("Alerte du ", "Alert from "))}{r.t(_iso_label(x["st"]))}{r.t((" au ", " to "))}{r.t(_iso_label(x["date"]))}'
+        feed.append(f'<li class="al-it{"" if x["live"] else " off"}" data-q="{e(norm(both(k, x.get("name"))))}" data-s="{"on" if x["live"] else "off"}">'
+                    f'<p class="al-top">{tag}<b class="al-cn">{cn}</b></p>'
+                    + (f'<h3>{h}</h3>' if h else "") + f'<p>{body}</p>' + (f'<p class="al-d">{meta}</p>' if meta else "") + "</li>")
+    if last is not None:
+        feed.append("</ol></section>")
+    def lead(k):
+        m = _re.match(r"\s*<b>(.*?)</b>", C.ALERTS[k]["t"][0])
+        return m.group(1) if m else ""
+    tiers = [(("Pays en guerre", "Countries at war"), lambda l: l.startswith("Pays en guerre"), "war"),
+             (("Conflits armés", "Armed conflicts"), lambda l: "en conflit" in l, "cf"),
+             (("Touchés par une guerre voisine", "Hit by a nearby war"), lambda l: l.startswith("Région en guerre"), "rg")]
+    rows = []
+    for lab, test, cls in tiers:
+        ks = sorted((k for k in C.ALERTS if test(lead(k))), key=lambda k: norm(nm(k)))
+        if ks:
+            chips = "".join(f'<a href="{r.url(k)}">{e(nm(k))}</a>' for k in ks)
+            rows.append(f'<div class="dz-row {cls}"><h3>{r.t(lab)} <span>{len(ks)}</span></h3><div class="dz-chips">{chips}</div></div>')
+    danger = (f'<section class="dz" aria-labelledby="dz-t"><div class="wrap"><p class="dz-k" id="dz-t"><span aria-hidden="true">⚠️</span> {r.t(("Zones les plus dangereuses", "Most dangerous areas"))}</p>'
+              + "".join(rows)
+              + f'<p class="dz-n">{r.t(("Classement tiré de l’intitulé de chaque alerte : « Pays en guerre », « en conflit » ou « Région en guerre ». Ce n’est pas un conseil aux voyageurs : pour voyager, consultez les conseils officiels de votre pays.", "Grouping taken from the heading of each alert: country at war, in conflict, or region at war. This is not travel advice: before travelling, check your own government’s official advice."))}</p></div></section>') if rows else ""
+    n_on = sum(1 for x in items if x["live"])
+    n_off = len(items) - n_on
     o = [head(r, title, desc, path, alt), header(r, "", alt, r.t(("Alertes", "Alerts")))]
     o.append(f"""<div class="band" id="top">
   <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / {r.t(("Alertes", "Alerts"))}</p>
     <h1 class="t">{r.t(("Alertes", "Alerts"))}</h1>
-    <p class="lead">{r.t(("Quand un pays est en guerre, en crise ou vit un moment qui peut tout changer, sa fiche porte un avertissement rouge : les informations peuvent y être dépassées d'une heure à l'autre. Voici les alertes en cours et celles qui ont été levées.", "When a country is at war, in crisis or going through a moment that could change everything, its profile carries a red warning: the information may be overtaken from one hour to the next. Here are the current alerts and those that have been lifted."))}</p>
+    <p class="lead">{r.t(("Quand un pays est en guerre, en crise ou vit un moment qui peut tout changer, sa fiche porte un avertissement rouge. Voici le fil de ces alertes, jour par jour : celles en cours, à la date de leur dernière mise à jour, et celles qui ont été levées.", "When a country is at war, in crisis or going through a moment that could change everything, its profile carries a red warning. Here is the feed of those alerts, day by day: current ones, on the date of their latest update, and those that have been lifted."))}</p>
   </div>
 </div>
-<nav class="secnav" aria-label="{r.t(("Sections de la page", "Sections of this page"))}"><div class="wrap"><a href="#en-cours">{r.t(("En cours", "Current"))} · {n}</a><a href="#passees">{r.t(("Passées", "Past"))} · {len(past)}</a></div></nav>
+{danger}
 <main>
-<section class="s" id="en-cours"><div class="wrap">
-  <h2 class="t">{r.t(("Alertes en cours", "Current alerts"))} <span class="al-n">{n}</span></h2>
-  <div class="al-find"><label class="vh" for="alq">{r.t(("Rechercher un pays", "Search for a country"))}</label><input id="alq" type="search" autocomplete="off" placeholder="{r.t(("Rechercher un pays", "Search for a country"))}"><span class="al-none" hidden>{r.t(("Aucune alerte en cours pour ce pays.", "No current alert for this country."))}</span></div>
-  <div class="al-list">{"".join(ccard(k, al) for k, al in cur)}</div>
-</div></section>
-<section class="s" id="passees"><div class="wrap">
-  <h2 class="t">{r.t(("Alertes passées", "Past alerts"))} <span class="al-n">{len(past)}</span></h2>
-  <p class="intro full">{r.t(("Les avertissements levés, avec leur période et leur dernier texte. Le suivi commence le 7 décembre 2026.", "Warnings that have been lifted, with their period and their last wording. Tracking starts on 7 December 2026."))}</p>
-  <div class="al-list">{"".join(pcard(x) for x in past) or "<p>" + r.t(("Aucune alerte levée pour l'instant.", "No alert lifted yet.")) + "</p>"}</div>
+<section class="s"><div class="wrap al-wrap">
+  <div class="al-find"><label class="vh" for="alq">{r.t(("Rechercher un pays", "Search for a country"))}</label><input id="alq" type="search" autocomplete="off" placeholder="{r.t(("Rechercher un pays", "Search for a country"))}">
+  <div class="al-fl" role="group" aria-label="{r.t(("Filtrer les alertes", "Filter alerts"))}"><button type="button" data-f="" aria-pressed="true">{r.t(("Toutes", "All"))} · {len(items)}</button><button type="button" data-f="on" aria-pressed="false">{r.t(("En cours", "Current"))} · {n_on}</button><button type="button" data-f="off" aria-pressed="false">{r.t(("Levées", "Lifted"))} · {n_off}</button></div></div>
+  <p class="al-none" hidden>{r.t(("Aucune alerte ne correspond.", "No alert matches."))}</p>
+  {"".join(feed)}
+  <p class="al-note">{r.t(("Le suivi des alertes commence le 7 décembre 2026 : une situation plus ancienne, comme la guerre en Ukraine, apparaît à partir de cette date.", "Alert tracking starts on 7 December 2026: an older situation, such as the war in Ukraine, appears from that date."))}</p>
 </div></section>
 </main>
 """)
@@ -4335,9 +4379,11 @@ def alerts_page(lang, log):
     return path, "".join(o)
 
 
-AL_FIND_JS = ("(function(){var q=document.getElementById('alq');if(!q)return;var cs=[].slice.call(document.querySelectorAll('#en-cours .al-c')),none=document.querySelector('.al-none');"
+AL_FIND_JS = ("(function(){var q=document.getElementById('alq');if(!q)return;var its=[].slice.call(document.querySelectorAll('.al-it')),days=[].slice.call(document.querySelectorAll('.al-day')),bs=[].slice.call(document.querySelectorAll('[data-f]')),none=document.querySelector('.al-none'),fl='';"
               "function nz(v){return v.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().trim()}"
-              "function f(){var v=nz(q.value),n=0;cs.forEach(function(c){var ok=!v||c.dataset.q.indexOf(v)>=0;c.hidden=!ok;if(ok)n++});none.hidden=n>0}"
+              "function f(){var v=nz(q.value),n=0;its.forEach(function(c){var ok=(!v||c.dataset.q.indexOf(v)>=0)&&(!fl||c.dataset.s===fl);c.hidden=!ok;if(ok)n++});"
+              "days.forEach(function(d){d.hidden=!d.querySelector('.al-it:not([hidden])')});none.hidden=n>0}"
+              "bs.forEach(function(b){b.addEventListener('click',function(){fl=b.dataset.f;bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});f()})});"
               "q.addEventListener('input',f);q.addEventListener('keydown',function(ev){if(ev.key==='Escape'){q.value='';f()}})})()")
 
 
