@@ -1079,3 +1079,6 @@ html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){anim
 @keyframes dz-bat{0%,100%{transform:scale(1)}15%{transform:scale(1.28)}30%{transform:scale(1)}45%{transform:scale(1.18)}60%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){.dz-k span{animation:none}}
 .dz-row.rg .dz-chips a:hover,.dz-row.rg .dz-chips a:focus-visible{background:#fff;color:#8a1c14;border-color:#fff}
+.crit{display:inline-block;animation:crit 1.6s ease-in-out infinite;transform-origin:50% 80%}
+@keyframes crit{0%,55%,100%{transform:none}5%{transform:scale(1.2) rotate(-12deg)}10%{transform:scale(1.2) rotate(12deg)}15%{transform:scale(1.2) rotate(-9deg)}20%{transform:scale(1.15) rotate(6deg)}25%{transform:scale(1.05) rotate(-3deg)}30%{transform:none}}
+@media (prefers-reduced-motion:reduce){.crit{animation:none}}
