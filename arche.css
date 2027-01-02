@@ -1082,3 +1082,6 @@ html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){anim
 .crit{display:inline-block;animation:crit 1.6s ease-in-out infinite;transform-origin:50% 80%}
 @keyframes crit{0%,55%,100%{transform:none}5%{transform:scale(1.2) rotate(-12deg)}10%{transform:scale(1.2) rotate(12deg)}15%{transform:scale(1.2) rotate(-9deg)}20%{transform:scale(1.15) rotate(6deg)}25%{transform:scale(1.05) rotate(-3deg)}30%{transform:none}}
 @media (prefers-reduced-motion:reduce){.crit{animation:none}}
+@keyframes alarme{0%,100%{transform:scale(1);filter:drop-shadow(0 0 0 rgba(255,59,48,0))}45%{transform:scale(1.18);filter:drop-shadow(0 0 7px rgba(255,59,48,.95))}70%{transform:scale(1);filter:drop-shadow(0 0 0 rgba(255,59,48,0))}}
+.crit,.dz-k span{display:inline-block;transform-origin:50% 55%;animation:alarme 1.1s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.crit,.dz-k span{animation:none}}
