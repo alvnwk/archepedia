@@ -1078,3 +1078,4 @@ html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){anim
 .dz-k span{display:inline-block;animation:dz-bat 1.2s ease-in-out infinite;transform-origin:50% 60%}
 @keyframes dz-bat{0%,100%{transform:scale(1)}15%{transform:scale(1.28)}30%{transform:scale(1)}45%{transform:scale(1.18)}60%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){.dz-k span{animation:none}}
+.dz-row.rg .dz-chips a:hover,.dz-row.rg .dz-chips a:focus-visible{background:#fff;color:#8a1c14;border-color:#fff}
