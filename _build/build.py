@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "109"
+V = "110"
 
 
 def norm(t):
@@ -556,7 +556,7 @@ def country_page(slug, d, lang):
     o.append(f'<p class="notice" role="note">{ui(r, "notice", d=date)}{upd_link(r, slug)}</p>\n\n')
     if slug in C.ALERTS:
         al = C.ALERTS[slug]
-        o.append(f'<p class="alert" role="note"><span aria-hidden="true">⚠️</span> {r.t(al["t"])} <span class="ad">{r.t(("Avertissement vérifié le ", "Warning checked on "))}{r.t(al["d"])}. <a href="{r.url("alerts")}">{r.t(("Toutes les alertes", "All alerts"))}</a></span></p>\n\n')
+        o.append(f'<p class="alert{" orange" if alert_level(slug) == "orange" else ""}" role="note"><span aria-hidden="true">⚠️</span> {r.t(al["t"])} <span class="ad">{r.t(("Avertissement vérifié le ", "Warning checked on "))}{r.t(al["d"])}. <a href="{r.url("alerts")}">{r.t(("Toutes les alertes", "All alerts"))}</a></span></p>\n\n')
     o.append(header(r, name, alt, name))
     flag = "".join(f'<span style="background:{c}"></span>' for c in d["flag"])
     facts = "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}<small>{e(r.t(s))}</small></dd></div>" for k, v, s in d["facts"])
@@ -4256,6 +4256,16 @@ _MFR = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août
 _MEN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
 
+def alert_lead(k):
+    m = _re.match(r"\s*<b>(.*?)</b>", C.ALERTS[k]["t"][0]) if k in C.ALERTS else None
+    return m.group(1) if m else ""
+
+
+def alert_level(k):
+    """Niveau du bandeau de la fiche, fixé dans C.ALERTS ("lv") : rouge (situation critique) ou orange (préoccupante)."""
+    return C.ALERTS.get(k, {}).get("lv", "red")
+
+
 def _iso_label(iso):
     y, m, d = (int(x) for x in iso.split("-"))
     return (f"{'1er' if d == 1 else d} {_MFR[m - 1]} {y}", f"{d} {_MEN[m - 1]} {y}")
@@ -4324,16 +4334,17 @@ def alerts_page(lang, log):
             feed.append(f'<section class="al-day"><h2 class="al-dh"><time datetime="{x["date"]}">{day(x["date"])}</time></h2><ol class="al-feed">')
             last = x["date"]
         k = x["k"]
+        lv = alert_level(k) if x["live"] else ""
         h, body = split(x["t"])
         link = (k in C.COUNTRIES or k == "france")
         cn = f'<a href="{r.url(k)}">{e(nm(k, x.get("name")))}</a>' if link else e(nm(k, x.get("name")))
         if x["live"]:
-            tag = f'<span class="al-tag">{r.t(("En cours", "Current"))}</span>'
+            tag = f'<span class="al-tag {lv}">{r.t(("Critique", "Critical") if lv == "red" else ("Préoccupante", "Concerning"))}</span>'
             meta = f'{r.t(("Signalée sur Archè depuis le ", "Flagged on Archè since "))}{r.t(_iso_label(x["st"]))}' if x["st"] else ""
         else:
             tag = f'<span class="al-tag off">{r.t(("Levée", "Lifted"))}</span>'
             meta = f'{r.t(("Alerte du ", "Alert from "))}{r.t(_iso_label(x["st"]))}{r.t((" au ", " to "))}{r.t(_iso_label(x["date"]))}'
-        feed.append(f'<li class="al-it{"" if x["live"] else " off"}" data-q="{e(norm(both(k, x.get("name"))))}" data-s="{"on" if x["live"] else "off"}">'
+        feed.append(f'<li class="al-it{" " + lv if lv else " off"}" data-q="{e(norm(both(k, x.get("name"))))}" data-s="{"on" if x["live"] else "off"}">'
                     f'<p class="al-top">{tag}<b class="al-cn">{cn}</b></p>'
                     + (f'<h3>{h}</h3>' if h else "") + f'<p>{body}</p>' + (f'<p class="al-d">{meta}</p>' if meta else "") + "</li>")
     if last is not None:
@@ -4346,13 +4357,21 @@ def alerts_page(lang, log):
              (("Touchés par une guerre voisine", "Hit by a nearby war"), lambda l: l.startswith("Région en guerre"), "rg")]
     rows = []
     for lab, test, cls in tiers:
-        ks = sorted((k for k in C.ALERTS if test(lead(k))), key=lambda k: norm(nm(k)))
+        ks = sorted((k for k in C.ALERTS if alert_level(k) == "red" and test(lead(k))), key=lambda k: norm(nm(k)))
         if ks:
             chips = "".join(f'<a href="{r.url(k)}">{e(nm(k))}</a>' for k in ks)
             rows.append(f'<div class="dz-row {cls}"><h3>{r.t(lab)} <span>{len(ks)}</span></h3><div class="dz-chips">{chips}</div></div>')
     danger = (f'<section class="dz" aria-labelledby="dz-t"><div class="wrap"><p class="dz-k" id="dz-t"><span aria-hidden="true">⚠️</span> {r.t(("Zones les plus dangereuses", "Most dangerous areas"))}</p>'
               + "".join(rows)
               + f'<p class="dz-n">{r.t(("Classement tiré de l’intitulé de chaque alerte : « Pays en guerre », « en conflit » ou « Région en guerre ». Ce n’est pas un conseil aux voyageurs : pour voyager, consultez les conseils officiels de votre pays.", "Grouping taken from the heading of each alert: country at war, in conflict, or region at war. This is not travel advice: before travelling, check your own government’s official advice."))}</p></div></section>') if rows else ""
+    n_red = sum(1 for k in C.ALERTS if alert_level(k) == "red")
+    n_or = len(C.ALERTS) - n_red
+    legend = (f'<section class="lv"><div class="wrap"><p class="lv-h">{r.t(("Deux niveaux d’alerte", "Two alert levels"))}</p><div class="lv-g">'
+              f'<div class="lv-i orange"><span class="lv-dot" aria-hidden="true"></span><div><b>{r.t(("Orange : situation préoccupante", "Orange: concerning situation"))}</b> <span class="lv-n">{n_or}</span>'
+              f'<p>{r.t(("Crise politique ou institutionnelle, transition, élection sous tension, pays divisé : la situation peut évoluer vite, la fiche aussi.", "Political or institutional crisis, transition, tense election, divided country: the situation can change quickly, and so can the profile."))}</p></div></div>'
+              f'<div class="lv-i red"><span class="lv-dot" aria-hidden="true"></span><div><b>{r.t(("Rouge : situation critique", "Red: critical situation"))}</b> <span class="lv-n">{n_red}</span>'
+              f'<p>{r.t(("Guerre ou conflit armé, dans le pays ou à ses portes : les informations peuvent être dépassées d’une heure à l’autre.", "War or armed conflict, in the country or on its doorstep: the information may be overtaken from one hour to the next."))}</p></div></div>'
+              f'</div></div></section>')
     n_on = sum(1 for x in items if x["live"])
     n_off = len(items) - n_on
     o = [head(r, title, desc, path, alt), header(r, "", alt, r.t(("Alertes", "Alerts")))]
@@ -4360,9 +4379,10 @@ def alerts_page(lang, log):
   <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / {r.t(("Alertes", "Alerts"))}</p>
     <h1 class="t">{r.t(("Alertes", "Alerts"))}</h1>
-    <p class="lead">{r.t(("Quand un pays est en guerre, en crise ou vit un moment qui peut tout changer, sa fiche porte un avertissement rouge. Voici le fil de ces alertes, jour par jour : celles en cours, à la date de leur dernière mise à jour, et celles qui ont été levées.", "When a country is at war, in crisis or going through a moment that could change everything, its profile carries a red warning. Here is the feed of those alerts, day by day: current ones, on the date of their latest update, and those that have been lifted."))}</p>
+    <p class="lead">{r.t(("Quand un pays est en guerre, en crise ou vit un moment qui peut tout changer, sa fiche porte un avertissement, orange ou rouge selon la gravité. Voici le fil de ces alertes, jour par jour : celles en cours, à la date de leur dernière mise à jour, et celles qui ont été levées.", "When a country is at war, in crisis or going through a moment that could change everything, its profile carries a warning, orange or red depending on how serious it is. Here is the feed of those alerts, day by day: current ones, on the date of their latest update, and those that have been lifted."))}</p>
   </div>
 </div>
+{legend}
 {danger}
 <main>
 <section class="s"><div class="wrap al-wrap">
