@@ -1075,3 +1075,6 @@ html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){anim
 .al-tag.orange{background:#fff4e5;color:#b45f00}
 [data-theme=dark] .al-tag.orange{background:#33230f;color:#ffb257}
 .al-upd{margin:14px 0 0;display:inline-block;font-size:14px;font-weight:600;color:#f3efe6;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px 14px;border-radius:999px}
+.dz-k span{display:inline-block;animation:dz-bat 1.2s ease-in-out infinite;transform-origin:50% 60%}
+@keyframes dz-bat{0%,100%{transform:scale(1)}15%{transform:scale(1.28)}30%{transform:scale(1)}45%{transform:scale(1.18)}60%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.dz-k span{animation:none}}
