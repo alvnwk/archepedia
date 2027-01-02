@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "117"
+V = "118"
 
 
 def norm(t):
@@ -148,6 +148,7 @@ def head(r, title, desc, path, alt_path, og=None, ld=None):
 <link rel="alternate" hreflang="x-default" href="{SITE}{en}">
 <link rel="alternate" type="application/rss+xml" title="{"Archè · actualités" if r.lang == "fr" else "Archè · news"}" href="{"/fr/rss.xml" if r.lang == "fr" else "/rss.xml"}">
 <script src="/js/lang.js?v={V}"></script>
+<script src="/js/stats.js?v={V}" defer></script>
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{SITE}/img/og/{og}">
@@ -487,7 +488,7 @@ def about_page(slug, lang):
     <h1 class="t">{e(name)}</h1>
     <p class="lead">{e(r.t(a['lead']))}</p>
     <dl class="facts">{facts}</dl>
-    <div class="tools"><a class="btn w" href="{r.url(slug)}">{r.t(('La fiche : fonctionnement et membres', 'The profile: how it works and who sits'))}</a>{upd_btn(r, slug + "-about")}<button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
+    <div class="tools"><a class="btn w" href="{r.url(slug)}">{r.t(('La fiche : fonctionnement et membres', 'The profile: how it works and who sits'))}</a>{upd_btn(r, slug + "-about")}<button class="btn" type="button" data-print data-goatcounter-click="imprimer">{ui(r, 'print')}</button></div>
     <p class="print-note">{ui(r, 'print_note', u=path, d=date)}</p>
   </div>
 </div>
@@ -556,7 +557,7 @@ def country_page(slug, d, lang):
     o.append(f'<p class="notice" role="note">{ui(r, "notice", d=date)}{upd_link(r, slug)}</p>\n\n')
     if slug in C.ALERTS:
         al = C.ALERTS[slug]
-        o.append(f'<p class="alert{" orange" if alert_level(slug) == "orange" else ""}" role="note"><span aria-hidden="true">{alert_emoji(slug)}</span> {r.t(al["t"])} <span class="ad">{r.t(("Avertissement vérifié le ", "Warning checked on "))}{r.t(al["d"])}. <a href="{r.url("alerts")}">{r.t(("Toutes les alertes", "All alerts"))}</a></span></p>\n\n')
+        o.append(f'<p class="alert{" orange" if alert_level(slug) == "orange" else ""}" role="note"><span aria-hidden="true">{alert_emoji(slug)}</span> {r.t(al["t"])} <span class="ad">{r.t(("Avertissement vérifié le ", "Warning checked on "))}{r.t(al["d"])}. <a href="{r.url("alerts")}" data-goatcounter-click="bandeau-toutes-les-alertes">{r.t(("Toutes les alertes", "All alerts"))}</a></span></p>\n\n')
     o.append(header(r, name, alt, name))
     flag = "".join(f'<span style="background:{c}"></span>' for c in d["flag"])
     facts = "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}<small>{e(r.t(s))}</small></dd></div>" for k, v, s in d["facts"])
@@ -575,7 +576,7 @@ def country_page(slug, d, lang):
         return e(r.t(SL[key])) if key in SL and d.get("own_titles") else ui(r, uik)
     nav = "".join(f'<a href="#{k}">{e(r.t(v))}</a>' for k, v in secs)
     extra_tools = ""
-    cmp_btn = f'<a class="btn" href="{r.url("compare")}">{ui(r, "compare")}</a>' if slug in C.CMP or slug == "france" else ""
+    cmp_btn = f'<a class="btn" href="{r.url("compare")}" data-goatcounter-click="fiche-comparer">{ui(r, "compare")}</a>' if slug in C.CMP or slug == "france" else ""
     if d.get("interactive"):
         extra_tools = f'<a class="btn" href="#trouver">{r.t(("Trouver mes élus", "Find my representatives"))}</a><a class="btn" href="#grands-votes">{r.t(("Les grands votes", "Key votes"))}</a>'
     about_btn = f'<a class="btn w" href="{about_url(r, slug)}">{r.t(ABOUT_LABEL)}</a>' if slug in C.ABOUT else ""
@@ -589,7 +590,7 @@ def country_page(slug, d, lang):
     <p class="lead">{e(r.t(d['lead']))}</p>
     </div>{loc or ''}</div>
     <dl class="facts">{facts}</dl>
-    <div class="tools">{extra_tools}{cmp_btn}{about_btn}{upd_btn(r, slug)}<button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
+    <div class="tools">{extra_tools}{cmp_btn}{about_btn}{upd_btn(r, slug)}<button class="btn" type="button" data-print data-goatcounter-click="imprimer">{ui(r, 'print')}</button></div>
     <p class="print-note">{ui(r, 'print_note', u=path, d=date)}</p>
   </div>
 </div>
@@ -871,7 +872,7 @@ def compare_page(lang):
     <p class="crumb"><a href="{home}">Archè</a> / {r.t(('Comparer', 'Compare'))}</p>
     <h1 class="t">{r.t(('Comparer les pays', 'Compare countries'))}</h1>
     <p class="lead">{r.t(("Les mêmes questions, posées à chaque pays : qui est le chef de l'État, qui gouverne, comment le parlement est composé, quand on vote. Cliquez sur un pays pour lire sa fiche complète.", "The same questions, asked of each country: who is head of state, who governs, how parliament is made up, when people vote next. Click a country to read its full profile."))}</p>
-    <div class="tools"><button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
+    <div class="tools"><button class="btn" type="button" data-print data-goatcounter-click="imprimer">{ui(r, 'print')}</button></div>
     <p class="print-note">{ui(r, 'print_note', u=path, d=r.t(C.DATE))}</p>
   </div>
 </div>
@@ -1211,7 +1212,7 @@ def calendar_page(lang):
     <p class="crumb"><a href="{home}">Archè</a> / {r.t(('Calendrier', 'Calendar'))}</p>
     <h1 class="t">{r.t(('Calendrier politique', 'Political calendar'))}</h1>
     <p class="lead">{r.t((f"{len(items)} échéances à venir, dont {n_el} élections ou référendums, réunies à partir des fiches de chaque pays et organisation. Chaque date renvoie à la fiche, où elle est sourcée.", f"{len(items)} upcoming dates, including {n_el} elections or referendums, gathered from each country and organisation profile. Each date links to the profile, where it is sourced."))}</p>
-    <div class="tools"><a class="btn" href="{r.url('elections')}">{r.t(("Seulement les élections nationales, avec compte à rebours", "National elections only, with countdown"))}</a><button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
+    <div class="tools"><a class="btn" href="{r.url('elections')}">{r.t(("Seulement les élections nationales, avec compte à rebours", "National elections only, with countdown"))}</a><button class="btn" type="button" data-print data-goatcounter-click="imprimer">{ui(r, 'print')}</button></div>
     <div class="tools">{ics_tools(r, 0)}</div>
     {ics_note(r)}
     <p class="print-note">{ui(r, 'print_note', u=path, d=r.t(C.HOME_NEWS['updated']))}</p>
@@ -2912,7 +2913,7 @@ def article_page(a, lang):
     <h1 class="t ar-h1">{e(r.t(a["title"]))}</h1>
     <p class="lead">{e(desc)}</p>
     <p class="ar-tags">{tags}</p>
-    <div class="tools">{upd_btn(r, "article-" + a["id"])}<button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
+    <div class="tools">{upd_btn(r, "article-" + a["id"])}<button class="btn" type="button" data-print data-goatcounter-click="imprimer">{ui(r, 'print')}</button></div>
   </div>
 </div>
 
@@ -3211,20 +3212,22 @@ def legal_sections():
              "Each section of the profiles has a “Suggest an edit” button. Suggestions are reviewed by Nova Corporate, which alone decides whether to publish them; nothing is published automatically. By sending a suggestion, you agree that Nova Corporate may freely use it to correct or complete the site, without compensation."),
         ]),
         ("donnees", ("Données personnelles", "Personal data"), [
-            ("Archè n'utilise aucun outil publicitaire ni de mesure d'audience, et ne vous demande aucune donnée personnelle, à deux exceptions près, toutes deux facultatives :",
-             "Archè uses no advertising or audience-measurement tools and asks for no personal data, with two exceptions, both optional:"),
+            ("Archè n'utilise aucun outil publicitaire et ne vous demande aucune donnée personnelle, à deux exceptions près, toutes deux facultatives, décrites plus bas.",
+             "Archè uses no advertising tools and asks for no personal data, with two exceptions, both optional, described below."),
+            (f"<b>Mesure d'audience.</b> Pour savoir combien de personnes consultent Archè et quelles pages les intéressent, Nova Corporate utilise <b>GoatCounter</b>, un service open source de mesure d'audience qui ne dépose aucun cookie et ne vous suit pas d'un site à l'autre. Il n'enregistre que des statistiques anonymes et agrégées : la page vue, les clics sur quelques boutons (par exemple « Imprimer » ou « Toutes les alertes »), le site d'origine, le navigateur, la taille d'écran et un pays approximatif. Votre adresse IP n'est pas conservée. Voir {_ext('https://www.goatcounter.com/help/privacy', 'goatcounter.com/help/privacy')}.",
+             f"<b>Audience measurement.</b> To know how many people read Archè and which pages interest them, Nova Corporate uses <b>GoatCounter</b>, an open-source audience-measurement service that sets no cookies and does not track you across websites. It only records anonymous, aggregated statistics: the page viewed, clicks on a few buttons (for example “Print” or “All alerts”), the referring site, the browser, the screen size and an approximate country. Your IP address is not stored. See {_ext('https://www.goatcounter.com/help/privacy', 'goatcounter.com/help/privacy')}."),
             ("<b>Proposition de modification.</b> Si vous envoyez une proposition, nous enregistrons la page et la section concernées, votre texte, la source indiquée et, seulement si vous la donnez, votre adresse e-mail. Ces informations sont conservées chez Supabase et lues uniquement par les administrateurs de Nova Corporate, pour traiter votre proposition et, le cas échéant, vous répondre. Votre adresse n'est jamais publiée ni transmise. Les propositions sont conservées le temps de leur traitement, et au plus un an. Si l'envoi échoue, le formulaire vous propose votre propre messagerie : votre message est alors un e-mail ordinaire adressé à contact@archepedia.eu.",
              "<b>Suggested edits.</b> If you send a suggestion, we record the page and section concerned, your text, the source you give and, only if you provide it, your email address. This information is stored with Supabase and read only by Nova Corporate's administrators, to handle your suggestion and, where needed, reply to you. Your address is never published or passed on. Suggestions are kept while they are handled, and for one year at most. If sending fails, the form offers your own email app: your message is then an ordinary email to contact@archepedia.eu."),
             ("<b>Recherche de vos élus (France).</b> Le nom de commune ou le code postal que vous tapez est envoyé à l'API Découpage administratif de l'État (geo.api.gouv.fr), qui renvoie la commune correspondante. Rien n'est conservé par Nova Corporate.",
              "<b>Finding your representatives (France).</b> The town name or postcode you type is sent to the French government's administrative boundaries API (geo.api.gouv.fr), which returns the matching town. Nothing is kept by Nova Corporate."),
-            ("Quand vous chargez une page, des données techniques comme votre adresse IP peuvent être traitées par l'hébergeur (GitHub) et par Wikimedia, qui fournit les photographies, afin de transmettre les fichiers à votre navigateur.",
-             "When you load a page, technical data such as your IP address may be processed by the host (GitHub) and by Wikimedia, which serves the photographs, in order to deliver the files to your browser."),
+            ("Quand vous chargez une page, des données techniques comme votre adresse IP peuvent être traitées par l'hébergeur (GitHub), par Wikimedia, qui fournit les photographies, et par GoatCounter, pour la mesure d'audience décrite ci-dessus, afin de transmettre les fichiers à votre navigateur.",
+             "When you load a page, technical data such as your IP address may be processed by the host (GitHub), by Wikimedia, which serves the photographs, and by GoatCounter, for the audience measurement described above, in order to deliver the files to your browser."),
             (f"Conformément au Règlement général sur la protection des données (UE) 2016/679 et à la loi Informatique et Libertés, vous disposez d'un droit d'accès, de rectification, d'effacement et de portabilité de vos données, ainsi que d'un droit d'opposition et de limitation du traitement. Écrivez à {MAIL_A}. Vous pouvez aussi saisir la CNIL ({_ext('https://www.cnil.fr', 'cnil.fr')}).",
              f"Under the General Data Protection Regulation (EU) 2016/679 and the French Data Protection Act, you have the right to access, correct, erase and port your data, and to object to or restrict its processing. Write to {MAIL_A}. You can also complain to the CNIL, the French data protection authority ({_ext('https://www.cnil.fr', 'cnil.fr')})."),
         ]),
         ("cookies", ("Cookies et stockage local", "Cookies and local storage"), [
-            ("Archè ne dépose aucun cookie. Il enregistre seulement, dans le stockage local de votre navigateur, deux préférences : la langue que vous avez choisie (français ou anglais) et l'affichage clair ou sombre, si vous l'avez changé. Ces préférences ne quittent jamais votre appareil ; vous pouvez les effacer à tout moment depuis les réglages de votre navigateur.",
-             "Archè sets no cookies. It only stores two preferences in your browser's local storage: the language you chose (French or English) and light or dark display, if you changed it. These preferences never leave your device; you can clear them at any time in your browser settings."),
+            ("Archè ne dépose aucun cookie, y compris pour la mesure d'audience. Il enregistre seulement, dans le stockage local de votre navigateur, deux préférences : la langue que vous avez choisie (français ou anglais) et l'affichage clair ou sombre, si vous l'avez changé. Ces préférences ne quittent jamais votre appareil ; vous pouvez les effacer à tout moment depuis les réglages de votre navigateur.",
+             "Archè sets no cookies, including for audience measurement. It only stores two preferences in your browser's local storage: the language you chose (French or English) and light or dark display, if you changed it. These preferences never leave your device; you can clear them at any time in your browser settings."),
         ]),
         ("liens", ("Liens et responsabilité", "Links and liability"), [
             ("Archè renvoie vers de nombreux sites extérieurs (sources officielles, presse, encyclopédies). Nova Corporate n'a aucun contrôle sur ces sites et n'est pas responsable de leur contenu.",
@@ -3881,7 +3884,7 @@ def course_page(c, lang):
     <p class="ar-meta"><span>{name} · {r.t(("Lecture", "Reading time"))} : {e(r.t(c["time"]))}</span><span>{r.t(("Mis à jour le ", "Updated on "))}{e(r.t(c["updated"]))}</span></p>
     <h1 class="t ar-h1">{e(r.t(c["title"]))}</h1>
     <p class="lead">{e(desc)}</p>
-    <div class="tools"><button class="btn" type="button" data-print>{ui(r, 'print')}</button></div>
+    <div class="tools"><button class="btn" type="button" data-print data-goatcounter-click="imprimer">{ui(r, 'print')}</button></div>
   </div>
 </div>
 <nav class="secnav" aria-label="Sections"><div class="wrap">{toc}</div></nav>
@@ -4370,7 +4373,7 @@ def alerts_page(lang, log):
     for lab, test, cls in tiers:
         ks = sorted((k for k in C.ALERTS if alert_level(k) == "red" and test(lead(k))), key=lambda k: norm(nm(k)))
         if ks:
-            chips = "".join(f'<a href="{r.url(k)}">{e(nm(k))}</a>' for k in ks)
+            chips = "".join(f'<a href="{r.url(k)}" data-goatcounter-click="zone-dangereuse-{k}">{e(nm(k))}</a>' for k in ks)
             rows.append(f'<div class="dz-row {cls}"><h3>{r.t(lab)} <span>{len(ks)}</span></h3><div class="dz-chips">{chips}</div></div>')
     danger = (f'<section class="dz" aria-labelledby="dz-t"><div class="wrap"><p class="dz-k" id="dz-t"><span aria-hidden="true">‼️</span> {r.t(("Zones les plus dangereuses", "Most dangerous areas"))}</p>'
               + "".join(rows)
