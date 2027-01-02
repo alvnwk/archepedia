@@ -4053,7 +4053,7 @@ def _city_block(r, b):
 # Superficie retenue pour chaque ville (celle de la fiche ; Wikidata pour Londres, Lagos, Téhéran) et son périmètre.
 CITY_AREA = {
     "alep": (190, None), "paris": (105, None), "londres": (1572, ("Grand Londres", "Greater London")), "kyiv": (839, None),
-    "new-york": (1224, None), "sao-paulo": (1521, None), "tokyo": (2194, ("métropole", "metropolis")),
+    "new-york": (1224, None), "sao-paulo": (1521, None), "tokyo": (2194, ("métropole, îles éloignées comprises mais non dessinées", "metropolis, outlying islands included but not drawn")),
     "pekin": (16411, ("municipalité", "municipality")), "bombay": (603, None), "le-caire": (3085, ("gouvernorat", "governorate")), "lagos": (3577, ("État de Lagos", "Lagos State")),
     "istanbul": (5343, ("province", "province")), "berlin": (891, None), "moscou": (2562, None), "washington": (177, None),
     "mexico": (1485, None), "buenos-aires": (203, None), "delhi": (1484, ("territoire", "territory")), "seoul": (605, None),
