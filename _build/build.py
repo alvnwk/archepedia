@@ -4374,7 +4374,7 @@ def alerts_page(lang, log):
     legend = (f'<section class="lv"><div class="wrap"><p class="lv-h">{r.t(("Deux niveaux d’alerte", "Two alert levels"))}</p><div class="lv-g">'
               f'<div class="lv-i orange"><span class="lv-dot" aria-hidden="true"></span><div><b>⚠️ {r.t(("Orange : situation préoccupante", "Orange: concerning situation"))}</b> <span class="lv-n">{n_or}</span>'
               f'<p>{r.t(("Crise politique ou institutionnelle, transition, élection sous tension, pays divisé : la situation peut évoluer vite, la fiche aussi.", "Political or institutional crisis, transition, tense election, divided country: the situation can change quickly, and so can the profile."))}</p></div></div>'
-              f'<div class="lv-i red"><span class="lv-dot" aria-hidden="true"></span><div><b><span class="crit" aria-hidden="true">‼️</span> {r.t(("Rouge : situation critique", "Red: critical situation"))}</b> <span class="lv-n">{n_red}</span>'
+              f'<div class="lv-i red"><span class="lv-dot" aria-hidden="true"></span><div><b>‼️ {r.t(("Rouge : situation critique", "Red: critical situation"))}</b> <span class="lv-n">{n_red}</span>'
               f'<p>{r.t(("Guerre ou conflit armé, dans le pays ou à ses portes : les informations peuvent être dépassées d’une heure à l’autre.", "War or armed conflict, in the country or on its doorstep: the information may be overtaken from one hour to the next."))}</p></div></div>'
               f'</div></div></section>')
     n_on = sum(1 for x in items if x["live"])
