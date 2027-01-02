@@ -4366,7 +4366,7 @@ def alerts_page(lang, log):
         if ks:
             chips = "".join(f'<a href="{r.url(k)}">{e(nm(k))}</a>' for k in ks)
             rows.append(f'<div class="dz-row {cls}"><h3>{r.t(lab)} <span>{len(ks)}</span></h3><div class="dz-chips">{chips}</div></div>')
-    danger = (f'<section class="dz" aria-labelledby="dz-t"><div class="wrap"><p class="dz-k" id="dz-t"><span aria-hidden="true">⚠️</span> {r.t(("Zones les plus dangereuses", "Most dangerous areas"))}</p>'
+    danger = (f'<section class="dz" aria-labelledby="dz-t"><div class="wrap"><p class="dz-k" id="dz-t"><span aria-hidden="true">‼️</span> {r.t(("Zones les plus dangereuses", "Most dangerous areas"))}</p>'
               + "".join(rows)
               + f'<p class="dz-n">{r.t(("Classement tiré de l’intitulé de chaque alerte : « Pays en guerre », « en conflit » ou « Région en guerre ». Ce n’est pas un conseil aux voyageurs : pour voyager, consultez les conseils officiels de votre pays.", "Grouping taken from the heading of each alert: country at war, in conflict, or region at war. This is not travel advice: before travelling, check your own government’s official advice."))}</p></div></section>') if rows else ""
     n_red = sum(1 for k in C.ALERTS if alert_level(k) == "red")
