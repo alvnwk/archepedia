@@ -16,7 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 import countries as C  # noqa: E402
 
-V = "110"
+V = "111"
 
 
 def norm(t):
@@ -4379,7 +4379,8 @@ def alerts_page(lang, log):
   <div class="wrap">
     <p class="crumb"><a href="{home}">Archè</a> / {r.t(("Alertes", "Alerts"))}</p>
     <h1 class="t">{r.t(("Alertes", "Alerts"))}</h1>
-    <p class="lead">{r.t(("Quand un pays est en guerre, en crise ou vit un moment qui peut tout changer, sa fiche porte un avertissement, orange ou rouge selon la gravité. Voici le fil de ces alertes, jour par jour : celles en cours, à la date de leur dernière mise à jour, et celles qui ont été levées.", "When a country is at war, in crisis or going through a moment that could change everything, its profile carries a warning, orange or red depending on how serious it is. Here is the feed of those alerts, day by day: current ones, on the date of their latest update, and those that have been lifted."))}</p>
+    <p class="lead">{r.t(("Quand un pays est en guerre, en crise ou vit un moment qui peut tout changer, sa fiche porte un avertissement, orange ou rouge selon la gravité. Voici le fil de ces alertes, jour par jour : celles en cours, à la date de leur dernière mise à jour, et celles qui ont été levées. La situation peut évoluer très vite : vérifiez toujours la date.", "When a country is at war, in crisis or going through a moment that could change everything, its profile carries a warning, orange or red depending on how serious it is. Here is the feed of those alerts, day by day: current ones, on the date of their latest update, and those that have been lifted. The situation can change very quickly: always check the date."))}</p>
+    <p class="al-upd">{r.t(("Dernière mise à jour le ", "Last updated on "))}{r.t(_iso_label(max(_vdate(al['d'][0]) for al in C.ALERTS.values())))}</p>
   </div>
 </div>
 {legend}
