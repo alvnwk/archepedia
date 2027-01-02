@@ -556,7 +556,7 @@ def country_page(slug, d, lang):
     o.append(f'<p class="notice" role="note">{ui(r, "notice", d=date)}{upd_link(r, slug)}</p>\n\n')
     if slug in C.ALERTS:
         al = C.ALERTS[slug]
-        o.append(f'<p class="alert{" orange" if alert_level(slug) == "orange" else ""}" role="note"><span aria-hidden="true">⚠️</span> {r.t(al["t"])} <span class="ad">{r.t(("Avertissement vérifié le ", "Warning checked on "))}{r.t(al["d"])}. <a href="{r.url("alerts")}">{r.t(("Toutes les alertes", "All alerts"))}</a></span></p>\n\n')
+        o.append(f'<p class="alert{" orange" if alert_level(slug) == "orange" else ""}" role="note"><span aria-hidden="true">{alert_emoji(slug)}</span> {r.t(al["t"])} <span class="ad">{r.t(("Avertissement vérifié le ", "Warning checked on "))}{r.t(al["d"])}. <a href="{r.url("alerts")}">{r.t(("Toutes les alertes", "All alerts"))}</a></span></p>\n\n')
     o.append(header(r, name, alt, name))
     flag = "".join(f'<span style="background:{c}"></span>' for c in d["flag"])
     facts = "".join(f"<div><dt>{e(r.t(k))}</dt><dd>{e(r.t(v))}<small>{e(r.t(s))}</small></dd></div>" for k, v, s in d["facts"])
@@ -975,7 +975,7 @@ def home_page(lang):
         c, t = C.INNER_TAG[k]
         return f' <em class="otag otag-{c}">{e(r.t(t))}</em>'
     def tile(k, g=("", "")):
-        return f'<a class="country on" href="{r.url(k)}" data-q="{e(bothnames(k))}"><b>{e(dname(k))}{otag(k, g)}</b><span>{'<i class="warn" title="' + e(r.t(("Situation de crise ou en évolution rapide", "Crisis or fast-moving situation"))) + '">⚠️</i> ' if k in C.ALERTS else ''}{r.t(("Lire la fiche", "Read the profile"))}</span></a>'
+        return f'<a class="country on" href="{r.url(k)}" data-q="{e(bothnames(k))}"><b>{e(dname(k))}{otag(k, g)}</b><span>{'<i class="warn" title="' + e(r.t(("Situation de crise ou en évolution rapide", "Crisis or fast-moving situation"))) + '">' + alert_emoji(k) + '</i> ' if k in C.ALERTS else ''}{r.t(("Lire la fiche", "Read the profile"))}</span></a>'
     groups = []
     for gname, keys in C.GROUPS:
         ks = sorted(keys, key=lambda k: norm(dname(k)))
@@ -3932,8 +3932,8 @@ def method_sections(r):
              "<b>UN-recognised borders.</b> Maps follow internationally recognised borders; territories whose status is unresolved, such as Western Sahara, are marked as such."),
         ]),
         ("avertissements", ("Les fiches à surveiller", "Profiles to watch"), [
-            ("Un bandeau rouge et le signe ⚠️ signalent les pays <b>en guerre, en crise grave ou dont la situation peut changer d'un jour à l'autre</b> (par exemple un gouvernement en formation). Le bandeau indique sa propre date de vérification. Il est retiré quand la situation se stabilise.",
-             "A red banner and the ⚠️ sign flag countries <b>at war, in serious crisis or whose situation can change from one day to the next</b> (for example a government being formed). The banner shows its own date of check. It is removed once the situation settles."),
+            ("Un bandeau signale les pays dont la situation peut changer vite, à deux niveaux : <b>orange et ⚠️ pour une situation préoccupante</b> (crise politique, transition, élection sous tension, gouvernement en formation), <b>rouge et ‼️ pour une situation critique</b> (guerre ou conflit armé, dans le pays ou à ses portes). Le bandeau indique sa propre date de vérification. Il est retiré quand la situation se stabilise.",
+             "A banner flags countries whose situation can change quickly, at two levels: <b>orange and ⚠️ for a concerning situation</b> (political crisis, transition, tense election, government being formed), <b>red and ‼️ for a critical situation</b> (war or armed conflict, in the country or on its doorstep). The banner shows its own date of check. It is removed once the situation settles."),
             ("Ce signe n'est pas un jugement sur le pays ou son régime : il invite seulement à vérifier les sources avant de se fier à une information.",
              "This sign is not a judgement on the country or its system: it simply invites you to check the sources before relying on a piece of information."),
         ]),
@@ -3960,8 +3960,8 @@ def method_page(lang):
     alt = r.other("method")
     name = r.t(("Méthode et neutralité", "Method and neutrality"))
     title = r.t(("Méthode et neutralité : comment Archè vérifie ses informations · Archè", "Method and neutrality: how Archè checks its information · Archè"))
-    desc = r.t(("D'où viennent les informations d'Archè, comment elles sont vérifiées, écrites et corrigées, et ce que signifient les avertissements ⚠️.",
-                "Where Archè's information comes from, how it is checked, written and corrected, and what the ⚠️ warnings mean."))
+    desc = r.t(("D'où viennent les informations d'Archè, comment elles sont vérifiées, écrites et corrigées, et ce que signifient les avertissements ⚠️ et ‼️.",
+                "Where Archè's information comes from, how it is checked, written and corrected, and what the ⚠️ and ‼️ warnings mean."))
     home = "/fr/" if lang == "fr" else "/"
     secs = method_sections(r)
     ld = [{"@type": "AboutPage", "url": SITE + path, "name": name, "description": desc, "inLanguage": lang, "publisher": PUBLISHER},
@@ -4266,6 +4266,11 @@ def alert_level(k):
     return C.ALERTS.get(k, {}).get("lv", "red")
 
 
+def alert_emoji(k):
+    """‼️ pour une alerte rouge (situation critique), ⚠️ pour une alerte orange (préoccupante)."""
+    return "‼️" if alert_level(k) == "red" else "⚠️"
+
+
 def _iso_label(iso):
     y, m, d = (int(x) for x in iso.split("-"))
     return (f"{'1er' if d == 1 else d} {_MFR[m - 1]} {y}", f"{d} {_MEN[m - 1]} {y}")
@@ -4345,7 +4350,7 @@ def alerts_page(lang, log):
             tag = f'<span class="al-tag off">{r.t(("Levée", "Lifted"))}</span>'
             meta = f'{r.t(("Alerte du ", "Alert from "))}{r.t(_iso_label(x["st"]))}{r.t((" au ", " to "))}{r.t(_iso_label(x["date"]))}'
         feed.append(f'<li class="al-it{" " + lv if lv else " off"}" data-q="{e(norm(both(k, x.get("name"))))}" data-s="{"on" if x["live"] else "off"}">'
-                    f'<p class="al-top">{tag}<b class="al-cn">{cn}</b></p>'
+                    f'<p class="al-top">{tag}<b class="al-cn">{(alert_emoji(k) + " ") if x["live"] else ""}{cn}</b></p>'
                     + (f'<h3>{h}</h3>' if h else "") + f'<p>{body}</p>' + (f'<p class="al-d">{meta}</p>' if meta else "") + "</li>")
     if last is not None:
         feed.append("</ol></section>")
@@ -4367,9 +4372,9 @@ def alerts_page(lang, log):
     n_red = sum(1 for k in C.ALERTS if alert_level(k) == "red")
     n_or = len(C.ALERTS) - n_red
     legend = (f'<section class="lv"><div class="wrap"><p class="lv-h">{r.t(("Deux niveaux d’alerte", "Two alert levels"))}</p><div class="lv-g">'
-              f'<div class="lv-i orange"><span class="lv-dot" aria-hidden="true"></span><div><b>{r.t(("Orange : situation préoccupante", "Orange: concerning situation"))}</b> <span class="lv-n">{n_or}</span>'
+              f'<div class="lv-i orange"><span class="lv-dot" aria-hidden="true"></span><div><b>⚠️ {r.t(("Orange : situation préoccupante", "Orange: concerning situation"))}</b> <span class="lv-n">{n_or}</span>'
               f'<p>{r.t(("Crise politique ou institutionnelle, transition, élection sous tension, pays divisé : la situation peut évoluer vite, la fiche aussi.", "Political or institutional crisis, transition, tense election, divided country: the situation can change quickly, and so can the profile."))}</p></div></div>'
-              f'<div class="lv-i red"><span class="lv-dot" aria-hidden="true"></span><div><b>{r.t(("Rouge : situation critique", "Red: critical situation"))}</b> <span class="lv-n">{n_red}</span>'
+              f'<div class="lv-i red"><span class="lv-dot" aria-hidden="true"></span><div><b>‼️ {r.t(("Rouge : situation critique", "Red: critical situation"))}</b> <span class="lv-n">{n_red}</span>'
               f'<p>{r.t(("Guerre ou conflit armé, dans le pays ou à ses portes : les informations peuvent être dépassées d’une heure à l’autre.", "War or armed conflict, in the country or on its doorstep: the information may be overtaken from one hour to the next."))}</p></div></div>'
               f'</div></div></section>')
     n_on = sum(1 for x in items if x["live"])
