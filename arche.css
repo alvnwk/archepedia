@@ -1091,3 +1091,11 @@ html.fondu::view-transition-old(root),html.fondu::view-transition-new(root){anim
 .alert.orange>span:first-child{animation-name:alarme-o}
 @media (prefers-reduced-motion:reduce){.alert>span:first-child,.dz-k span{animation:none}}
 .dz-row.ot .dz-chips a{background:transparent}.dz-row.ot .dz-chips a:hover,.dz-row.ot .dz-chips a:focus-visible{background:#fff;color:#8a1c14;border-color:#fff}
+.al-it.hs::before{background:var(--paper);box-shadow:0 0 0 4px var(--paper),inset 0 0 0 2px var(--mute)}
+.al-it.hs.red::before{box-shadow:0 0 0 4px var(--paper),inset 0 0 0 2px #b3261e}
+.al-it.hs.orange::before{box-shadow:0 0 0 4px var(--paper),inset 0 0 0 2px #e07b00}
+.al-it.hs h3{font-size:17px}
+.al-it.hs p{color:var(--soft)}
+.al-tag.hs{background:transparent;color:var(--soft);border:1px solid var(--line)}
+.al-wrap>h2.t{margin-bottom:14px}
+.al-map .tm-lg{margin-top:12px}
