@@ -4759,8 +4759,12 @@ def sitemap():
     print("écrit sitemap.xml :", len(rows), "adresses")
 
 
+WRITTEN = set()
+
+
 def write(path, text):
     f = ROOT / path.strip("/") / "index.html"
+    WRITTEN.add(f)
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(text, encoding="utf-8")
     print("écrit", f.relative_to(ROOT))
@@ -4936,6 +4940,7 @@ def main():
     alerts_json()
     def stub(src, dst, lang="en"):
         f = ROOT / src.strip("/") / "index.html"
+        WRITTEN.add(f)
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><title>Archè</title><meta name="robots" content="noindex"><link rel="canonical" href="{SITE}{dst}"><script>location.replace("{dst}"+location.hash)</script><meta http-equiv="refresh" content="0; url={dst}"></head><body><a href="{dst}">Archè</a></body></html>\n', encoding="utf-8")
     # old addresses (French at the root, English under /en/) now point to the new ones
@@ -4955,6 +4960,24 @@ def main():
     # article « Élections 2027 » retiré (doublon de la page des prochaines élections)
     stub("/articles/elections-2027/", "/upcoming-elections/")
     stub("/fr/articles/elections-2027/", "/fr/prochaines-elections/", "fr")
+    # pages orphelines (plus produites par le build) : signalées pour nettoyage
+    _skip = {"_build", ".git", "node_modules"}
+    orph = [f for f in ROOT.rglob("index.html") if not (set(f.relative_to(ROOT).parts) & _skip) and f not in WRITTEN]
+    # élection passée : sa page n'est plus produite, l'ancienne adresse renvoie vers la fiche du pays
+    _by = {}
+    for k in list(C.COUNTRIES) + ["france"]:
+        fr_, en_ = C.SLUGS.get(k, (k, k))
+        _by[("fr", fr_)] = k
+        _by[("en", en_)] = k
+    for f in list(orph):
+        rel = f.relative_to(ROOT).parent.parts
+        for lang, base in (("fr", ("fr", C.SLUGS["elections"][0])), ("en", (C.SLUGS["elections"][1],)), ("en", ("en",))):
+            if rel[:-1] == base and (lang, rel[-1]) in _by:
+                stub("/" + "/".join(rel) + "/", R(lang).url(_by[(lang, rel[-1])]), lang)
+                orph.remove(f)
+                break
+    if orph:
+        print("PAGES ORPHELINES :", " ".join(str(f.relative_to(ROOT).parent) for f in sorted(orph)))
     sitemap()
 
 
